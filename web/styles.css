@@ -264,16 +264,27 @@ tbody th { background: #f8faf9; }
 }
 
 figure {
-  width: fit-content;
-  max-width: 100%;
-  margin: 1.25rem 0 0;
+  inline-size: 100%;
+  margin: .4rem 0 0;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: .45rem;
   background: var(--white);
 }
-figure img { display: block; width: auto; height: auto; margin: auto; }
-figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+figure img {
+  display: block;
+  inline-size: auto;
+  max-inline-size: calc(100% - 1rem);
+  block-size: auto;
+  margin: .75rem auto;
+}
+figcaption {
+  padding: .25rem .9rem;
+  border-top: 1px solid var(--line);
+  background: #f8faf9;
+  font-size: .9rem;
+  text-align: center;
+}
 .figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
 .figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
 
@@ -398,7 +409,6 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 .sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
 .sublesson > .lesson-heading > h3 { font-size: 1.34rem; }
 .block-caption > p { color: var(--subtle); font-size: .93rem; }
-.block figure { margin-top: .4rem; }
 .word-list { list-style: none; }
 .list-label { color: var(--teal); font-weight: 700; }
 .list-level-1 { margin-left: .65rem; }
