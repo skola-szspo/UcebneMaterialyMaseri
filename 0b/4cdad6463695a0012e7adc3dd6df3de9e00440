@@ -1,0 +1,75 @@
+kapitoly/specifika-segmentovej-techniky.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 958,961-966,1006-1007
+kapitoly/reflexna-masaz-nohy.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 937,940-945,985-986
+kapitoly/studijny-program.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 587,590-595,635-636
+kapitoly/klasicka-masaz.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 846,849-854,894-895
+kapitoly/ucebny-plan-2.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 575,578-583,623-624
+kapitoly/termoterapia.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 855,858-863,903-904
+kapitoly/elektroterapia.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 714,717-722,762-763
+kapitoly/fototerapia.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 787,790-795,835-836
+kapitoly/periostova-technika.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 798,801-806,846-847
+kapitoly/vazivova-technika.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 1241,1244-1249,1289-1290
+index.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 987,990-995,1035-1036
+kapitoly/bankovanie.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 795,798-803,843-844
+kapitoly/masazne-hmaty.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 651,654-659,699-700
+kapitoly/lavove-kamene.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 1022,1025-1030,1070-1071
+kapitoly/literatura.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 577,580-585,625-626
+kapitoly/ucebny-plan-4.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 575,578-583,623-624
+kapitoly/makke-struktury.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 721,724-729,769-770
+kapitoly/mechanoterapia.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 971,974-979,1019-1020
+kapitoly/reflexna-masaz.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 881,884-889,929-930
+kapitoly/bioklimatoterapia.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 671,674-679,719-720
+kapitoly/hydroterapia.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 1024,1027-1032,1072-1073
+kapitoly/manualna-lymfodrenaz.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 1719,1722-1727,1767-1768
+kapitoly/segmentova-technika.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 1119,1122-1127,1167-1168
+kapitoly/balneoterapia.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 950,953-958,998-999
+web/app.js
+  s_a400b8f59761cf::t_cfa0a9ab959d25 24,27-32,72-73
+kapitoly/sportova-masaz.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 909,912-917,957-958
+kapitoly/ucebny-plan-3.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 575,578-583,623-624
+kapitoly/zostavy-klasickej-masaze.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 1874,1877-1882,1922-1923
+kapitoly/ucebny-plan-1.html
+  s_a400b8f59761cf::t_b997ed30b46ad4 575,578-583,623-624
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0b4cdad6463695a0012e7adc3dd6df3de9e00440",
+  "prompts": {},
+  "sessions": {
+    "s_a400b8f59761cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a260ac-3e28-7201-8561-693eb489d51a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Michal Kovacik <michal.kovacik@telekom.com>"
+    }
+  }
+}
