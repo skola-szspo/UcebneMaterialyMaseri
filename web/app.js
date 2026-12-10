@@ -1,28 +1,25 @@
 (() => {
-  const doc = document.documentElement;
   const dialog = document.querySelector('#search-dialog');
-  const searchButton = document.querySelector('[data-open-search]');
-  const searchInput = document.querySelector('#search');
-  const searchStatus = document.querySelector('#search-status');
-  const searchResults = document.querySelector('#search-results');
-  const showMore = document.querySelector('#show-more');
   const topbar = document.querySelector('.topbar');
   const mobileContents = document.querySelector('#mobile-contents');
   const mobileSummary = mobileContents.querySelector('summary');
-  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const chapterLinks = [...document.querySelectorAll('.nav-scroll a[href^="#"]')];
   const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
-  const normalize = value => value.normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLocaleLowerCase('sk')
-    .replace(/\s+/g, ' ')
-    .trim();
-
+  const intro = document.querySelector('#kapitola-1');
+  const glossary = document.querySelector('#glossary');
+  const introMenus = [...document.querySelectorAll('[data-intro-nav]')];
+  const reviewLinks = [...document.querySelectorAll('[data-current-review]')];
+  const defaultReview = reviewLinks[0]?.getAttribute('href');
+  const years = [...document.querySelectorAll('.year-section')];
+  const yearLinks = [...document.querySelectorAll('.year-nav a, .nav-book .nav-years a[href^="#"]')];
   function targetFrom(hash) {
     return document.getElementById(hash.slice(1));
   }
 
   function focusTarget(target) {
-    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    const anchor = target.querySelector(
+      ':scope > [data-search-title], :scope > h2, :scope > .lesson-heading > h2, :scope > .lesson-heading > h3'
+    ) || target;
     anchor.focus({ preventScroll: true });
     return anchor;
   }
@@ -43,6 +40,7 @@
     const fromSearch = !!link.closest('#search-dialog');
     if (fromSearch) dialog.close();
     if (mobileContents.open) mobileContents.open = false;
+    selectYear(link.hash);
     if (location.hash !== link.hash) history.pushState(null, '', link.hash);
     document.querySelector('[data-found]')?.removeAttribute('data-found');
     goTo(target, fromSearch);
@@ -67,10 +65,28 @@
     target.scrollIntoView({ block: 'start' });
   }
 
-  window.addEventListener('hashchange', openLinkedQuestion);
-  openLinkedQuestion();
-  const initialTarget = targetFrom(location.hash);
-  if (initialTarget) focusTarget(initialTarget);
+  function selectYear(hash) {
+    if (!years.length) return;
+    const year = years.find(section => '#' + section.id === hash);
+    if (!year && hash !== '#kapitoly' && hash !== '') return;
+    for (const section of years) section.hidden = !!year && section !== year;
+    for (const link of yearLinks) {
+      if (link.hash === (year ? hash : '#kapitoly')) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    return year;
+  }
+
+  function syncFragment() {
+    const year = selectYear(location.hash);
+    if (year) year.scrollIntoView({ block: 'start' });
+    openLinkedQuestion();
+    const target = targetFrom(location.hash);
+    if (target) focusTarget(target);
+  }
+
+  window.addEventListener('hashchange', syncFragment);
+  syncFragment();
 
   let navigationFrame = null;
   let activeSection = null;
@@ -80,14 +96,24 @@
     const line = topbar.getBoundingClientRect().bottom + 56;
     let active = null;
     for (const section of sections) {
-      if (section.getBoundingClientRect().top > line) break;
-      active = section;
+      const bounds = section.getBoundingClientRect();
+      if (bounds.top > line) break;
+      if (bounds.bottom >= line) active = section;
+    }
+    if (intro) {
+      const introStarted = intro.getBoundingClientRect().top <= line;
+      const readingIntro = introStarted && glossary.getBoundingClientRect().top > line;
+      for (const menu of introMenus) menu.hidden = !readingIntro;
     }
     if (activeSection === active) return;
     activeSection = active;
     for (const link of chapterLinks) {
       if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
+    }
+    const href = active?.dataset.review || defaultReview;
+    for (const link of reviewLinks) {
+      if (href) link.setAttribute('href', href);
     }
   }
 
@@ -97,165 +123,19 @@
 
   window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
   window.addEventListener('resize', scheduleCurrentSection);
+  mobileContents.addEventListener('toggle', () => {
+    if (!mobileContents.open) return;
+    markCurrentSection();
+    const pane = mobileContents.querySelector('.nav-scroll');
+    const current = pane.querySelector('[aria-current="location"]');
+    if (!current) return;
+    const scrollArea = pane.scrollHeight > pane.clientHeight ? pane : pane.closest('.mobile-nav');
+    const paneBounds = scrollArea.getBoundingClientRect();
+    const linkBounds = current.getBoundingClientRect();
+    if (linkBounds.top < paneBounds.top || linkBounds.bottom > paneBounds.bottom) {
+      scrollArea.scrollTop += linkBounds.top - paneBounds.top - (scrollArea.clientHeight - linkBounds.height) / 2;
+    }
+  });
   scheduleCurrentSection();
 
-  if (typeof dialog.showModal !== 'function') return;
-
-  const pageSize = 24;
-  let entries;
-  let loading = false;
-  let searchError = false;
-  let lastQuery = undefined;
-  let hits = [];
-  let drawn = 0;
-
-  function loadSearch() {
-    if (entries || loading) return;
-    loading = true;
-    searchError = false;
-    const indexScript = document.createElement('script');
-    function fail() {
-      loading = false;
-      searchError = true;
-      indexScript.remove();
-      renderSearch();
-    }
-    indexScript.src = doc.dataset.searchSrc;
-    indexScript.onerror = fail;
-    indexScript.onload = () => {
-      if (!Array.isArray(window.fytSearchIndex)) {
-        fail();
-        return;
-      }
-      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
-        page, id, title, text, kind, context,
-        titleKey: normalize(title),
-        textKey: normalize(title + ' ' + text + ' ' + aliases),
-      }));
-      delete window.fytSearchIndex;
-      loading = false;
-      renderSearch();
-    };
-    document.head.append(indexScript);
-  }
-
-  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
-
-  function rank(entry, query, words) {
-    if (!words.every(word => entry.textKey.includes(word))) return -1;
-    const weight = kindWeights[entry.kind];
-    if (entry.kind !== 'passage') {
-      if (entry.titleKey === query) return 40 + weight;
-      if (entry.titleKey.startsWith(query)) return 30 + weight;
-      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
-    }
-    if (entry.textKey.includes(query)) return 10 + weight;
-    return weight;
-  }
-
-  function excerpt(text, query) {
-    const key = normalize(text);
-    const exact = key.indexOf(query);
-    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
-    const start = Math.max(0, hit - 34);
-    const end = Math.min(text.length, start + 140);
-    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
-  }
-
-  function drawNextPage(query) {
-    const end = Math.min(drawn + pageSize, hits.length);
-    const fragment = document.createDocumentFragment();
-    for (const { entry } of hits.slice(drawn, end)) {
-      const row = document.createElement('li');
-      const link = document.createElement('a');
-      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
-      link.href = path + '#' + entry.id;
-      const type = document.createElement('span');
-      type.className = 'result-type';
-      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
-      const title = document.createElement('strong');
-      title.className = 'result-title';
-      title.textContent = entry.title;
-      link.append(type, title);
-      if (entry.text) {
-        const snippet = document.createElement('span');
-        snippet.className = 'result-snippet';
-        snippet.textContent = excerpt(entry.text, query);
-        link.append(snippet);
-      }
-      row.append(link);
-      fragment.append(row);
-    }
-    searchResults.append(fragment);
-    drawn = end;
-    showMore.hidden = drawn === hits.length;
-    searchStatus.textContent = hits.length
-      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
-      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
-  }
-
-  function renderSearch() {
-    const query = normalize(searchInput.value);
-    if (lastQuery === query) return;
-    searchResults.replaceChildren();
-    showMore.hidden = true;
-    drawn = 0;
-    if (query.length < 2) {
-      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
-      return;
-    }
-    if (!entries) {
-      searchStatus.textContent = searchError
-        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
-        : 'Načítavam vyhľadávanie…';
-      return;
-    }
-    lastQuery = query;
-    const words = query.split(' ');
-    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
-      .filter(hit => hit.rank >= 0)
-      .sort((a, b) => b.rank - a.rank);
-    drawNextPage(query);
-  }
-
-  function updateSearchViewport() {
-    const viewport = window.visualViewport;
-    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
-  }
-
-  searchButton.hidden = false;
-  searchButton.addEventListener('click', () => {
-    mobileContents.open = false;
-    updateSearchViewport();
-    dialog.showModal();
-    searchInput.focus();
-    searchInput.select();
-    loadSearch();
-    renderSearch();
-  });
-  window.visualViewport?.addEventListener('resize', updateSearchViewport);
-  searchInput.addEventListener('input', () => {
-    lastQuery = undefined;
-    renderSearch();
-  });
-  searchInput.addEventListener('keydown', event => {
-    if (event.key === 'Enter' && !event.isComposing) {
-      event.preventDefault();
-      searchResults.querySelector('a')?.click();
-    }
-  });
-  showMore.addEventListener('click', () => {
-    const previouslyDrawn = drawn;
-    drawNextPage(lastQuery);
-    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
-  });
-  dialog.addEventListener('click', event => {
-    if (event.target === dialog) dialog.close();
-  });
-  dialog.addEventListener('keydown', event => {
-    if (event.key === 'Escape') {
-      event.preventDefault();
-      dialog.close();
-    }
-  });
 })();

@@ -1,0 +1,68 @@
+.book-table-wrap { margin-block-start: 1rem; }
+.book-table { table-layout: fixed; overflow-wrap: break-word; }
+.book-table th { inline-size: auto; }
+.book-table-label { display: none; }
+.book-table[data-columns="2"] col:first-child { inline-size: 34%; }
+.book-table--study-plan col:nth-child(1) { inline-size: 21%; }
+.book-table--study-plan col:nth-child(2) { inline-size: 13%; }
+.book-table--study-plan col:nth-child(3) { inline-size: 31%; }
+.book-table--numbered col:first-child { inline-size: 10%; }
+.book-table--numbered col:nth-child(2) { inline-size: 50%; }
+.book-table--sources col:first-child { inline-size: 18%; }
+.book-table--sources col:nth-child(2) { inline-size: 32%; }
+
+@media screen and (max-width: 46rem) {
+  .book-table,
+  .book-table thead,
+  .book-table tr,
+  .book-table th,
+  .book-table td { display: block; }
+  .book-table { background: transparent; }
+  .book-table colgroup { display: none; }
+  .book-table tbody { display: grid; gap: .75rem; }
+
+  /* Keep the native header associations available to assistive technology. */
+  .book-table thead:not(.book-table-group-title),
+  .book-table tbody .book-table-empty {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .book-table-group-title { margin-block-end: .75rem; border-radius: .4rem; }
+  .book-table-group-title th { border-radius: inherit; }
+  .book-table tbody tr {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table tbody :is(th, td):not(.book-table-empty) {
+    padding: .65rem .85rem;
+    border: 0;
+  }
+  .book-table tbody th:first-child {
+    border-radius: .42rem .42rem 0 0;
+    background: #e5f1ee;
+    font-size: 1rem;
+  }
+  .book-table tbody th:only-child { border-radius: .42rem; }
+  .book-table tbody :is(th, td):not(.book-table-empty) ~ :is(th, td):not(.book-table-empty) {
+    border-block-start: 1px solid var(--line);
+  }
+  .book-table-label {
+    display: block;
+    margin-block-end: .16rem;
+    color: var(--subtle);
+    font-size: .86rem;
+    font-weight: 750;
+  }
+  .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
+  .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+}

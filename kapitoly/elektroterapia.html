@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sk" data-root="../" data-page="kapitoly/elektroterapia.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<html lang="sk" data-root="../" data-page="kapitoly/elektroterapia.html" data-search-src="../vyhladavanie.js?v=996734ac28">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -150,8 +150,8 @@ img { max-width: 100%; }
   overflow: auto;
   padding: .25rem .25rem 1rem;
 }
-.chapter-nav h2 {
-  margin: .55rem 0 .65rem .65rem;
+.nav-label {
+  margin: .55rem 0 .3rem .65rem;
   color: var(--subtle);
   font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
 }
@@ -170,21 +170,23 @@ img { max-width: 100%; }
   line-height: 1.35;
   text-decoration: none;
 }
-.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+.chapter-nav a:hover, .chapter-nav a[aria-current] {
   border-color: #b7d1cb;
   background: #e3f0ed;
 }
 .nav-index {
-  flex: 0 0 1.7rem;
+  flex: 0 0 2.45rem;
   color: var(--teal);
   font-size: .84rem;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
-.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.chapter-nav a.glossary-link { font-weight: 650; }
 .mobile-contents { display: none; }
 .mobile-contents summary { list-style: none; }
 .mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-contents:not([open]) .mobile-nav { display: none; }
 .mobile-nav {
   position: absolute;
   top: calc(100% + .35rem);
@@ -194,7 +196,9 @@ img { max-width: 100%; }
   max-height: calc(100vh - var(--header-height) - 1rem);
   max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
   margin-left: auto;
-  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
   padding: .55rem;
   border: 1px solid #adbfbd;
   border-radius: .5rem;
@@ -228,7 +232,8 @@ main { min-width: 0; width: min(100%, 61rem); }
   padding-top: 1.1rem;
   border-top: 1px solid #9db8b3;
 }
-.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-heading { margin: 0 0 1.25rem; }
+.lesson-heading > h2, .lesson-heading > h3, .glossary > h2 { margin: 0 0 .55rem; }
 .lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
 .block { max-width: var(--text-width); margin-block: 0 1.45rem; }
 .block h3 { margin: 0 0 .62rem; }
@@ -250,7 +255,6 @@ main { min-width: 0; width: min(100%, 61rem); }
 .kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
 .block > :last-child { margin-bottom: 0; }
 
-.table-wrap { margin-top: 1rem; overflow-x: auto; }
 table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
 th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
@@ -334,43 +338,6 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
   font-size: .9rem;
 }
 
-#search-dialog {
-  max-width: 100%;
-  width: min(39rem, calc(100% - 1.5rem));
-  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
-  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
-  padding: 0;
-  overflow: auto;
-  border: 1px solid #afc5c1;
-  border-radius: .62rem;
-  background: var(--white);
-  color: var(--ink);
-}
-#search-dialog:not([open]) { display: none; }
-#search-dialog::backdrop { background: #102b39aa; }
-body:has(#search-dialog[open]) { overflow: hidden; }
-.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
-.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
-.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
-#search {
-  width: 100%;
-  min-height: 2.9rem;
-  margin-top: 1rem;
-  padding: .58rem .75rem;
-  border: 1px solid #809c98;
-  border-radius: .38rem;
-  background: var(--white);
-  color: var(--ink);
-  font-size: 1rem;
-}
-.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
-.search-results { padding: 0; margin: 0; list-style: none; }
-.search-results li { border-top: 1px solid var(--line); }
-.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
-.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
-.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
-.result-title { display: block; color: var(--navy); font-weight: 750; }
-.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
 [data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
 
 @media (max-width: 55rem) {
@@ -378,7 +345,6 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   .sidebar { display: none; }
   .mobile-contents { display: block; }
   main { margin: auto; }
-  #search-dialog { --search-top: 0px; }
 }
 @media (max-width: 38rem) {
   .glossary dl { grid-template-columns: 1fr; }
@@ -401,9 +367,24 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   .glossary dl { display: block; }
 }
 
-.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.nav-book { flex: 0 0 auto; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
+.nav-home { font-weight: 750; }
+.chapter-nav .nav-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
+.chapter-nav .nav-years li { margin: 0; }
+.chapter-nav .nav-years a { justify-content: center; padding-inline: .35rem; white-space: nowrap; }
+.nav-local { display: flex; flex-direction: column; min-height: 0; }
+.nav-local .nav-review { flex: 0 0 auto; color: var(--teal); font-weight: 750; }
+.mobile-nav .nav-scroll { overflow: auto; overscroll-behavior: contain; scroll-padding-block: .35rem; }
+.mobile-nav > .nav-book:last-child { padding-bottom: 0; border-bottom: 0; }
+.mobile-nav .nav-book-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
+.mobile-nav .nav-years { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mobile-nav .nav-years a { padding-inline: .14rem; font-size: .82rem; }
 .chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
 .chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+@media (max-width: 55rem) and (max-height: 28rem) {
+  .mobile-nav { display: block; overflow: auto; overscroll-behavior: contain; }
+  .mobile-nav .nav-scroll { overflow: visible; }
+}
 
 .catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
 .catalog h2 { margin: 0 0 .85rem; }
@@ -418,7 +399,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   background: #e5f1ee;
   font-weight: 700;
 }
+.year-nav a[aria-current="true"] { border-color: var(--navy); background: var(--navy); color: var(--white); }
 .year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-grid:has(> [hidden]) { grid-template-columns: minmax(0, var(--text-width)); }
 .year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
 .year-section h3 { margin: 0 0 .45rem; }
 .catalog-links { margin: 0; padding: 0; list-style: none; }
@@ -447,21 +430,50 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 .intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
 .intro-chapter h2 { margin: 0; }
 .chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.chapter-intro { padding: .2rem 0 1rem; border-bottom: 1px solid #9db8b3; }
+.chapter-intro .chapter-kicker { margin-bottom: .45rem; }
+.chapter-intro h1 { margin: 0; max-width: 29ch; font-size: clamp(1.95rem, 5vw, 3.25rem); }
+.chapter-intro + .lesson { margin-top: 0; border-top: 0; }
+.chapter-intro .review-jump { margin-top: .55rem; }
+.review-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.8rem;
+  padding: .35rem .7rem;
+  border: 1px solid #a9c5be;
+  border-radius: .4rem;
+  background: #e8f1ef;
+  font-size: .9rem;
+  font-weight: 750;
+}
+.review-count {
+  min-width: 1.4rem;
+  border-radius: .75rem;
+  padding: 0 .3rem;
+  background: var(--white);
+  text-align: center;
+}
 .sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
-.sublesson > h3 { font-size: 1.34rem; }
+.sublesson > .lesson-heading > h3 { font-size: 1.34rem; }
 .block-caption > p { color: var(--subtle); font-size: .93rem; }
 .block figure { margin-top: .4rem; }
 .word-list { list-style: none; }
 .list-label { color: var(--teal); font-weight: 700; }
 .list-level-1 { margin-left: .65rem; }
 .list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
-.wide-table { min-width: 35rem; table-layout: auto; }
-.wide-table th { width: auto; }
-.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
 .chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
 .chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
 .chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
-#show-more { margin-top: .75rem; }
+.chapter-pager--compact { margin: .5rem 0 0; }
+.chapter-pager--compact a {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
+  min-height: 2.8rem;
+  padding: .3rem .55rem;
+  font-size: .9rem;
+}
 .block:target, .question:target, .term:target, .timeline li:target {
   outline: 2px solid #a76b16;
   outline-offset: .26rem;
@@ -469,11 +481,220 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 40rem) {
   .year-grid { grid-template-columns: 1fr; }
-  .table-hint { display: block; }
 }
 @media print {
-  .catalog, .chapter-pager, .table-hint { display: none; }
-  .wide-table { min-width: 0; }
+  .catalog, .chapter-pager { display: none; }
+}
+.book-table-wrap { margin-block-start: 1rem; }
+.book-table { table-layout: fixed; overflow-wrap: break-word; }
+.book-table th { inline-size: auto; }
+.book-table-label { display: none; }
+.book-table[data-columns="2"] col:first-child { inline-size: 34%; }
+.book-table--study-plan col:nth-child(1) { inline-size: 21%; }
+.book-table--study-plan col:nth-child(2) { inline-size: 13%; }
+.book-table--study-plan col:nth-child(3) { inline-size: 31%; }
+.book-table--numbered col:first-child { inline-size: 10%; }
+.book-table--numbered col:nth-child(2) { inline-size: 50%; }
+.book-table--sources col:first-child { inline-size: 18%; }
+.book-table--sources col:nth-child(2) { inline-size: 32%; }
+
+@media screen and (max-width: 46rem) {
+  .book-table,
+  .book-table thead,
+  .book-table tr,
+  .book-table th,
+  .book-table td { display: block; }
+  .book-table { background: transparent; }
+  .book-table colgroup { display: none; }
+  .book-table tbody { display: grid; gap: .75rem; }
+
+  /* Keep the native header associations available to assistive technology. */
+  .book-table thead:not(.book-table-group-title),
+  .book-table tbody .book-table-empty {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .book-table-group-title { margin-block-end: .75rem; border-radius: .4rem; }
+  .book-table-group-title th { border-radius: inherit; }
+  .book-table tbody tr {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table tbody :is(th, td):not(.book-table-empty) {
+    padding: .65rem .85rem;
+    border: 0;
+  }
+  .book-table tbody th:first-child {
+    border-radius: .42rem .42rem 0 0;
+    background: #e5f1ee;
+    font-size: 1rem;
+  }
+  .book-table tbody th:only-child { border-radius: .42rem; }
+  .book-table tbody :is(th, td):not(.book-table-empty) ~ :is(th, td):not(.book-table-empty) {
+    border-block-start: 1px solid var(--line);
+  }
+  .book-table-label {
+    display: block;
+    margin-block-end: .16rem;
+    color: var(--subtle);
+    font-size: .86rem;
+    font-weight: 750;
+  }
+  .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
+  .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+}
+.block .lesson-label {
+  margin: 1.05rem 0 .4rem;
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 1.12rem;
+  font-weight: 750;
+  line-height: 1.4;
+}
+.block .lesson-label:first-child { margin-top: 0; }
+.block:has(> .lesson-label:last-child) { margin-bottom: .45rem; }
+.block .lesson-label > strong { font-weight: inherit; }
+
+.clinical-heading, .clinical-note, .list-note-clinical {
+  --note-ink: #75321e;
+  --note-fill: #fff3ea;
+  --note-line: #b66953;
+}
+.safety-heading, .safety-note, .list-note-safety {
+  --note-ink: #634307;
+  --note-fill: #fff6db;
+  --note-line: #a47d2c;
+}
+.block .clinical-heading, .block .safety-heading { color: var(--note-ink); }
+.block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+  padding: .62rem .82rem;
+  border-inline-start: .22rem solid var(--note-line);
+  border-radius: .2rem .38rem .38rem .2rem;
+  background-color: var(--note-fill);
+  color: var(--note-ink);
+}
+.block :is(ul, ol):is(.list-note-clinical, .list-note-safety) { padding-inline-start: 1.8rem; }
+.block :is(.word-list):is(.list-note-clinical, .list-note-safety) { padding-inline-start: .82rem; }
+.block-alert .clinical-note,
+.block-alert .list-note-clinical,
+.block-rule .safety-note,
+.block-rule .list-note-safety {
+  padding-block: 0;
+  border-inline-start: 0;
+  background: transparent;
+}
+
+.anchor-alias { display: block; height: 0; }
+.block-figure:has(img[aria-describedby]) { margin-bottom: .5rem; }
+.block-figure figcaption[id] { font-weight: 650; }
+.block-figure figcaption[id] .figure-credit { font-weight: 400; }
+.block-figure figcaption[id] .figure-open { margin-inline-start: .3rem; }
+
+@media print {
+  .block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+    color: #000;
+    background: transparent;
+  }
+  .block .lesson-label { break-after: avoid-page; }
+}
+#search-dialog {
+  --search-inset: max(.75rem, env(safe-area-inset-top), var(--search-top, 7vh));
+  width: min(45rem, calc(100% - 1.5rem));
+  max-width: 100%;
+  max-height: min(44rem, calc(var(--visual-height, 100dvh) - var(--search-inset) - max(.75rem, env(safe-area-inset-bottom))));
+  margin: var(--search-inset) auto 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search, .search-filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+#search { margin-top: .9rem; }
+.search-filters {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.65fr) minmax(0, 1.2fr);
+  gap: .55rem;
+  min-width: 0;
+  margin: .75rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.search-filters label {
+  display: grid;
+  gap: .2rem;
+  min-width: 0;
+  color: var(--navy);
+  font-size: .83rem;
+  font-weight: 700;
+}
+.search-filters select { font-weight: 500; text-overflow: ellipsis; }
+.search-filters select:disabled { background: var(--paper); color: var(--subtle); }
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a {
+  display: block;
+  padding: .67rem .3rem;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.search-result-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .5rem;
+  color: var(--subtle);
+  font-size: .78rem;
+  line-height: 1.4;
+}
+.search-result-meta .result-type { color: var(--teal); font-weight: 750; }
+.result-title { display: block; margin-top: .16rem; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .92rem; line-height: 1.45; }
+.search-results mark {
+  padding-inline: .04em;
+  border-radius: .16em;
+  background: #ffe4a0;
+  color: #242119;
+}
+#show-more, #retry-search { margin-top: .7rem; }
+@media (max-width: 55rem) {
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .search-filters { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .search-filter-type { grid-column: span 2; }
 }
   </style>
 </head>
@@ -485,8 +706,31 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       <div class="topbar-tools">
         <details id="mobile-contents" class="mobile-contents">
           <summary class="tool-button">Obsah</summary>
-          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
-<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p5013"><span class="nav-index">20.1</span><span>Definícia elektroterapie a jej rozdelenie</span></a></li><li><a href="#p5030"><span class="nav-index">20.2</span><span>Fyzikálna podstata elektroterapie</span></a></li><li><a href="#p5060"><span class="nav-index">20.3</span><span>Druhy elektrických prúdov</span></a></li><li><a href="#p5070"><span class="nav-index">20.4</span><span>Terapia galvanickým prúdom</span></a></li><li><a href="#p5086"><span class="nav-index">20.5</span><span>Ultrazvuková terapia</span></a></li><li><a href="#p5089"><span class="nav-index">20.6</span><span>Magnetoterapia</span></a></li><li><a href="#p5092"><span class="nav-index">20.7</span><span>Aplikačné techniky elektroterapeutických procedúr</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah učebnice">
+<div class="nav-book">
+<p class="nav-label">Celá učebnica</p>
+<div class="nav-book-links">
+<a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a>
+<a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a>
+</div>
+<ul class="nav-years">
+<li><a href="../index.html#rocnik-1">1. ročník</a></li>
+<li><a href="../index.html#rocnik-2">2. ročník</a></li>
+<li><a href="../index.html#rocnik-3">3. ročník</a></li>
+<li><a href="../index.html#rocnik-4" aria-current="true">4. ročník</a></li>
+</ul>
+</div>
+<div class="nav-local"><p class="nav-label">V tejto kapitole</p>
+<a class="nav-review" href="#p5013-review" data-current-review>Otázky v aktuálnom celku</a>
+<div class="nav-scroll"><ul>
+<li><a href="#p5013"><span class="nav-index">20.1</span><span>Definícia elektroterapie a jej rozdelenie</span></a></li>
+<li><a href="#p5030"><span class="nav-index">20.2</span><span>Fyzikálna podstata elektroterapie</span></a></li>
+<li><a href="#p5060"><span class="nav-index">20.3</span><span>Druhy elektrických prúdov</span></a></li>
+<li><a href="#p5070"><span class="nav-index">20.4</span><span>Terapia galvanickým prúdom</span></a></li>
+<li><a href="#p5086"><span class="nav-index">20.5</span><span>Ultrazvuková terapia</span></a></li>
+<li><a href="#p5089"><span class="nav-index">20.6</span><span>Magnetoterapia</span></a></li>
+<li><a href="#p5092"><span class="nav-index">20.7</span><span>Aplikačné techniky elektroterapeutických procedúr</span></a></li>
+</ul></div></div>
           </nav>
         </details>
         <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
@@ -498,25 +742,47 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 
   <div class="layout">
     <aside class="sidebar">
-      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
-        <h2 id="desktop-nav-title">Obsah</h2>
-<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p5013"><span class="nav-index">20.1</span><span>Definícia elektroterapie a jej rozdelenie</span></a></li><li><a href="#p5030"><span class="nav-index">20.2</span><span>Fyzikálna podstata elektroterapie</span></a></li><li><a href="#p5060"><span class="nav-index">20.3</span><span>Druhy elektrických prúdov</span></a></li><li><a href="#p5070"><span class="nav-index">20.4</span><span>Terapia galvanickým prúdom</span></a></li><li><a href="#p5086"><span class="nav-index">20.5</span><span>Ultrazvuková terapia</span></a></li><li><a href="#p5089"><span class="nav-index">20.6</span><span>Magnetoterapia</span></a></li><li><a href="#p5092"><span class="nav-index">20.7</span><span>Aplikačné techniky elektroterapeutických procedúr</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      <nav class="chapter-nav desktop-nav" aria-label="Obsah učebnice">
+<div class="nav-book">
+<p class="nav-label">Celá učebnica</p>
+<div class="nav-book-links">
+<a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a>
+<a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a>
+</div>
+<ul class="nav-years">
+<li><a href="../index.html#rocnik-1">1. ročník</a></li>
+<li><a href="../index.html#rocnik-2">2. ročník</a></li>
+<li><a href="../index.html#rocnik-3">3. ročník</a></li>
+<li><a href="../index.html#rocnik-4" aria-current="true">4. ročník</a></li>
+</ul>
+</div>
+<div class="nav-local"><p class="nav-label">V tejto kapitole</p>
+<a class="nav-review" href="#p5013-review" data-current-review>Otázky v aktuálnom celku</a>
+<div class="nav-scroll"><ul>
+<li><a href="#p5013"><span class="nav-index">20.1</span><span>Definícia elektroterapie a jej rozdelenie</span></a></li>
+<li><a href="#p5030"><span class="nav-index">20.2</span><span>Fyzikálna podstata elektroterapie</span></a></li>
+<li><a href="#p5060"><span class="nav-index">20.3</span><span>Druhy elektrických prúdov</span></a></li>
+<li><a href="#p5070"><span class="nav-index">20.4</span><span>Terapia galvanickým prúdom</span></a></li>
+<li><a href="#p5086"><span class="nav-index">20.5</span><span>Ultrazvuková terapia</span></a></li>
+<li><a href="#p5089"><span class="nav-index">20.6</span><span>Magnetoterapia</span></a></li>
+<li><a href="#p5092"><span class="nav-index">20.7</span><span>Aplikačné techniky elektroterapeutických procedúr</span></a></li>
+</ul></div></div>
       </nav>
     </aside>
     <main id="obsah" tabindex="-1">
-<header class="cover"><p class="cover-kicker">4. ročník / Kapitola 20</p><h1>Elektroterapia</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
-<section class="lesson" id="p5013" aria-labelledby="p5013-heading">
-<h2 id="p5013-heading" tabindex="-1"><span class="lesson-index">20.1</span> Definícia elektroterapie a jej rozdelenie</h2>
+<header class="chapter-intro"><p class="chapter-kicker"><a href="../index.html#rocnik-4">4. ročník</a> <span aria-hidden="true">/</span> Kapitola 20</p><h1 id="page-heading">Elektroterapia</h1><nav class="chapter-pager chapter-pager--compact" aria-label="Rýchly prechod medzi kapitolami"><a href="../kapitoly/fototerapia.html" aria-label="Predchádzajúca kapitola: Fototerapia">Predchádzajúca</a><a href="../kapitoly/balneoterapia.html" aria-label="Nasledujúca kapitola: Balneoterapia">Nasledujúca</a></nav></header>
+<section class="lesson" id="p5013" aria-labelledby="p5013-heading" data-review="#p5013-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p5013-heading" tabindex="-1"><span class="lesson-index">20.1</span> Definícia elektroterapie a jej rozdelenie</h2><a class="review-jump" href="#p5013-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-definition" id="p5013-p5014" tabindex="-1">
 <span class="kind-label">Definícia</span>
-<p><strong>História elektroterapie</strong></p>
+<h3 class="lesson-label"><strong>História elektroterapie</strong></h3>
 </div>
 <div class="block block-text" id="p5013-p5015" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> najstaršia zachovaná správa o využívaní elektrického výboja: starý Egypt (cca 2500 p.n.l.),</li><li><span class="list-label">•</span> používal sa vo forme výboja morskej ryby Raje elektrickej, pri ochrnutí končatín (periférnych parézach),</li><li><span class="list-label">•</span> koncom 18. a začiatkom 19. storočia Galvani a Volta prvý raz opísali dráždenie nervovosvalového preparátu galvanickým (jednosmerným) prúdom,</li><li><span class="list-label">•</span> obdobie posledných rokov prichádza moderná elektroterapia vplyvom rozvoja elektrotechniky.</li></ul>
 </div>
 <div class="block block-text" id="p5013-p5019" tabindex="-1">
 <p><strong>Elektroterapia</strong> je metóda fyzikálnej terapie, pri ktorej sa uplatňujú ako fyzikálne podnety elektrické prúdy/impulzy.</p>
-<p><strong>Využitie</strong></p>
+<h3 class="lesson-label"><strong>Využitie</strong></h3>
 </div>
 <div class="block block-text" id="p5013-p5021" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> udržiavanie a podpora zdravia (prevencia ochorenia),</li><li><span class="list-label">•</span> diagnostike a liečbe ochorení a patologických stavov,</li><li><span class="list-label">•</span> obnovovanie stratených funkcií a schopností (prinavrátenie zdravia).</li></ul>
@@ -532,16 +798,16 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p5013-p5029" tabindex="-1">
 <p>Elektroterapia funguje spôsobom, že použitím špecifických druhov prúdu, frekvencie, amlitúdy a šírky impulzov podporuje chod fyziologických procesov v tkanivách, rozkladá bolesť, ovplyvňuje krvný obeh a látkovú výmenu.</p>
 </div>
-<section class="review" aria-labelledby="p5013-review">
-<h3 id="p5013-review">Otázky na zopakovanie</h3>
+<section class="review" id="p5013-review" aria-labelledby="p5013-review-heading">
+<h3 id="p5013-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p5013-otazka-1"><summary data-search-title>Čo je elektroterapia a ktorý fyzikálny podnet sa pri nej uplatňuje?</summary><div class="answer"><p>Metóda fyzikálnej terapie využívajúca elektrické prúdy alebo impulzy ako fyzikálne podnety.</p></div></details>
 <details class="question" id="p5013-otazka-2"><summary data-search-title>Aké druhy účinkov môže mať elektrický prúd na tkanivá podľa typu prúdu?</summary><div class="answer"><p>Elektrochemický, tepelný a dráždivý účinok. Záleží aj na tkanive, ktorým prúd prechádza, a na smere jeho prechodu.</p></div></details>
 <details class="question" id="p5013-otazka-3"><summary data-search-title>Ktoré účinky elektroterapie sa v texte uvádzajú?</summary><div class="answer"><p>Analgetický, myorelaxačný, antiedematózny a trofotropný. Ďalšie účinky sú viazané na hyperémiu.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p5030" aria-labelledby="p5030-heading">
-<h2 id="p5030-heading" tabindex="-1"><span class="lesson-index">20.2</span> Fyzikálna podstata elektroterapie</h2>
+<section class="lesson" id="p5030" aria-labelledby="p5030-heading" data-review="#p5030-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p5030-heading" tabindex="-1"><span class="lesson-index">20.2</span> Fyzikálna podstata elektroterapie</h2><a class="review-jump" href="#p5030-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
 <div class="block block-text" id="p5030-p5031" tabindex="-1">
 <p><strong>Elektrický náboj</strong></p>
 </div>
@@ -556,30 +822,30 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </div>
 <div class="block block-rule" id="p5030-p5043" tabindex="-1">
 <span class="kind-label">Pravidlo</span>
-<p><strong>Základné princípy aplikácie elektroterapie</strong></p>
+<h3 class="lesson-label"><strong>Základné princípy aplikácie elektroterapie</strong></h3>
 <p>Procedúry predpisuje lekár, kde predpis obsahuje údaje pacienta, diagnózu, presný názov procedúry, aplikačnú techniku, dávkovanie, intenzitu, dĺžku pôsobenia procedúry.</p>
 <p>Aplikovať ju môže lekár, fyzioterapeut, sestra s rozdielovou skúškou z predmetu fyzikálna terapia. Pracovisko musí spĺňať predpísané hygienické, bezpečnostné a technické normy a bezpečnostné predpisy.</p>
-<p><strong>Indikácie</strong></p>
+<h3 class="lesson-label"><strong>Indikácie</strong></h3>
 </div>
 <div class="block block-text" id="p5030-p5047" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> nervové/svalové bolesti, reumatizmus mäkkých častí, choroby kĺbov (liečba skolióz),</li><li><span class="list-label">•</span> vertebrogénne bolestivé syndrómy, bolesti hlavy, migréna, neuralgie,</li><li><span class="list-label">•</span> zvýšené/znížené svalové napätie, stavy zvýšenia/zníženia dráždivosti motorických nervov,</li><li><span class="list-label">•</span> polyneuritídy, chabé obrny, poúrazové stavy,</li><li><span class="list-label">•</span> degeneratívne a chronické zápalové ochorenia pohybovopodporného systému,</li><li><span class="list-label">•</span> zhoršená výživu a obranyschopnosť organizmu.</li></ul>
 </div>
 <div class="block block-alert" id="p5030-p5053" tabindex="-1">
 <span class="kind-label">Klinické upozornenie</span>
-<p><strong>Kontraindikácie</strong></p>
+<h3 class="lesson-label clinical-heading"><strong>Kontraindikácie</strong></h3>
 </div>
 <div class="block block-text" id="p5030-p5054" tabindex="-1">
-<ul class="word-list"><li><span class="list-label">•</span> nestanovená diagnóza, poruchy citlivosti, väčšie defekty kože po úrazoch,</li><li><span class="list-label">•</span> implantované kovové elektródy, metastické procesy, gravidita,</li><li><span class="list-label">•</span> čerstvé kožné infekcie v mieste priloženia, akútne ochorenia s teplotou,</li><li><span class="list-label">•</span> pokročilé stavy chorôb srdcovocievneho systému – srdcové zlyhane,</li><li><span class="list-label">•</span> choroby, pri ktorých je pacient ohrozený embóliou.</li></ul>
+<ul class="word-list list-note-clinical"><li><span class="list-label">•</span> nestanovená diagnóza, poruchy citlivosti, väčšie defekty kože po úrazoch,</li><li><span class="list-label">•</span> implantované kovové elektródy, metastické procesy, gravidita,</li><li><span class="list-label">•</span> čerstvé kožné infekcie v mieste priloženia, akútne ochorenia s teplotou,</li><li><span class="list-label">•</span> pokročilé stavy chorôb srdcovocievneho systému – srdcové zlyhane,</li><li><span class="list-label">•</span> choroby, pri ktorých je pacient ohrozený embóliou.</li></ul>
 </div>
-<section class="review" aria-labelledby="p5030-review">
-<h3 id="p5030-review">Otázky na zopakovanie</h3>
+<section class="review" id="p5030-review" aria-labelledby="p5030-review-heading">
+<h3 id="p5030-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p5030-otazka-1"><summary data-search-title>Kedy je elektrický náboj kladný a kedy záporný? Aká je jeho jednotka?</summary><div class="answer"><p>Nedostatok elektrónov zodpovedá kladnému a prebytok zápornému náboju. Jednotkou je coulomb (C).</p></div></details>
 <details class="question" id="p5030-otazka-2"><summary data-search-title>Ako je definovaný elektrický prúd a akú jednotku učivo uvádza?</summary><div class="answer"><p>Usporiadaný pohyb elektrického náboja. Jeho jednotkou je ampér (A).</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p5060" aria-labelledby="p5060-heading">
-<h2 id="p5060-heading" tabindex="-1"><span class="lesson-index">20.3</span> Druhy elektrických prúdov</h2>
+<section class="lesson" id="p5060" aria-labelledby="p5060-heading" data-review="#p5060-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p5060-heading" tabindex="-1"><span class="lesson-index">20.3</span> Druhy elektrických prúdov</h2><a class="review-jump" href="#p5060-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
 <div class="block block-text" id="p5060-p5061" tabindex="-1">
 <p><strong>Druhy elektroterapie podľa spôsobu aplikácie</strong></p>
 </div>
@@ -592,15 +858,15 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p5060-p5065" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> elektroterapia galvanickým prúdom: bez frekvencie (f = 0),</li><li><span class="list-label">•</span> nízkofrekvenčnými prúdmi: frekvencia = 0 – 1 000 Hz,</li><li><span class="list-label">•</span> strednofrekvenčnými prúdmi: frekvencia = 1 001 – 100 000 Hz,</li><li><span class="list-label">•</span> vysokofrekvenčnými prúdmi: frekvencia = nad 100 000 Hz,</li><li><span class="list-label">•</span> elektrická mechanoterapia: ultrazvuk (USG).</li></ul>
 </div>
-<section class="review" aria-labelledby="p5060-review">
-<h3 id="p5060-review">Otázky na zopakovanie</h3>
+<section class="review" id="p5060-review" aria-labelledby="p5060-review-heading">
+<h3 id="p5060-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p5060-otazka-1"><summary data-search-title>Čo odlišuje kontaktnú elektroterapiu od bezkontaktnej?</summary><div class="answer"><p>Pri kontaktnej sa prúd privádza pomocou elektród. Pri bezkontaktnej pôsobí elektromagnetické pole bez vodivého kontaktu s kožou.</p></div></details>
 <details class="question" id="p5060-otazka-2"><summary data-search-title>Ktoré skupiny elektrických prúdov učivo rozlišuje podľa frekvencie?</summary><div class="answer"><p>Galvanický prúd bez frekvencie, nízkofrekvenčné prúdy do 1 000 Hz, strednofrekvenčné od 1 001 do 100 000 Hz a vysokofrekvenčné nad 100 000 Hz.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p5070" aria-labelledby="p5070-heading">
-<h2 id="p5070-heading" tabindex="-1"><span class="lesson-index">20.4</span> Terapia galvanickým prúdom</h2>
+<section class="lesson" id="p5070" aria-labelledby="p5070-heading" data-review="#p5070-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p5070-heading" tabindex="-1"><span class="lesson-index">20.4</span> Terapia galvanickým prúdom</h2><a class="review-jump" href="#p5070-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p5070-p5071" tabindex="-1">
 <p><strong>Galvanoterapia</strong></p>
 </div>
@@ -608,7 +874,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> kontinuálny jednosmerný prúd (f = 0),</li><li><span class="list-label">•</span> používajú sa kontaktné elektródy.</li></ul>
 </div>
 <div class="block block-text" id="p5070-p5074" tabindex="-1">
-<p><strong>Aplikácia</strong> </p>
+<h3 class="lesson-label"><strong>Aplikácia</strong> </h3>
 </div>
 <div class="block block-text" id="p5070-p5075" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> hĺbková galvanizácia,</li><li><span class="list-label">•</span> končatinový galvanický kúpeľ,</li><li><span class="list-label">•</span> elektroliečebná vaňa,</li><li><span class="list-label">•</span> ionoforéza (kombinácia účinkov elektrického prúdu a aplikovaného liečiva).</li></ul>
@@ -622,44 +888,44 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p><strong>Vysokofrekvenčná terapia</strong> – prúdy s f nad 100 000 Hz, bez kontaktu s elektódami.</p>
 <p><strong>Aplikácia</strong> – diatermia, krátkovlnná, ultrakrátkovlnná, mikrtovlnná.</p>
 </div>
-<section class="review" aria-labelledby="p5070-review">
-<h3 id="p5070-review">Otázky na zopakovanie</h3>
+<section class="review" id="p5070-review" aria-labelledby="p5070-review-heading">
+<h3 id="p5070-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p5070-otazka-1"><summary data-search-title>Aký prúd a aké elektródy používa galvanoterapia?</summary><div class="answer"><p>Kontinuálny jednosmerný prúd s frekvenciou 0 Hz a kontaktné elektródy.</p></div></details>
 <details class="question" id="p5070-otazka-2"><summary data-search-title>V čom spočíva ionoforéza podľa učebného textu?</summary><div class="answer"><p>Kombinuje účinky elektrického prúdu a aplikovaného liečiva.</p></div></details>
 <details class="question" id="p5070-otazka-3"><summary data-search-title>Ktoré ďalšie aplikácie galvanoterapie učivo uvádza?</summary><div class="answer"><p>Hĺbkovú galvanizáciu, končatinový galvanický kúpeľ a elektroliečebnú vaňu.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p5086" aria-labelledby="p5086-heading">
-<h2 id="p5086-heading" tabindex="-1"><span class="lesson-index">20.5</span> Ultrazvuková terapia</h2>
+<section class="lesson" id="p5086" aria-labelledby="p5086-heading" data-review="#p5086-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p5086-heading" tabindex="-1"><span class="lesson-index">20.5</span> Ultrazvuková terapia</h2><a class="review-jump" href="#p5086-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
 <div class="block block-text" id="p5086-p5087" tabindex="-1">
 <p>Premena elektrickej energie vysokofrekvenčného prúdu na mechanickú a tepelnú energiu vytvára ultrazvukovú energiu.</p>
 <p><strong>Aplikácia</strong>: kontaktnou elektródou.</p>
 </div>
-<section class="review" aria-labelledby="p5086-review">
-<h3 id="p5086-review">Otázky na zopakovanie</h3>
+<section class="review" id="p5086-review" aria-labelledby="p5086-review-heading">
+<h3 id="p5086-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p5086-otazka-1"><summary data-search-title>Na ktoré formy energie sa podľa podkapitoly premieňa elektrická energia pri ultrazvukovej terapii?</summary><div class="answer"><p>Na mechanickú a tepelnú energiu.</p></div></details>
 <details class="question" id="p5086-otazka-2"><summary data-search-title>Aký spôsob aplikácie je uvedený pri ultrazvukovej terapii?</summary><div class="answer"><p>Kontaktná aplikácia.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p5089" aria-labelledby="p5089-heading">
-<h2 id="p5089-heading" tabindex="-1"><span class="lesson-index">20.6</span> Magnetoterapia</h2>
+<section class="lesson" id="p5089" aria-labelledby="p5089-heading" data-review="#p5089-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p5089-heading" tabindex="-1"><span class="lesson-index">20.6</span> Magnetoterapia</h2><a class="review-jump" href="#p5089-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
 <div class="block block-text" id="p5089-p5090" tabindex="-1">
 <p>Pri magnetoterapii sa yyužívajú biologické účinky magnetickej zložky elektromagnetického poľa.</p>
 <p><strong>Aplikácia</strong>: bezkontaktná.</p>
 </div>
-<section class="review" aria-labelledby="p5089-review">
-<h3 id="p5089-review">Otázky na zopakovanie</h3>
+<section class="review" id="p5089-review" aria-labelledby="p5089-review-heading">
+<h3 id="p5089-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p5089-otazka-1"><summary data-search-title>Účinky ktorej zložky elektromagnetického poľa využíva magnetoterapia?</summary><div class="answer"><p>Biologické účinky magnetickej zložky.</p></div></details>
 <details class="question" id="p5089-otazka-2"><summary data-search-title>Ako je v texte klasifikovaný spôsob aplikácie magnetoterapie?</summary><div class="answer"><p>Ako bezkontaktný.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p5092" aria-labelledby="p5092-heading">
-<h2 id="p5092-heading" tabindex="-1"><span class="lesson-index">20.7</span> Aplikačné techniky elektroterapeutických procedúr</h2>
-<section class="review" aria-labelledby="p5092-review">
-<h3 id="p5092-review">Otázky na zopakovanie</h3>
+<section class="lesson" id="p5092" aria-labelledby="p5092-heading" data-review="#p5092-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p5092-heading" tabindex="-1"><span class="lesson-index">20.7</span> Aplikačné techniky elektroterapeutických procedúr</h2><a class="review-jump" href="#p5092-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">1</span></a></header>
+<section class="review" id="p5092-review" aria-labelledby="p5092-review-heading">
+<h3 id="p5092-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p5092-otazka-1"><summary data-search-title>Ktoré dva spôsoby aplikácie elektroterapie opisuje predchádzajúca podkapitola „Druhy elektrických prúdov“?</summary><div class="answer"><p>Kontaktnú aplikáciu pomocou elektród a bezkontaktnú aplikáciu elektromagnetickým poľom bez vodivého kontaktu s kožou.</p></div></details>
 </section>
@@ -672,47 +938,74 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     </main>
   </div>
 
-  <dialog id="search-dialog" aria-labelledby="search-title">
-    <div class="search-panel">
-      <div class="search-heading">
-        <h2 id="search-title">Hľadať v učebnici</h2>
-        <form method="dialog">
-          <button type="submit" class="tool-button close-search">Zavrieť</button>
-        </form>
-      </div>
-      <label class="sr-only" for="search">Hľadaný výraz</label>
-      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
-      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
-      <ol class="search-results" id="search-results"></ol>
-      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+<dialog id="search-dialog" aria-labelledby="search-title">
+  <div class="search-panel">
+    <div class="search-heading">
+      <h2 id="search-title">Hľadať v učebnici</h2>
+      <form method="dialog">
+        <button type="submit" class="tool-button close-search">Zavrieť</button>
+      </form>
     </div>
-  </dialog>
+    <label class="sr-only" for="search">Hľadaný výraz</label>
+    <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+    <fieldset class="search-filters">
+      <legend class="sr-only">Filtre vyhľadávania</legend>
+      <label class="search-filter-year">Ročník
+        <select id="search-year">
+          <option value="">Všetky ročníky</option>
+          <option value="1">1. ročník</option>
+          <option value="2">2. ročník</option>
+          <option value="3">3. ročník</option>
+          <option value="4">4. ročník</option>
+          <option value="0">Podklady a literatúra</option>
+        </select>
+      </label>
+      <label class="search-filter-chapter">Kapitola
+        <select id="search-chapter" disabled>
+          <option value="">Všetky kapitoly</option>
+        </select>
+      </label>
+      <label class="search-filter-type">Typ výsledku
+        <select id="search-type">
+          <option value="">Všetky typy</option>
+          <option value="text">Text učiva</option>
+          <option value="question">Otázky na zopakovanie</option>
+          <option value="term">Slovník pojmov</option>
+          <option value="table">Tabuľky</option>
+          <option value="figure">Obrázky</option>
+          <option value="heading">Názvy kapitol a častí</option>
+        </select>
+      </label>
+    </fieldset>
+    <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+    <ol class="search-results" id="search-results" aria-label="Výsledky vyhľadávania"></ol>
+    <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    <button type="button" id="retry-search" class="tool-button" hidden>Znova načítať vyhľadávanie</button>
+  </div>
+</dialog>
   <script>
 (() => {
-  const doc = document.documentElement;
   const dialog = document.querySelector('#search-dialog');
-  const searchButton = document.querySelector('[data-open-search]');
-  const searchInput = document.querySelector('#search');
-  const searchStatus = document.querySelector('#search-status');
-  const searchResults = document.querySelector('#search-results');
-  const showMore = document.querySelector('#show-more');
   const topbar = document.querySelector('.topbar');
   const mobileContents = document.querySelector('#mobile-contents');
   const mobileSummary = mobileContents.querySelector('summary');
-  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const chapterLinks = [...document.querySelectorAll('.nav-scroll a[href^="#"]')];
   const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
-  const normalize = value => value.normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLocaleLowerCase('sk')
-    .replace(/\s+/g, ' ')
-    .trim();
-
+  const intro = document.querySelector('#kapitola-1');
+  const glossary = document.querySelector('#glossary');
+  const introMenus = [...document.querySelectorAll('[data-intro-nav]')];
+  const reviewLinks = [...document.querySelectorAll('[data-current-review]')];
+  const defaultReview = reviewLinks[0]?.getAttribute('href');
+  const years = [...document.querySelectorAll('.year-section')];
+  const yearLinks = [...document.querySelectorAll('.year-nav a, .nav-book .nav-years a[href^="#"]')];
   function targetFrom(hash) {
     return document.getElementById(hash.slice(1));
   }
 
   function focusTarget(target) {
-    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    const anchor = target.querySelector(
+      ':scope > [data-search-title], :scope > h2, :scope > .lesson-heading > h2, :scope > .lesson-heading > h3'
+    ) || target;
     anchor.focus({ preventScroll: true });
     return anchor;
   }
@@ -733,6 +1026,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     const fromSearch = !!link.closest('#search-dialog');
     if (fromSearch) dialog.close();
     if (mobileContents.open) mobileContents.open = false;
+    selectYear(link.hash);
     if (location.hash !== link.hash) history.pushState(null, '', link.hash);
     document.querySelector('[data-found]')?.removeAttribute('data-found');
     goTo(target, fromSearch);
@@ -757,10 +1051,28 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     target.scrollIntoView({ block: 'start' });
   }
 
-  window.addEventListener('hashchange', openLinkedQuestion);
-  openLinkedQuestion();
-  const initialTarget = targetFrom(location.hash);
-  if (initialTarget) focusTarget(initialTarget);
+  function selectYear(hash) {
+    if (!years.length) return;
+    const year = years.find(section => '#' + section.id === hash);
+    if (!year && hash !== '#kapitoly' && hash !== '') return;
+    for (const section of years) section.hidden = !!year && section !== year;
+    for (const link of yearLinks) {
+      if (link.hash === (year ? hash : '#kapitoly')) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    return year;
+  }
+
+  function syncFragment() {
+    const year = selectYear(location.hash);
+    if (year) year.scrollIntoView({ block: 'start' });
+    openLinkedQuestion();
+    const target = targetFrom(location.hash);
+    if (target) focusTarget(target);
+  }
+
+  window.addEventListener('hashchange', syncFragment);
+  syncFragment();
 
   let navigationFrame = null;
   let activeSection = null;
@@ -770,14 +1082,24 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     const line = topbar.getBoundingClientRect().bottom + 56;
     let active = null;
     for (const section of sections) {
-      if (section.getBoundingClientRect().top > line) break;
-      active = section;
+      const bounds = section.getBoundingClientRect();
+      if (bounds.top > line) break;
+      if (bounds.bottom >= line) active = section;
+    }
+    if (intro) {
+      const introStarted = intro.getBoundingClientRect().top <= line;
+      const readingIntro = introStarted && glossary.getBoundingClientRect().top > line;
+      for (const menu of introMenus) menu.hidden = !readingIntro;
     }
     if (activeSection === active) return;
     activeSection = active;
     for (const link of chapterLinks) {
       if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
+    }
+    const href = active?.dataset.review || defaultReview;
+    for (const link of reviewLinks) {
+      if (href) link.setAttribute('href', href);
     }
   }
 
@@ -787,166 +1109,396 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 
   window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
   window.addEventListener('resize', scheduleCurrentSection);
+  mobileContents.addEventListener('toggle', () => {
+    if (!mobileContents.open) return;
+    markCurrentSection();
+    const pane = mobileContents.querySelector('.nav-scroll');
+    const current = pane.querySelector('[aria-current="location"]');
+    if (!current) return;
+    const scrollArea = pane.scrollHeight > pane.clientHeight ? pane : pane.closest('.mobile-nav');
+    const paneBounds = scrollArea.getBoundingClientRect();
+    const linkBounds = current.getBoundingClientRect();
+    if (linkBounds.top < paneBounds.top || linkBounds.bottom > paneBounds.bottom) {
+      scrollArea.scrollTop += linkBounds.top - paneBounds.top - (scrollArea.clientHeight - linkBounds.height) / 2;
+    }
+  });
   scheduleCurrentSection();
 
-  if (typeof dialog.showModal !== 'function') return;
+})();
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const trigger = document.querySelector('[data-open-search]');
+  if (!trigger || typeof dialog?.showModal !== 'function') return;
 
-  const pageSize = 24;
+  const queryField = dialog.querySelector('#search');
+  const yearField = dialog.querySelector('#search-year');
+  const chapterField = dialog.querySelector('#search-chapter');
+  const typeField = dialog.querySelector('#search-type');
+  const status = dialog.querySelector('#search-status');
+  const results = dialog.querySelector('#search-results');
+  const moreButton = dialog.querySelector('#show-more');
+  const retryButton = dialog.querySelector('#retry-search');
+  const pageSize = 20;
+  const types = {
+    chapter: 'Kapitola', lesson: 'Časť kapitoly', term: 'Pojem', text: 'Učivo',
+    question: 'Otázka na zopakovanie', table: 'Tabuľka', figure: 'Obrázok',
+  };
+  const relevance = { chapter: -5, lesson: -8, term: 11, text: 10, question: 3, table: 5, figure: 1 };
+  const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '')
+    .toLocaleLowerCase('sk').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const hasWord = (text, word) => ` ${text} `.includes(` ${word} `);
+  let chapters = [];
   let entries;
-  let loading = false;
-  let searchError = false;
-  let lastQuery = undefined;
-  let hits = [];
+  let loadState = 'idle';
+  let matches = [];
   let drawn = 0;
+  let pendingFrame = 0;
 
-  function loadSearch() {
-    if (entries || loading) return;
-    loading = true;
-    searchError = false;
-    const indexScript = document.createElement('script');
-    function fail() {
-      loading = false;
-      searchError = true;
-      indexScript.remove();
-      renderSearch();
+  function updateChapterOptions() {
+    const selected = chapterField.value;
+    const year = yearField.value;
+    const options = [new Option('Všetky kapitoly', '')];
+    for (const chapter of chapters) {
+      if (!year || Number(year) === chapter.year) {
+        options.push(new Option(chapter.title, chapter.id));
+      }
     }
-    indexScript.src = doc.dataset.searchSrc;
-    indexScript.onerror = fail;
-    indexScript.onload = () => {
-      if (!Array.isArray(window.fytSearchIndex)) {
+    chapterField.replaceChildren(...options);
+    if (options.some(option => option.value === selected)) chapterField.value = selected;
+    chapterField.disabled = !chapters.length;
+  }
+
+  function loadIndex() {
+    if (entries || loadState === 'loading') return;
+    loadState = 'loading';
+    retryButton.hidden = true;
+    const script = document.createElement('script');
+    function fail() {
+      script.remove();
+      loadState = 'error';
+      render();
+    }
+    script.src = doc.dataset.searchSrc;
+    script.onerror = fail;
+    script.onload = () => {
+      const index = window.fytSearchIndex;
+      if (!Array.isArray(index?.chapters) || !Array.isArray(index?.entries)) {
         fail();
         return;
       }
-      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
-        page, id, title, text, kind, context,
-        titleKey: normalize(title),
-        textKey: normalize(title + ' ' + text + ' ' + aliases),
-      }));
+      chapters = index.chapters;
+      const byId = new Map(chapters.map(chapter => [chapter.id, chapter]));
+      entries = index.entries.map(([chapterId, id, type, title, parts, lesson, aliases, context = '']) => {
+        const titleKey = normalize(title);
+        const partKeys = parts.map(normalize);
+        const aliasKeys = aliases.map(normalize);
+        const contextTitle = title || lesson || byId.get(chapterId).title;
+        return {
+          id, type, title: contextTitle, lesson, parts, aliases, titleKey, partKeys, aliasKeys, context,
+          chapter: byId.get(chapterId),
+          key: [titleKey, ...partKeys, ...aliasKeys].join(' '),
+        };
+      });
       delete window.fytSearchIndex;
-      loading = false;
-      renderSearch();
+      script.remove();
+      loadState = 'ready';
+      updateChapterOptions();
+      render();
     };
-    document.head.append(indexScript);
+    document.head.append(script);
   }
 
-  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+  function score(entry, query, words) {
+    if (!words.every(word => entry.key.includes(word))) return -1;
+    const heading = entry.type === 'chapter' || entry.type === 'lesson';
+    const weight = relevance[entry.type];
+    const exactAlias = entry.aliasKeys.includes(query);
+    const titlePhrase = hasWord(entry.titleKey, query);
+    if (entry.titleKey === query) return (heading ? 105 : 130) + weight;
+    if (exactAlias) return 124 + weight;
 
-  function rank(entry, query, words) {
-    if (!words.every(word => entry.textKey.includes(word))) return -1;
-    const weight = kindWeights[entry.kind];
-    if (entry.kind !== 'passage') {
-      if (entry.titleKey === query) return 40 + weight;
-      if (entry.titleKey.startsWith(query)) return 30 + weight;
-      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
-    }
-    if (entry.textKey.includes(query)) return 10 + weight;
-    return weight;
+    const fullPassage = entry.partKeys.some(key => hasWord(key, query));
+    const partialPassage = entry.partKeys.some(key => key.includes(query));
+    if (fullPassage) return (titlePhrase ? 108 : 91) + weight;
+    if (titlePhrase) return (heading ? 83 : 102) + weight;
+    if (partialPassage) return 75 + weight;
+    if (entry.titleKey.includes(query)) return (heading ? 61 : 75) + weight;
+    const bestPart = entry.partKeys.some(key => words.every(word => key.includes(word)));
+    const allTitle = words.every(word => entry.titleKey.includes(word));
+    if (bestPart || allTitle) return 58 + weight;
+    return 40 + weight;
   }
 
-  function excerpt(text, query) {
-    const key = normalize(text);
-    const exact = key.indexOf(query);
-    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
-    const start = Math.max(0, hit - 34);
-    const end = Math.min(text.length, start + 140);
-    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
-  }
-
-  function drawNextPage(query) {
-    const end = Math.min(drawn + pageSize, hits.length);
-    const fragment = document.createDocumentFragment();
-    for (const { entry } of hits.slice(drawn, end)) {
-      const row = document.createElement('li');
-      const link = document.createElement('a');
-      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
-      link.href = path + '#' + entry.id;
-      const type = document.createElement('span');
-      type.className = 'result-type';
-      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
-      const title = document.createElement('strong');
-      title.className = 'result-title';
-      title.textContent = entry.title;
-      link.append(type, title);
-      if (entry.text) {
-        const snippet = document.createElement('span');
-        snippet.className = 'result-snippet';
-        snippet.textContent = excerpt(entry.text, query);
-        link.append(snippet);
+  // Keep the original display positions while matching with the same folding
+  // as the index so diacritics and punctuation don't shift highlighted text.
+  function mappedText(text) {
+    let key = '';
+    let offset = 0;
+    const intervals = [];
+    for (const char of text) {
+      const folded = normalize(char);
+      if (folded) {
+        key += folded;
+        for (let i = 0; i < folded.length; i++) intervals.push([offset, offset + char.length]);
+      } else if (/\p{M}/u.test(char) && intervals.length) {
+        intervals.at(-1)[1] = offset + char.length;
+      } else if (key && !key.endsWith(' ')) {
+        key += ' ';
+        intervals.push([offset, offset + char.length]);
       }
-      row.append(link);
-      fragment.append(row);
+      offset += char.length;
     }
-    searchResults.append(fragment);
-    drawn = end;
-    showMore.hidden = drawn === hits.length;
-    searchStatus.textContent = hits.length
-      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
-      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+    return { key, intervals };
   }
 
-  function renderSearch() {
-    const query = normalize(searchInput.value);
-    if (lastQuery === query) return;
-    searchResults.replaceChildren();
-    showMore.hidden = true;
+  function highlight(element, text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const needles = key.includes(query) ? [query, ...words.filter(word => word !== query)] : words;
+    const ranges = [];
+    for (const needle of needles) {
+      let hit = key.indexOf(needle);
+      while (hit !== -1) {
+        ranges.push([intervals[hit][0], intervals[hit + needle.length - 1][1]]);
+        hit = key.indexOf(needle, hit + needle.length);
+      }
+    }
+    ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+    const combined = [];
+    for (const range of ranges) {
+      const last = combined.at(-1);
+      if (last && last[1] >= range[0]) last[1] = Math.max(last[1], range[1]);
+      else combined.push(range);
+    }
+    let cursor = 0;
+    for (const [start, end] of combined) {
+      element.append(text.slice(cursor, start));
+      const mark = document.createElement('mark');
+      mark.textContent = text.slice(start, end);
+      element.append(mark);
+      cursor = end;
+    }
+    element.append(text.slice(cursor));
+  }
+
+  function cutSnippet(text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const exact = key.indexOf(query);
+    const partial = words.map(word => key.indexOf(word)).filter(index => index >= 0);
+    const position = exact >= 0 ? exact : partial.length ? Math.min(...partial) : 0;
+    const limit = 156;
+    if (text.length <= limit) return text;
+    const startHint = Math.max(0, intervals[position][0] - 42);
+    const nextGap = text.indexOf(' ', startHint);
+    const start = startHint && nextGap >= 0 && nextGap < intervals[position][0] ? nextGap + 1 : startHint;
+    const endHint = start + limit;
+    const previousGap = text.lastIndexOf(' ', endHint);
+    const end = endHint < text.length && previousGap > endHint - 24 ? previousGap : endHint;
+    return (start ? '…' : '') + text.slice(start, end).trim() + (end < text.length ? '…' : '');
+  }
+
+  function chooseExcerpt(entry, query, words) {
+    const title = normalize(entry.title);
+    if (hasWord(title, query)) {
+      const context = entry.parts.find(part => part.length >= 45 && normalize(part) !== title) || entry.context;
+      if (context) return cutSnippet(context, query, words);
+    }
+    let selected = '';
+    let bestScore = -1;
+    for (let index = 0; index < entry.parts.length; index++) {
+      const candidate = entry.parts[index];
+      const key = entry.partKeys[index];
+      if (!key || key === title) continue;
+      const matches = words.filter(word => key.includes(word)).length;
+      const whole = words.filter(word => hasWord(key, word)).length;
+      const phrase = key.includes(query) ? 18 : 0;
+      const context = Math.min(candidate.length, 100) / 25;
+      const rating = matches * 8 + whole * 2 + phrase + context;
+      if (rating > bestScore) {
+        selected = candidate;
+        bestScore = rating;
+      }
+    }
+    const excerpt = selected.length >= 45 ? selected : entry.context || selected;
+    return excerpt ? cutSnippet(excerpt, query, words) : '';
+  }
+
+  function displayTrail(entry) {
+    const title = normalize(entry.title);
+    const yearLabel = entry.chapter.year ? `${entry.chapter.year}. ročník` : 'Podklady a literatúra';
+    const parts = [entry.chapter.title, entry.lesson];
+    const trail = [yearLabel];
+    const included = new Set([title, normalize(yearLabel)]);
+    for (const label of parts) {
+      const key = normalize(label);
+      if (key && !included.has(key)) {
+        included.add(key);
+        trail.push(label);
+      }
+    }
+    return trail.join(' / ');
+  }
+
+  function resultRow(entry, query, words) {
+    const row = document.createElement('li');
+    const link = document.createElement('a');
+    const page = entry.type === 'term' ? 'index.html' : entry.chapter.page;
+    link.href = (page === doc.dataset.page ? '' : doc.dataset.root + page) + '#' + entry.id;
+
+    const meta = document.createElement('span');
+    meta.className = 'search-result-meta';
+    const type = document.createElement('span');
+    type.className = 'result-type';
+    type.textContent = types[entry.type];
+    const trail = document.createElement('span');
+    trail.textContent = displayTrail(entry);
+    meta.append(type, trail);
+
+    const title = document.createElement('strong');
+    title.className = 'result-title';
+    highlight(title, entry.title, query, words);
+    link.append(meta, title);
+    const aliasIndex = entry.aliasKeys.findIndex(key => key.includes(query));
+    const matchingAlias = aliasIndex >= 0 && !normalize(entry.title).includes(query);
+    const excerpt = chooseExcerpt(entry, query, words);
+    if (matchingAlias || excerpt) {
+      const snippet = document.createElement('span');
+      snippet.className = 'result-snippet';
+      if (matchingAlias) {
+        snippet.append('Súvisiaci výraz: ');
+        highlight(snippet, entry.aliases[aliasIndex], query, words);
+        if (excerpt) snippet.append(' · ');
+      }
+      if (excerpt) highlight(snippet, excerpt, query, words);
+      link.append(snippet);
+    }
+    row.append(link);
+    return row;
+  }
+
+  function drawPage(query, words) {
+    const end = Math.min(drawn + pageSize, matches.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of matches.slice(drawn, end)) fragment.append(resultRow(entry, query, words));
+    results.append(fragment);
+    drawn = end;
+    moreButton.hidden = drawn === matches.length;
+    status.textContent = matches.length
+      ? `Počet výsledkov: ${matches.length}${drawn < matches.length ? ` · zobrazených ${drawn}` : ''}`
+      : 'Žiadne výsledky. Skús iný tvar slova alebo uprav filtre.';
+  }
+
+  function render() {
+    if (pendingFrame) cancelAnimationFrame(pendingFrame);
+    pendingFrame = 0;
     drawn = 0;
+    matches = [];
+    results.replaceChildren();
+    moreButton.hidden = true;
+    retryButton.hidden = loadState !== 'error';
+    if (loadState === 'error') {
+      status.textContent = 'Vyhľadávanie sa nenačítalo.';
+      return;
+    }
+    const query = normalize(queryField.value);
     if (query.length < 2) {
-      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      status.textContent = 'Zadaj aspoň dva znaky.';
       return;
     }
     if (!entries) {
-      searchStatus.textContent = searchError
-        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
-        : 'Načítavam vyhľadávanie…';
+      status.textContent = 'Načítavam vyhľadávanie…';
       return;
     }
-    lastQuery = query;
     const words = query.split(' ');
-    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
-      .filter(hit => hit.rank >= 0)
-      .sort((a, b) => b.rank - a.rank);
-    drawNextPage(query);
-  }
-
-  function updateSearchViewport() {
-    const viewport = window.visualViewport;
-    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
-  }
-
-  searchButton.hidden = false;
-  searchButton.addEventListener('click', () => {
-    mobileContents.open = false;
-    updateSearchViewport();
-    dialog.showModal();
-    searchInput.focus();
-    searchInput.select();
-    loadSearch();
-    renderSearch();
-  });
-  window.visualViewport?.addEventListener('resize', updateSearchViewport);
-  searchInput.addEventListener('input', () => {
-    lastQuery = undefined;
-    renderSearch();
-  });
-  searchInput.addEventListener('keydown', event => {
-    if (event.key === 'Enter' && !event.isComposing) {
-      event.preventDefault();
-      searchResults.querySelector('a')?.click();
+    const year = yearField.value;
+    const chapter = chapterField.value;
+    const type = typeField.value;
+    for (const entry of entries) {
+      if (chapter && entry.chapter.id !== chapter) continue;
+      if (year && entry.chapter.year !== Number(year)) continue;
+      const group = entry.type === 'chapter' || entry.type === 'lesson' ? 'heading' : entry.type;
+      if (type && group !== type) continue;
+      const rank = score(entry, query, words);
+      if (rank >= 0) matches.push({ entry, rank });
     }
+    matches.sort((a, b) => b.rank - a.rank);
+    drawPage(query, words);
+  }
+
+  function scheduleRender() {
+    if (!pendingFrame) pendingFrame = requestAnimationFrame(render);
+  }
+
+  function fitViewport() {
+    if (window.visualViewport) {
+      dialog.style.setProperty('--visual-height', `${window.visualViewport.height}px`);
+    }
+  }
+
+  trigger.hidden = false;
+  trigger.addEventListener('click', () => {
+    const mobileContents = document.querySelector('#mobile-contents');
+    if (mobileContents?.open) mobileContents.open = false;
+    fitViewport();
+    trigger.focus({ preventScroll: true });
+    dialog.showModal();
+    queryField.focus();
+    queryField.select();
+    loadIndex();
+    render();
   });
-  showMore.addEventListener('click', () => {
-    const previouslyDrawn = drawn;
-    drawNextPage(lastQuery);
-    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
-  });
+  window.visualViewport?.addEventListener('resize', fitViewport);
   dialog.addEventListener('click', event => {
     if (event.target === dialog) dialog.close();
   });
   dialog.addEventListener('keydown', event => {
-    if (event.key === 'Escape') {
+    if (event.key === 'Escape' && !event.isComposing) {
       event.preventDefault();
       dialog.close();
     }
+  });
+  retryButton.addEventListener('click', () => {
+    loadIndex();
+    queryField.focus();
+    render();
+  });
+  yearField.addEventListener('change', () => {
+    updateChapterOptions();
+    render();
+  });
+  chapterField.addEventListener('change', render);
+  typeField.addEventListener('change', render);
+  queryField.addEventListener('input', event => {
+    if (!event.isComposing) scheduleRender();
+  });
+  queryField.addEventListener('compositionend', scheduleRender);
+  queryField.addEventListener('keydown', event => {
+    if (event.isComposing || (event.key !== 'Enter' && event.key !== 'ArrowDown')) return;
+    if (pendingFrame) render();
+    const first = results.querySelector('a');
+    if (!first) return;
+    event.preventDefault();
+    if (event.key === 'Enter') first.click();
+    else first.focus();
+  });
+  results.addEventListener('keydown', event => {
+    const link = event.target.closest('a');
+    if (!link || (event.key !== 'ArrowDown' && event.key !== 'ArrowUp')) return;
+    const row = link.closest('li');
+    const next = event.key === 'ArrowDown'
+      ? row.nextElementSibling?.querySelector('a')
+      : row.previousElementSibling?.querySelector('a') || queryField;
+    if (next) {
+      event.preventDefault();
+      next.focus();
+    }
+  });
+  moreButton.addEventListener('click', () => {
+    if (pendingFrame) render();
+    const firstNew = drawn;
+    const query = normalize(queryField.value);
+    drawPage(query, query.split(' '));
+    results.children[firstNew]?.querySelector('a')?.focus();
   });
 })();
   </script>
