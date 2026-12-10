@@ -32,7 +32,7 @@ Uložte jeho katalóg a dáta do vlastného podpriečinka v `data/`. Pridajte z�
 
 ## Aplikácia pre iPhone
 
-Otvorte [projekt Učebnice v Xcode](ios/Ucebnice.xcodeproj), vyberte schému `Ucebnice` a spustite ju na simulátore iPhonu s iOS 17 alebo novším. Xcode pri zostavení zabalí aktuálny vygenerovaný web do aplikácie. Po úprave učiva alebo webových súborov pred ďalším zostavením spustite `python3 scripts/build.py`.
+Otvorte [projekt SZS Maser v Xcode](ios/Ucebnice.xcodeproj), vyberte schému `Ucebnice` a spustite ju na simulátore iPhonu s iOS 17 alebo novším. Xcode pri zostavení zabalí aktuálny vygenerovaný web do aplikácie. Po úprave učiva alebo webových súborov pred ďalším zostavením spustite `python3 scripts/build.py`.
 
 Knižnica, vyhľadávanie, obrázky, otázky aj pracovné listy sú uložené v aplikácii a fungujú offline. Pozícia čítania sa ukladá v aplikácii na danom zariadení. Skopírovaný odkaz na pracovný list používa verejnú webovú adresu, aby sa dal otvoriť aj mimo aplikácie.
 
