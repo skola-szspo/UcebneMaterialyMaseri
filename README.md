@@ -8,6 +8,12 @@ Digitálna knižnica pre odbor masér/masérka. Obsahuje predmet Fyzikálna tera
 
 Otvorte `index.html` v prehliadači alebo použite projekt ako statický web. Pri kopírovaní knižnice ponechajte vedľa `index.html` priečinky `predmety/`, `kapitoly/` a `assets/` aj súbor `vyhladavanie.js`. Priečinok `kapitoly/` zachováva skoršie verejné odkazy. Na čítanie a vyhľadávanie v skopírovanej knižnici netreba internet.
 
+## Čítanie a pracovné listy
+
+Knižnica a stránka predmetu ponúkajú návrat k poslednej čítanej podkapitole. Pozícia sa uchováva v prehliadači na danom zariadení.
+
+Pracovné listy sú dostupné z predmetu, ročníka a z časti Otázky pri kapitole. Vyberte témy, otvorte pracovný list pre žiakov alebo samostatný hárok odpovedí a použite tlač prehliadača. Každá verzia má vlastný odkaz s výberom tém.
+
 ## Úprava učiva
 
 - `data/subjects.json` je zoznam predmetov. Pre každý predmet určuje identifikátor, skratku, katalóg kapitol a prípadné súbory s otázkami a slovníkom.

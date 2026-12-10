@@ -15,6 +15,7 @@ from library_pages import (
 )
 from render_tables import render_table
 from search_index import build_entries
+from worksheets import worksheet_answer_data, worksheet_answers_path, worksheet_page
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
@@ -335,8 +336,9 @@ def chapter_parents(book, meta):
 
 
 def render_chapter(book, meta, data, prefix):
+    worksheet = f'{prefix}{book["worksheet_page"]}?kapitola={meta["id"]}' if book["worksheet_page"] else ""
     content, sections = render_chapter_sections(
-        meta, data["lessons"], book["reviews"], prefix, render_block, render_review
+        meta, data["lessons"], book["reviews"], prefix, render_block, render_review, worksheet_href=worksheet
     )
     label = f'Kapitola {meta["number"]}' if meta.get("number") else ""
     header = overview_header(prefix, chapter_parents(book, meta), meta["title"], label)
@@ -380,17 +382,19 @@ def source_footer(book):
 
 def write_page(template, page, title, main, nav, view, book=None, early_script=""):
     prefix = root_prefix(page)
+    worksheet = view == "worksheets"
     replacements = {
         "ROOT": prefix,
         "PAGE": escape(page),
         "VIEW": view,
+        "SUBJECT": escape(book["id"]) if book else "",
         "SEARCH_SRC": prefix + template["search_src"],
         "EARLY_SCRIPT": early_script,
         "HOME": prefix + "index.html" if page != "index.html" else "#obsah",
         "BRAND": escape(book["code"]) if book else "SZŠ",
         "TITLE": escape(f'{title} | {book["code"]}' if book else title),
-        "CSS": template["css"],
-        "SCRIPT": template["script"],
+        "CSS": template["css"] + ("\n" + template["worksheets_css"] if worksheet else ""),
+        "SCRIPT": template["script"] + ("\n" + template["worksheets_script"] if worksheet else ""),
         "NAV": nav,
         "MAIN": main,
         "FOOTER": source_footer(book) if book else "",
@@ -443,6 +447,11 @@ def load_book(spec):
                 raise ValueError(f"Chýbajúca kapitola pre heslo {entry['id']}: {origin}")
             glossary.append({**entry, "chapter_id": origin, "page": by_id[origin]["page"]})
     glossary.sort(key=lambda entry: (entry["term"].casefold(), entry["id"]))
+    has_worksheets = any(
+        questions_for(lesson, reviews)
+        for meta, data in chapters if meta["kind"] == "chapter"
+        for lesson in data["lessons"]
+    )
     return {
         "id": subject_id,
         "code": spec["code"],
@@ -453,6 +462,7 @@ def load_book(spec):
         "reviews": reviews,
         "glossary": glossary,
         "glossary_page": f"predmety/{subject_id}/slovnik.html",
+        "worksheet_page": f"predmety/{subject_id}/pracovne-listy.html" if has_worksheets else "",
         "legacy": spec.get("legacy", False),
     }
 
@@ -474,6 +484,11 @@ def write_book(template, book):
         page = f'predmety/{book["id"]}/ucebne-plany.html'
         write_page(template, page, "Učebné plány", plans_main(book, page),
                    render_book_nav(book, root_prefix(page)), "resource", book)
+    if page := book["worksheet_page"]:
+        prefix = root_prefix(page)
+        write_page(template, page, "Pracovné listy", worksheet_page(book, prefix),
+                   render_book_nav(book, prefix, active_page=page), "worksheets", book)
+        write_if_changed(ROOT / worksheet_answers_path(book["id"]), worksheet_answer_data(book))
 
     for meta, data in book["chapters"]:
         page = meta["page"]
@@ -507,9 +522,13 @@ def build():
         "html": template.replace("@@SEARCH_DIALOG@@", search_dialog),
         "search_src": f"vyhladavanie.js?v={version}",
         "css": "\n".join((WEB / file).read_text(encoding="utf-8").rstrip() for file in (
-            "styles.css", "library.css", "tables.css", "lesson-presentation.css", "chapter-sections.css", "search.css"
+            "styles.css", "library.css", "tables.css", "lesson-presentation.css", "chapter-sections.css", "search.css",
+            "reading-progress.css",
         )),
-        "script": "\n".join((WEB / file).read_text(encoding="utf-8").rstrip() for file in ("app.js", "search.js")),
+        "script": "\n".join((WEB / file).read_text(encoding="utf-8").rstrip()
+                             for file in ("reading-progress.js", "app.js", "search.js")),
+        "worksheets_css": (WEB / "worksheets.css").read_text(encoding="utf-8").rstrip(),
+        "worksheets_script": (WEB / "worksheets.js").read_text(encoding="utf-8").rstrip(),
     }
     write_page(template, "index.html", library["title"], library_main(library["title"], books),
                "", "library", early_script=legacy_library_router(legacy[0]) if legacy else "")
