@@ -121,6 +121,7 @@
   font-size: .88rem;
   font-weight: 750;
 }
+.year-worksheet { margin-bottom: 1.15rem; }
 .standalone-glossary { margin-top: 1rem; padding-top: 0; border-top: 0; }
 .chapter-nav .nav-category-links {
   display: grid;

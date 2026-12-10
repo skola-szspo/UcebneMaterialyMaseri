@@ -92,6 +92,9 @@
     }
     if (activeTopic === active) return;
     activeTopic = active;
+    if (active?.classList.contains('chapter-topic')) {
+      document.dispatchEvent(new CustomEvent('fyt:reading-topic', { detail: active }));
+    }
     const topicId = active?.dataset.originalLesson || active?.id;
     for (const link of chapterLinks) {
       if (link.hash === '#' + topicId) link.setAttribute('aria-current', 'location');

@@ -237,7 +237,7 @@ def render_topic(meta, topic, category, prefix, render_block, render_review, dep
     return "\n".join(item for item in html if item)
 
 
-def render_chapter_sections(meta, lessons, reviews, prefix, render_block, render_review):
+def render_chapter_sections(meta, lessons, reviews, prefix, render_block, render_review, worksheet_href=""):
     """Render category navigation and readable sections, with or without JavaScript."""
     topics = topic_map(lessons, reviews)
     available = [(category, label) for category, label in SECTIONS if any(category in topic["available"] for topic in topics)]
@@ -253,6 +253,10 @@ def render_chapter_sections(meta, lessons, reviews, prefix, render_block, render
         ])
         if category == PROCEDURES and any(section == ALERTS for section, _ in available):
             html.append('<a class="review-jump section-related" href="#upozornenia">Upozornenia v kapitole</a>')
+        if category == REVIEW and worksheet_href:
+            html.append(
+                f'<a class="review-jump section-related" href="{escape(worksheet_href)}">Vytvoriť pracovný list</a>'
+            )
         if sum(category in topic["available"] for topic in topics) > 1 or any(
             category in child["available"] for topic in topics for child in topic["children"]
         ):

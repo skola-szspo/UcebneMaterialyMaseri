@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sk" data-root="../../../" data-page="predmety/fyt/plany/rocnik-4.html" data-view="resource" data-search-src="../../../vyhladavanie.js?v=b9fd71d58f">
+<html lang="sk" data-root="../../../" data-page="predmety/fyt/plany/rocnik-4.html" data-view="resource" data-subject="fyt" data-search-src="../../../vyhladavanie.js?v=b9fd71d58f">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -544,6 +544,7 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
   font-size: .88rem;
   font-weight: 750;
 }
+.year-worksheet { margin-bottom: 1.15rem; }
 .standalone-glossary { margin-top: 1rem; padding-top: 0; border-top: 0; }
 .chapter-nav .nav-category-links {
   display: grid;
@@ -935,6 +936,54 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   .search-filters, .search-filters.has-subject-filter { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
   .search-filters:not(.has-subject-filter) .search-filter-type { grid-column: span 2; }
 }
+.continue-reading {
+  max-width: var(--text-width);
+  margin-block: 0 1.55rem;
+}
+.continue-reading > h2 {
+  margin: 0 0 .45rem;
+  font-size: clamp(1.35rem, 3.4vw, 1.7rem);
+}
+.continue-reading-link {
+  position: relative;
+  display: grid;
+  gap: .16rem;
+  align-content: center;
+  min-height: 3.8rem;
+  padding: .67rem 2.45rem .67rem .9rem;
+  border: 1px solid #bdd0cd;
+  border-inline-start: .28rem solid #48978a;
+  border-radius: .45rem;
+  background: var(--white);
+  color: var(--navy);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.continue-reading-link:hover {
+  background: #e8f4f0;
+  text-decoration: none;
+}
+.continue-reading-link::after {
+  position: absolute;
+  inset-inline-end: 1rem;
+  top: calc(50% - .26rem);
+  width: .52rem;
+  height: .52rem;
+  border-block-start: 2px solid var(--teal);
+  border-inline-end: 2px solid var(--teal);
+  transform: rotate(45deg);
+  content: "";
+}
+.continue-reading-topic { font-weight: 750; line-height: 1.38; }
+.continue-reading-context {
+  color: var(--subtle);
+  font-size: .88rem;
+  line-height: 1.45;
+}
+
+@media print {
+  .continue-reading { display: none; }
+}
   </style>
 </head>
 <body>
@@ -956,6 +1005,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <li><a href="../../../predmety/fyt/rocnik-4.html" aria-current="true">4. ročník</a></li>
 </ul>
 <a href="../../../predmety/fyt/slovnik.html">Slovník pojmov</a>
+<a href="../../../predmety/fyt/pracovne-listy.html">Pracovné listy</a>
 </div><a class="review-jump" href="#p4623-text-table-12">Vzdelávacie štandardy</a>
           </nav>
         </details>
@@ -979,6 +1029,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <li><a href="../../../predmety/fyt/rocnik-4.html" aria-current="true">4. ročník</a></li>
 </ul>
 <a href="../../../predmety/fyt/slovnik.html">Slovník pojmov</a>
+<a href="../../../predmety/fyt/pracovne-listy.html">Pracovné listy</a>
 </div><a class="review-jump" href="#p4623-text-table-12">Vzdelávacie štandardy</a>
       </nav>
     </aside>
@@ -1057,6 +1108,127 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   </div>
 </dialog>
   <script>
+(() => {
+  const documentInfo = document.documentElement.dataset;
+  const currentUrl = new URL(window.location.href);
+  const rootPrefix = documentInfo.root || '';
+  if (!['https:', 'http:', 'file:'].includes(currentUrl.protocol) || !/^(?:\.\/|(?:\.\.\/)+)$/.test(rootPrefix)) return;
+
+  const rootUrl = new URL(rootPrefix, currentUrl);
+  const storagePrefix = `szs-ucebnice:reading-progress:v1:${rootUrl.pathname}:`;
+  const chapterPath = /^predmety\/([a-z0-9]+(?:-[a-z0-9]+)*)\/kapitoly\/[a-z0-9]+(?:-[a-z0-9]+)*\.html$/;
+  const anchorId = /^[a-z0-9][a-z0-9._:-]*$/i;
+  const storageKey = subject => storagePrefix + (subject ? `subject:${subject}` : 'latest');
+
+  function readProgress(subject) {
+    try {
+      const progress = JSON.parse(window.localStorage.getItem(storageKey(subject)));
+      if (!progress || typeof progress.page !== 'string' || typeof progress.topic !== 'string') return null;
+      const path = chapterPath.exec(progress.page);
+      if (!path || path[1] !== progress.subject || (subject && path[1] !== subject) || !anchorId.test(progress.topic)) return null;
+      if (![progress.chapter, progress.title, progress.section].every(label => typeof label === 'string' && label.trim())) return null;
+      return progress;
+    } catch {
+      // Private browsing or a restricted origin may block browser storage.
+      return null;
+    }
+  }
+
+  function saveProgress(progress) {
+    try {
+      const serialized = JSON.stringify(progress);
+      window.localStorage.setItem(storageKey(progress.subject), serialized);
+      window.localStorage.setItem(storageKey(''), serialized);
+    } catch {
+      // Reading the chapter still works when browser storage is unavailable.
+    }
+  }
+
+  function label(element) {
+    return element?.textContent.replace(/\s+/g, ' ').trim() || '';
+  }
+
+  function labelledBy(section) {
+    const heading = document.getElementById(section.getAttribute('aria-labelledby') || '');
+    return section.contains(heading) ? label(heading) : '';
+  }
+
+  function visibleTopic(topic) {
+    if (!(topic instanceof HTMLElement) || !topic.isConnected || !topic.matches('.lesson.chapter-topic[data-original-lesson]')) return null;
+    const panel = topic.closest('#obsah [data-chapter-section]');
+    if (!panel || topic.closest('[hidden]') || !anchorId.test(topic.id)) return null;
+    if (window.getComputedStyle(topic).visibility !== 'visible') return null;
+    const bounds = topic.getBoundingClientRect();
+    if (bounds.bottom <= 0 || bounds.top >= window.innerHeight || !bounds.width || !bounds.height) return null;
+    return panel;
+  }
+
+  const page = documentInfo.page || '';
+  const pageMatch = chapterPath.exec(page);
+  const subject = documentInfo.subject;
+  if (documentInfo.view === 'chapter' && pageMatch && subject === pageMatch[1] && new URL(page, rootUrl).pathname === currentUrl.pathname) {
+    let activeTopic;
+
+    function rememberTopic() {
+      if (document.visibilityState !== 'visible' || document.querySelector('dialog[open]')) return;
+      const panel = visibleTopic(activeTopic);
+      if (!panel) return;
+      const chapter = label(document.getElementById('page-heading'));
+      const title = labelledBy(activeTopic);
+      const section = labelledBy(panel);
+      if (chapter && title && section) saveProgress({ subject, page, topic: activeTopic.id, chapter, title, section });
+    }
+
+    document.addEventListener('fyt:reading-topic', event => {
+      activeTopic = event.detail;
+      rememberTopic();
+    });
+    document.addEventListener('visibilitychange', rememberTopic);
+  }
+
+  const placeholders = [...document.querySelectorAll('[data-reading-resume]')];
+  if (!placeholders.length) return;
+
+  function showReadingLinks() {
+    for (const [index, placeholder] of placeholders.entries()) {
+      const progress = readProgress(placeholder.dataset.readingResume || '');
+      if (!progress) {
+        placeholder.hidden = true;
+        placeholder.replaceChildren();
+        continue;
+      }
+
+      const target = new URL(progress.page, rootUrl);
+      target.hash = progress.topic;
+      const heading = document.createElement('h2');
+      heading.id = `reading-resume-heading-${index + 1}`;
+      heading.textContent = 'Pokračovať v čítaní';
+
+      const link = document.createElement('a');
+      link.href = target.href;
+      link.className = 'continue-reading-link';
+
+      const context = document.createElement('span');
+      context.className = 'continue-reading-context';
+      context.textContent = progress.chapter === progress.title ? progress.section : `${progress.chapter} · ${progress.section}`;
+
+      const name = document.createElement('strong');
+      name.className = 'continue-reading-topic';
+      name.textContent = progress.title;
+      link.append(name, context);
+
+      placeholder.setAttribute('aria-labelledby', heading.id);
+      placeholder.replaceChildren(heading, link);
+      placeholder.hidden = false;
+    }
+  }
+
+  showReadingLinks();
+  window.addEventListener('pageshow', event => { if (event.persisted) showReadingLinks(); });
+  window.addEventListener('storage', event => {
+    if (!event.key || event.key.startsWith(storagePrefix)) showReadingLinks();
+  });
+})();
 (() => {
   const dialog = document.querySelector('#search-dialog');
   const topbar = document.querySelector('.topbar');
@@ -1151,6 +1323,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     }
     if (activeTopic === active) return;
     activeTopic = active;
+    if (active?.classList.contains('chapter-topic')) {
+      document.dispatchEvent(new CustomEvent('fyt:reading-topic', { detail: active }));
+    }
     const topicId = active?.dataset.originalLesson || active?.id;
     for (const link of chapterLinks) {
       if (link.hash === '#' + topicId) link.setAttribute('aria-current', 'location');

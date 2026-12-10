@@ -64,6 +64,7 @@ def library_main(title, books):
         entries.append(card_link("./", subject_path(book["id"]), book["title"], book["code"], detail))
     return (
         overview_header("./", None, title, "Digitálna knižnica")
+        + '<section class="continue-reading" data-reading-resume="" hidden></section>'
         + '<section class="library-section" aria-labelledby="subjects-heading">'
         + '<h2 id="subjects-heading">Predmety</h2>'
         + '<ul class="library-grid">' + "".join(entries) + "</ul></section>"
@@ -88,12 +89,20 @@ def subject_main(book):
         '<h2 id="references-heading">Podklady</h2>'
         '<ul class="library-grid">' + "".join(supplements) + "</ul></section>"
     ) if supplements else ""
+    worksheets = (
+        '<section class="library-section" aria-labelledby="study-tools-heading">'
+        '<h2 id="study-tools-heading">Nástroje na učenie</h2>'
+        '<ul class="library-grid">'
+        + card_link(prefix, book["worksheet_page"], "Pracovné listy", detail="Otázky z vybraných tém a samostatný hárok odpovedí")
+        + '</ul></section>'
+    ) if book["worksheet_page"] else ""
     return (
         overview_header(prefix, [], book["title"], book["code"])
+        + f'<section class="continue-reading" data-reading-resume="{escape(book["id"])}" hidden></section>'
         + '<section class="library-section" id="kapitoly" aria-labelledby="years-heading">'
         + '<h2 id="years-heading" tabindex="-1">Ročníky</h2>'
         + '<ul class="library-grid library-grid--years">' + years + "</ul></section>"
-        + references
+        + worksheets + references
     )
 
 
@@ -121,8 +130,13 @@ def year_main(book, year):
         '<section class="library-section" aria-labelledby="plan-heading">'
         '<h2 id="plan-heading">Učebný plán</h2><ul class="year-chapters">' + plans + "</ul></section>"
     ) if plans else ""
+    worksheets = (
+        f'<a class="review-jump year-worksheet" href="{prefix}{book["worksheet_page"]}?rocnik={year}">'
+        'Vytvoriť pracovný list</a>'
+    ) if book["worksheet_page"] else ""
     return (
         overview_header(prefix, parents, f"{year}. ročník")
+        + worksheets
         + '<section class="library-section" id="kapitoly" aria-labelledby="chapters-heading">'
         + '<h2 id="chapters-heading" tabindex="-1">Kapitoly</h2>'
         + '<ol class="year-chapters">' + "".join(chapters) + "</ol></section>"
@@ -155,6 +169,9 @@ def render_book_nav(book, prefix, active_year=None, active_page=""):
     if book["glossary"]:
         current = ' aria-current="page"' if active_page == book["glossary_page"] else ""
         chapter_list.append(f'<a href="{prefix}{book["glossary_page"]}"{current}>Slovník pojmov</a>')
+    if book["worksheet_page"]:
+        current = ' aria-current="page"' if active_page == book["worksheet_page"] else ""
+        chapter_list.append(f'<a href="{prefix}{book["worksheet_page"]}"{current}>Pracovné listy</a>')
     chapter_list.append("</div>")
     return "\n".join(chapter_list)
 
