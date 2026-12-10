@@ -1,0 +1,106 @@
+{
+  "id": "ciele-vzdelavania",
+  "title": "Ciele a vzdelávacie štandardy",
+  "lessons": [
+    {
+      "id": "rocnik-3",
+      "title": "3. ročník",
+      "shortTitle": "3. ročník",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "text",
+          "paragraphs": [
+            "Ciele výchovy a vzdelávania"
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "text",
+          "items": [
+            "Osvojiť si základné poznatky o pohybových aktivitách, rekondícii, relaxácii a zdravom životnom štýle.",
+            "Pochopiť význam pravidelného pohybu pre telesné a duševné zdravie.",
+            "Získať praktické zručnosti vo vybraných pohybových a relaxačných aktivitách a uplatňovať zásady bezpečnosti pri ich realizácii.",
+            "Osvojiť si zásady správnej životosprávy, hygieny a regenerácie.",
+            "Rozvíjať zodpovedný prístup k vlastnému zdraviu, samostatnosť, spoluprácu a schopnosť využívať získané poznatky v osobnom i profesijnom živote."
+          ],
+          "ordered": false
+        },
+        {
+          "id": "p7",
+          "kind": "text",
+          "title": "Rozpracované vzdelávacie štandardy zo ŠVP",
+          "paragraphs": []
+        },
+        {
+          "id": "p10",
+          "kind": "text",
+          "paragraphs": [
+            "Ciele výchovy a vzdelávania"
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "text",
+          "items": [
+            "Osvojiť si zásady bezpečnosti a ochrany zdravia pri pohybových aktivitách.",
+            "Zvládnuť základné rekondičné, relaxačné a pohybové cvičenia.",
+            "Rozvíjať pohybové schopnosti, telesnú zdatnosť a správne pohybové návyky.",
+            "Osvojovať si správnu terminológiu telesných cvičení a prakticky ju využívať.",
+            "Pochopiť význam športovej prípravy, regenerácie a relaxácie pre zdravie a výkonnosť.",
+            "Uplatňovať zásady zdravej životosprávy, hygieny a prevencie rizikového správania.",
+            "Rozvíjať zodpovedný prístup k vlastnému zdraviu a bezpečnému vykonávaniu pohybových aktivít."
+          ],
+          "ordered": false
+        },
+        {
+          "id": "p18",
+          "kind": "text",
+          "title": "Rozpracované vzdelávacie štandardy zo ŠVP",
+          "paragraphs": []
+        }
+      ]
+    },
+    {
+      "id": "rocnik-4",
+      "title": "4. ročník",
+      "shortTitle": "4. ročník",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p21",
+          "kind": "text",
+          "paragraphs": [
+            "Ciele výchovy a vzdelávania"
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "text",
+          "items": [
+            "Osvojiť si zásady bezpečnosti a ochrany zdravia pri pohybových aktivitách.",
+            "Pochopiť problematiku svalových dysbalancií a osvojovať si správne držanie tela.",
+            "Rozvíjať praktické zručnosti v oblasti posilňovacích, balančných a koordinačných cvičení.",
+            "Osvojovať si moderné metódy cvičenia a orientovať sa v súčasných trendoch pohybových aktivít.",
+            "Zvládnuť vybrané aeróbne a vytrvalostné pohybové aktivity a uvedomovať si ich význam pre zdravie.",
+            "Rozvíjať pohybové schopnosti, telesnú zdatnosť a zodpovedný prístup k vlastnému zdraviu."
+          ],
+          "ordered": false
+        },
+        {
+          "id": "p28",
+          "kind": "text",
+          "title": "Rozpracované vzdelávacie štandardy zo ŠVP",
+          "paragraphs": []
+        }
+      ]
+    }
+  ],
+  "source": {
+    "file": "tvvp rrc.docx",
+    "note": "Ciele a rozpracované vzdelávacie štandardy pre 3. a 4. ročník."
+  }
+}

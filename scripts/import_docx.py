@@ -176,8 +176,9 @@ class Numbering:
 
 
 class Source:
-    def __init__(self, archive):
+    def __init__(self, archive, asset_prefix=''):
         self.archive = archive
+        self.asset_prefix = asset_prefix
         self.body = self.parse('word/document.xml').find('w:body', NS)
         self.styles = {
             s.get(name('w', 'styleId')): word(s, 'w:name') for s in self.parse('word/styles.xml')
@@ -296,7 +297,7 @@ class Source:
         if flip_v:
             suffix += '-flip-v'
         ext = '.png' if source.suffix.lower() == '.png' else '.jpg'
-        filepath = ROOT / 'assets' / 'source' / (source.stem + suffix + ext)
+        filepath = ROOT / 'assets' / 'source' / (self.asset_prefix + source.stem + suffix + ext)
         if filepath not in self.written_assets:
             with Image.open(BytesIO(self.archive.read(f'word/{source.as_posix()}'))) as embedded:
                 picture = ImageOps.exif_transpose(embedded)

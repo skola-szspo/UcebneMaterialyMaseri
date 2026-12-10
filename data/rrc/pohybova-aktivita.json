@@ -1,0 +1,2150 @@
+{
+  "id": "pohybova-aktivita",
+  "title": "Pohybová aktivita",
+  "lessons": [
+    {
+      "id": "p151",
+      "title": "Pohybové aktivity a ich vývoj z hľadiska histórie",
+      "shortTitle": "Pohybové aktivity a ich vývoj z hľadiska histórie",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p152",
+          "kind": "text",
+          "paragraphs": [
+            "Pohyb – kinéza je najcharakteristickejší a najprirodzenejší prejav živého organizmu. Je sprievodným prejavom každodennej existencie, nevyhnutný na zaobstarávanie základných životných potrieb (potrava), rozmnožovanie, záchranu života.",
+            "Človek má širokú a pestrú škálu pohybových prejavov – vyplývajú z rôznych aktivít v priebehu života, vývin histórie ľudskej spoločnosti.",
+            "Pravek – vznik prvých ľudských spoločenstiev"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pohyb",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "kinéza",
+                "italic": true
+              },
+              {
+                "text": " je najcharakteristickejší a najprirodzenejší prejav živého organizmu. Je sprievodným "
+              },
+              {
+                "text": "prejavom každodennej existencie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ",",
+                "italic": true
+              },
+              {
+                "text": " nevyhnutný na zaobstarávanie základných životných potrieb (potrava), rozmnožovanie, záchranu života. "
+              }
+            ],
+            [
+              {
+                "text": "Človek má širokú a pestrú škálu pohybových prejavov ",
+                "bold": true
+              },
+              {
+                "text": "– vyplývajú z rôznych aktivít v priebehu života, vývin histórie ľudskej spoločnosti."
+              }
+            ],
+            [
+              {
+                "text": "Pravek ",
+                "bold": true
+              },
+              {
+                "text": "– vznik prvých ľudských spoločenstiev "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p155",
+          "kind": "text",
+          "items": [
+            "pohybová aktivita – význam prežitia, fyzická zdatnosť – limitujúci faktor,",
+            "množstvo ulovenej potravy, ochrana členov, schopnosť ubrániť skupinu pred nebezpečenstvom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p157",
+          "kind": "text",
+          "paragraphs": [
+            "Neolit – historická epocha roľníctva, pestovania plodín a chovu domácich zvierat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Neolit",
+                "bold": true
+              },
+              {
+                "text": " – historická epocha "
+              },
+              {
+                "text": "roľníctva, pestovania ",
+                "bold": true
+              },
+              {
+                "text": "plodín a "
+              },
+              {
+                "text": "chovu",
+                "bold": true
+              },
+              {
+                "text": " domácich zvierat"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p158",
+          "kind": "text",
+          "items": [
+            "pohybová aktivita nevyhnutná pre schopnosť obhospodarovať plodiny na poliach a pri chove."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p159",
+          "kind": "text",
+          "paragraphs": [
+            "Antika – obdobie staroveku – nový fenomén – šport"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Antika ",
+                "bold": true
+              },
+              {
+                "text": "– obdobie staroveku – nový fenomén – "
+              },
+              {
+                "text": "šport",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p160",
+          "kind": "text",
+          "items": [
+            "starovekí Gréci povýšili pohyb na kultúru, umenie, náboženstvo,",
+            "dali ľudstvu OH – víťazov prirovnávali k vtedajším bohom,",
+            "víťazi jednotlivých atletických disciplín sa dostali do najvyšších sfér hierarchickej spoločnosti."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p163",
+          "kind": "text",
+          "paragraphs": [
+            "Stredovek – zneužitie pohybovej aktivity na dobíjanie a vedenie vojen"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stredovek ",
+                "bold": true
+              },
+              {
+                "text": "– zneužitie pohybovej aktivity na dobíjanie a vedenie vojen"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p164",
+          "kind": "text",
+          "items": [
+            "vojaci bojovali primitívnym spôsobom zblízka,",
+            "odkázaní a závislí od svojej fyzickej zdatnosti a pohybovej zručnosti,",
+            "nevyhnutná práca s mečom, kopijou a štítom, vytrvalosť v pochode."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p167",
+          "kind": "text",
+          "paragraphs": [
+            "Moderné dejiny"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Moderné dejiny",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p168",
+          "kind": "text",
+          "items": [
+            "v období priemyselnej revolúcie sa človek v Európe začal zabávať,",
+            "vznik konkrétnych športov (GB – futbal, Kanada – ľadový hokej), tanec – forma zábavy u vyšších vrstiev,",
+            "Ázia – bojové umenia – vysoká technická aj spoločenská úroveň,",
+            "za posledných 100 – 150 rokov pohyb získal rozmanitosť, význam a využitie,",
+            "r. 1896 J.P. Couberténom vzkriesenie OH „nie je dôležité vyhrať, ale zúčastniť sa“ – vniesol do OH nový ľudský rozmer oslavujúci šport.",
+            "Vznik nových športových odvetví a športových pravidiel",
+            "USA – basketbal, Švédsko – gymnastika, nové atletické disciplíny (skok o žrdi, beh cez prekážky), rozvoj plaveckých spôsobov,",
+            "pohyb sa prenášal aj na spoločenské večierky vo forme tanca,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p176",
+          "kind": "text",
+          "items": [
+            "Európa – valčík, kvikstep, Latinská Amerika – tango, salsa,",
+            "tanec a šport prenikali aj do ulíc ako forma trávenia voľného času detí a mládeže,",
+            "pohyb aj v histórii rôznych kultúr národov – folklór,",
+            "najvyššia a najkultivovanejšia forma pohybovej aktivity – balet a pantomíma,",
+            "významné miesto začala plniť pohybová aktivita vo sfére zdravia človeka,",
+            "vyvinuli sa účinné postupy využívajúce aktívny či pasívny pohyb vo fyzioterapii a LTV,",
+            "v tejto sfére nadobudla pohybová aktivita ako úzko špecializovaný systém jeden z najvyšších humánnych rozmerov – terapeutický význam."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p183",
+          "kind": "text",
+          "paragraphs": [
+            "Historické súvislosti z hľadiska telesného cvičenia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Historické súvislosti z hľadiska telesného cvičenia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p184",
+          "kind": "text",
+          "items": [
+            "pôvod telesných aktivít sa odvíjal z hry zvierat, z úsilia človeka uniknúť od ťažkostí života do sveta fantázie, z pracovnej činnosti, človek prípravou na prácu položil základy telesných aktivít,",
+            "obdobie matriarchátu – zhotovenie predmetov na hru (lopta vypchatá srsťou, guľa, šermiar. palica, kopija, detský prak, luk – streľba na cieľ, hokejka), ženy sa zúčastňovali na pracovnej aj bojovej činnosti – súťaže v pästnom boji, zápasení, behu, šerme, hádzaní kopijou, streľba z luku,",
+            "po premene na patriarchát – nedorozumenia medzi kmeňmi sa riešili súbojmi náčelníkov,",
+            "česť a sláva záviseli aj od telesnej prípravy, šport sa spájal s náboženskými a kultovými slávnosťami,",
+            "začiatky gymnastiky, akrobatiky, rozvoj hier u Aztékov (rugby), Čína, Egypt, Grécko, Slovania – pozemný hokej,",
+            "otroci – telesná príprava na silu, obratnosť, smelosť, surovosť,",
+            "Egypt – vysoká úroveň telesných cvičení (behy, skoky, hody, plávanie), Starobylá ríša – jazda na koni, pochod, streľba z luku a praku, hod kopijou, vrh kameňom, šerm, plávanie v plnej zbroji,",
+            "Asýria – tvrdšia príprava, Perzia – beh 7,5 – 8 km, India – harmonická výchova – v súvislosti s filozofiou vznik jógy, Čína – lieč. a zdrav. gymnastika, Grécko – štátnopolitická výchova."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p192",
+      "title": "Pohyb, zdravie, prevencia",
+      "shortTitle": "Pohyb, zdravie, prevencia",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p193",
+          "kind": "text",
+          "paragraphs": [
+            "Pohyb je prirodzený, zdraviu prospešný a nevyhnutný, človeku umožňuje existovať, premiestňovať sa (chôdza, beh, skok, plazenie, šplhanie) aj s využitím prostriedkov poháňaných vlastnou svalovou prácou – bicykel, korčule, lyže. Pohyb sa realizuje v rôznych prostrediach (na súši a vo vode), je prítomný v rôznych formách života (práca, šport, tanec, rekreácia a relax). V súčasnosti význam pohybu narastá kvôli technickému pokroku, jeho rôzne formy majú zdravotný a preventívny charakter.",
+            "„Zdravie je momentálny alebo časovo neobmedzený stav fyzickej, mentálnej a sociálnej pohody človeka“ z pohľadu subjektívneho – pocitu samotného jedinca a objektívneho – z pohľadu lekára.",
+            "Oporno – pohybový aparát"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pohyb ",
+                "bold": true
+              },
+              {
+                "text": "je prirodzený, zdraviu prospešný a nevyhnutný, človeku umožňuje "
+              },
+              {
+                "text": "existovať, premiestňovať sa",
+                "bold": true
+              },
+              {
+                "text": " (chôdza, beh, skok, plazenie, šplhanie) aj s využitím prostriedkov poháňaných "
+              },
+              {
+                "text": "vlastnou svalovou prácou",
+                "bold": true
+              },
+              {
+                "text": " – bicykel, korčule, lyže. Pohyb sa realizuje "
+              },
+              {
+                "text": "v rôznych prostrediach ",
+                "bold": true
+              },
+              {
+                "text": "(na súši a vo vode), je prítomný "
+              },
+              {
+                "text": "v rôznych formách života ",
+                "bold": true
+              },
+              {
+                "text": "(práca, šport, tanec, rekreácia a relax). V súčasnosti význam pohybu narastá kvôli technickému pokroku, jeho rôzne formy"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "majú"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "zdravotný a preventívny charakter. ",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "„Zdravie je momentálny alebo časovo neobmedzený stav fyzickej, mentálnej a sociálnej pohody človeka“ ",
+                "bold": true
+              },
+              {
+                "text": "z pohľadu "
+              },
+              {
+                "text": "subjektívneho",
+                "italic": true
+              },
+              {
+                "text": " – pocitu samotného jedinca a "
+              },
+              {
+                "text": "objektívneho",
+                "italic": true
+              },
+              {
+                "text": " – z pohľadu lekára."
+              }
+            ],
+            [
+              {
+                "text": "Oporno – pohybový aparát",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p196",
+          "kind": "text",
+          "items": [
+            "sval sa trénovaním (systematickým zaťažovaním) stáva výkonnejším (zhrubnú a spevnia sa svalové vlákna), odolnejším proti zraneniu (poškodeniu) – zvýši sa elastickosť a pružnosť svalových vlákien,"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            }
+          ]
+        },
+        {
+          "id": "p197",
+          "kind": "text",
+          "items": [
+            "v závislosti od druhu a charakteru záťaže sa sval stáva silnejším, rýchlejším a vytrvalejším,",
+            "kĺby a ich tkanivá sú pružnejšie, zväčšuje sa rozsah pohyblivosti, odolnejšie proti úrazom (podvrtnutia, vykĺbenia, roztrhnutia),",
+            "kosti sa prispôsobujú mriežkou – spevňuje a skvalitňuje kostné tkanivo."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p200",
+          "kind": "text",
+          "paragraphs": [
+            "Srdcovo – cievny systém"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Srdcovo – cievny systém",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p201",
+          "kind": "text",
+          "items": [
+            "zlepšuje sa množstvo prečerpanej krvi za určitý čas, srdcový sval tým získava kondíciu,",
+            "zväčší sa, zosilnie, zlepšuje sa jeho funkcia – schopnosť prečerpávať krv v ľudskom tele,",
+            "zlepšuje sa samotné vyživovanie srdcového svalu koronárnymi cievami,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p204",
+          "kind": "text",
+          "items": [
+            "žily a tepny získavajú zvýšeným pohybom na kondícii, zlepšuje sa priechodnosť, pružnosť stien, funkcia,",
+            "na tomto základe sú lepšie vyživované kostrové svaly a teda sa zlepšuje a zvyšuje ich výkonnosť."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p206",
+          "kind": "text",
+          "paragraphs": [
+            "Dýchací systém"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Dýchací systém",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p207",
+          "kind": "text",
+          "items": [
+            "najvýznamnejší vplyv na pľúca, zvyšuje sa ventilačná kapacita pľúc, zväčší sa ich objem,",
+            "čiastočne možno ovplyvniť aj úroveň maximálnej možnej spotreby kyslíka – čo je využiteľnosť nadýchaného kyslíka, dýchanie sa prehĺbi, skvalitní a zefektívni."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p209",
+          "kind": "text",
+          "paragraphs": [
+            "Tráviaci systém"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tráviaci systém",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p210",
+          "kind": "text",
+          "items": [
+            "zlepšuje sa vstrebávanie v tenkom čreve, lebo aktivitou sa rýchlejšie spaľujú energetické zdroje a zvyšuje sa spotreba nových živín, zlepšuje a skvalitňuje sa látková výmena,",
+            "priaznivo podporuje chuť do jedenia a zároveň je organizmus náročnejší na kvalitu potravy,",
+            "vyprázdňovanie hrubého čreva, zlepšenie peristaltiky – detoxikácia,",
+            "obličky – zlepšenie funkcie a hospodárenie s vodou,",
+            "pohybom sa stimuluje a upravuje koncentrácia vylučovaných hormónov v krvi – priaznivo pôsobí na všetky tkanivá."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p215",
+          "kind": "text",
+          "paragraphs": [
+            "Nervová sústava"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nervová sústava",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p216",
+          "kind": "text",
+          "items": [
+            "vplyv na mozog – zlepšenie prekrvenia, zlepšuje sa pozornosť, reakcia na podnety,",
+            "znižuje a uvoľňuje sa svalové vypätie, uvoľnenie a odstránenie psychického stresu,",
+            "prehlbuje sa spánok – revitalizácia psychických síl je výraznejšia,",
+            "vplyv na PNS – skvalitnenie nervovo – svalovej koordinácie (presnosť, rýchlosť),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p220",
+          "kind": "text",
+          "items": [
+            "pohyb má vplyv na udržiavanie a nadobúdanie zdravia – významná a dôležitá hodnota v živote človeka."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p221",
+      "title": "Aeróbna a anaeróbna pohybová aktivita",
+      "shortTitle": "Aeróbna a anaeróbna pohybová aktivita",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p222",
+          "kind": "text",
+          "paragraphs": [
+            "Aeróbna pohybová aktivita – všetky formy pohybu trvajúce dlhšie ako 5 minút.",
+            "Cyklické pohyby – pravidelne sa opakujúce – chôdza, beh, bicykel. Základnou charakteristikou je zabezpečenie energie výhradne za takmer 100 % prísunu O2 do svalov počas látkovej výmeny. Pohyb je dôležité vykonávať pri frekvencii srdcového pulzu do 150 úderov/minútu, ideálne trvanie záťaže – 15 minút – 3 hodiny (závisí od druhu aktivity a zdatnosti).",
+            "Anaeróbna pohybová aktivita trvá od niekoľkých sekúnd až po niekoľko minút (20 sekúnd – 1-3 minúty). Počas tejto doby získava organizmus energiu takmer výlučne zo svalových zásob (ATP kys. s CP zdroja) – okamžité zdroje energie. Využiteľnosť je okamžitá, ale krátka (skok do diaľky, beh na 100 m). Látky vo svaloch sa po chvíľke oddychu rýchlo a dobre obnovujú. Rýchlosť vykonania – čím kratšie trvá pohyb, tým je jeho vykonanie rýchlejšie a opačne.",
+            "Acyklické pohyby – nepravidelne a sporadicky (skoky, hody, gymnastické prvky, vzpieranie, krátkotrvajúce cyklické pohyby). Pulzová frekvencia srdca dosahuje hodnoty 180-200 úderov/min. Typickým sprievodným javom je kyslíkový dlh – záťaž bola vykonaná bez zásobenia alebo len s minimálnym zásobením O2. Po dobehnutí 100 m nastáva zrýchlené dýchanie – telo potrebuje doplniť množstvo O2, ktoré sme nestihli dodať počas šprintu. Zadýchanie trvá niekoľko minút, závisí od trvania záťaže – najväčší kyslíkový dlh vzniká pri behu 400 a 800 m.",
+            "Ďalším sprievodným javom je glykolýza – získavanie zo svalového glykogénu (štiepením z energetického zdroja z kostrového svalstva). Štiepením glykogénu vzniká kyselina mliečna – laktát. Tento proces prebieha vo svaloch pri záťaži okolo 2 – 4 minút (pocit podobný bolesti vo svaloch zapríčinený glykolýzou a prítomnosť kyseliny mliečnej vo svaloch – ľudovo – svalovica).",
+            "Pojem anaeróbny prah – moment, kedy aeróbna forma spaľovania energie prechádza do anaeróbnej – keď už je veľká záťaž, organizmus nie je schopný zabezpečiť látkovú výmenu (spaľovanie) vo svaloch O2 a nastupuje glykolýza. Čím je anaeróbny prah vyšší, tým neskôr (vyšší pulz) tento stav nastupuje. Výšku anaeróbneho prahu možno tréningom posúvať vyššie. Pre organizmus je výhodnejšie pracovať v aeróbnom režime energetického zabezpečenia.",
+            "Zmiešané pohybové aktivity sa zúčastňujú na pokrytí energetických potrieb zaťažovaného organizmu. Patria tu športové hry (napr. hokej, futbal, hádzaná...) – stretávajú sa tu acyklické pohyby (napr. kopy, hody, streľba, ktoré sa opakujú niekoľkokrát a sú kombinované s cyklickým pohybom – (napr. beh, korčuľovanie). Tieto pohyby trvajú pomerne krátko – cca 30 min. šprint vo futbale asi po 5 sek., ale opakuje sa po dobu 90 min."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aeróbna pohybová aktivita",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– všetky formy pohybu trvajúce"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "dlhšie ako 5 minút.",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Cyklické pohyby ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "pravidelne sa opakujúce – chôdza, beh, bicykel. ",
+                "bold": true
+              },
+              {
+                "text": "Základnou charakteristikou je zabezpečenie energie výhradne za "
+              },
+              {
+                "text": "takmer 100 % prísunu O2 do svalov ",
+                "bold": true
+              },
+              {
+                "text": "počas látkovej výmeny. Pohyb je dôležité vykonávať pri frekvencii srdcového pulzu "
+              },
+              {
+                "text": "do 150 úderov/minútu, ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "ideálne trvanie záťaže – "
+              },
+              {
+                "text": "15 minút – 3 hodiny",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (závisí od druhu aktivity a zdatnosti)."
+              }
+            ],
+            [
+              {
+                "text": "Anaeróbna pohybová aktivita",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " trvá od niekoľkých sekúnd až po niekoľko minút "
+              },
+              {
+                "text": "(20 sekúnd – 1-3 minúty)",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ". Počas tejto doby získava organizmus energiu takmer "
+              },
+              {
+                "text": "výlučne zo svalových zásob",
+                "bold": true
+              },
+              {
+                "text": " (ATP kys. s CP zdroja) – "
+              },
+              {
+                "text": "okamžité zdroje energie. ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "Využiteľnosť je "
+              },
+              {
+                "text": "okamžitá",
+                "bold": true
+              },
+              {
+                "text": ", ale "
+              },
+              {
+                "text": "krátka",
+                "bold": true
+              },
+              {
+                "text": " (skok do diaľky, beh na 100 m). Látky vo svaloch sa"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "po chvíľke oddychu rýchlo a dobre obnovujú. "
+              },
+              {
+                "text": "Rýchlosť vykonania ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "čím kratšie trvá pohyb, tým je jeho vykonanie rýchlejšie a opačne.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Acyklické pohyby ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– nepravidelne a sporadicky (skoky, hody, gymnastické prvky, vzpieranie, krátkotrvajúce cyklické pohyby). Pulzová frekvencia srdca dosahuje hodnoty "
+              },
+              {
+                "text": "180-200 úderov/min. ",
+                "bold": true
+              },
+              {
+                "text": "Typickým sprievodným javom je "
+              },
+              {
+                "text": "kyslíkový dlh ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "záťaž bola vykonaná bez zásobenia alebo len s minimálnym zásobením O"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": ". Po dobehnutí 100 m nastáva zrýchlené dýchanie – telo potrebuje doplniť množstvo O"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": ", ktoré sme nestihli dodať počas šprintu. Zadýchanie trvá niekoľko minút, závisí od trvania záťaže – najväčší kyslíkový dlh vzniká pri behu 400 a 800 m. "
+              }
+            ],
+            [
+              {
+                "text": "Ďalším sprievodným javom je "
+              },
+              {
+                "text": "glykolýza ",
+                "bold": true
+              },
+              {
+                "text": "– získavanie zo svalového glykogénu (štiepením z energetického zdroja z kostrového svalstva). Štiepením glykogénu vzniká kyselina mliečna – "
+              },
+              {
+                "text": "laktát. ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "Tento proces prebieha vo svaloch pri záťaži okolo 2 – 4 minút (pocit podobný bolesti vo svaloch zapríčinený glykolýzou a prítomnosť kyseliny mliečnej vo svaloch – ľudovo – svalovica). "
+              }
+            ],
+            [
+              {
+                "text": "Pojem "
+              },
+              {
+                "text": "anaeróbny prah ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "moment, kedy "
+              },
+              {
+                "text": "aeróbna forma",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "spaľovania energie "
+              },
+              {
+                "text": "prechádza do ",
+                "bold": true
+              },
+              {
+                "text": "anaeróbnej ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "keď už je veľká záťaž, organizmus nie je schopný zabezpečiť látkovú výmenu (spaľovanie) vo svaloch O"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": " a nastupuje "
+              },
+              {
+                "text": "glykolýza.",
+                "italic": true
+              },
+              {
+                "text": " Čím je anaeróbny prah vyšší, tým neskôr (vyšší pulz) tento stav nastupuje. Výšku anaeróbneho prahu možno tréningom posúvať vyššie. P"
+              },
+              {
+                "text": "re organizmus je výhodnejšie pracovať v aeróbnom režime energetického zabezpečenia.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Zmiešané pohybové aktivity",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " sa zúčastňujú na "
+              },
+              {
+                "text": "pokrytí energetických potrieb ",
+                "bold": true
+              },
+              {
+                "text": "zaťažovaného organizmu. Patria tu "
+              },
+              {
+                "text": "športové hry ",
+                "bold": true
+              },
+              {
+                "text": "(napr. hokej, futbal, hádzaná...) – "
+              },
+              {
+                "text": "stretávajú sa tu acyklické pohyby ",
+                "bold": true
+              },
+              {
+                "text": "(napr. kopy, hody, streľba, ktoré sa opakujú niekoľkokrát a sú kombinované "
+              },
+              {
+                "text": "s cyklickým pohybom ",
+                "bold": true
+              },
+              {
+                "text": "– (napr. beh, korčuľovanie). Tieto pohyby trvajú pomerne krátko – cca 30 min. šprint vo futbale asi po 5 sek., ale opakuje sa po dobu 90 min."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p229",
+      "title": "Rozdiely a význam pohybových aktivít (vek, pohlavie, záujem, zdravotný stav, pracovná činnosť, funkčná zdatnosť)",
+      "shortTitle": "Rozdiely a význam pohybových aktivít (vek, pohlavie, záujem, zdravotný stav, pracovná činnosť, funkčná zdatnosť)",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p230",
+          "kind": "text",
+          "paragraphs": [
+            "Vek človeka – vlastnosti a osobitosti fyziologických štruktúr, stav mentálnej, emočnej a vzdelanostnej úrovne, zdravotné, záujmové či sociálne premeny.",
+            "Tri základné skupiny – mladosť (0 – 18), dospelosť (18 – 65), staroba (65+) s výraznými zmenami.",
+            "1. nástup do školy (6 – 7 r.) – zmena charakteru pohybu, množstva,",
+            "2. adolescencia (18 r.) – fyziologické a mentálne zmeny,",
+            "3. obdobie klimak. (45 – 50 r.) – fyzické zmeny u žien, psychické u mužov,",
+            "4. obd. (40 – 60 r.) – najkritickejšie z pohľadu civilizačných ochorení.",
+            "Rozdiely pohybových aktivít z hľadiska veku",
+            "Obdobie mladosti – striedanie charakteru pohybových aktivít, prechod z predškolského veku do školského"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vek človeka ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "vlastnosti a osobitosti fyziologických štruktúr, stav mentálnej, emočnej a vzdelanostnej úrovne, zdravotné, záujmové či sociálne premeny."
+              }
+            ],
+            [
+              {
+                "text": "Tri základné skupiny ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "mladosť",
+                "italic": true
+              },
+              {
+                "text": " (0 – 18), "
+              },
+              {
+                "text": "dospelosť",
+                "italic": true
+              },
+              {
+                "text": " (18 – 65), "
+              },
+              {
+                "text": "staroba",
+                "italic": true
+              },
+              {
+                "text": " (65+) "
+              },
+              {
+                "text": "s výraznými zmenami.",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              {
+                "text": "Rozdiely pohybových aktivít z hľadiska veku",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Obdobie mladosti ",
+                "bold": true
+              },
+              {
+                "text": "– striedanie charakteru pohybových aktivít, "
+              },
+              {
+                "text": "prechod",
+                "italic": true
+              },
+              {
+                "text": " z predškolského veku do školského"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p238",
+          "kind": "text",
+          "items": [
+            "aktivita je typická svojou spontánnosťou."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p239",
+          "kind": "text",
+          "paragraphs": [
+            "Vhodné pohybové aktivity"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " pohybové aktivity "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p240",
+          "kind": "text",
+          "items": [
+            "hravé formy, učenie sa základom pohybových zručností."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p241",
+          "kind": "text",
+          "paragraphs": [
+            "Nevhodné pohybové aktivity"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nevhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové aktivity"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p242",
+          "kind": "text",
+          "items": [
+            "silové, statické cvičenia zaťažujúce kĺby."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p243",
+          "kind": "text",
+          "paragraphs": [
+            "Školský vek – socializačný faktor"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Školský vek",
+                "bold": true
+              },
+              {
+                "text": " – socializačný faktor"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p244",
+          "kind": "text",
+          "items": [
+            "organizovaná pohybová aktivita, príprava na konkrétne športové odvetvia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p245",
+          "kind": "text",
+          "paragraphs": [
+            "Vhodnou pohybovou aktivitou"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vhodnou",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybovou aktivitou"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p246",
+          "kind": "text",
+          "items": [
+            "všestrannosť a rôznorodosť pohybových podnetov, rozvíjať rýchlosť pohybu a frekvenciu,",
+            "správne držanie tela, pravidelnosť pohybu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p248",
+          "kind": "text",
+          "paragraphs": [
+            "Nevhodnou pohybovou aktivitou"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nevhodnou",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybovou aktivitou"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p249",
+          "kind": "text",
+          "items": [
+            "prepínanie organizmu záťažou, nadmerné silové a statické cvičenie, neodborne vedený športový tréning."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p250",
+          "kind": "text",
+          "paragraphs": [
+            "Kritické zlomy v pohybovom vývoji",
+            "Začiatok školského obdobia (6 – 7 rok) – prostredie svojvoľnej a spontánnej aktivity"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kritické zlomy v pohybovom vývoji",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Začiatok školského obdobia",
+                "bold": true
+              },
+              {
+                "text": " (6 – 7 rok) – prostredie svojvoľnej a spontánnej aktivity "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p252",
+          "kind": "text",
+          "items": [
+            "zmení sa na sed za lavicou – pohyb len na TV – organizovaný učiteľom,",
+            "voľný čas je obmedzený kvôli školským povinnostiam."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p254",
+          "kind": "text",
+          "paragraphs": [
+            "Obdobie puberty – akcelerácia fyzického vzrastu, veľký rozsah emócií – kolísavá aktivita hormónov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obdobie puberty ",
+                "bold": true
+              },
+              {
+                "text": "– akcelerácia fyzického vzrastu, veľký rozsah emócií – kolísavá aktivita hormónov"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p255",
+          "kind": "text",
+          "items": [
+            "pohybový prejav – diskoordinácia a odmietavý postoj."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p256",
+          "kind": "text",
+          "paragraphs": [
+            "Obdobie dospelosti – obmedzený priestor na pohybovú aktivitu – rôznorodé zmeny.",
+            "Začiatok obdobia dospelosti 18 (21) – 30 r. – maximum rozvoja výkonnosti – koniec biologického vývoja – vrchol fyzických schopností",
+            "Nevhodná pohybová aktivita – v podstate neexistuje.",
+            "Vhodné pohybové aktivity – rekreačný a výkonnostný šport – naplno rozvíjať silu – rýchlosť – vytrvalosť,"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obdobie dospelosti ",
+                "bold": true
+              },
+              {
+                "text": "– obmedzený priestor na pohybovú aktivitu – rôznorodé zmeny."
+              }
+            ],
+            [
+              {
+                "text": "Začiatok obdobia dospelosti ",
+                "bold": true
+              },
+              {
+                "text": "18 (21) – 30 r. – maximum rozvoja výkonnosti – koniec biologického vývoja – vrchol fyzických schopností"
+              }
+            ],
+            [
+              {
+                "text": "Nevhodná",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybová aktivita"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– v podstate neexistuje."
+              }
+            ],
+            [
+              {
+                "text": "Vhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové aktivity – "
+              },
+              {
+                "text": "rekreačný a výkonnostný šport ",
+                "bold": true
+              },
+              {
+                "text": "– naplno rozvíjať silu – rýchlosť – vytrvalosť,"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p260",
+          "kind": "text",
+          "items": [
+            "rozvíjať a udržiavať rozsah kĺbovej pohyblivosti, vrcholoví športovci – najvyššia výkonnosť,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p261",
+          "kind": "text",
+          "items": [
+            "zamestnanie, zakladanie rodiny, menej času aj chuti je do záujmovej činnosti,",
+            "je vhodný rekreačný šport, záhradka, turistika, RRC – revitalizácia fyzických aj psychických síl."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p263",
+          "kind": "text",
+          "paragraphs": [
+            "Obdobie 31 – 45 r. života – stabilizácia a udržiavanie životného štandardu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obdobie ",
+                "bold": true
+              },
+              {
+                "text": "31 – 45 r. života – stabilizácia a udržiavanie životného štandardu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p264",
+          "kind": "text",
+          "items": [
+            "pohyb ako súčasť životného režimu – súčasť zdravého životného štýlu,",
+            "predchádzanie, eliminácia stresu a spúšťačov civilizačných ochorení."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p266",
+          "kind": "text",
+          "paragraphs": [
+            "Vhodné pohybové aktivity – akýkoľvek druh rekreačného športu – rozdielny od typu záťaže zamestnania.",
+            "Presénium – začiatok starnutia 46 – 65 r. – klesá počet aktívnych buniek, častý výskyt obezity"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové aktivity"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– akýkoľvek druh "
+              },
+              {
+                "text": "rekreačného športu ",
+                "bold": true
+              },
+              {
+                "text": "– rozdielny od typu záťaže zamestnania."
+              }
+            ],
+            [
+              {
+                "text": "Presénium – začiatok starnutia ",
+                "bold": true
+              },
+              {
+                "text": "46 – 65 r. – klesá počet aktívnych buniek, častý výskyt obezity"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p268",
+          "kind": "text",
+          "items": [
+            "degeneratívne procesy – najmä svalov a chrupiek, znižuje sa kĺbový rozsah a koordinácia pohybov,",
+            "typický pokles svalovej sily, svaly a väzy strácajú pružnosť."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p270",
+          "kind": "text",
+          "paragraphs": [
+            "Vhodné pohybové aktivity"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové aktivity"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p271",
+          "kind": "text",
+          "items": [
+            "rekreačné športy, turistika, plávanie, vytrvalostné aktivity."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p272",
+          "kind": "text",
+          "paragraphs": [
+            "Nevhodné pohybové aktivity"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nevhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové aktivity"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p273",
+          "kind": "text",
+          "items": [
+            "rýchlostného charakteru, náročné na rozsah a koordináciu pohybov – najmä bez rozcvičenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p274",
+          "kind": "text",
+          "paragraphs": [
+            "Staroba – pohybová aktivita na spríjemnenie života, udržiavanie vitality"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Staroba",
+                "bold": true
+              },
+              {
+                "text": " – pohybová aktivita na spríjemnenie života, udržiavanie vitality"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p275",
+          "kind": "text",
+          "items": [
+            "spomalenie degeneratívnych procesov v tkanivách – napomáha k vyživovaniu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p276",
+          "kind": "text",
+          "paragraphs": [
+            "Vhodné pohybové aktivity – domáca gymnastika, rýchlosť reakcií, chôdza v prírodnom teréne.",
+            "Rozdiely pohyb. aktivít z hľadiska pohlavia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové aktivity – domáca gymnastika, rýchlosť reakcií, chôdza v prírodnom teréne."
+              }
+            ],
+            [
+              {
+                "text": "Rozdiely pohyb. aktivít z hľadiska pohlavia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p278",
+          "kind": "text",
+          "items": [
+            "telesná stavba (telesná konštrukcia, pomer aktívnych a pasívnych zložiek),",
+            "akosť svalstva,",
+            "mentálna predispozícia."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            },
+            {
+              "level": 0,
+              "label": "c)"
+            }
+          ]
+        },
+        {
+          "id": "p281",
+          "kind": "text",
+          "paragraphs": [
+            "Muži"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Muži",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p282",
+          "kind": "text",
+          "items": [
+            "mohutnejšia stavba, podiel svalstva oproti podkožnému tuku – 15 % (u žien 25 %),",
+            "väčšia svalová sila – testosterón – ovplyvnenie psychiky, emócií – agresívnejšie správanie, dôraznejšie – väčšia tuhosť kĺbov – menší rozsah pohybu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p284",
+          "kind": "text",
+          "paragraphs": [
+            "Vhodné pohybové aktivity – silové a silovo – rýchlostné aktivity – vzpieranie, športové hry, bojové športy.",
+            "Ženy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové aktivity",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – silové a silovo – rýchlostné aktivity – vzpieranie, športové hry, bojové športy."
+              }
+            ],
+            [
+              {
+                "text": "Ženy ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p286",
+          "kind": "text",
+          "items": [
+            "podiel svalstva oproti podkožnému tuku – 25 % (u mužov 15 %),",
+            "vytrvalosť, húževnatosť, kĺbovým rozsahom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p288",
+          "kind": "text",
+          "paragraphs": [
+            "Vhodné pohybové aktivity – plávanie, tanec, nekontaktné športové hry – volejbal, tenis.",
+            "Rozdiely pohyb. aktivít z hľadiska zamestnania",
+            "Vhodne zvolená aktivita zvyšuje výkonnosť človeka v práci,"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vhodné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové aktivity",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – plávanie, tanec, nekontaktné športové hry – volejbal, tenis."
+              }
+            ],
+            [
+              {
+                "text": "Rozdiely pohyb. aktivít z hľadiska zamestnania",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Vhodne zvolená aktivita",
+                "bold": true
+              },
+              {
+                "text": " zvyšuje výkonnosť človeka v práci,"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p291",
+          "kind": "text",
+          "items": [
+            "zvýši sa psychická aj fyzická zdatnosť, čo ovplyvňuje pracovnú výkonnosť i množstvo vykonanej práce,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p292",
+          "kind": "text",
+          "items": [
+            "predchádza pracovným úrazom – organizmus v kondícii – rýchlejšia reakcia,",
+            "stabilizuje PN – odolnosť voči chorobám a preťaženiu,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p293-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image4-crop-8577-7286-0-0.png",
+            "alt": "Obrázok z časti Rozdiely a význam pohybových aktivít (vek, pohlavie, záujem, zdravotný stav, pracovná činnosť, funkčná zdatnosť)",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p294",
+          "kind": "text",
+          "items": [
+            "revitalizácia pracovných síl znížených chorobou alebo úrazom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p295",
+          "kind": "text",
+          "paragraphs": [
+            "PLATÍ PRAVIDLO KOMPENZÁCIE A HARMONIZÁCIE"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "           PLATÍ PRAVIDLO KOMPENZÁCIE A HARMONIZÁCIE",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-1",
+          "kind": "table",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "fyzicky pracujúci »",
+                "relaxačné a regeneračné aktivity"
+              ],
+              [
+                "mentálne pracujúci »",
+                "dynamické formy pohybu"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p296",
+          "kind": "text",
+          "paragraphs": [
+            "Pohybová aktivita a prevencia",
+            "Ak by sme charakterizovali prevenciu ako aktivitu a úsilie predísť znehodnoteniu alebo narušeniu zdravia človeka, potom má pohyb rovnako dôležitú funkciu v prechádzaní narušeniu zdravia, ako aj pri udržaní."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pohybová aktivita a prevencia",
+                "bold": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p298",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 3 Zložky pohybovej aktivity"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obrázok 3 Zložky pohybovej aktivity",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p299",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: National Public Health Partnership, 2005 In Jaššová, B. 2016. Pohybové aktivity jako nedílná součast aktivního přístupu k životu. Masarykova univerzita, Fakulta sportovních studií)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: National Public Health Partnership, 2005 In Jaššová, B. 2016. Pohybové aktivity jako nedílná součast aktivního přístupu k životu. Masarykova univerzita, Fakulta sportovních studií)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p299-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image5.png",
+            "alt": "page3image4448",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p300",
+          "kind": "text",
+          "paragraphs": [
+            "Rozdelenie pohybových aktivít podľa energetického zabezpečenia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rozdelenie pohybových aktivít podľa energetického zabezpečenia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p301",
+          "kind": "text",
+          "items": [
+            "v závislosti od vnútorných procesov – prebiehajúcich v organizme – vo svaloch,",
+            "delenie pohybovej aktivity,",
+            "aeróbny,",
+            "anaeróbny typ pohybovej aktivity."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p305",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 4 Trávenie času pohybom"
+          ]
+        },
+        {
+          "id": "p306",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Čápová, M a kol., Zdravý životní styl. In https://slideplayer.cz/slide/2901142/#google_vignette)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Čápová, M a kol., Zdravý životní styl. In https://slideplayer.cz/slide/2901142/#google_vignette)",
+                "italic": true
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

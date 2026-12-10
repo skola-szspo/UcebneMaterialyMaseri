@@ -1,0 +1,1154 @@
+{
+  "id": "priprava-sportovca",
+  "title": "Príprava športovca",
+  "lessons": [
+    {
+      "id": "p571",
+      "title": "Šport ako osobitý fenomén",
+      "shortTitle": "Šport ako osobitý fenomén",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p572",
+          "kind": "text",
+          "paragraphs": [
+            "Šport je vysoko humánna a ušľachtilá súčasť ľudskej spoločnosti. V mnohých kultúrach má významné postavenie v životnom štýle človeka. Je významným článkom, medzníkom v existencii antickej aj modernej ľudskej spoločnosti, aj v živote jednotlivca – športovca. Hral a hrá dlhodobú významnú úlohu vo vývoji, prezentácii, politickom a ideologickom boji na medzinárodnej športovej scéne. Dochádzalo aj k zneužitiu športu a jeho ideálov v rámci politického boja mocností."
+          ]
+        },
+        {
+          "id": "p572-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image69-crop-6129-5174-4991-11735.jpg",
+            "alt": "Obrázok z časti Šport ako osobitý fenomén",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p573",
+          "kind": "text",
+          "paragraphs": [
+            "Šport je mimoriadne náročná pohybová aktivita, vyžaduje"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Šport",
+                "bold": true
+              },
+              {
+                "text": " je mimoriadne náročná "
+              },
+              {
+                "text": "pohybová aktivita,",
+                "italic": true
+              },
+              {
+                "text": " vyžaduje "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p574",
+          "kind": "text",
+          "items": [
+            "enormnú dávku fyzického a psychického nasadenia,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p575",
+          "kind": "text",
+          "items": [
+            "vysokú mieru talentu,",
+            "vysoko rozvinuté morálno-vôľové vlastnosti,",
+            "profesionálny šport – vyžaduje pracovné nasadenie, podlieha striktnému dodržiavaniu medzinárodných uznávaných pravidiel (napr. FIFA)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p578",
+          "kind": "text",
+          "paragraphs": [
+            "Šport môže byť vrcholový a rekreačný z hľadiska štruktúry, charakteru, pozície v živote človeka a spoločnosti.",
+            "Štruktúra športu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Šport môže byť "
+              },
+              {
+                "text": "vrcholový",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "rekreačný",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " z hľadiska štruktúry, charakteru, pozície v živote človeka a spoločnosti."
+              }
+            ],
+            [
+              {
+                "text": "Štruktúra športu",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p580",
+          "kind": "text",
+          "items": [
+            "medzinárodné organizácie – oddiely, kluby, reprezentačné družstvá,",
+            "športové podujatia – majstrovstvá regiónov, krajiny, turnaje,",
+            "najvyššie medzinárodné podujatia – ME, MS, OH a ZOH."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p583",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 15 Chemické reakcie v mozgu"
+          ]
+        },
+        {
+          "id": "p584",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Meet Your Happy Chemicals: Dopamine, Endorphin, Oxytocin, Serotonim. 2012. In https://www.amazon.com/Meet-Your-Happy-Chemicals-Endorphin/dp/1463790929)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Meet Your Happy Chemicals: Dopamine, Endorphin, Oxytocin, Serotonim. 2012. In https://www.amazon.com/Meet-Your-Happy-Chemicals-Endorphin/dp/1463790929)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p585",
+          "kind": "text",
+          "paragraphs": [
+            "Pri rekreačnom športe je rozhodujúci aspekt – motivácia, úroveň mentálneho a fyzického nasadenia a konečný efekt. Dôvodom je potreba uvoľniť sa, zbaviť sa stresu, zmeniť stereotyp zaťaženia, stretnúť sa s priateľmi, pobyt na čerstvom vzduchu... Úroveň nasadenia pri rekreačnom športe nezávisí od dôležitosti výkonu, ako vo vrcholovom športe, závisí od momentálneho stavu športovca a od objektívnych okolností. Pri rekreačnom športe"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pri rekreačnom športe je rozhodujúci aspekt – "
+              },
+              {
+                "text": "motivácia, úroveň mentálneho a fyzického nasadenia a konečný efekt.",
+                "italic": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "Dôvodom ",
+                "bold": true
+              },
+              {
+                "text": "je"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "potreba uvoľniť sa, zbaviť sa stresu, zmeniť stereotyp zaťaženia, stretnúť sa s priateľmi, pobyt na čerstvom vzduchu... Úroveň nasadenia pri rekreačnom športe "
+              },
+              {
+                "text": "nezávisí od dôležitosti výkonu,",
+                "italic": true
+              },
+              {
+                "text": " ako vo vrcholovom športe, závisí od momentálneho stavu"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "športovca a od objektívnych okolností. "
+              },
+              {
+                "text": "Pri rekreačnom športe ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p586",
+          "kind": "text",
+          "items": [
+            "človek je zbavený tlaku na výsledok, nie je nevyhnutné podstupovať systém prípravy – tréning,",
+            "do veľkej miery je to spontánna alebo relaxačná aktivita."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p588",
+          "kind": "caption",
+          "paragraphs": [
+            "Tabuľka 1 Rozdiely vrcholového a rekreačného športu"
+          ]
+        },
+        {
+          "id": "table-2",
+          "kind": "table",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "Vrcholový šport",
+                "Rekreačný šport"
+              ],
+              [
+                "príprava na výkon",
+                "prínos pre človeka"
+              ],
+              [
+                "rozmanitosť výsledku je väčšia",
+                "vnútorný pocit – radosť z pohybu"
+              ],
+              [
+                "víťazstvá na rôznych úrovniach",
+                "pobyt v príjemnom a osviežujúcom prostredí"
+              ],
+              [
+                "spoločenské privilégia so zvýšenou mierou úspechu (majster, OH)",
+                "spolupatričnosť ku skupine"
+              ],
+              [
+                "finančné ohodnotenie",
+                "zdraviu prospešný"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p589",
+          "kind": "text",
+          "paragraphs": [
+            "Endorfíny – vyplavujú sa športovcom do krvi – ovplyvňujú stav ľudskej psychiky vyvolaním príjemných pocitov.",
+            "Fázy športovej prípravy",
+            "Športová príprava sa takmer v každom športovom odvetví delí na tri základné obdobia:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Endorfíny ",
+                "bold": true
+              },
+              {
+                "text": "– vyplavujú sa športovcom do krvi – ovplyvňujú stav ľudskej psychiky vyvolaním príjemných pocitov."
+              }
+            ],
+            [
+              {
+                "text": "Fázy športovej prípravy",
+                "bold": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p592",
+          "kind": "text",
+          "items": [
+            "prípravná (tréningová),",
+            "preteková (súťažná),",
+            "prechodná (oddychová)."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1)"
+            },
+            {
+              "level": 0,
+              "label": "2)"
+            },
+            {
+              "level": 0,
+              "label": "3)"
+            }
+          ]
+        },
+        {
+          "id": "p595",
+          "kind": "text",
+          "paragraphs": [
+            "1) Prípravná (kondičná) fáza športovej prípravy má rozhodujúci a dominantný význam k dosiahnutiu cieľa. Pripravuje športovca na extrémnu záťaž v pretekovom období. Je zameraná na športovca ako na celok (fyzická – psychická – mentálna). Prebieha formou tréningového zaťaženia – športový tréning. Táto fáza má dve na seba nadväzujúce časti – objemová a vylaďovacia. V objemovej musí absolvovať určité množstvo tréningovej záťaže (napr. bežec nabehať stovky km, cyklista najazdiť tisíce km, skokan do diaľky naskákať horizontálnych aj vertikálnych odrazov). Príprava na záťaž v pretekovom období vyžaduje 100 % výkon, preto sa k vzťahu k vysokému objemu (množstvu), cvičenia vykonávajú v miernej alebo submaximálnej intenzite – pomalšie až stredne vysoké tempo s pestrosťou tréningových prostriedkov – prevencia preťaženia monotónnou záťažou a psychickej únavy.",
+            "Druhy tréningových prostriedkov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "1) Prípravná (kondičná) fáza športovej prípravy má",
+                "bold": true
+              },
+              {
+                "text": " rozhodujúci a dominantný význam k dosiahnutiu cieľa. Pripravuje športovca na extrémnu záťaž v pretekovom období. Je zameraná na športovca ako na "
+              },
+              {
+                "text": "celok",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (fyzická – psychická – mentálna). Prebieha formou tréningového zaťaženia – "
+              },
+              {
+                "text": "športový tréning. ",
+                "italic": true
+              },
+              {
+                "text": "Táto fáza má dve na seba nadväzujúce časti – "
+              },
+              {
+                "text": "objemová",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "vylaďovacia.",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " V "
+              },
+              {
+                "text": "objemovej",
+                "italic": true
+              },
+              {
+                "text": " musí absolvovať určité množstvo tréningovej záťaže (napr. bežec nabehať stovky km, cyklista najazdiť tisíce km, skokan do diaľky naskákať horizontálnych aj vertikálnych odrazov). Príprava na záťaž v pretekovom období vyžaduje 100 % výkon, preto sa k vzťahu k vysokému objemu (množstvu), cvičenia vykonávajú v miernej"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "alebo"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "submaximálnej intenzite",
+                "italic": true
+              },
+              {
+                "text": " – pomalšie až stredne vysoké tempo s "
+              },
+              {
+                "text": "pestrosťou tréningových prostriedkov",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– prevencia preťaženia monotónnou záťažou a psychickej únavy."
+              }
+            ],
+            [
+              {
+                "text": "Druhy tréningových prostriedkov",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p597",
+          "kind": "text",
+          "items": [
+            "Súvislá metóda – súvislé nepretržité zaťaženia športovca v miernom tempe (napr. bežec 3 – 5 hodín beh bez prerušenia).",
+            "Intervalová metóda – striedanie úsekov zaťaženia a odpočinku (intervaly záťaže a oddychu), napr. bežecký tréning – striedanie 200 m behu s 100 m chôdze – opakovanie 5-10x. Výhodou metódy je množstvo variantov – mení sa dĺžka úseku: zaťaženia oddychu, charakter úseku oddychu, rýchlosť úseku zaťaženia.",
+            "Metóda opakovania.",
+            "Metóda zmeny podmienok alebo zachovania charakteru záťaže priaznivo pôsobí na psychiku športovca. Spočíva v odpútavaní pozornosti športovca od typickej tréningovej záťaže (na štadióne, hale, telocvični). Tréning sa vykonáva v zmenených podmienkach, najčastejšie v prírode (v lese, po pláži, v horskom teréne, lúkach) formou viacdňových alebo niekoľkotýždňových sústredení.",
+            "Metóda suplementácie záťaže – zachovanie podmienok zaťaženia, ale pri zmenených tréningových prostriedkoch (bežec, maratónec – beh na lyžiach)."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            },
+            {
+              "level": 0,
+              "label": "c)"
+            },
+            {
+              "level": 0,
+              "label": "d)"
+            },
+            {
+              "level": 0,
+              "label": "e)"
+            }
+          ]
+        },
+        {
+          "id": "p602",
+          "kind": "text",
+          "paragraphs": [
+            "Použitie jednotlivých metód záleží od potrieb rozvoja športovca alebo najlepšej reakcie organizmu na zvolenú metódu. Napr. na rozvoj všeobecnej vytrvalosti – súvislá metóda 1,5 hodiny súvislého behu, na rozvoj vytrvalosti v rýchlosti intervalová metóda – 5 x 200 m submaximálne úsilie – 95 sekúnd, s 2 minútovou chôdzou. Pomer závisí od druhu športu a celkovej zdatnosti športovca.",
+            "Tréningové metódy sa využívajú pri všetkých pohybových schopnostiach. Je nutné nastaviť správnu mieru objemu a intenzity rozvoja pohybových schopností v prípravnom období – organizmus musí byť pripravený na pretek čo najlepšie. Počas kondičnej prípravy 3-5 mesiacov sa organizmus postupne zaťažuje tréningom na rôzne ciele:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Použitie jednotlivých metód záleží od potrieb rozvoja športovca alebo najlepšej reakcie organizmu na zvolenú metódu. Napr. na rozvoj "
+              },
+              {
+                "text": "všeobecnej vytrvalosti",
+                "italic": true
+              },
+              {
+                "text": " – súvislá metóda 1,5 hodiny súvislého behu, na rozvoj "
+              },
+              {
+                "text": "vytrvalosti v rýchlosti",
+                "italic": true
+              },
+              {
+                "text": " intervalová metóda – 5 x 200 m submaximálne úsilie – 95 sekúnd, s 2 minútovou chôdzou. Pomer závisí od druhu športu a celkovej zdatnosti športovca."
+              }
+            ],
+            [
+              {
+                "text": "Tréningové metódy ",
+                "bold": true
+              },
+              {
+                "text": "sa využívajú"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pri všetkých pohybových schopnostiach. Je nutné nastaviť správnu mieru objemu a intenzity rozvoja pohybových schopností v prípravnom období – organizmus musí byť pripravený na pretek čo najlepšie. Počas kondičnej prípravy 3-5 mesiacov sa organizmus postupne zaťažuje tréningom na rôzne ciele:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p604",
+          "kind": "text",
+          "items": [
+            "Objemová príprava (2-4 mesiace) – veľký objem záťaže (km) miernym tempom.",
+            "Vylaďovacie obdobie – skvalitňuje sa nadobudnutá trénovanosť z objemového obdobia do stavu organizmu pripraveného a schopného pre pretek."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            }
+          ]
+        },
+        {
+          "id": "p606",
+          "kind": "text",
+          "paragraphs": [
+            "Ladenie formy – uberanie objemu (menej km), zvyšovanie intenzity v tréningu (zvýšenie rýchlosti). Kondičná príprava sa realizuje vo forme športových sústredení. Výhodou je lepšia koncentrácia na záťaž, upevnenie kolektívu, kontakt trénera so športovcom.",
+            "2) Preteková fáza športovej prípravy je prispôsobená pretekovému kalendáru (napr. v atletike – od mája do septembra), trvá 3 – 5 mesiacov. Tréning je charakteristický vysokou intenzitou a kvalitou a nízkym objemom. Dolaďuje sa športová forma pre dosahovanie výkonnostných cieľov.",
+            "Športová forma je schopnosť podávať maximálne osobné výkony, predchádza jej dostatočná kondičná príprava.",
+            "Športové výkonnostné ciele sú stanovené vopred, športovec sa ich snaží dosiahnuť. Musia byť reálne, pri stanovení by mal byť športovec aj tréner. Športovec môže dosiahnuť dva výkonnostné vrcholy:",
+            "1. vrchol – nominačný limit,",
+            "2. vrchol – kontinentálne majstrovstvá, majstrovstvá sveta, OH.",
+            "3) Prechodná fáza športovej prípravy – po pretekoch (2-4 týždne) – záleží od náročnosti, únavy, vyčerpania – regenerácia organizmu, načerpanie síl pred sezónou, doliečenie zranení (väčšie zranenie – prerušenie sezóny). Obsahom je rôzny, prevažne oddychový, relaxačno-rekondično-regeneračný charakter, fyzický a psychický oddych.",
+            "Špeciálne stavy športovca"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ladenie formy",
+                "bold": true
+              },
+              {
+                "text": " – uberanie objemu (menej km), zvyšovanie intenzity v tréningu (zvýšenie rýchlosti). Kondičná príprava"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "sa"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "realizuje vo forme športových sústredení. Výhodou je lepšia koncentrácia na záťaž, upevnenie kolektívu, kontakt trénera so športovcom."
+              }
+            ],
+            [
+              {
+                "text": "2) Preteková fáza športovej prípravy ",
+                "bold": true
+              },
+              {
+                "text": "je prispôsobená pretekovému kalendáru (napr. v atletike – od mája do septembra), trvá 3 – 5 mesiacov. Tréning je charakteristický vysokou intenzitou a kvalitou a nízkym objemom. Dolaďuje sa športová forma pre dosahovanie výkonnostných cieľov."
+              }
+            ],
+            [
+              {
+                "text": "Športová forma",
+                "bold": true
+              },
+              {
+                "text": " je schopnosť podávať maximálne osobné výkony, predchádza jej dostatočná kondičná príprava."
+              }
+            ],
+            [
+              {
+                "text": "Športové výkonnostné ciele ",
+                "bold": true
+              },
+              {
+                "text": "sú stanovené vopred, športovec sa ich snaží dosiahnuť. Musia byť reálne,"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pri stanovení by mal byť športovec aj tréner. Športovec môže dosiahnuť dva výkonnostné vrcholy:"
+              }
+            ],
+            [
+              {
+                "text": "1. vrchol ",
+                "bold": true
+              },
+              {
+                "text": "– nominačný limit,"
+              }
+            ],
+            [
+              {
+                "text": "2. vrchol ",
+                "bold": true
+              },
+              {
+                "text": "– kontinentálne majstrovstvá, majstrovstvá sveta, OH."
+              }
+            ],
+            [
+              {
+                "text": "3) Prechodná fáza športovej prípravy ",
+                "bold": true
+              },
+              {
+                "text": "– po pretekoch (2-4 týždne) – záleží od náročnosti, únavy, vyčerpania – regenerácia organizmu, načerpanie síl pred sezónou, doliečenie zranení (väčšie zranenie – prerušenie sezóny). Obsahom je rôzny, prevažne oddychový, relaxačno-rekondično-regeneračný charakter, fyzický a psychický oddych."
+              }
+            ],
+            [
+              {
+                "text": "Špeciálne stavy športovca",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p614",
+          "kind": "text",
+          "items": [
+            "žiaduce – celé tréningové zaťaženie,",
+            "nežiaduce – príliš veľké zaťaženie, neodborne vedený tréning, podceňovanie pocitov, zranení, zdravotného stavu"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p616",
+          "kind": "text",
+          "items": [
+            "únava – reakcia na záťaž, svalová slabosť, nevľúdnosť, bolesť svalov,",
+            "prepätie – ignorovanie prejavov únavy – hromadenie únavy – nesprávna reakcia na záťaž, výkonnosť stagnuje, zvýšené riziko zranení,",
+            "preťažovanie – vážny stav – klesá výkonnosť a schopnosť absolvovať ďalšie zaťaženie, nahromadenie únavy a nedostatočná regenerácia (zníženie zaťaženie, zmena tréningových prostriedkov, príp. aj pauza),",
+            "abstinenčný syndróm “vyhorenie“ – stráca motiváciu, končí s aktívnym športom z rôznych dôvodov."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            }
+          ]
+        },
+        {
+          "id": "p620",
+          "kind": "text",
+          "paragraphs": [
+            "Športový tréning je ucelený logický systém tréningových prostriedkov dosiahnuť stanovený športový cieľ (výkon). Funkčnou podstatou je tréningová jednotka – rôznorodá, štruktúra a prispôsobenie potrebám športovca.",
+            "Štruktúra"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Športový tréning ",
+                "bold": true
+              },
+              {
+                "text": "je ucelený logický systém tréningových prostriedkov dosiahnuť stanovený športový cieľ (výkon). Funkčnou podstatou je tréningová jednotka – rôznorodá, štruktúra a prispôsobenie potrebám športovca."
+              }
+            ],
+            [
+              {
+                "text": "Štruktúra",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p622",
+          "kind": "text",
+          "items": [
+            "Rozohriatie, rozcvičenie – 15-30 minút, príprava tela na výkon, zvyšuje elastickosť svalstva, kĺbovú pohyblivosť – zníženie rizika poranení, príprava svalstva na výkon.",
+            "Hlavná časť jednotky – 45 minút – 3 hodiny (rozvoj rýchlosti, sily, vytrvalosti).",
+            "Záverečná časť – upokojenie – plynulé ukončenie vyklusaním, 10 – 15 minút uvoľňujúcim cvičením."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p625",
+      "title": "Druhy športovej prípravy",
+      "shortTitle": "Druhy športovej prípravy",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p626",
+          "kind": "text",
+          "paragraphs": [
+            "Technická, kondičná, morálna zložka – súčasť tréningovej jednotky.",
+            "Taktická príprava – kolektívne športy, spôsob hry sa prispôsobuje hre súpera, slúži na dosiahnutie výhry, platí aj v individuálnych športoch. Psychická príprava sa týka športovej a výkonnostnej sebadôvery. Stáva sa, že aj veľmi dobre fyzicky pripravený športovec nezvládne preteky – psychické zlyhanie – podľahnutie tlaku, nedostatočné sebavedomie, neschopnosť sústredenia. Odporúča sa psychologický tréning na odstránenie alebo potlačenie nežiaducich psychických stavov.",
+            "Príprava športovca dnes už zďaleka nie je len o tréningu a technických zručnostiach. Moderný prístup k športovej príprave zahŕňa komplexný pohľad na telo, jeho regeneráciu a optimalizáciu výkonu. Ako budúci maséri, študenti musia chápať nielen základné masérske techniky, ale aj to, ako tieto techniky aplikovať v rámci celostného prístupu k starostlivosti o športovcov. Športová príprava sa zameriava na všetky aspekty fyzickej aj psychickej kondície športovca. Celostný prístup zahŕňa"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Technická, kondičná, morálna zložka ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "súčasť tréningovej jednotky."
+              }
+            ],
+            [
+              {
+                "text": "Taktická príprava",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "kolektívne športy, spôsob hry sa prispôsobuje hre súpera, slúži na dosiahnutie výhry, platí aj v individuálnych športoch. "
+              },
+              {
+                "text": "Psychická príprava ",
+                "bold": true
+              },
+              {
+                "text": "sa"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "týka športovej a výkonnostnej sebadôvery. Stáva sa, že aj veľmi dobre fyzicky pripravený športovec nezvládne preteky – psychické zlyhanie"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– podľahnutie tlaku, nedostatočné sebavedomie, neschopnosť sústredenia. Odporúča sa "
+              },
+              {
+                "text": "psychologický tréning",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "na odstránenie alebo potlačenie nežiaducich psychických stavov."
+              }
+            ],
+            [
+              {
+                "text": "Príprava športovca",
+                "bold": true
+              },
+              {
+                "text": " dnes už zďaleka nie je len o tréningu a technických zručnostiach. Moderný prístup k športovej príprave zahŕňa komplexný pohľad na telo, jeho regeneráciu a optimalizáciu výkonu. Ako budúci maséri, študenti musia chápať nielen základné masérske techniky, ale aj to, ako tieto techniky aplikovať v rámci celostného prístupu k starostlivosti o športovcov. Športová príprava sa zameriava na všetky aspekty fyzickej aj psychickej kondície športovca. "
+              },
+              {
+                "text": "Celostný prístup zahŕňa",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p629",
+          "kind": "text",
+          "items": [
+            "fyzickú prípravu (tréning svalov, koordinácie, vytrvalosti),",
+            "psychickú prípravu (mentálny tréning, zvládanie stresu),",
+            "výživu (optimálna strava, doplnenie energie),",
+            "regeneráciu (relaxačné techniky, masáže, spánok),",
+            "prevenciu zranení (rehabilitácia, správne zaťaženie)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p634",
+          "kind": "text",
+          "paragraphs": [
+            "Masáže ako súčasť regenerácie a prevencie – moderné masérske prístupy sú založené na poznatkoch z fyzioterapie a športovej medicíny. Masáže majú niekoľko funkcií v príprave športovca."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáže ako súčasť regenerácie a prevencie ",
+                "bold": true
+              },
+              {
+                "text": "– moderné masérske prístupy sú založené na poznatkoch z fyzioterapie a športovej medicíny. Masáže majú niekoľko funkcií v príprave športovca."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p635",
+          "kind": "text",
+          "items": [
+            "Zlepšenie krvného obehu – urýchľuje sa prísun kyslíka a živín do svalov.",
+            "Uvoľnenie svalového napätia – napomáha k zníženiu svalového tonusu a prevencii zranení.",
+            "Zlepšenie flexibility – pravidelná masáž môže zlepšiť rozsah pohybu.",
+            "Odstránenie odpadových látok – masáž podporuje lymfatickú drenáž a odvod toxínov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p639",
+          "kind": "text",
+          "paragraphs": [
+            "Športová masáž ako špecifická technika je prispôsobená individuálnym potrebám športovca a fázam jeho prípravy.",
+            "Predvýkonnostná masáž – krátke, intenzívne masážne úkony zamerané na stimuláciu svalov, prípravu na fyzickú záťaž.",
+            "Medzivýkonnostná masáž – používa sa medzi výkonmi na uvoľnenie svalov a obnovenie svalových funkcií.",
+            "Povýkonnostná masáž – slúži na uvoľnenie svalového napätia, zníženie rizika vzniku svalovej horúčky (DOMS – delayed onset muscle soreness) a urýchlenie regenerácie.",
+            "Moderné technológie v masáži a regenerácii – pokroky v technológiách priniesli nové možnosti aj v oblasti masáže a regenerácie. Maséri môžu využívať niekoľko postupov.",
+            "Elektrostimulácia – elektrické impulzy pomáhajú stimulovať svaly, čím dochádza k uvoľneniu a regenerácii.",
+            "Vibračná terapia – prístroje, ako sú vibračné pištole, pomáhajú uvoľňovať svalové napätie a zlepšujú cirkuláciu krvi.",
+            "Kryoterapia – využitie extrémne nízkych teplôt na podporu regenerácie a zmiernenie zápalových procesov."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Športová masáž ako špecifická technika",
+                "bold": true
+              },
+              {
+                "text": " je prispôsobená individuálnym potrebám športovca a fázam jeho prípravy."
+              }
+            ],
+            [],
+            [],
+            [],
+            [
+              {
+                "text": "Moderné technológie v masáži a regenerácii",
+                "bold": true
+              },
+              {
+                "text": " – pokroky v technológiách priniesli nové možnosti aj v oblasti masáže a regenerácie. Maséri môžu využívať niekoľko postupov."
+              }
+            ],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "id": "p647",
+          "kind": "text",
+          "paragraphs": [
+            "Terapia teplom a chladom – využívanie teplotných zmien na podporu regenerácie, napríklad v striedavých vodných kúpeľoch alebo saunách.",
+            "Myofasciálna terapia – moderný prístup, ktorý sa sústreďuje na fasciu – spojivové tkanivo obklopujúce svaly. Fascia môže byť ovplyvnená fyzickým stresom a preťažením, čo vedie k bolesti alebo obmedzeniam pohybu. Myofasciálne techniky zahŕňajú manuálnu manipuláciu fascií na uvoľnenie napätia a zlepšenie flexibility a používanie špeciálnych nástrojov, ako sú myofasciálne valce, na cielenú prácu s fasciálnymi tkanivami.",
+            "Individualizácia prístupu – každý športovec je jedinečný, a preto moderný prístup kladie dôraz na individualizáciu regenerácie. Maséri musia byť schopní prispôsobiť techniky podľa potrieb jednotlivca pri zohľadnení"
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Myofasciálna terapia",
+                "bold": true
+              },
+              {
+                "text": " – moderný prístup, ktorý sa sústreďuje na fasciu – spojivové tkanivo obklopujúce svaly. Fascia môže byť ovplyvnená fyzickým stresom a preťažením, čo vedie k bolesti alebo obmedzeniam pohybu. Myofasciálne techniky zahŕňajú "
+              },
+              {
+                "text": "m",
+                "bold": true
+              },
+              {
+                "text": "anuálnu manipuláciu fascií na uvoľnenie napätia a zlepšenie flexibility a "
+              },
+              {
+                "text": "p",
+                "bold": true
+              },
+              {
+                "text": "oužívanie špeciálnych nástrojov, ako sú myofasciálne valce, na cielenú prácu s fasciálnymi tkanivami."
+              }
+            ],
+            [
+              {
+                "text": "Individualizácia prístupu",
+                "bold": true
+              },
+              {
+                "text": " – každý športovec je jedinečný, a preto moderný prístup kladie dôraz na individualizáciu regenerácie. Maséri musia byť schopní prispôsobiť techniky podľa potrieb jednotlivca pri zohľadnení"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p650",
+          "kind": "text",
+          "items": [
+            "typu športu, v ktorom športovec pôsobí (napr. potreby futbalistu budú odlišné od potrieb plavca),",
+            "momentálneho stavu športovca (akútny stav, fáza sezóny, zranenia)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p652",
+          "kind": "text",
+          "paragraphs": [
+            "Spolupráca s ostatnými odborníkmi – moderný prístup vyžaduje, aby maséri spolupracovali s ďalšími odborníkmi, ako sú fyzioterapeuti, športoví lekári, tréneri a výživoví poradcovia. Tým sa dosiahne maximálna efektivita pri príprave športovca a jeho zotavení."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Spolupráca s ostatnými odborníkmi",
+                "bold": true
+              },
+              {
+                "text": " – moderný prístup vyžaduje, aby maséri spolupracovali s ďalšími odborníkmi, ako sú fyzioterapeuti, športoví lekári, tréneri a výživoví poradcovia. Tým sa dosiahne maximálna efektivita pri príprave športovca a jeho zotavení."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p653",
+      "title": "Tréningové zaťaženie, jeho objem, frekvencia a intenzita",
+      "shortTitle": "Tréningové zaťaženie, jeho objem, frekvencia a intenzita",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p654",
+          "kind": "text",
+          "paragraphs": [
+            "Tréningové zaťaženie je súbor faktorov, ktoré ovplyvňujú výkonnosť a pokrok športovca alebo klienta pri tréningu. Pre masérov je dôležité pochopiť tieto aspekty, aby vedeli správne pristupovať k regenerácii a starostlivosti o svalstvo."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tréningové zaťaženie",
+                "bold": true
+              },
+              {
+                "text": " je súbor faktorov, ktoré ovplyvňujú výkonnosť a pokrok športovca alebo klienta pri tréningu. Pre masérov je dôležité pochopiť tieto aspekty, aby vedeli správne pristupovať k regenerácii a starostlivosti o svalstvo."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p655",
+          "kind": "text",
+          "items": [
+            "Objem – predstavuje celkový rozsah tréningu, teda množstvo práce vykonanej počas jedného alebo viacerých tréningov. Môže zahŕňať počet opakovaní, sérií, alebo dĺžku trvania tréningu. Pri masáži sa objem môže odraziť na množstve času a intenzity, ktoré klient podstúpi počas rehabilitácie.",
+            "Frekvencia – označuje počet tréningových jednotiek za určitý časový úsek, zvyčajne týždeň. Pre regeneráciu a optimalizáciu tréningového zaťaženia je dôležité prispôsobiť frekvenciu individuálnym potrebám a kondícii klienta. Časté tréningy s vysokou intenzitou môžu viesť k preťaženiu svalstva.",
+            "Intenzita – vyjadruje úroveň námahy alebo zaťaženia počas tréningu. Môže byť meraná rôznymi spôsobmi, napr. váhou, rýchlosťou, alebo odporom. Pri masážach sa intenzita môže odvíjať od tlaku, ktorý masér aplikuje na rôzne svalové skupiny. Správne nastavenie intenzity je kľúčové pre dosiahnutie efektívnej regenerácie bez rizika zranenia."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p659",
+      "title": "Špecifické stavy športovca",
+      "shortTitle": "Špecifické stavy športovca",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p660",
+          "kind": "text",
+          "paragraphs": [
+            "Športovci prechádzajú počas tréningového procesu a súťaží rôznymi stavmi, ktoré môžu ovplyvniť ich výkon, regeneráciu a celkové zdravie. Pre masérov je dôležité rozpoznať tieto stavy a prispôsobiť im masážne techniky, aby napomohli k zlepšeniu kondície alebo urýchleniu regenerácie.",
+            "Pretrénovanosť vzniká, keď športovec nedostatočne regeneruje medzi tréningami a jeho telo sa nedokáže dostatočne zotaviť. Prejavuje sa únavou, zníženým výkonom, bolesťami svalov a psychickým vyčerpaním. Masér môže pomôcť zmierniť napätie svalov, podporiť relaxáciu a zlepšiť prietok krvi.",
+            "Akútna svalová únava nastáva po intenzívnom fyzickom výkone, kde je telo unavené, svaly sú napäté a môže dôjsť k drobným svalovým zraneniam. Správne zvolené masážne techniky môžu urýchliť zotavenie svalov a znížiť svalovú stuhnutosť.",
+            "Svalové zranenia zahŕňajú natiahnutie, natrhnutie svalov či šliach, alebo iné mechanické poškodenie svalového tkaniva. Pri takýchto stavoch je nevyhnutné prispôsobiť masáž jemným a šetrným technikám, ktoré podporujú hojenie a znižujú riziko ďalšieho poškodenia.",
+            "Súťažná pripravenosť – stav, kedy športovec dosahuje maximálnu fyzickú kondíciu pred pretekmi. Masáže pred súťažou majú za cieľ optimalizovať svalový tonus, znížiť nervozitu a pripraviť telo na výkon.",
+            "Regeneračný stav nastáva po súťaži alebo náročnom tréningu, kedy je dôležitá regenerácia svalov a celého organizmu. Masáže v tomto období napomáhajú uvoľneniu svalov, zlepšujú cirkuláciu a podporujú rýchlejšiu obnovu síl."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Pretrénovanosť ",
+                "bold": true
+              },
+              {
+                "text": "vzniká, keď športovec nedostatočne regeneruje medzi tréningami a jeho telo sa nedokáže dostatočne zotaviť. Prejavuje sa únavou, zníženým výkonom, bolesťami svalov a psychickým vyčerpaním. Masér môže pomôcť zmierniť napätie svalov, podporiť relaxáciu a zlepšiť prietok krvi."
+              }
+            ],
+            [
+              {
+                "text": "Akútna svalová únava ",
+                "bold": true
+              },
+              {
+                "text": "nastáva po intenzívnom fyzickom výkone, kde je telo unavené, svaly sú napäté a môže dôjsť k drobným svalovým zraneniam. Správne zvolené masážne techniky môžu urýchliť zotavenie svalov a znížiť svalovú stuhnutosť."
+              }
+            ],
+            [
+              {
+                "text": "Svalové zranenia ",
+                "bold": true
+              },
+              {
+                "text": "zahŕňajú natiahnutie, natrhnutie svalov či šliach, alebo iné mechanické poškodenie svalového tkaniva. Pri takýchto stavoch je nevyhnutné prispôsobiť masáž jemným a šetrným technikám, ktoré podporujú hojenie a znižujú riziko ďalšieho poškodenia."
+              }
+            ],
+            [
+              {
+                "text": "Súťažná pripravenosť",
+                "bold": true
+              },
+              {
+                "text": " – stav, kedy športovec dosahuje maximálnu fyzickú kondíciu pred pretekmi. Masáže pred súťažou majú za cieľ optimalizovať svalový tonus, znížiť nervozitu a pripraviť telo na výkon."
+              }
+            ],
+            [
+              {
+                "text": "Regeneračný stav",
+                "bold": true
+              },
+              {
+                "text": " nastáva po súťaži alebo náročnom tréningu, kedy je dôležitá regenerácia svalov a celého organizmu. Masáže v tomto období napomáhajú uvoľneniu svalov, zlepšujú cirkuláciu a podporujú rýchlejšiu obnovu síl."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

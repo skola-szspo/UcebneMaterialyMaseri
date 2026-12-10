@@ -1,0 +1,1230 @@
+{
+  "id": "relaxacne-aktivity",
+  "title": "Relaxačné aktivity",
+  "lessons": [
+    {
+      "id": "p667",
+      "title": "Relaxácia",
+      "shortTitle": "Relaxácia",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p668",
+          "kind": "text",
+          "paragraphs": [
+            "Životný štýl v súčasnosti podlieha rýchlosti a náročnosti v súvislosti s množstvom informácií a tlakom na presadenie sa v spoločnosti. Na zvýšené nároky na fyzickú a psychickú stránku človeka pôsobí rozvoj technológií, nepretržité elektromagnetické vlnenie pri bežnom používaní komunikačných médií, zvýšený až nadmerný hluk mestského života, nedostatočnosť až absencia prírodných zložiek životného prostredia... to všetko dostáva človeka pod existenčný tlak, vzniká stres. Stres je vyvolávajúcim faktorom rôznych ochorení.",
+            "Stres a jeho vplyv na organizmus",
+            "Eustres – pozitívne pôsobiaci stres je prirodzený a potrebný faktor udržiavajúci organizmus v dynamickom procese, núti človeka ísť dopredu, stále na sebe pracovať. Je zvládnuteľný, organizmus sa so stresormi vyrovná bez väčších následkov (únava). Dôsledky sú dôležité pre sebauvedomovanie, sebadôveru, pozitívny postoj k životu.",
+            "Distres – negatívne pôsobiaci stres je nezvládnutý hromadením stresorov, rozširujú sa komplikácie. Príčiny sú rôzne, napr. normálne – budík, telefón, život ohrozujúce momenty – nehody, katastrofy, významné životné medzníky – sťahovanie, rozvod, úmrtie v rodine.",
+            "Všeobecná reakcia organizmu na stres prebieha biochemickou cestou a má niekoľko prejavov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Životný štýl ",
+                "bold": true
+              },
+              {
+                "text": "v súčasnosti podlieha rýchlosti a náročnosti v súvislosti s množstvom informácií a tlakom na presadenie sa"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "v spoločnosti. Na zvýšené nároky na fyzickú a psychickú stránku človeka pôsobí rozvoj technológií, nepretržité elektromagnetické vlnenie pri bežnom používaní komunikačných médií, zvýšený až nadmerný hluk mestského života, nedostatočnosť až absencia prírodných zložiek"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "životného prostredia... to "
+              },
+              {
+                "text": "všetko dostáva človeka pod existenčný tlak, vzniká stres. ",
+                "bold": true
+              },
+              {
+                "text": "Stres je vyvolávajúcim faktorom rôznych ochorení. "
+              }
+            ],
+            [
+              {
+                "text": "Stres a jeho vplyv na organizmus",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Eustres ",
+                "bold": true
+              },
+              {
+                "text": "– pozitívne pôsobiaci stres je prirodzený a potrebný faktor udržiavajúci organizmus v dynamickom procese, núti človeka ísť dopredu, stále na sebe pracovať. Je zvládnuteľný, organizmus sa so stresormi vyrovná bez väčších následkov (únava). Dôsledky sú dôležité pre sebauvedomovanie, sebadôveru, pozitívny postoj k životu. "
+              }
+            ],
+            [
+              {
+                "text": "Distres",
+                "bold": true
+              },
+              {
+                "text": " – negatívne pôsobiaci stres je nezvládnutý hromadením stresorov, rozširujú sa komplikácie. Príčiny sú rôzne, napr. "
+              },
+              {
+                "text": "normálne",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– budík, telefón, "
+              },
+              {
+                "text": "život ohrozujúce momenty",
+                "italic": true
+              },
+              {
+                "text": " – nehody, katastrofy, "
+              },
+              {
+                "text": "významné životné medzníky",
+                "italic": true
+              },
+              {
+                "text": " – sťahovanie, rozvod, úmrtie v rodine."
+              }
+            ],
+            [
+              {
+                "text": "Všeobecná reakcia organizmu na stres ",
+                "bold": true
+              },
+              {
+                "text": "prebieha biochemickou cestou a má niekoľko prejavov"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p673",
+          "kind": "text",
+          "items": [
+            "zrýchlenie srdcového pulzu a krvného tlaku,",
+            "zvýšená koncentrácia cukru a cholesterolu v krvi,",
+            "zrýchlenie dýchania a potenia,",
+            "zvýšenie svalového tonusu,",
+            "narušenie trávenia,",
+            "oslabenie imunitného systému,",
+            "nástup emocionálneho napätia."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            },
+            {
+              "level": 0,
+              "label": "6."
+            },
+            {
+              "level": 0,
+              "label": "7."
+            }
+          ]
+        },
+        {
+          "id": "p680",
+          "kind": "text",
+          "paragraphs": [
+            "Emocionálna úroveň – podráždenosť, hnev a výbuchy bez príčiny, problémy s rozhodovaním, koncentrovanosť, výpadky pamäte, pocit preťaženosti a neschopnosť zvládnuť situáciu, depresia, únava, strata zmyslu pre humor.",
+            "Fyzická úroveň – dlhodobá únava, nespavosť, ťažkopádnosť, bolesti svalov, chrbta, hlavy, kožné ochorenia, hypertenzia, chvenie a záchvaty paniky, dýchacie problémy (prejavy astmy, plytké dýchanie, hyperventilácia), poruchy trávenia (pálenie záhy, žalúdočné vredy, hnačka alebo zápcha nervového pôvodu).",
+            "Prispôsobenie – adaptácia na stres – pri nevyrovnaní so záťažovou situáciou a po doznení reakcie (odpovede) na stresovú situáciu sa nevrátia všetky funkcie do pôvodného pokojového stavu – telo začne spolupracovať so stresorom a namiesto toho, aby stres vyriešilo – prispôsobí sa mu. Začne vo zvýšenej miere využívať energetické zásoby a po čase to začne mať vplyv na jeho výkonnosť, prejaví sa únava, podráždenosť a nezáujem, neskôr aj fyzické príznaky (napr. bolesti brucha, hlavy...).",
+            "Eliminácia stresu – nie vždy je ho možné úplne odstrániť alebo uniknúť, dôležité je určiť jeho príčinu a nájsť formu relaxácie – čo najviac znížiť, pre každého človeka je vhodné niečo iné.",
+            "Vyčerpanosť vzniká pri permanentnom strese (vznik hormonálnych zmien)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Emocionálna úroveň",
+                "bold": true
+              },
+              {
+                "text": " – podráždenosť, hnev a výbuchy bez príčiny, problémy s rozhodovaním, koncentrovanosť, výpadky pamäte, pocit preťaženosti a neschopnosť zvládnuť situáciu, depresia, únava, strata zmyslu pre humor."
+              }
+            ],
+            [
+              {
+                "text": "Fyzická úroveň",
+                "bold": true
+              },
+              {
+                "text": " – dlhodobá únava, nespavosť, ťažkopádnosť, bolesti svalov, chrbta, hlavy, kožné ochorenia, hypertenzia, chvenie a záchvaty paniky, dýchacie problémy (prejavy astmy, plytké dýchanie, hyperventilácia), poruchy trávenia (pálenie záhy, žalúdočné vredy, hnačka alebo zápcha nervového pôvodu)."
+              }
+            ],
+            [
+              {
+                "text": "Prispôsobenie – adaptácia na stres – ",
+                "bold": true
+              },
+              {
+                "text": "pri nevyrovnaní so záťažovou situáciou a po doznení reakcie (odpovede) na stresovú situáciu sa nevrátia všetky funkcie do pôvodného pokojového stavu – telo začne spolupracovať so stresorom a namiesto toho, aby stres vyriešilo – prispôsobí sa mu. Začne vo zvýšenej miere využívať energetické zásoby a po čase to začne mať vplyv na jeho výkonnosť, prejaví sa únava, podráždenosť a nezáujem, neskôr aj fyzické príznaky (napr. bolesti brucha, hlavy...)."
+              }
+            ],
+            [
+              {
+                "text": "Eliminácia stresu",
+                "bold": true
+              },
+              {
+                "text": " – nie vždy je ho možné úplne odstrániť alebo uniknúť, dôležité je určiť jeho príčinu a nájsť formu relaxácie – čo najviac znížiť, pre každého človeka je vhodné niečo iné."
+              }
+            ],
+            [
+              {
+                "text": "Vyčerpanosť ",
+                "bold": true
+              },
+              {
+                "text": "vzniká pri "
+              },
+              {
+                "text": "permanentnom",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " strese "
+              },
+              {
+                "text": "(",
+                "bold": true
+              },
+              {
+                "text": "vznik hormonálnych zmien)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p685",
+          "kind": "text",
+          "items": [
+            "oslabuje sa imunitný systém, znižuje sa metabolizmus,",
+            "nedostatočná regenerácia buniek, organizmus rýchlejšie starne,",
+            "zvyšuje sa telesná hmotnosť a riziko degeneratívnych ochorení,",
+            "telo sa viac opotrebúva, je náchylnejšie na ochorenia a ich recidívu,",
+            "syndróm vyhorenia, vážne ochorenie až kolaps."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p690",
+          "kind": "text",
+          "paragraphs": [
+            "Relaxačné aktivity",
+            "Princíp relaxovania – postupné upokojenie tela a psychiky alebo naopak.",
+            "Relaxačné aktivity – aktivity znižujúce účinky stresu, bránia pred nahromadením stresu a jeho následkami. Poskytujú uvoľnenie alebo úplne odstránenie napätia tela či ducha. Staroveké kultúry východu rozvinuli relaxovanie do ucelených systémov a stali sa ich životnou filozofiou (napr. v Indii joga). Ak obe zložky tvoria integritu, psychické uvoľnenie pôsobí na telo a naopak.",
+            "„V súčasnosti väčšina ľudí na západe stráca schopnosť relaxovať. V dôsledku životného štýlu je vedomie i podvedomie preplnené, a tak sa ani počas spánku nedokážu dokonale a hlboko uvoľniť. A to je začiatok všetkých psychických a psychosomatických porúch od nespavosti cez migrény až hlboké depresie“ terapeutka Bellayová.",
+            "Dýchanie – pri ↑zvýšenom strese je tendencia k dýchaniu hornou tretinou pľúc, čo má za následok zníženie koncentrácie CO2 potrebnej pre udržanie hladiny pH. Vydychovanie toxínov je nedostatočné – škodlivý vplyv na nervy a svaly – únava, chvenie, záchvaty paniky. Pri správnom dýchaní sa prejavia pozitívne účinky – spomalenie srdcového pulzu, zníženie krvného tlaku, pokles hodnôt stresových hormónov.",
+            "Prejavy nesprávneho dýchania – nadmerná frekvencia (rýchlosť, plytkosť), plytké – nedostatočné dýchanie.",
+            "Princíp správneho dýchania"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Relaxačné aktivity",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Princíp relaxovania",
+                "bold": true
+              },
+              {
+                "text": " – postupné upokojenie tela a psychiky alebo naopak."
+              }
+            ],
+            [
+              {
+                "text": "Relaxačné aktivity ",
+                "bold": true
+              },
+              {
+                "text": "– aktivity znižujúce účinky stresu, bránia pred nahromadením stresu a jeho následkami. Poskytujú uvoľnenie alebo úplne odstránenie napätia tela či ducha. Staroveké kultúry východu rozvinuli relaxovanie do ucelených systémov a stali sa ich životnou filozofiou (napr. v Indii joga). Ak obe zložky tvoria integritu, psychické uvoľnenie pôsobí na telo a naopak. "
+              }
+            ],
+            [
+              {
+                "text": "„V súčasnosti väčšina ľudí na západe stráca schopnosť relaxovať. V dôsledku životného štýlu je vedomie i podvedomie preplnené, a tak sa ani počas spánku nedokážu dokonale a hlboko uvoľniť. A to je začiatok všetkých psychických a psychosomatických porúch od nespavosti cez migrény až hlboké depresie“",
+                "italic": true
+              },
+              {
+                "text": " terapeutka Bellayová."
+              }
+            ],
+            [
+              {
+                "text": "Dýchanie",
+                "bold": true
+              },
+              {
+                "text": " – pri ↑zvýšenom strese je tendencia k dýchaniu hornou tretinou pľúc, čo má za následok zníženie koncentrácie CO"
+              },
+              {
+                "text": "2 ",
+                "script": "subscript"
+              },
+              {
+                "text": "potrebnej pre udržanie hladiny pH. Vydychovanie toxínov je nedostatočné – škodlivý vplyv na nervy a svaly – únava, chvenie, záchvaty paniky. Pri správnom dýchaní sa prejavia pozitívne účinky – spomalenie srdcového pulzu, zníženie krvného tlaku, pokles hodnôt stresových hormónov."
+              }
+            ],
+            [
+              {
+                "text": "Prejavy nesprávneho dýchania",
+                "bold": true
+              },
+              {
+                "text": " – nadmerná frekvencia (rýchlosť, plytkosť), plytké – nedostatočné dýchanie."
+              }
+            ],
+            [
+              {
+                "text": "Princíp správneho dýchania",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p697",
+          "kind": "text",
+          "items": [
+            "pri úprave dýchanie – potrebné uvedomenie si dychu,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p698",
+          "kind": "text",
+          "items": [
+            "brušné dýchanie – funkcia diaphargmy – pri tejto uvedomelej forme dýchania sa docieli to, že pľúca sa pri nádychu a výdychu budú menej namáhať."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p699",
+          "kind": "text",
+          "paragraphs": [
+            "Základom takmer každej relaxačnej techniky je riadené a uvedomelé dýchanie. Účinok súvisí s dokonalým zásobením organizmu O2 pri nadýchnutí a zbavení sa toxických splodín metabolizmu pri vydýchnutí. Podobný účinok sa prejavuje aj na mentálnej úrovni – pri nádychu sa rozprúdi energia, pri výdychu sa upokojí.",
+            "Pasívny a aktívny oddych nesú so sebou významné pozitíva vo forme uvoľňujúcich účinkov pre ľudské telo a myseľ. Existuje veľa relaxačných techník, ktoré pochádzajú od rôznych kultúr. Je dôležité, aby človek, ktorý sa rozhodol čeliť stresu a pracovať na kondícii (aj na uvoľnení) svojho telesného aj duševného stavu prišiel na to, ktorá forma mu najviac vyhovuje. Nie je nevyhnutné, aby využíval všetky alebo veľký počet techník, je vhodné ich vyskúšať čo najviac a potom si podľa účinkov na organizmus vybral tú najvhodnejšiu, prípadne kombináciu. Podstatou aktívnej formy relaxácie je aktívny prístup človeka (cvičenca) vynaložiť vlastné úsilie. Často je tento moment prekážkou a napriek tomu, že aktívne formy sú veľmi účinné – vyžadujú si dlhodobé vykonávanie, preto sa stretávajú s neúspechom. Je to otázka vôle a osobnej disciplíny. Úspech sa dostaví vtedy, keď sa relaxačná technika stane súčasťou životného štýlu v dennom režime."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Základom takmer každej relaxačnej techniky ",
+                "bold": true
+              },
+              {
+                "text": "je riadené a uvedomelé dýchanie. Účinok súvisí s dokonalým "
+              },
+              {
+                "text": "zásobením organizmu O",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "2",
+                "bold": true,
+                "italic": true,
+                "script": "subscript"
+              },
+              {
+                "text": " ",
+                "script": "subscript"
+              },
+              {
+                "text": "pri nadýchnutí a "
+              },
+              {
+                "text": "zbavení sa toxických splodín metabolizmu",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pri vydýchnutí. Podobný účinok sa prejavuje aj na mentálnej úrovni – pri nádychu sa "
+              },
+              {
+                "text": "rozprúdi energia, ",
+                "italic": true
+              },
+              {
+                "text": "pri výdychu sa"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "upokojí. ",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Pasívny a aktívny oddych",
+                "bold": true
+              },
+              {
+                "text": " nesú so sebou významné pozitíva vo forme uvoľňujúcich účinkov pre ľudské telo a myseľ. Existuje veľa relaxačných techník, ktoré pochádzajú od rôznych kultúr. Je dôležité, aby človek, ktorý sa rozhodol čeliť stresu a pracovať na kondícii (aj na uvoľnení) svojho telesného aj duševného stavu"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "prišiel na to, ktorá forma mu najviac vyhovuje. Nie je nevyhnutné, aby využíval všetky alebo veľký počet techník, je vhodné ich vyskúšať čo najviac a potom si podľa účinkov na organizmus vybral tú najvhodnejšiu, prípadne kombináciu. Podstatou "
+              },
+              {
+                "text": "aktívnej",
+                "bold": true
+              },
+              {
+                "text": " formy relaxácie je aktívny prístup človeka (cvičenca) vynaložiť "
+              },
+              {
+                "text": "vlastné úsilie.",
+                "italic": true
+              },
+              {
+                "text": " Často je tento moment"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "prekážkou a napriek tomu, že aktívne formy sú veľmi účinné"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– vyžadujú si dlhodobé vykonávanie, preto sa stretávajú s neúspechom. Je to otázka "
+              },
+              {
+                "text": "vôle a osobnej disciplíny.",
+                "italic": true
+              },
+              {
+                "text": " Úspech sa dostaví vtedy, keď sa relaxačná technika stane "
+              },
+              {
+                "text": "súčasťou životného štýlu",
+                "italic": true
+              },
+              {
+                "text": " v dennom režime."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p701",
+      "title": "Vhodné spôsoby relaxácie",
+      "shortTitle": "Vhodné spôsoby relaxácie",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p702",
+          "kind": "text",
+          "paragraphs": [
+            "Progresívna relaxácia podľa E. Jakobsona – podstata spočíva v uvedomovaní si rozdielov medzi svalovým napätím (kontrakciou) a uvoľnením (relaxáciou). Pozostáva z niekoľkých úrovní:",
+            "1. fáza – uvoľniť napätie a uvedomiť si jeho zníženie alebo úplne vymiznutie v jednotlivých svalových skupinách celého tela (aj mimických, okohybných, žuvacích), úroveň kontrakcie sa postupne znižuje až po hranicu možnej relaxácie (pred počiatočnou relaxáciou),",
+            "2. fáza – nácvik rozdielnej (diferencovanej) relaxácie – zapája sa jedna svalová skupina a zároveň sa uvoľní vedomie,",
+            "3. fáza – nácvik relaxácie v meniacich sa reálnych životných podmienkach – uplatnenie techniky v bežnom živote s cieľom zvládnuť rôzne stresové situácie, pri ktorých vzniká ohraničené svalové napätie.",
+            "Alexandrova technika – princípom techniky sebauvedomenia je zlepšiť rovnováhu, držanie a koordináciu tela tak, aby fungovalo s vynaložením čo najmenšej námahy. Pri dosiahnutí správnych pohybových stereotypov a postojov sa svalové napätie zmení a organizmus bude výkonnejší. Má tri úrovne"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Progresívna relaxácia podľa E. Jakobsona ",
+                "bold": true
+              },
+              {
+                "text": "– podstata spočíva v uvedomovaní si rozdielov medzi "
+              },
+              {
+                "text": "svalovým napätím",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (kontrakciou) a "
+              },
+              {
+                "text": "uvoľnením ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "(relaxáciou). Pozostáva z niekoľkých úrovní:"
+              }
+            ],
+            [
+              {
+                "text": "1. fáza",
+                "bold": true
+              },
+              {
+                "text": " – uvoľniť napätie a uvedomiť si jeho zníženie alebo úplne vymiznutie v jednotlivých svalových skupinách celého tela (aj mimických, okohybných, žuvacích), úroveň kontrakcie sa postupne znižuje až po hranicu možnej relaxácie (pred počiatočnou relaxáciou),"
+              }
+            ],
+            [
+              {
+                "text": "2. fáza",
+                "bold": true
+              },
+              {
+                "text": " – nácvik rozdielnej (diferencovanej) relaxácie – zapája sa jedna svalová skupina a zároveň sa uvoľní vedomie,"
+              }
+            ],
+            [
+              {
+                "text": "3. fáza",
+                "bold": true
+              },
+              {
+                "text": " – nácvik relaxácie v meniacich sa reálnych životných podmienkach – uplatnenie techniky v bežnom živote s cieľom zvládnuť rôzne stresové situácie, pri ktorých vzniká ohraničené svalové napätie."
+              }
+            ],
+            [
+              {
+                "text": "Alexandrova technika ",
+                "bold": true
+              },
+              {
+                "text": "– princípom techniky sebauvedomenia je "
+              },
+              {
+                "text": "zlepšiť rovnováhu, držanie a koordináciu tela",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "tak, aby fungovalo s "
+              },
+              {
+                "text": "vynaložením čo najmenšej námahy. ",
+                "italic": true
+              },
+              {
+                "text": "Pri dosiahnutí správnych pohybových stereotypov a postojov sa svalové napätie zmení a organizmus bude výkonnejší. Má tri úrovne"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p707",
+          "kind": "text",
+          "items": [
+            "uvoľnenie počiatočného napätia,",
+            "nácvik nových pohybových stereotypov v stoji, v sede,",
+            "uplatnenie nových pohybových a mentálnych reakcií na rôzne záťažové situácie."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1)"
+            },
+            {
+              "level": 0,
+              "label": "2)"
+            },
+            {
+              "level": 0,
+              "label": "3)"
+            }
+          ]
+        },
+        {
+          "id": "p710",
+          "kind": "text",
+          "paragraphs": [
+            "Joga, tradovaná 3 tisíc rokov, pochádza z Indie – je súčasťou indickej životnej filozofie. Existuje mnoho druhov jogy – najrozšírenejšia forma uplatňovaná ako relaxačná technika na západe hathajoga – rovnováha mysle a tela. Zahŕňa polohy tela – asány a dýchacie techniky – pranajámy. Základom hathajogy je správne dýchanie a jeho koordinácia (súvaha a zladenie) s pohybom. Jednotlivé asány (telesné cvičenia) slúžia na vytiahnutie a posilnenie tela (elastickosť svalstva a kĺbová pohyblivosť). Vo všeobecnosti platí – v každej zaujatej cvičebnej polohe treba zotrvať od 20 sekúnd do dvoch minút. Jogu môže cvičiť každý bez ohľadu na vek a kondíciu. Pravidelné cvičenia dodávajú zvýšenú energiu a odolnosť, posilňujú oporno-pohybový systém, zlepšujú trávenie, zvyšujú psychické sústredenie.",
+            "Taj-či-čuan je staré bojové umenie pochádzajúce z Číny. Pozostáva zo zostáv pomalých ladných pohybov a dýchacích cvičení na uvoľnenie mysle a tela. Cieľom je obnoviť rovnováhu čchi v organizme – zlepšiť zdravie a vitalitu."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Joga",
+                "bold": true
+              },
+              {
+                "text": ", tradovaná 3 tisíc rokov, pochádza z Indie – je súčasťou indickej životnej filozofie. Existuje mnoho druhov jogy – najrozšírenejšia forma uplatňovaná ako relaxačná technika na západe "
+              },
+              {
+                "text": "hathajoga ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– ",
+                "italic": true
+              },
+              {
+                "text": "rovnováha mysle a tela",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ". Zahŕňa polohy tela – "
+              },
+              {
+                "text": "asány ",
+                "italic": true
+              },
+              {
+                "text": "a dýchacie techniky – "
+              },
+              {
+                "text": "pranajámy. ",
+                "italic": true
+              },
+              {
+                "text": "Základom "
+              },
+              {
+                "text": "hathajogy ",
+                "italic": true
+              },
+              {
+                "text": "je správne dýchanie a jeho koordinácia (súvaha a zladenie) s pohybom. Jednotlivé asány (telesné cvičenia) slúžia na vytiahnutie a posilnenie tela (elastickosť svalstva a kĺbová pohyblivosť). Vo všeobecnosti platí – v každej zaujatej cvičebnej polohe treba zotrvať od 20 sekúnd do dvoch minút. Jogu môže cvičiť každý bez ohľadu na vek a kondíciu. Pravidelné cvičenia dodávajú zvýšenú energiu a odolnosť, posilňujú oporno-pohybový systém, zlepšujú trávenie, zvyšujú psychické sústredenie."
+              }
+            ],
+            [
+              {
+                "text": "Taj-či-čuan ",
+                "bold": true
+              },
+              {
+                "text": "je staré bojové umenie pochádzajúce z Číny. Pozostáva zo zostáv pomalých ladných pohybov a dýchacích cvičení na uvoľnenie mysle a tela. "
+              },
+              {
+                "text": "Cieľom",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " je obnoviť rovnováhu "
+              },
+              {
+                "text": "čchi",
+                "italic": true
+              },
+              {
+                "text": " v organizme – zlepšiť zdravie a vitalitu."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p711-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image70-crop-0-5098-0-0.jpg",
+            "alt": "Obrázok 16 Cvičenie Tai Chi",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p712",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 16 Cvičenie Tai Chi"
+          ]
+        },
+        {
+          "id": "p713",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Tai Chi 24 form. In https://sk.pinterest.com/pin/312789136601008602/)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Tai Chi 24 form. In https://sk.pinterest.com/pin/312789136601008602/)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p714",
+          "kind": "text",
+          "paragraphs": [
+            "Strečing je moderná relaxačná technika vyvinutá v prevažnej miere pre potreby športu. Princíp strečingu ako uvoľňovacej techniky zameranej na svalový a kĺbový systém športovca spočíva v dôkladnom natiahnutí a uvoľnení svalu. Vykonáva sa v troch fázach:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Strečing ",
+                "bold": true
+              },
+              {
+                "text": "je moderná relaxačná technika vyvinutá v prevažnej miere pre potreby športu. Princíp strečingu ako uvoľňovacej techniky zameranej"
+              },
+              {
+                "text": " na svalový a kĺbový",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "systém športovca spočíva v "
+              },
+              {
+                "text": "dôkladnom natiahnutí a uvoľnení svalu",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ". ",
+                "bold": true
+              },
+              {
+                "text": "Vykonáva sa v troch fázach:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p715",
+          "kind": "text",
+          "items": [
+            "napnutie – izometrická kontrakcia – nemení sa dĺžka, len napätie"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            }
+          ]
+        },
+        {
+          "id": "p716",
+          "kind": "text",
+          "paragraphs": [
+            "(5-8 sekúnd),"
+          ]
+        },
+        {
+          "id": "p717",
+          "kind": "text",
+          "items": [
+            "natiahnutie svalu do krajnej polohy, pocit ťahu – miernej bolesti"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "2."
+            }
+          ]
+        },
+        {
+          "id": "p718",
+          "kind": "text",
+          "paragraphs": [
+            "(15-30 sekúnd),"
+          ]
+        },
+        {
+          "id": "p719",
+          "kind": "text",
+          "items": [
+            "uvoľnenie – precvičovaný sval zrelaxuje (15 sekúnd)."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p720",
+          "kind": "text",
+          "paragraphs": [
+            "Pre dosiahnutie požadovaného účinku je potrebné zopakovať tento postup na precvičovanie svalovú skupinu aspoň 3 krát. Touto metódou sa dá precvičiť celé telo, napínanie a naťahovanie svalov funguje na princípe jednoduchej páky – cez jeden kĺb, napr. lýtkový sval cez členkový kĺb, stehnový 4-hlavý sval cez kolenný kĺb, 3-hlavý sval ramena cez lakťový kĺb. Pred začatím uvoľňovania strečingom je vhodné až nevyhnutné zahriať svalstvo miernou aeróbnou aktivitou – beh, skákanie cez švihadlo. Cieľom je pripraviť svalový a kĺbový systém športovca na výkon, predchádzať zraneniam svalov či kĺbov (natiahiahnutie, natrhnutie, vykĺbenie), po športovom výkone urýchliť regeneráciu svalov, zabrániť zníženiu kĺbovej pohyblivosti."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pre dosiahnutie požadovaného účinku je potrebné zopakovať tento postup na precvičovanie svalovú skupinu aspoň 3 krát. Touto metódou sa dá precvičiť celé telo, napínanie a naťahovanie svalov funguje na princípe jednoduchej páky – cez jeden kĺb, napr. lýtkový sval cez členkový kĺb, stehnový 4-hlavý sval cez kolenný kĺb, 3-hlavý sval ramena cez lakťový kĺb. Pred začatím"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "uvoľňovania strečingom je vhodné až nevyhnutné zahriať svalstvo miernou aeróbnou aktivitou – beh, skákanie cez švihadlo. "
+              },
+              {
+                "text": "Cieľom",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " je pripraviť svalový a kĺbový systém športovca na výkon, predchádzať zraneniam svalov či kĺbov (natiahiahnutie, natrhnutie, vykĺbenie), po športovom výkone urýchliť regeneráciu svalov, zabrániť zníženiu kĺbovej pohyblivosti. "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p721-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image71-crop-3023-11787-3368-4622.jpg",
+            "alt": "Obrázok 17 Základné strečingové polohy",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p722",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 17 Základné strečingové polohy"
+          ]
+        },
+        {
+          "id": "p723",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Zlatoš, V. Ako správne používať strečing. In https://www.vladozlatos.com/blog/clanky-o-pohybe/ako-spravne-pouzivat-strecing.html)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Zlatoš, V. Ako správne používať strečing. In https://www.vladozlatos.com/blog/clanky-o-pohybe/ako-spravne-pouzivat-strecing.html)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p724",
+          "kind": "text",
+          "paragraphs": [
+            "Techniky na mentálnej úrovni sú bez pohybovej zložky. Myslenie, nálada, emócie a viera majú významný vplyv na zdravie človeka, liečebné mechanizmy a jeho imunitu. Existuje viacero druhov relaxácie mysle určených na duševné uvoľnenie a elimináciu stresovej reakcie.",
+            "Meditácia je bezmyšlienkový stav, v ktorom sa myseľ upokojí a človek pocíti úľavu, stav hlbokého uvoľnenia. Je to jediný mentálny tréning, ktorý obstál v skúške času a prešiel prísnymi laboratórnymi testami. Meditácia sa osvedčila nielen v miernení stresu a depresií, ale zistilo sa, že zlepšuje aj pozornosť, psychickú výkonnosť aj hustotu mozgovej hmoty. Zvládne ju každý, meditujeme aj vtedy, keď sa zahľadíte do prázdna. Sú mnohé formy meditácie – všetky sú zamerané na utíšenie mysle. Cieľom je nasmerovať koncentráciu tak, aby sa myseľ naplnila pokojom a tichom a aby bol tento stav čo najodolnejší voči stresu. Pokojná a vyrovnaná myseľ v momente neprítomnosti nereaguje na spomienky a nerieši budúcnosť. Sú dve základné skupiny meditácie:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Techniky na mentálnej úrovni",
+                "bold": true
+              },
+              {
+                "text": " sú bez pohybovej zložky. Myslenie, nálada, emócie a viera majú významný vplyv na zdravie človeka, liečebné mechanizmy a jeho imunitu. Existuje viacero druhov relaxácie mysle určených na duševné uvoľnenie a elimináciu stresovej reakcie. "
+              }
+            ],
+            [
+              {
+                "text": "Meditácia ",
+                "bold": true
+              },
+              {
+                "text": "je bezmyšlienkový stav, v ktorom sa myseľ upokojí a človek pocíti úľavu, stav hlbokého uvoľnenia."
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Je to jediný mentálny tréning, ktorý obstál v skúške času a prešiel prísnymi laboratórnymi testami. Meditácia sa osvedčila nielen v miernení stresu a depresií, ale zistilo sa, že zlepšuje aj pozornosť, psychickú výkonnosť aj hustotu mozgovej hmoty. Zvládne ju každý, meditujeme aj vtedy, keď sa zahľadíte do prázdna. Sú mnohé formy meditácie – všetky sú zamerané na utíšenie mysle. "
+              },
+              {
+                "text": "Cieľom",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "je nasmerovať koncentráciu tak, aby sa myseľ naplnila pokojom a tichom a aby bol tento stav čo najodolnejší voči stresu. Pokojná a vyrovnaná myseľ"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "v momente neprítomnosti nereaguje na spomienky a nerieši budúcnosť. Sú dve základné skupiny meditácie:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p726",
+          "kind": "text",
+          "items": [
+            "koncentračná meditácia – pozornosť sa zameriava na niečo konkrétne (nádych, obraz, veta...),",
+            "dôsledná meditácia – pasívne uvedomenie – opisuje stav mysle, kedy si človek všetko uvedomuje, ale je odpútaný od všetkého, čo práve prežíva, človek pozoruje, ale nerobí úsudky."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            }
+          ]
+        },
+        {
+          "id": "p727-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image72-crop-14291-2258-5856-2937.png",
+            "alt": "Obrázok 18 Solar plexus",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p728",
+          "kind": "text",
+          "paragraphs": [
+            "Autogénny tréning (vyvinul H. Schultz) je sugestívne navodzovanie zážitkov (prežívania) pokoja, tepla, tiaže, pokojového tlkotu srdca a dýchania, pocitu tepla v oblasti plexus solaris, príjemného chladu na čele. Tento druh relaxácie sa uplatňuje ako formy relaxácie v rozsahu šiestich cvičení v trvaní tri a viac mesiacov. Nácvik si vyžaduje lekársky dohľad. U sugestíbilnejších osôb (vnímavejších na sugesciu) možno dosiahnuť pri navodzovaní relaxácie skúseným odborníkom pri vhodnej hlasovej modulácii terapeutický úspech za pomerne krátky čas."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Autogénny tréning ",
+                "bold": true
+              },
+              {
+                "text": "(vyvinul H. Schultz) je "
+              },
+              {
+                "text": "sugestívne navodzovanie zážitkov",
+                "italic": true
+              },
+              {
+                "text": " (prežívania) pokoja, tepla, tiaže, pokojového tlkotu srdca a dýchania, pocitu tepla v oblasti plexus solaris, príjemného chladu na čele. Tento druh relaxácie sa uplatňuje ako formy relaxácie v rozsahu šiestich cvičení v trvaní tri a viac mesiacov. Nácvik si vyžaduje lekársky dohľad. U sugestíbilnejších"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "osôb (vnímavejších na sugesciu) možno dosiahnuť pri navodzovaní relaxácie skúseným odborníkom pri vhodnej hlasovej modulácii terapeutický úspech za pomerne krátky čas."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p729",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 18 Solar plexus"
+          ]
+        },
+        {
+          "id": "p730",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: The Brain and the Solar Plexus. In https://with-omraam.com/blog/the-brain-and-the-solar-plexus/)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: The Brain and the Solar Plexus. In https://with-omraam.com/blog/the-brain-and-the-solar-plexus/)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p731",
+          "kind": "text",
+          "paragraphs": [
+            "Vizualizácia – vytváranie predstáv – odstraňuje stres a choroby, stimuluje motiváciu, mení negatívne postoje. Je dôležitou súčasťou relaxačných terapií, aplikujú ju aj športovci. Pri predstave obrazov, zvukov, chutí či vôni je možné využiť pozitívne myslenie na udržanie a obnovu dobrého zdravia. Farebná vizualizácia – farby majú vplyv na náladu, vitalitu a duševnú pohodu – žlté a červené povzbudzujú, modré a zelené upokojujú.",
+            "Hudba a zvuky – liečebný potenciál hudby a zvukov je dávno známy. Zvukové vlny vibrujú pri rôznych frekvenciách a majú emocionálne a fyzické účinky. Vplývajú na náladu, pulz srdca, dýchanie a podnecujú tvorbu endorfínov. Jemná tichá hudba upokojuje, hlasná hudba „burcuje ducha“. Najväčší relaxačný efekt sa dá dosiahnuť pri vytvorení si nahrávky s obľúbenými skladbami v trvaní asi 10 minút. Vhodné sú skladby súvisiace s príjemnými spomienkami alebo zvukmi – šum mora, spev vtáctva, zvuky lesa. Spev – bez ohľadu na nadanie spevu alebo nie, podporuje rytmické a prehĺbené dýchanie a uvoľňuje napätie.",
+            "Aromaterapia – rozličné vône stimulujú náladu človeka a zlepšujú vnímanie priestoru, v ktorom sa nachádza alebo vnímanie seba samého. Molekuly vône sú zachytávané čuchovými receptormi a čuchovými dráhami sa dostávajú do limbického systému (súčasť mozgu s kontrolou spomienok, inštinktov a iných dôležitých funkcií). Niektoré vône sú výrazné evokačné a môžu vyvolať veľmi reálne scény z takmer zabudnutých zážitkov. Voňavé aroma-terapeutické oleje sa využívajú rôznymi postupmi s cieľom dosiahnuť uvoľnenie.",
+            "Hobby, záľuby je významným prostriedkom relaxácie, osvedčil sa v terapii, ale aj všeobecne pri zvládaní a odstraňovaní stresu. Medzi najúčinnejšie patrí rekreačný šport, pohybové aktivity hravou formou, pobyt v prírode, práca v záhradke. Pri všetkých formách sa potvrdil výrazný relaxačný efekt (odpútanie sa od starostí, či povinností) a aj stimulácia vyplavovania endorfínov ako tvorcov dobrej nálady. Zároveň prispievajú k vyplavovaniu toxínov vo forme stresových hormónov.",
+            "Pasívne formy relaxácie – bez vyvíjania osobnej aktivity (príp. len minimálne) aby sa umožnil relaxačným vplyvom pôsobiť na jeho organizmus. Patria sem techniky, ktoré využívajú ako relaxačný efekt fyzikálne prostriedky. Pozitívnym znakom je, že človek sa môže úplne odovzdať ich blahodarným a uvoľňujúcim účinkom.",
+            "Masáž má mnoho druhov a variantov, je založená na terapii dotykom. Relaxačná masáž spočíva v aplikácii hmatov jemnej intenzity zameraných na miesta, ktoré môžu spustiť relaxačnú reakciu reflexnou cestou – stimuláciou jednotlivých bodov, ktoré zodpovedajú preťažovaným a unaveným miestam na tele – môžu ovplyvniť ich napätie. Najčastejšie na oblasť šije a pliec, trapézový sval – stresorový sval – zachytáva väčšinu stresu, kt. človek podlieha a reaguje naň stuhnutím a bolesťou. Pod tlakom stresu a preťaženia jednotlivých svalov sa mení držanie tela, čím sa bolesti svalstva, chrbtice a kĺbov zväčšujú a prehlbujú. Relaxačná masáž pôsobí priaznivo na odstránenie týchto negatívnych javov, aplikuje sa aj ako podporná terapia. Účinky masáže môžu byť zvýraznené použitím masážnych prostriedkov s účinnou upokojujúcou látkou. Dotykmi maséra sa vyvolávajú príjemné pocity, v tele masírovaného sa vyplavujú endorfíny – odstraňujú pocity únavy a bolesti, navodzujú pocity pohody a uzdravenia.",
+            "Sauna pochádza zo severských krajín – suchá sauna (Fínsko), parný kúpeľ (parná sauna) z krajín arabského sveta a Ruska. Princíp spočíva v prehriatí organizmu (v severských krajinách pomáha zmierňovať vnímanie drsných klimatických podmienok) a následnom vyplavovaní a vypotení toxínov z tela. „Šľahaním“ tela brezovými vetvičkami, šúchaním pokožky kefou a následným prudkým schladením v studenej vode, v chladnom prostredí (vzduchu) alebo snehu sa podporuje vyplavovanie endorfínov do krvi.",
+            "Fázy saunovania"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vizualizácia",
+                "bold": true
+              },
+              {
+                "text": " – vytváranie predstáv – odstraňuje stres a choroby, stimuluje motiváciu, mení negatívne postoje. Je dôležitou súčasťou relaxačných terapií, aplikujú ju aj športovci. Pri predstave obrazov, zvukov, chutí či vôni je možné využiť pozitívne myslenie na udržanie a obnovu dobrého zdravia. "
+              },
+              {
+                "text": "Farebná vizualizácia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – farby majú vplyv na náladu, vitalitu a duševnú pohodu – žlté a červené povzbudzujú, modré a zelené upokojujú."
+              }
+            ],
+            [
+              {
+                "text": "Hudba a zvuky",
+                "bold": true
+              },
+              {
+                "text": " – liečebný potenciál hudby a zvukov je dávno známy. Zvukové vlny vibrujú pri rôznych frekvenciách a majú emocionálne a fyzické účinky. Vplývajú na náladu, pulz srdca, dýchanie a podnecujú tvorbu endorfínov. "
+              },
+              {
+                "text": "Jemná tichá hud",
+                "italic": true
+              },
+              {
+                "text": "ba upokojuje, "
+              },
+              {
+                "text": "hlasná hudba ",
+                "italic": true
+              },
+              {
+                "text": "„burcuje ducha“. Najväčší relaxačný efekt sa dá dosiahnuť pri vytvorení si nahrávky s obľúbenými skladbami v trvaní asi 10 minút. Vhodné sú skladby súvisiace s príjemnými spomienkami alebo zvukmi – šum mora, spev vtáctva, zvuky lesa. "
+              },
+              {
+                "text": "Spev",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – bez ohľadu na nadanie spevu alebo nie, podporuje rytmické a prehĺbené dýchanie a uvoľňuje napätie."
+              }
+            ],
+            [
+              {
+                "text": "Aromaterapia",
+                "bold": true
+              },
+              {
+                "text": " – rozličné vône stimulujú náladu človeka a zlepšujú vnímanie priestoru, v ktorom sa nachádza alebo vnímanie seba samého. Molekuly vône sú zachytávané čuchovými receptormi a čuchovými dráhami sa dostávajú do limbického systému (súčasť mozgu s kontrolou spomienok, inštinktov a iných dôležitých funkcií). Niektoré vône sú výrazné evokačné a môžu vyvolať veľmi reálne scény z takmer zabudnutých zážitkov. Voňavé aroma-terapeutické oleje sa využívajú rôznymi postupmi s cieľom dosiahnuť uvoľnenie. "
+              }
+            ],
+            [
+              {
+                "text": "Hobby, záľuby",
+                "bold": true
+              },
+              {
+                "text": " je významným prostriedkom relaxácie, osvedčil sa v terapii, ale aj všeobecne pri zvládaní a odstraňovaní stresu. Medzi najúčinnejšie patrí rekreačný šport, pohybové aktivity hravou formou, pobyt v prírode, práca v záhradke. Pri všetkých formách sa potvrdil výrazný relaxačný efekt (odpútanie sa od starostí, či povinností) a aj stimulácia vyplavovania endorfínov ako tvorcov dobrej nálady. Zároveň prispievajú k vyplavovaniu toxínov vo forme stresových hormónov."
+              }
+            ],
+            [
+              {
+                "text": "Pasívne formy relaxácie",
+                "bold": true
+              },
+              {
+                "text": " – bez vyvíjania osobnej aktivity (príp. len minimálne) aby sa umožnil relaxačným vplyvom pôsobiť na jeho organizmus. Patria sem techniky, ktoré využívajú ako relaxačný efekt fyzikálne prostriedky. Pozitívnym znakom je, že človek sa môže úplne odovzdať ich blahodarným a uvoľňujúcim účinkom."
+              }
+            ],
+            [
+              {
+                "text": "Masáž",
+                "bold": true
+              },
+              {
+                "text": " má mnoho druhov a variantov, je založená na terapii dotykom. "
+              },
+              {
+                "text": "Relaxačná masáž",
+                "italic": true
+              },
+              {
+                "text": " spočíva v aplikácii hmatov jemnej intenzity zameraných na miesta, ktoré môžu spustiť relaxačnú reakciu reflexnou cestou – stimuláciou jednotlivých bodov, ktoré zodpovedajú preťažovaným a unaveným miestam na tele – môžu ovplyvniť ich napätie. Najčastejšie na oblasť šije a pliec, trapézový sval – stresorový sval – zachytáva väčšinu stresu, kt. človek podlieha a reaguje naň stuhnutím a bolesťou. "
+              },
+              {
+                "text": "Pod tlakom stresu a preťaženia jednotlivých svalov",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " sa mení držanie tela, čím sa bolesti svalstva, chrbtice a kĺbov zväčšujú a prehlbujú. Relaxačná masáž pôsobí priaznivo na odstránenie týchto negatívnych javov, aplikuje sa aj ako podporná terapia. Účinky masáže môžu byť zvýraznené použitím masážnych prostriedkov s účinnou upokojujúcou látkou. Dotykmi maséra sa vyvolávajú príjemné pocity, v tele masírovaného sa vyplavujú endorfíny – odstraňujú pocity únavy a bolesti, navodzujú pocity pohody a uzdravenia."
+              }
+            ],
+            [
+              {
+                "text": "Sauna ",
+                "bold": true
+              },
+              {
+                "text": "pochádza zo"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "severských krajín – "
+              },
+              {
+                "text": "suchá sauna",
+                "italic": true
+              },
+              {
+                "text": " (Fínsko), "
+              },
+              {
+                "text": "parný kúpeľ",
+                "italic": true
+              },
+              {
+                "text": " (parná sauna) z krajín arabského sveta a Ruska. Princíp spočíva v prehriatí organizmu (v severských krajinách pomáha zmierňovať vnímanie drsných klimatických podmienok) a následnom vyplavovaní a vypotení toxínov z tela. „Šľahaním“ tela brezovými vetvičkami, šúchaním pokožky kefou a následným prudkým schladením v studenej vode, v chladnom prostredí (vzduchu) alebo snehu sa podporuje vyplavovanie endorfínov do krvi. "
+              }
+            ],
+            [
+              {
+                "text": "Fázy saunovania",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p739",
+          "kind": "text",
+          "paragraphs": [
+            "1. vyhriatie (potenie) má trvať 10 – 15 minút, suchá sauna 90 – 110 °C, parná sauna 65 °C,",
+            "2. schladenie trvá podľa pocitu, sprcha, bazén so studenou vodou 4 °C,",
+            "3. odpočinok – do potreby opäť sa vyhriať alebo do upokojenia",
+            "V rámci jednej saunovacej procedúry sa tento postup zopakuje 3-5x. Dôležité je v prestávkach dopĺňať tekutiny, aby sa predišlo dehydratácii. Odporúča sa po skončení v poslednej fáze odpočinku. Relaxačný efekt je vhodné dopĺňať príjemnou náladovou hudbou v odpočivárni a tlmeným svetlom v saune. V arabskej (parnej) saune sa uvoľňujúci účinok umocňuje aromaterapiou.",
+            "Celotelový vírivý kúpeľ – hydro-terapeutická procedúra, ktorá využíva priaznivé mechanické fyzikálne účinky vody: vírenie z trysiek, hydrostatický vztlak a teplotu vody."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "1. vyhriatie",
+                "italic": true
+              },
+              {
+                "text": " (potenie) má trvať 10 – 15 minút, suchá sauna 90 – 110 °C, parná sauna 65 °C,"
+              }
+            ],
+            [
+              {
+                "text": "2. schladenie",
+                "italic": true
+              },
+              {
+                "text": " trvá podľa pocitu, sprcha, bazén so studenou vodou 4 °C,"
+              }
+            ],
+            [
+              {
+                "text": "3. odpočinok",
+                "italic": true
+              },
+              {
+                "text": " – do potreby opäť sa vyhriať alebo do upokojenia"
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Celotelový vírivý kúpeľ ",
+                "bold": true
+              },
+              {
+                "text": "– hydro-terapeutická procedúra, ktorá využíva priaznivé mechanické fyzikálne účinky vody: vírenie z trysiek, hydrostatický vztlak a teplotu vody. "
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

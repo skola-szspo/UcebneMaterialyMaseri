@@ -1,0 +1,1304 @@
+{
+  "id": "uvod-do-problematiky-rekondicno-relaxacnych-cviceni",
+  "title": "Úvod do problematiky rekondično-relaxačných cvičení",
+  "lessons": [
+    {
+      "id": "p35-text",
+      "title": "Úvod do PROBLEMATIKY REKONDIČNO-RELAXAČNÝCH CVIČENÍ",
+      "shortTitle": "Úvod do PROBLEMATIKY REKONDIČNO-RELAXAČNÝCH CVIČENÍ",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p35",
+          "kind": "text",
+          "paragraphs": [
+            "Ciele"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ciele",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "text",
+          "items": [
+            "rozšírenie vedomostí z oblasti pohybových predpokladov, poznatky z histórie telesných aktivít a športu,",
+            "objasniť problematiku činnosti svalov a svalovej disbalancie,",
+            "význam regenerácie, relaxácie a správnej životosprávy nielen v príprave športovca."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "text",
+          "paragraphs": [
+            "Pri práci s pacientom/klientom má masér veľmi blízky kontakt, masírovaná osoba často komunikuje o svojich zdravotných problémoch – očakáva radu a pomoc. Mnohé bolesti pohybového systému vychádzajú z nesprávneho alebo nedostatočného pohybu. Správne poznatky maséra o pohybových aktivitách a cvičeniach prispejú k jeho odporúčaniam pacientovi/klientovi.",
+            "BOZP pri pohybovej činnosti",
+            "Fyzická aktivita môže pri nesprávnej realizácii spôsobiť úrazy alebo iné zdravotné komplikácie. Základné pravidlá a odporúčania pre BOZP pri pohybovej činnosti v tomto kontexte:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pri práci s pacientom/klientom má masér veľmi blízky kontakt, masírovaná osoba často komunikuje o svojich zdravotných problémoch – očakáva radu a pomoc. Mnohé bolesti pohybového systému vychádzajú z "
+              },
+              {
+                "text": "nesprávneho",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " alebo "
+              },
+              {
+                "text": "nedostatočného",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " pohybu. Správne poznatky maséra o pohybových aktivitách a cvičeniach prispejú k jeho odporúčaniam pacientovi/klientovi."
+              }
+            ],
+            [
+              {
+                "text": "BOZP pri pohybovej činnosti",
+                "bold": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "text",
+          "items": [
+            "Priestor a vybavenie"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "kind": "text",
+          "paragraphs": [
+            "Priestory: Cvičebné priestory musia byť v dobrom stave, čisté, bez prekážok a s dostatočným vetraním.",
+            "Vhodné vybavenie: Zariadenie a pomôcky (podložky, lopty, expandery) musia byť bezpečné, nepoškodené a vhodné na použitie. Po každom cvičení sa kontroluje ich stav.",
+            "Pevná podlaha: Na cvičenie sa používa vhodná podlaha (napr. protišmyková podložka), aby sa predišlo pošmyknutiu alebo pádom."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Priestory:",
+                "bold": true
+              },
+              {
+                "text": " Cvičebné priestory musia byť v dobrom stave, čisté, bez prekážok a s dostatočným vetraním."
+              }
+            ],
+            [
+              {
+                "text": "Vhodné vybavenie:",
+                "bold": true
+              },
+              {
+                "text": " Zariadenie a pomôcky (podložky, lopty, expandery) musia byť bezpečné, nepoškodené a vhodné na použitie. Po každom cvičení sa kontroluje ich stav."
+              }
+            ],
+            [
+              {
+                "text": "Pevná podlaha:",
+                "bold": true
+              },
+              {
+                "text": " Na cvičenie sa používa vhodná podlaha (napr. protišmyková podložka), aby sa predišlo pošmyknutiu alebo pádom."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p46",
+          "kind": "text",
+          "items": [
+            "Oblečenie a obuv"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "2."
+            }
+          ]
+        },
+        {
+          "id": "p47",
+          "kind": "text",
+          "paragraphs": [
+            "Vhodné oblečenie, obuv: Študenti musia nosiť športové oblečenie, ktoré umožňuje voľný pohyb, no zároveň chráni pred úrazmi (napr. elastické nohavice, tričko). Cvičenie by sa malo vykonávať v špeciálnej športovej obuvi so správnou oporou členkov alebo naboso v závislosti od typu cvičenia."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vhodné oblečenie, obuv:",
+                "bold": true
+              },
+              {
+                "text": " Študenti musia nosiť športové oblečenie, ktoré umožňuje voľný pohyb, no zároveň chráni pred úrazmi (napr. elastické nohavice, tričko). Cvičenie by sa malo vykonávať v špeciálnej športovej obuvi so správnou oporou členkov alebo naboso v závislosti od typu cvičenia."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p48",
+          "kind": "text",
+          "items": [
+            "Pred začiatkom cvičenia"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p49",
+          "kind": "text",
+          "paragraphs": [
+            "Zahriatie: Pred cvičením je potrebné dôkladné zahriatie svalov, aby sa znížilo riziko natiahnutia svalov a šliach.",
+            "Inštrukcie: Učiteľ poskytuje jasné inštrukcie k technike cvičenia, správnemu dýchaniu a vhodným pohybom. Vysvetlenie nesprávnych techník a ich dôsledkov je dôležité pre bezpečnosť."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zahriatie:",
+                "bold": true
+              },
+              {
+                "text": " Pred cvičením je potrebné "
+              },
+              {
+                "text": "dôkladné zahriatie svalov",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ", aby sa znížilo riziko natiahnutia svalov a šliach."
+              }
+            ],
+            [
+              {
+                "text": "Inštrukcie:",
+                "bold": true
+              },
+              {
+                "text": " Učiteľ poskytuje jasné inštrukcie "
+              },
+              {
+                "text": "k technike cvičenia, správnemu dýchaniu a vhodným pohybom",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ". Vysvetlenie nesprávnych techník a ich dôsledkov je dôležité pre bezpečnosť."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p51",
+          "kind": "text",
+          "items": [
+            "Správna technika a postupnosť cvičení"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "4."
+            }
+          ]
+        },
+        {
+          "id": "p52",
+          "kind": "text",
+          "paragraphs": [
+            "Bezpečné prevedenie cvikov: Každý cvik musí byť vysvetlený a demonštrovaný tak, aby študenti vedeli, ako správne a bezpečne vykonávať pohyby.",
+            "Postupné zaťaženie: Zaťaženie a intenzita cvičení sa zvyšujú postupne, pričom sa prihliada na individuálne schopnosti a zdravotný stav študentov.",
+            "Vyhýbanie sa rizikovým cvikom: Ak študent trpí zranením alebo zdravotným problémom, treba prispôsobiť cviky alebo navrhnúť alternatívy, ktoré nezhoršujú zdravotný stav."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Bezpečné prevedenie cvikov:",
+                "bold": true
+              },
+              {
+                "text": " Každý cvik musí byť vysvetlený a demonštrovaný tak, aby študenti vedeli, ako správne a bezpečne vykonávať pohyby."
+              }
+            ],
+            [
+              {
+                "text": "Postupné zaťaženie:",
+                "bold": true
+              },
+              {
+                "text": " Zaťaženie a intenzita cvičení sa zvyšujú postupne, pričom sa prihliada na individuálne schopnosti a zdravotný stav študentov."
+              }
+            ],
+            [
+              {
+                "text": "Vyhýbanie sa rizikovým cvikom:",
+                "bold": true
+              },
+              {
+                "text": " Ak študent trpí zranením alebo zdravotným problémom, treba prispôsobiť cviky alebo navrhnúť alternatívy, ktoré nezhoršujú zdravotný stav."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p55",
+          "kind": "text",
+          "items": [
+            "Dohľad a prvá pomoc"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "5."
+            }
+          ]
+        },
+        {
+          "id": "p56",
+          "kind": "text",
+          "paragraphs": [
+            "Stály dohľad: Učiteľ by mal vždy pozorne sledovať cvičiacich študentov a korigovať nesprávne techniky. V prípade nevoľnosti alebo bolesti je potrebné okamžite zasiahnuť.",
+            "Zabezpečenie prvej pomoci: V cvičebni by mala byť dostupná lekárnička s vybavením na poskytnutie prvej pomoci a učiteľ by mal mať základy poskytovania prvej pomoci v prípade zranenia."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stály dohľad:",
+                "bold": true
+              },
+              {
+                "text": " Učiteľ by mal vždy pozorne sledovať cvičiacich študentov a korigovať nesprávne techniky. V prípade nevoľnosti alebo bolesti je potrebné okamžite zasiahnuť."
+              }
+            ],
+            [
+              {
+                "text": "Zabezpečenie prvej pomoci:",
+                "bold": true
+              },
+              {
+                "text": " V cvičebni by mala byť dostupná lekárnička s vybavením na poskytnutie prvej pomoci a učiteľ by mal mať základy poskytovania prvej pomoci v prípade zranenia."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p58",
+          "kind": "text",
+          "items": [
+            "Po cvičení"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "6."
+            }
+          ]
+        },
+        {
+          "id": "p59",
+          "kind": "text",
+          "paragraphs": [
+            "Uvoľnenie a strečing: Na konci každej hodiny je potrebné zaradiť fázu uvoľnenia a strečingu, aby sa telo postupne vrátilo do normálneho stavu a predišlo sa svalovým kŕčom.",
+            "Hydratácia: Študentom by sa malo pripomínať, aby dodržiavali pitný režim, zvlášť po intenzívnej fyzickej aktivite.",
+            "Dodržiavanie týchto zásad BOZP je dôležité pre zníženie rizika úrazov a vytvorenie bezpečného prostredia.",
+            "Riziká"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Uvoľnenie a strečing:",
+                "bold": true
+              },
+              {
+                "text": " Na konci každej hodiny je potrebné zaradiť "
+              },
+              {
+                "text": "fázu uvoľnenia a strečingu",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ", aby sa telo postupne vrátilo do normálneho stavu a predišlo sa svalovým kŕčom."
+              }
+            ],
+            [
+              {
+                "text": "Hydratácia:",
+                "bold": true
+              },
+              {
+                "text": " Študentom by sa malo pripomínať, aby dodržiavali pitný režim, zvlášť po intenzívnej fyzickej aktivite. "
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Riziká",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p63",
+          "kind": "text",
+          "items": [
+            "Endogénne faktory – únava, pretrénovanosť, choroby športovca, nedoliečené poranenia, chyby pohybových ústrojov, ale úrazovosť ovplyvňuje aj vek a pohlavie športovca, porušovanie športových pravidiel, preceňovanie vlastných síl, zanedbávanie rozcvičky, zníženie koncentrácie a narušenie dynamického stereotypu",
+            "Exogénne faktory – terén, poveternostné vplyvy, oblečenie, obuv, ochranné pomôcky, doping, alkohol."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1)"
+            },
+            {
+              "level": 0,
+              "label": "2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p65",
+      "title": "Relaxácia, relaxačné cvičenia",
+      "shortTitle": "Relaxácia, relaxačné cvičenia",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p65-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image2-crop-6449-0-6297-3226.jpg",
+            "alt": "Obrázok 1 Stresory – dopad stresu na ľudský organizmus",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p66",
+          "kind": "text",
+          "paragraphs": [
+            "Stres je súčasťou života každého človeka. V únosnej miere je zvládnuteľný, dokonca prospešný (tzv. eustres). Nezvládnuté nahromadené stresové situácie prinášajú nebezpečenstvo v podobe následkov na fyzickom i psychickom zdraví."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stres je súčasťou života každého človeka. V únosnej miere je zvládnuteľný, dokonca prospešný (tzv. "
+              },
+              {
+                "text": "eustres",
+                "bold": true
+              },
+              {
+                "text": "). Nezvládnuté nahromadené stresové situácie prinášajú nebezpečenstvo v podobe následkov na fyzickom i psychickom zdraví. "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p67",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 1 Stresory – dopad stresu na ľudský organizmus"
+          ]
+        },
+        {
+          "id": "p68",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Vitiligo a stres. In https://www.vitiligoshop.sk/vitiligo/blog/vitiligo-a-stres)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Vitiligo a stres. In https://www.vitiligoshop.sk/vitiligo/blog/vitiligo-a-stres)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p70",
+          "kind": "text",
+          "paragraphs": [
+            "Naučiť sa správne relaxovať je významným prvkom k zlepšeniu zdravotného stavu. Správne smerovaná dostatočná relaxácia v podobe relaxačných cvičení je jednou z možností, ako dopad stresu na organizmus znižovať.",
+            "Relaxácia ponúka zníženie, prípadne úplné odstránenie psychického a/alebo fyzického napätia, uvoľnenie a oddych. Relaxačné cvičenia umožňujú znižovať účinky stresu na ľudský organizmus, bránia pred jeho následkami."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Naučiť sa správne relaxovať",
+                "bold": true
+              },
+              {
+                "text": " je významným prvkom k zlepšeniu zdravotného stavu. Správne smerovaná dostatočná relaxácia v podobe relaxačných cvičení je jednou z možností, ako dopad stresu na organizmus znižovať. "
+              }
+            ],
+            [
+              {
+                "text": "Relaxácia",
+                "bold": true
+              },
+              {
+                "text": " ponúka zníženie, prípadne úplné odstránenie psychického a/alebo fyzického napätia, uvoľnenie a oddych. Relaxačné cvičenia umožňujú znižovať účinky stresu na ľudský organizmus, bránia pred jeho následkami."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p72",
+      "title": "Rekondícia, rekondičné cvičenia",
+      "shortTitle": "Rekondícia, rekondičné cvičenia",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p73",
+          "kind": "text",
+          "paragraphs": [
+            "Kondícia – vo všeobecnom význame slova znamená dobrý telesný a duševný stav človeka. V športovej činnosti je to všestranná telesná a duševná pripravenosť športovca na určitý športový výkon aj za sťažených podmienok. Všeobecný význam – pravdepodobnosť, s ktorou možno očakávať, že jedinec zvládne telesný nápor bez toho, aby sa vyčerpal a zdravotne zlyhal.",
+            "Kondícia znamená"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kondícia ",
+                "bold": true
+              },
+              {
+                "text": "– vo všeobecnom význame slova znamená dobrý "
+              },
+              {
+                "text": "telesný a duševný stav ",
+                "bold": true
+              },
+              {
+                "text": "človeka. V športovej činnosti je to všestranná "
+              },
+              {
+                "text": "telesná a duševná pripravenosť ",
+                "bold": true
+              },
+              {
+                "text": "športovca na určitý športový výkon aj za sťažených podmienok. "
+              },
+              {
+                "text": "Všeobecný význam",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – pravdepodobnosť, s ktorou možno očakávať, že jedinec "
+              },
+              {
+                "text": "zvládne telesný nápor",
+                "bold": true
+              },
+              {
+                "text": " bez toho, aby sa vyčerpal a zdravotne zlyhal."
+              }
+            ],
+            [
+              {
+                "text": "Kondícia znamená",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p75",
+          "kind": "text",
+          "items": [
+            "možnosti jedinca odolávať dlhšiu dobu podmienkam vonkajšieho aj vnútorného prostredia,",
+            "zdatnosť, pripravenosť zvládať rôznorodé fyzické, či psychické nároky a situácie,",
+            "psychickú a duševnú odolnosť, fyzickú a telesnú zdatnosť."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p78",
+          "kind": "text",
+          "paragraphs": [
+            "Rekondícia – návrat, obnovenie kondície.",
+            "Pohybové predpoklady tvoria základ fyzickej kondície človeka (pohybové schopnosti, zručnosti, návyky, vedomosti). Fyzickú kondíciu si nemožno zamieňať s vytrvalosťou, skôr sa charakterizuje ako celková telesná zdatnosť. Človek musí mať dostatok energie na zvládnutie bežných denných činností alebo športového výkonu, mať odolnosť organizmu voči vplyvom okolia.",
+            "Fyzická kondícia vyžaduje"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rekondícia",
+                "bold": true
+              },
+              {
+                "text": " – návrat, obnovenie kondície."
+              }
+            ],
+            [
+              {
+                "text": "Pohybové predpoklady tvoria základ",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "fyzickej kondície človeka",
+                "bold": true
+              },
+              {
+                "text": " (pohybové schopnosti, zručnosti, návyky, vedomosti). Fyzickú kondíciu si nemožno zamieňať s vytrvalosťou, skôr sa charakterizuje ako celková telesná zdatnosť. Človek musí mať dostatok energie na zvládnutie bežných denných činností alebo športového výkonu, mať odolnosť organizmu voči vplyvom okolia."
+              }
+            ],
+            [
+              {
+                "text": "Fyzická kondícia vyžaduje",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p81",
+          "kind": "text",
+          "items": [
+            "všestrannosť,",
+            "vytrvalosť – práca celého tela bez pocitu únavy, rýchlejšia regenerácia,",
+            "silu – súhra svalov a NS na prekonanie určitého odporu,",
+            "rýchlosť – pohotová reakcia na vonkajšie podnety,",
+            "pohyblivosť – zlepšenie celkovej práce svalov, kĺbov a šliach,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p86",
+          "kind": "text",
+          "paragraphs": [
+            "Vyhýbať sa: fajčeniu, pitiu nadmerného množstva alkoholu, užívaniu drog, nezdravej strave, nedostatku pohybu, nezvládnutiu stresových situácií, negatívnemu mysleniu.",
+            "Význam fyzickej kondície"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vyhýbať sa: ",
+                "bold": true
+              },
+              {
+                "text": "fajčeniu, pitiu nadmerného množstva alkoholu, užívaniu drog, nezdravej strave, nedostatku pohybu, nezvládnutiu stresových situácií, negatívnemu mysleniu."
+              }
+            ],
+            [
+              {
+                "text": "Význam fyzickej kondície",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p88",
+          "kind": "text",
+          "items": [
+            "zvládnuť fyzické nároky každodenného života bez toho, aby ste sa zadýchali",
+            "nosenie ťažkých nákupov, pocit únavy pri bežnom upratovaní, náročné zdvihnúť ťažkú vec,",
+            "denné venovanie v čase 30 minút, ráta sa aj pešia chôdza, domáce práce, záhradkárčenie,",
+            "na zlepšenie fyzickej kondície – cielené cvičenie,",
+            "fyzické aktivity je vhodné kombinovať (beh, bicykel, plávanie, korčule)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p93",
+          "kind": "text",
+          "paragraphs": [
+            "Súčasťou celkového zdravia je psychické zdravie.",
+            "Duševná hygiena slúži ako prostriedok na ochranu, prehĺbenie, znovuzískanie duševného zdravia a vnútornej rovnováhy. Zároveň pôsobí aj ako prevencia psychických porúch. Duševná čulosť – napr. začať sa učiť nové jazyky, spoznávať krajiny, príroda, diskutovať s mladými – zabráni mysli „zhrdzavieť“. Duševná hygiena sa zameriava na"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Súčasťou celkového zdravia je "
+              },
+              {
+                "text": "psychické zdravie. ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Duševná hygiena ",
+                "bold": true
+              },
+              {
+                "text": "slúži ako prostriedok na ochranu, prehĺbenie, znovuzískanie duševného zdravia a vnútornej rovnováhy. Zároveň pôsobí aj ako prevencia psychických porúch. "
+              },
+              {
+                "text": "Duševná čulosť",
+                "italic": true
+              },
+              {
+                "text": " – napr. začať sa učiť nové jazyky, spoznávať krajiny, príroda, diskutovať s mladými – zabráni mysli „zhrdzavieť“. Duševná hygiena sa zameriava na "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p95",
+          "kind": "text",
+          "items": [
+            "prevenciu somatických a psychických chorôb (najmenej 1/3 všetkých somatických ochorení vzniká primárne poruchou duševnej rovnováhy),",
+            "psychohygienu a sociálne vzťahy – vplyv na sociálne okolie,",
+            "pracovný výkon a PH – kvalita práce súvisí s duševnou rovnováhou,",
+            "subjektívnu spokojnosť – vyrovnaný = spokojný."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            }
+          ]
+        },
+        {
+          "id": "p99",
+          "kind": "text",
+          "paragraphs": [
+            "Pre psychickú a fyzickú kondíciu je potrebné dodržiavať pravidlá"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pre psychickú a fyzickú kondíciu je potrebné dodržiavať pravidlá",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p100",
+          "kind": "text",
+          "items": [
+            "pravidelné cvičenie pomáha zlepšovať fyzickú aj psychickú kondíciu,",
+            "pohyb na čerstvom vzduchu, otužovanie, kvalitný spánok,",
+            "činnosti zlepšujúce zdravie, celkovú kvalitu a chuť do života,",
+            "vyvážená a zdravá strava, pocit sebadôvery."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p104",
+      "title": "Rozdiely a spoločné znaky psychickej a fyzickej relaxácie",
+      "shortTitle": "Rozdiely a spoločné znaky psychickej a fyzickej relaxácie",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p105",
+          "kind": "text",
+          "paragraphs": [
+            "Fyzická relaxácia – vynaložiť vlastné úsilie, dôležitá je vôľa a disciplína, súčasť denného režimu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Fyzická relaxácia ",
+                "bold": true
+              },
+              {
+                "text": "– vynaložiť vlastné úsilie, dôležitá je vôľa a disciplína, súčasť denného režimu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p106",
+          "kind": "text",
+          "items": [
+            "Aktívna forma: E. Jakobson, Alexandrova technika, Joga, Taj-či-čuan, strečing.",
+            "Pasívna forma: masáž, sauna, celotelový vírivý kúpeľ."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p108",
+          "kind": "text",
+          "paragraphs": [
+            "Psychická relaxácia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Psychická relaxácia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p109",
+          "kind": "text",
+          "items": [
+            "Techniky na mentálnej úrovni – bez pohybovej zložky, myslenie nálady, emócie, viera (životná filozofia)... majú významný vplyv na zdravie, liečebné mechanizmy a imunitu.",
+            "Relaxácia na duševné uvoľnenie a elimináciu stresovej reakcie – meditácia, autogénny tréning, vizualizácia, hudba a zvuky, aromaterapia, hobby a záľuby."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p111",
+          "kind": "text",
+          "paragraphs": [
+            "Psychická a fyzická relaxácia sú dva spôsoby, ako obnoviť energiu a zlepšiť celkový stav človeka, no majú odlišné zamerania a účinky. Oba spôsoby majú pozitíva vo forme uvoľňujúcich účinkov pre telo a myseľ. Základom relaxačnej techniky je riadené a uvedomelé dýchanie. Existuje veľa techník, ako čeliť stresu a pracovať na kondícii – nájsť si svoju formu relaxácie, príp. vyskúšať viacero a vybrať vhodnú. Ak tieto zložky tvoria v organizme integritu (celok), psychické uvoľnenie vplýva na telesné a opačne.",
+            "Hlavné rozdiely a spoločné znaky psychickej a fyzickej relaxácie",
+            "Rozdiely"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Psychická a fyzická relaxácia sú dva spôsoby, ako obnoviť energiu a zlepšiť celkový stav človeka, no majú odlišné zamerania a účinky. Oba spôsoby majú pozitíva vo forme "
+              },
+              {
+                "text": "uvoľňujúcich účinkov pre telo a myseľ.",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " Základom relaxačnej techniky je riadené a uvedomelé dýchanie. ",
+                "bold": true
+              },
+              {
+                "text": "Existuje veľa techník, ako čeliť stresu a pracovať na kondícii – nájsť si svoju formu relaxácie, príp. vyskúšať viacero a vybrať vhodnú. Ak tieto "
+              },
+              {
+                "text": "zložky tvoria v organizme integritu ",
+                "bold": true
+              },
+              {
+                "text": "(celok), "
+              },
+              {
+                "text": "psychické uvoľnenie vplýva na telesné a opačne.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Hlavné ",
+                "bold": true
+              },
+              {
+                "text": "rozdiely a spoločné znaky psychickej a fyzickej relaxácie"
+              }
+            ],
+            [
+              {
+                "text": "Rozdiely",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p114",
+          "kind": "text",
+          "items": [
+            "Zameranie",
+            "Psychická relaxácia: zameriava sa na uvoľnenie mysle, zníženie stresu, úzkosti a duševného napätia. Pomáha zlepšiť koncentráciu, náladu a emocionálnu rovnováhu.",
+            "Fyzická relaxácia: zameriava sa na uvoľnenie svalov a tela. Pomáha zmierniť svalové napätie, únavu a telesné napätie.",
+            "Spôsoby dosiahnutia",
+            "Psychická relaxácia: využíva techniky ako meditácia, hlboké dýchanie, vizualizácie, mindfulness alebo autogénny tréning.",
+            "Fyzická relaxácia: zahŕňa aktivity ako strečing, masáže, teplé kúpele alebo progresívnu svalovú relaxáciu.",
+            "Príznaky napätia",
+            "Psychická relaxácia: potreba psychickej relaxácie nastáva pri preťažení mysle, nadmernom premýšľaní, strese alebo úzkosti."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p122",
+          "kind": "text",
+          "items": [
+            "Fyzická relaxácia: potreba fyzickej relaxácie sa prejavuje svalovým napätím, bolesťami tela, fyzickou únavou."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p123",
+          "kind": "text",
+          "paragraphs": [
+            "4. Okamžitý účinok"
+          ]
+        },
+        {
+          "id": "p124",
+          "kind": "text",
+          "items": [
+            "Psychická relaxácia: zvyčajne vedie k zlepšeniu nálady, zvýšenej schopnosti koncentrácie a pokojnejšiemu mysleniu.",
+            "Fyzická relaxácia: prináša pocit uvoľnenia svalov, zlepšuje cirkuláciu krvi a zmierňuje fyzické nepohodlie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p126",
+          "kind": "text",
+          "paragraphs": [
+            "Spoločné znaky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Spoločné znaky",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p127",
+          "kind": "text",
+          "items": [
+            "Účel: obe formy relaxácie slúžia na obnovenie rovnováhy v tele a mysli, znižovanie stresu a zlepšenie celkového blaha.",
+            "Prepojenie: psychická a fyzická relaxácia sú prepojené – keď je myseľ uvoľnená, telo je zvyčajne menej napäté a naopak, fyzická uvoľnenosť môže podporovať pokojnejšie myslenie.",
+            "Regeneračný účinok: obe formy relaxácie napomáhajú regenerácii organizmu, či už na úrovni psychickej alebo fyzickej, a prispievajú k zlepšeniu kvality života a zdravia.",
+            "Prevencia stresu: obe môžu pomôcť znížiť riziko dlhodobého stresu, únavy a ich negatívnych dopadov na zdravie, ak sú vykonávané pravidelne."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            }
+          ]
+        },
+        {
+          "id": "p130-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image3.jpg",
+            "alt": "Obrázok z časti Rozdiely a spoločné znaky psychickej a fyzickej relaxácie",
+            "caption": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "p131",
+      "title": "História a význam kalokaghatie",
+      "shortTitle": "História a význam kalokaghatie",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p132",
+          "kind": "text",
+          "paragraphs": [
+            "Kalokaghatia – grécky ideál duševne a telesne kultivovanej osobnosti (kalos – krásny, aghatos – dobrý, ušľachtilý) = pojem harmónie tela a ducha, harmonická osobnosť = silné svaly a bystrý duch. Pôvodne bola najvyššou hodnotou tzv. areté – sila, odvaha, statočnosť, bojovnosť, hrdinstvo, fyzická zdatnosť + duševné vlastnosti – spravodlivosť, veľkorysosť, ušľachtilosť, vzdelanosť."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kalokaghatia ",
+                "bold": true
+              },
+              {
+                "text": "– grécky ideál "
+              },
+              {
+                "text": "duševne a telesne kultivovanej osobnosti ",
+                "bold": true
+              },
+              {
+                "text": "("
+              },
+              {
+                "text": "kalos",
+                "italic": true
+              },
+              {
+                "text": " – krásny, "
+              },
+              {
+                "text": "aghatos",
+                "italic": true
+              },
+              {
+                "text": " – dobrý, ušľachtilý) = pojem harmónie tela a ducha, harmonická osobnosť = "
+              },
+              {
+                "text": "silné svaly a bystrý duch. ",
+                "bold": true
+              },
+              {
+                "text": "Pôvodne bola najvyššou hodnotou tzv."
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "areté ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– sila, odvaha, statočnosť, bojovnosť, hrdinstvo, fyzická zdatnosť + "
+              },
+              {
+                "text": "duševné vlastnosti",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– spravodlivosť, veľkorysosť, ušľachtilosť, vzdelanosť. "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p132-pozn1",
+          "kind": "text",
+          "paragraphs": [
+            "(Poznámka 1 v zdroji: Koncom 6 storočia p.n.l. – základ ideálu kalokaghatie – požiadavka rovnováhy medzi telesnými a duševnými vlastnosťami človeka . Pierre de Coubertine – šport pr ostriedok výchovy – ideál kalokaghatie – presadil obnovenie antických olympijských hier .)"
+          ]
+        },
+        {
+          "id": "p133",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 2 Kalokaghatia"
+          ]
+        },
+        {
+          "id": "p134",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Kalokagatia. In https://bubo.sk/forum/kalokagatia)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Kalokagatia. In https://bubo.sk/forum/kalokagatia)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p135",
+          "kind": "text",
+          "items": [
+            "v staroveku sa o náplň ideálu starali verejné školy – v star. Grécku príprava mladých na rozvoj telesných schopností aj duševne (filozofia, prír. vedy, poézia) – VÝZNAM súťaživosť a podnietenie túžby vyniknúť,",
+            "v antickom Grécku sa tešili úcte známe osobnosti – presadili sa silou svalov aj bystrosťou ducha zároveň,",
+            "jednostranné rozvíjanie tela (gladiátor) kritizovali filozofi ako Aristoteles, Sokrates, Platón (pokladal gymnastiku aj lekárstvo za rovnocenné vedy) aj tvorcovia divadelných hier ako Euripides, Aristofanes,",
+            "Zamarovský: „telesná krása spojená s duševnou ušľachtilosťou vo vyváženej jednote“ – harmonický rozvoj tela aj ducha – súlad fyzickej zdatnosti a krásy s morálnou statočnosťou a šľachetnosťou,",
+            "pôvodne bola aristokratickým ideálom, neskôr aj slobodných občanov,",
+            "starovekí Gréci pochopili, že zanedbávaním tela sa oslabuje aj celá spoločnosť a zanedbávaním mozgu sa hlúpne,",
+            "telovýchova a šport sa stali integrálnou súčasťou kultúry spolu s umením, vedou a vzdelanosťou,",
+            "Sparta – od 7 rokov tvrdá výchova,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p143",
+          "kind": "text",
+          "items": [
+            "Atény – všestrannejšia príprava (telesná, rozumová, etická),",
+            "staroveký Rím – vysoká hodnota harmonického rozvoja (v zdravom tele zdravý duch) – tvrdá vojenská príprava,",
+            "v cisárskom období úpadok prípravy slobodných Rimanov – gladiátorské vystúpenia,",
+            "telesná krása sa chápala ako chlapská krása športovca a duševná ušľachtilosť ako súhrn občianskych cností, čo robia a zdobia muža,",
+            "krásne a zdatné telo – gymnastika, atletika,",
+            "duševná krása – vzdelávaním sa v umeniach a vedách,",
+            "človek na sebe musel pracovať a spoločnosť mu pri tom pomáhala – človeka obracal k životu: k životu uprostred a v prospech spoločnosti, k životu, ktorý stál za to, aby sa žil."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

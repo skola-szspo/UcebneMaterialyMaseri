@@ -1,0 +1,1998 @@
+<!doctype html>
+<html lang="sk" data-root="../../" data-page="predmety/rrc/rocnik-4.html" data-view="year" data-subject="rrc" data-search-src="../../vyhladavanie.js?v=ee78d051d6">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbfcff">
+  <meta name="description" content="Digitálne učebnice pre žiakov a učiteľov odboru masér/masérka.">
+  <title>4. ročník | RRC</title>
+  <link rel="icon" type="image/png" href="../../assets/ucebnice-icon.png">
+
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css">
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #202a3c;
+  --subtle: #4d5b70;
+  --paper: #fbfcff;
+  --white: #fff;
+  --navy: #1d3152;
+  --accent: #2855a2;
+  --line: #d6ddeb;
+  --wash: #edf2fa;
+  --focus: #8d3c3a;
+  --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --display: "STIX Two Text", Georgia, serif;
+  --header-height: 3.75rem;
+  --topbar-height: calc(var(--header-height) + env(safe-area-inset-top));
+  --gutter: clamp(1rem, 3.8vw, 3rem);
+  --text-width: 44rem;
+  font: 100%/1.6 var(--sans);
+  scroll-padding-top: calc(var(--topbar-height) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { color: var(--navy); font-family: var(--display); font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.6rem;
+  padding: .2rem .5rem;
+  border-inline-start: .2rem solid #779bce;
+  border-radius: .12rem .27rem .27rem .12rem;
+  background: var(--navy);
+  color: var(--white);
+  font-size: .94rem;
+  letter-spacing: .025em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  max-width: 100%;
+  margin-inline-start: auto;
+  gap: .5rem;
+}
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid var(--line);
+  border-radius: .32rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: var(--wash); }
+.topbar .tool-button { border-color: var(--line); background: var(--white); }
+.topbar .tool-button:hover, .topbar .mobile-contents[open] > summary { background: var(--wash); }
+.mobile-contents summary:has(.menu-section:not([hidden])) {
+  display: inline-grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0;
+  line-height: 1.15;
+}
+.menu-section {
+  color: var(--accent);
+  font-size: .72rem;
+  font-weight: 650;
+}
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 14rem) minmax(0, 1fr);
+  gap: clamp(1.7rem, 4vw, 4.25rem);
+  max-width: 84rem;
+  margin: auto;
+  padding: clamp(1.3rem, 3vw, 2.45rem) max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--topbar-height) + 1.25rem);
+  max-height: calc(100dvh - var(--topbar-height) - 2.5rem);
+  overflow: auto;
+  padding: .2rem .8rem 1rem .25rem;
+  border-inline-end: 1px solid var(--line);
+  scrollbar-width: thin;
+}
+.nav-label {
+  margin: .25rem 0 .5rem .55rem;
+  color: var(--navy);
+  font-size: .93rem;
+  font-weight: 750;
+  line-height: 1.35;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .55rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .46rem .55rem;
+  border-inline-start: 2px solid transparent;
+  border-radius: .12rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current] { background: var(--wash); }
+.chapter-nav a[aria-current] { border-inline-start-color: var(--accent); color: var(--accent); font-weight: 700; }
+.nav-index {
+  flex: 0 0 1.78rem;
+  color: var(--accent);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.chapter-nav a.glossary-link { font-weight: 650; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-contents:not([open]) .mobile-nav { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--topbar-height) - 1rem);
+  max-height: calc(100dvh - var(--topbar-height) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: .55rem;
+  border: 1px solid var(--line);
+  border-radius: .42rem;
+  background: var(--white);
+  box-shadow: 0 .55rem 1.5rem #1d315226;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.lesson, .glossary {
+  margin-top: clamp(2.35rem, 6vw, 4rem);
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
+}
+.lesson-heading { margin: 0 0 1.25rem; }
+.lesson-heading > h2, .lesson-heading > h3, .glossary > h2 { margin: 0 0 .55rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--accent); font: 700 .95rem/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; font-size: 1.0625rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--accent); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: .78rem clamp(.8rem, 2.25vw, 1.15rem);
+  border-inline-start: .2rem solid var(--kind-border);
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #5b7fba; --kind-bg: #eef4fc; --kind-ink: #244b85; }
+.block-rule { --kind-border: #9c793a; --kind-bg: #faf4e5; --kind-ink: #694c17; }
+.block-alert { --kind-border: #a55a55; --kind-bg: #fcf0ef; --kind-ink: #863f3b; }
+.block-role { --kind-border: #8274ab; --kind-bg: #f3f0f8; --kind-ink: #5e4d8c; }
+.kind-label { display: inline-block; color: var(--kind-ink); font-size: .86rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: var(--wash); }
+tbody th { background: var(--paper); }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid var(--line);
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--accent);
+  content: "";
+}
+
+figure {
+  inline-size: 100%;
+  margin: .4rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .25rem;
+  background: var(--white);
+}
+figure img {
+  display: block;
+  inline-size: auto;
+  max-inline-size: calc(100% - 1rem);
+  block-size: auto;
+  margin: .75rem auto;
+}
+figcaption {
+  padding: .25rem .9rem;
+  border-top: 1px solid var(--line);
+  background: var(--wash);
+  font-size: .9rem;
+  text-align: center;
+}
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: .75rem;
+  border-block-end: 1px solid var(--line);
+}
+.question { border-block-start: 1px solid var(--line); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .68rem .25rem;
+  line-height: 1.45;
+  list-style: none;
+  font-size: 1.025rem;
+  font-weight: 625;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--accent); content: "+"; font-size: 1.25rem; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover, .question[open] summary { color: var(--accent); }
+.answer { margin: 0 .25rem .75rem; padding: .5rem .85rem; border-inline-start: 2px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; margin: 0; }
+.term { padding: .8rem .12rem .35rem; border-block-start: 1px solid var(--line); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+[data-found], [data-search-item]:target { outline: 2px solid var(--focus); outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: .8rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  .topbar-inner {
+    column-gap: .5rem;
+    padding-inline: max(min(var(--gutter), 5vw), env(safe-area-inset-left))
+                    max(min(var(--gutter), 5vw), env(safe-area-inset-right));
+  }
+  .brand { gap: .45rem; }
+  .topbar-tools { gap: .35rem; }
+  .topbar-tools .tool-button { padding-inline: min(.8rem, 3vw); }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 22rem) {
+  .topbar-tools .search-icon { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-book { flex: 0 0 auto; }
+.nav-home { font-weight: 750; }
+.chapter-nav .nav-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
+.chapter-nav .nav-years li { margin: 0; }
+.chapter-nav .nav-years a { justify-content: center; padding-inline: .35rem; white-space: nowrap; }
+.nav-local { display: flex; flex-direction: column; min-height: 0; }
+.nav-local .nav-review { flex: 0 0 auto; color: var(--accent); font-weight: 750; }
+.mobile-nav .nav-scroll { overflow: auto; overscroll-behavior: contain; scroll-padding-block: .35rem; }
+.mobile-nav .nav-years { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mobile-nav .nav-years a { padding-inline: .14rem; font-size: .82rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+@media (max-width: 55rem) and (max-height: 28rem) {
+  .mobile-nav { display: block; overflow: auto; overscroll-behavior: contain; }
+  .mobile-nav .nav-scroll { overflow: visible; }
+}
+
+.chapter-intro { padding: .2rem 0 1rem; border-bottom: 1px solid var(--line); }
+.chapter-intro h1 { margin: 0; max-width: 29ch; font-size: clamp(1.95rem, 5vw, 3.25rem); }
+.chapter-intro + .lesson { margin-top: 0; border-top: 0; }
+.chapter-intro .review-jump { margin-top: .55rem; }
+.review-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.8rem;
+  padding-block: .2rem;
+  font-size: .9rem;
+  font-weight: 700;
+}
+.review-count {
+  min-width: 1.4rem;
+  padding: 0 .3rem;
+  border-radius: .18rem;
+  background: var(--wash);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.sublesson { margin-top: 1.75rem; padding-top: .95rem; border-top: 1px solid var(--line); }
+.sublesson > .lesson-heading > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--accent); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .75rem 0; border-block-start: 1px solid var(--line); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid var(--focus);
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media print {
+  .chapter-pager { display: none; }
+}
+[data-view="library"] .layout,
+[data-view="subject"] .layout,
+[data-view="year"] .layout {
+  display: block;
+  max-width: 63rem;
+}
+[data-view="library"] .sidebar,
+[data-view="library"] .mobile-contents,
+[data-view="subject"] .sidebar,
+[data-view="subject"] .mobile-contents,
+[data-view="year"] .sidebar,
+[data-view="year"] .mobile-contents { display: none; }
+[data-view="library"] main,
+[data-view="subject"] main,
+[data-view="year"] main { margin-inline: auto; }
+
+.crumbs { margin-bottom: .65rem; }
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .12rem .45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.crumbs li {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.crumbs li + li::before {
+  margin-inline-end: .45rem;
+  color: var(--subtle);
+  content: "/";
+}
+.crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9rem;
+  font-weight: 650;
+}
+.library-heading {
+  margin-bottom: 1.6rem;
+  padding-block: .2rem .85rem;
+  border-bottom: 1px solid var(--line);
+}
+.library-heading h1 {
+  max-width: 28ch;
+  margin: 0;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -.025em;
+}
+.library-kicker, .library-code {
+  margin-block: 0 .28rem;
+  color: var(--accent);
+  font-size: .95rem;
+  font-weight: 700;
+}
+[data-view="library"] .library-heading {
+  max-width: 59rem;
+  margin-top: clamp(.55rem, 1.8vw, 1.35rem);
+  margin-bottom: clamp(.85rem, 2vw, 1.4rem);
+  padding: 0;
+  border: 0;
+}
+[data-view="library"] .library-heading h1 {
+  max-width: none;
+  font-size: clamp(1.8rem, 3.8vw, 3.05rem);
+  line-height: 1.08;
+  letter-spacing: -.032em;
+}
+.library-section + .library-section { margin-top: clamp(1.7rem, 3vw, 2.5rem); }
+.library-section h2 {
+  margin: 0 0 .6rem;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(1.55rem, 3.4vw, 2.15rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+[data-view="library"] #subjects-heading {
+  margin-bottom: .48rem;
+  color: var(--subtle);
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 650;
+}
+.library-shelf {
+  display: grid;
+  gap: .65rem;
+  max-width: 58rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.library-shelf li { min-width: 0; }
+.shelf-book {
+  display: grid;
+  align-items: center;
+  min-height: 13.5rem;
+  border: 1px solid var(--navy);
+  border-radius: .34rem;
+  background: var(--navy);
+  color: var(--white);
+  text-decoration: none;
+}
+.shelf-book.has-cover { grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); }
+.shelf-copy { min-width: 0; padding: clamp(1rem, 4vw, 2.6rem); }
+.shelf-copy > span { display: block; }
+.shelf-copy .library-code { color: #d3e2fb; }
+.shelf-title {
+  margin-bottom: .34rem;
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(2.15rem, 5.6vw, 4.55rem);
+  font-weight: 500;
+  line-height: .98;
+  letter-spacing: -.035em;
+}
+.library-detail { display: block; color: var(--subtle); font-size: .9rem; line-height: 1.4; }
+.shelf-copy .library-detail { color: #e0e9fa; }
+.shelf-copy > .shelf-action {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 2.75rem;
+  margin-top: clamp(.9rem, 2.4vw, 1.35rem);
+  padding: .49rem .85rem;
+  border-radius: .26rem;
+  background: var(--white);
+  color: var(--navy);
+  font-size: 1rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+.shelf-action::after {
+  flex: 0 0 .4rem;
+  height: .4rem;
+  border: solid var(--accent);
+  border-width: 1.6px 1.6px 0 0;
+  transform: rotate(45deg);
+  content: "";
+}
+.cover-plate {
+  --plate-inset: clamp(.65rem, 3vw, 1.8rem);
+  position: relative;
+  display: block;
+  inline-size: 100%;
+  min-inline-size: 0;
+  aspect-ratio: 1.1;
+  isolation: isolate;
+  background: var(--wash, #edf2fa);
+}
+.cover-plate img {
+  position: absolute;
+  inset: var(--plate-inset);
+  width: calc(100% - var(--plate-inset) * 2);
+  height: calc(100% - var(--plate-inset) * 2);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.shelf-book .cover-plate {
+  align-self: stretch;
+  border-radius: 0 .28rem .28rem 0;
+}
+.shelf-book:hover .shelf-action { background: var(--wash); text-decoration: underline; }
+
+.subject-heading { max-width: 55rem; padding-bottom: 0; border-bottom: 0; }
+.subject-masthead { border-inline-start: .24rem solid var(--navy); background: var(--wash); }
+.subject-masthead.has-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(7rem, 19vw, 12.5rem);
+  align-items: center;
+}
+.subject-masthead h1 { font-size: clamp(2rem, 5.1vw, 4.25rem); line-height: 1; letter-spacing: -.035em; }
+.subject-identity { min-width: 0; padding: clamp(.75rem, 3vw, 1.85rem); }
+.subject-masthead .cover-plate { --plate-inset: clamp(.5rem, 2vw, 1.15rem); }
+[data-view="year"] .library-heading { max-width: var(--text-width); }
+[data-view="year"] .library-heading h1 {
+  margin-block: .12em .08em;
+  font-size: clamp(2.6rem, 6.3vw, 4.7rem);
+  font-variant-numeric: lining-nums;
+  letter-spacing: -.045em;
+}
+.contents-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: .85rem;
+  max-width: var(--text-width);
+  margin-bottom: .3rem;
+}
+.contents-heading h2 { margin: 0; }
+.year-worksheet {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  align-self: center;
+  font-weight: 650;
+}
+.contents-list {
+  max-width: var(--text-width);
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+.contents-list li { margin: 0; border-bottom: 1px solid var(--line); }
+.contents-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .8rem;
+  min-height: 3rem;
+  padding: .56rem .2rem;
+  color: var(--navy);
+  text-decoration: none;
+  line-height: 1.35;
+}
+.contents-link::after {
+  width: .43rem;
+  height: .43rem;
+  margin-inline-end: .27rem;
+  border: solid var(--accent);
+  border-width: 1.5px 1.5px 0 0;
+  transform: rotate(45deg);
+  content: "";
+}
+.contents-link:hover { color: var(--accent); background: var(--wash, #edf2fa); }
+.contents-tools strong { font-weight: 650; }
+.contents-tools .library-detail { margin-top: .11rem; }
+.chapter-link:has(.year-chapter-number) { grid-template-columns: 2.4rem minmax(0, 1fr) auto; }
+.year-link { min-height: 3.65rem; grid-template-columns: minmax(0, 1fr) auto auto; }
+.year-link strong { font-size: 1.16rem; font-weight: 650; }
+.year-link strong, .chapter-link-title {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+.year-link .library-detail { white-space: nowrap; }
+.year-chapter-number {
+  justify-self: start;
+  color: var(--accent);
+  font-family: var(--display, Georgia, serif);
+  font-size: 1.56rem;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1;
+}
+.chapter-link { padding-block: .72rem; }
+.chapter-link-title { font-weight: 650; }
+.year-chapter-number { font-size: 1.29rem; }
+
+.standalone-glossary { margin-top: 1rem; padding-top: 0; border-top: 0; }
+@media (max-width: 40rem) {
+  .library-heading { padding-top: 0; }
+  .shelf-book.has-cover { grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr); }
+  .shelf-copy .shelf-action { padding-inline: .62rem; }
+  .subject-masthead.has-cover { grid-template-columns: minmax(0, 1fr) clamp(6.25rem, 29vw, 9.5rem); }
+  .library-detail { font-size: .84rem; }
+  .chapter-link:has(.year-chapter-number) { grid-template-columns: 1.8rem minmax(0, 1fr) auto; }
+}
+@media (max-width: 22.5rem) {
+  .shelf-book.has-cover { grid-template-columns: minmax(0, 1fr); }
+  .shelf-book .cover-plate { aspect-ratio: 1.65; border-radius: 0 0 .28rem .28rem; }
+  .subject-masthead h1 { font-size: 1.85rem; }
+}
+@media print {
+  .crumbs, .cover-plate { display: none; }
+  .subject-masthead.has-cover, .shelf-book.has-cover { display: block; }
+  .shelf-book, .subject-masthead { min-height: 0; background: #fff; color: #000; }
+  .shelf-copy .library-code, .shelf-copy .library-detail { color: #000; }
+  .shelf-copy > .shelf-action { display: none; }
+  [data-view="library"] .library-heading { background: #fff; color: #000; }
+}
+.book-table-wrap { margin-block-start: 1rem; }
+.book-table { table-layout: fixed; overflow-wrap: break-word; }
+.book-table th { inline-size: auto; }
+.book-table-label { display: none; }
+.book-table-caption {
+  padding-block-end: .55rem;
+  text-align: start;
+  color: var(--navy);
+  font-weight: 750;
+}
+.book-table-missing { color: var(--subtle); font-style: italic; }
+.book-table[data-columns="2"] col:first-child { inline-size: 34%; }
+.book-table--study-plan col:nth-child(1) { inline-size: 21%; }
+.book-table--study-plan col:nth-child(2) { inline-size: 13%; }
+.book-table--study-plan col:nth-child(3) { inline-size: 31%; }
+.book-table--numbered col:first-child { inline-size: 10%; }
+.book-table--numbered col:nth-child(2) { inline-size: 50%; }
+.book-table--sources col:first-child { inline-size: 18%; }
+.book-table--sources col:nth-child(2) { inline-size: 32%; }
+
+@media screen and (max-width: 46rem) {
+  .book-table,
+  .book-table caption,
+  .book-table thead,
+  .book-table tr,
+  .book-table th,
+  .book-table td { display: block; }
+  .book-table { background: transparent; }
+  .book-table colgroup { display: none; }
+  .book-table tbody { display: grid; gap: .75rem; }
+
+  /* Keep the native header associations available to assistive technology. */
+  .book-table thead:not(.book-table-group-title),
+  .book-table tbody .book-table-empty {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .book-table-group-title { margin-block-end: .75rem; border-radius: .4rem; }
+  .book-table-group-title th { border-radius: inherit; }
+  .book-table tbody tr {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table tbody :is(th, td):not(.book-table-empty) {
+    padding: .65rem .85rem;
+    border: 0;
+  }
+  .book-table tbody th:first-child {
+    border-radius: .42rem .42rem 0 0;
+    background: var(--wash, #edf2fa);
+    font-size: 1rem;
+  }
+  .book-table tbody th:only-child { border-radius: .42rem; }
+  .book-table tbody :is(th, td):not(.book-table-empty) ~ :is(th, td):not(.book-table-empty) {
+    border-block-start: 1px solid var(--line);
+  }
+  .book-table-label {
+    display: block;
+    margin-block-end: .16rem;
+    color: var(--subtle);
+    font-size: .86rem;
+    font-weight: 750;
+  }
+  .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
+  .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+
+  .book-table tbody + tbody { margin-block-start: .75rem; }
+  .book-table .book-table-program-pair {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table .book-table-program-pair tr {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+  .book-table .book-table-program-pair tr + tr { border-block-start: 1px solid var(--line); }
+  .book-table .book-table-program-pair th:first-child {
+    padding-block-end: .15rem;
+    background: transparent;
+  }
+  .book-table .book-table-program-pair td {
+    padding-block-start: 0;
+    border-block-start: 0;
+  }
+
+  .book-table .book-table-bibliography { display: block; }
+  .book-table .book-table-bibliography tr {
+    border: 0;
+    background: transparent;
+  }
+  .book-table .book-table-bibliography .book-table-source-heading {
+    border: 1px solid var(--line);
+    border-block-end: 0;
+    border-radius: .48rem .48rem 0 0;
+    background: var(--wash, #edf2fa);
+  }
+  .book-table .book-table-bibliography tr:last-child {
+    display: flex;
+    flex-direction: column;
+    reading-flow: flex-visual;
+  }
+  .book-table .book-table-bibliography .book-table-source-other,
+  .book-table .book-table-bibliography .book-table-source-main {
+    border: 1px solid var(--line);
+    background: var(--white);
+  }
+  .book-table .book-table-bibliography .book-table-source-other {
+    order: -1;
+    border-radius: 0 0 .48rem .48rem;
+  }
+  .book-table .book-table-bibliography .book-table-source-main {
+    margin-block-start: .75rem;
+    border-radius: .48rem;
+  }
+}
+.block .lesson-label {
+  margin: 1.05rem 0 .4rem;
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 1.12rem;
+  font-weight: 750;
+  line-height: 1.4;
+}
+.block .lesson-label:first-child { margin-top: 0; }
+.block:has(> .lesson-label:last-child) { margin-bottom: .45rem; }
+.block .lesson-label > strong { font-weight: inherit; }
+
+.clinical-heading, .clinical-note, .list-note-clinical {
+  --note-ink: #75321e;
+  --note-fill: #fff3ea;
+  --note-line: #b66953;
+}
+.safety-heading, .safety-note, .list-note-safety {
+  --note-ink: #634307;
+  --note-fill: #fff6db;
+  --note-line: #a47d2c;
+}
+.block .clinical-heading, .block .safety-heading { color: var(--note-ink); }
+.block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+  padding: .62rem .82rem;
+  border-inline-start: .22rem solid var(--note-line);
+  border-radius: .2rem .38rem .38rem .2rem;
+  background-color: var(--note-fill);
+  color: var(--note-ink);
+}
+.block :is(ul, ol):is(.list-note-clinical, .list-note-safety) { padding-inline-start: 1.8rem; }
+.block :is(.word-list):is(.list-note-clinical, .list-note-safety) { padding-inline-start: .82rem; }
+.block-alert .clinical-note,
+.block-alert .list-note-clinical,
+.block-rule .safety-note,
+.block-rule .list-note-safety {
+  padding-block: 0;
+  border-inline-start: 0;
+  background: transparent;
+}
+
+.anchor-alias { display: block; height: 0; }
+.block-figure:has(img[aria-describedby]) { margin-bottom: .5rem; }
+.block-figure figcaption[id] { font-weight: 650; }
+.block-figure figcaption[id] .figure-credit { font-weight: 400; }
+.block-figure figcaption[id] .figure-open { margin-inline-start: .3rem; }
+
+@media print {
+  .block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+    color: #000;
+    background: transparent;
+  }
+  .block .lesson-label { break-after: avoid-page; }
+}
+[data-view="chapter"] .library-heading {
+  max-width: var(--text-width);
+  margin: 0 0 .45rem;
+  padding: 0;
+  border: 0;
+}
+[data-view="chapter"] .library-heading h1 {
+  max-width: none;
+  font-size: clamp(2.15rem, 5vw, 3.8rem);
+  letter-spacing: -.033em;
+  line-height: 1.04;
+}
+[data-view="chapter"] .library-kicker {
+  margin-block: .7rem .18rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.chapter-section-nav {
+  max-width: var(--text-width);
+  margin-block: .9rem 1.25rem;
+  padding: .23rem;
+  border: 1px solid var(--line);
+  border-radius: .46rem;
+  background: var(--wash);
+}
+.chapter-section-nav ul, .chapter-nav .nav-category-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chapter-section-nav li, .chapter-nav .nav-category-links li {
+  flex: 1 1 auto;
+  margin: 0;
+}
+.chapter-section-nav a, .chapter-nav .nav-category-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.8rem;
+  padding: .43rem .45rem;
+  border: 0;
+  border-radius: .27rem;
+  color: var(--navy);
+  font-weight: 650;
+  text-align: center;
+  text-decoration: none;
+}
+.chapter-section-nav a:hover { background: var(--white); }
+.chapter-section-nav a[aria-current], .chapter-nav .nav-category-links a[aria-current] {
+  background: var(--navy);
+  color: var(--white);
+  font-weight: 750;
+}
+.chapter-nav .nav-category-links {
+  padding: .2rem;
+  border-radius: .38rem;
+  background: var(--wash);
+}
+.chapter-nav .nav-category-links a { font-size: .87rem; }
+.nav-section-label {
+  margin: .55rem .55rem .15rem;
+  color: var(--subtle);
+  font-size: .86rem;
+  font-weight: 700;
+}
+.chapter-nav .nav-chapters-back {
+  flex: 0 0 auto;
+  margin-top: .5rem;
+  border-block-start: 1px solid var(--line);
+  color: var(--accent);
+  font-weight: 700;
+}
+.mobile-nav .nav-review[href="#otazky"],
+[data-view="chapter"]:has(.chapter-section-nav [aria-current]) .mobile-nav .nav-section-label,
+[data-view="chapter"]:has(.chapter-section-nav a[href="#otazky"][aria-current]) .nav-review { display: none; }
+
+.chapter-content-section { max-width: var(--text-width); }
+.chapter-content-section > h2 {
+  margin: 0 0 .6rem;
+  font-size: clamp(1.45rem, 3.2vw, 1.9rem);
+}
+.chapter-content-section + .chapter-content-section { margin-top: 2.5rem; }
+.chapter-content-section[hidden] + .chapter-content-section { margin-top: 0; }
+.chapter-content-section > .chapter-topic:first-of-type {
+  margin-top: 1.15rem;
+  padding-top: 0;
+  border-top: 0;
+}
+.review-instructions {
+  margin: 0;
+  color: var(--subtle);
+  font-size: .96rem;
+}
+.section-related { margin-bottom: .2rem; }
+.chapter-topic > .lesson-heading { max-width: var(--text-width); margin-bottom: .7rem; }
+.chapter-topic > .lesson-heading > h3 {
+  margin: 0;
+  color: var(--navy);
+  font-family: var(--display);
+  font-size: clamp(1.43rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.16;
+}
+.chapter-topic > .lesson-heading > h3:has(> .lesson-index) {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: .7rem;
+  align-items: baseline;
+}
+.chapter-topic > .lesson-heading > h3 .lesson-index { margin: 0; }
+.chapter-topic.sublesson > .lesson-heading > h4 { margin: 0; font-size: 1.17rem; }
+.chapter-topic > .lesson-heading > .review-jump { margin-top: .1rem; }
+
+@media screen {
+  [data-view="chapter"]:has(.chapter-section-nav [aria-current]) .chapter-content-section > h2:not(:focus):not(:target),
+  .review-heading:not(:focus):not(:target) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+@media (min-width: 55.001rem) {
+  .chapter-nav.desktop-nav .nav-category-links { display: none; }
+}
+@media (max-width: 36rem) {
+  .chapter-section-nav { margin-block: .55rem .6rem; }
+  .chapter-section-nav a, .chapter-nav .nav-category-links a { padding-inline: .24rem; font-size: .89rem; }
+  .chapter-topic > .lesson-heading { margin-bottom: .52rem; }
+  .chapter-topic > .lesson-heading > h3:has(> .lesson-index) { column-gap: .55rem; }
+}
+@media print {
+  .chapter-section-nav { display: none; }
+  .chapter-content-section[hidden] { display: block !important; }
+  .chapter-content-section + .chapter-content-section { margin-top: 1.8rem; }
+}
+#search-dialog {
+  --search-inset: max(.75rem, env(safe-area-inset-top), var(--search-top, 7vh));
+  width: min(45rem, calc(100% - 1.5rem));
+  max-width: 100%;
+  max-height: min(44rem, calc(var(--visual-height, 100dvh) - var(--search-inset) - max(.75rem, env(safe-area-inset-bottom))));
+  margin: var(--search-inset) auto 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-block-start: 3px solid var(--accent);
+  border-radius: .55rem;
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 1rem 2.8rem #1d31521a;
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #15264187; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.85rem, 3vw, 1.5rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 {
+  margin: 0;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(1.48rem, 5vw, 1.95rem);
+  line-height: 1.12;
+}
+#search, .search-filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid #8493ad;
+  border-radius: .34rem;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+#search { margin-top: .85rem; border-color: var(--accent); }
+#search::placeholder { color: var(--subtle); }
+.search-filters {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.65fr) minmax(0, 1.2fr);
+  gap: .55rem;
+  min-width: 0;
+  margin: .75rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.search-filters.has-subject-filter {
+  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr) minmax(0, 1.4fr) minmax(0, 1.1fr);
+}
+.search-filters label {
+  display: grid;
+  gap: .2rem;
+  min-width: 0;
+  color: var(--navy);
+  font-size: .83rem;
+  font-weight: 700;
+}
+.search-filters label[hidden] { display: none; }
+.search-filters select { font-weight: 500; text-overflow: ellipsis; }
+.search-filters select:disabled { background: var(--paper); color: var(--subtle); }
+.search-status { margin: .85rem 0 .32rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results li:last-child { border-bottom: 1px solid var(--line); }
+.search-results a {
+  display: block;
+  min-height: 2.8rem;
+  padding: .65rem .32rem;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.search-results a:hover, .search-results a:focus-visible { background: var(--wash, #edf2fa); }
+.search-result-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .5rem;
+  color: var(--subtle);
+  font-size: .78rem;
+  line-height: 1.4;
+}
+.search-result-meta .result-type { color: var(--accent); font-weight: 700; }
+.result-title { display: block; margin-top: .12rem; color: var(--navy); font-weight: 700; line-height: 1.3; }
+.result-snippet { display: block; margin-top: .14rem; color: var(--subtle); font-size: .92rem; line-height: 1.42; }
+.search-results mark {
+  background: #dce8fd;
+  color: var(--ink);
+}
+#show-more, #retry-search { margin-top: .7rem; }
+@media (max-width: 55rem) {
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .search-filters, .search-filters.has-subject-filter { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .search-filters:not(.has-subject-filter) .search-filter-type { grid-column: span 2; }
+}
+.continue-reading {
+  max-width: var(--text-width);
+  margin-block: 0 1.65rem;
+}
+.continue-reading > h2 {
+  margin: 0 0 .35rem;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(1.35rem, 3.4vw, 1.7rem);
+}
+.continue-reading-link {
+  position: relative;
+  display: grid;
+  gap: .16rem;
+  align-content: center;
+  min-height: 3.5rem;
+  padding: .55rem 2.25rem .55rem .72rem;
+  border-block: 1px solid var(--line);
+  border-inline-start: .22rem solid var(--accent);
+  color: var(--navy);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.continue-reading-link:hover, .continue-reading-link:focus-visible {
+  background: var(--wash, #edf2fa);
+  text-decoration: none;
+}
+.continue-reading-link::after {
+  position: absolute;
+  inset-inline-end: 1rem;
+  top: calc(50% - .26rem);
+  width: .52rem;
+  height: .52rem;
+  border-block-start: 2px solid var(--accent);
+  border-inline-end: 2px solid var(--accent);
+  transform: rotate(45deg);
+  content: "";
+}
+.continue-reading-topic { color: var(--accent); font-weight: 700; line-height: 1.38; }
+.continue-reading-context {
+  color: var(--subtle);
+  font-size: .88rem;
+  line-height: 1.45;
+}
+
+@media print {
+  .continue-reading { display: none; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na hlavný obsah</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../predmety/rrc/index.html" aria-label="RRC Učebnica – Rekondično-relaxačné cvičenia"><strong>RRC</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button"><span>Menu</span> <span class="menu-section" data-current-section hidden></span></summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Navigácia v učebnici">
+<div class="nav-book">
+<p class="nav-label">Predmet</p>
+<a class="nav-home" href="../../predmety/rrc/index.html">Rekondično-relaxačné cvičenia</a>
+<a href="../../index.html#subjects-heading">Všetky predmety</a>
+<ul class="nav-years">
+<li><a href="../../predmety/rrc/rocnik-3.html">3. ročník</a></li>
+<li><a href="../../predmety/rrc/rocnik-4.html" aria-current="true">4. ročník</a></li>
+</ul>
+</div>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-label="Navigácia v učebnici">
+<div class="nav-book">
+<p class="nav-label">Predmet</p>
+<a class="nav-home" href="../../predmety/rrc/index.html">Rekondično-relaxačné cvičenia</a>
+<a href="../../index.html#subjects-heading">Všetky predmety</a>
+<ul class="nav-years">
+<li><a href="../../predmety/rrc/rocnik-3.html">3. ročník</a></li>
+<li><a href="../../predmety/rrc/rocnik-4.html" aria-current="true">4. ročník</a></li>
+</ul>
+</div>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="library-heading"><nav class="crumbs" aria-label="Cesta v učebnici"><ol><li><a href="../../index.html">Učebnice</a></li><li><a href="../../predmety/rrc/index.html">Rekondično-relaxačné cvičenia</a></li></ol></nav><h1 id="page-heading" tabindex="-1">4. ročník</h1></header><section class="library-section" id="kapitoly" aria-labelledby="chapters-heading"><div class="contents-heading"><h2 id="chapters-heading" tabindex="-1">Kapitoly</h2></div><ol class="contents-list year-chapters" role="list"><li value="10"><a class="contents-link chapter-link" href="../../predmety/rrc/kapitoly/problematika-svalovych-disbalancii.html" aria-label="Kapitola 10. Problematika svalových disbalancií"><span class="year-chapter-number" aria-hidden="true">10</span><span class="chapter-link-title">Problematika svalových disbalancií</span></a></li><li value="11"><a class="contents-link chapter-link" href="../../predmety/rrc/kapitoly/posilnovacie-balancne-a-koordinacne-cvicenia.html" aria-label="Kapitola 11. Posilňovacie, balančné a koordinačné cvičenia"><span class="year-chapter-number" aria-hidden="true">11</span><span class="chapter-link-title">Posilňovacie, balančné a koordinačné cvičenia</span></a></li><li value="12"><a class="contents-link chapter-link" href="../../predmety/rrc/kapitoly/inovacia-v-sporte-a-v-pohybovom-mysleni.html" aria-label="Kapitola 12. Inovácia v športe a v pohybovom myslení"><span class="year-chapter-number" aria-hidden="true">12</span><span class="chapter-link-title">Inovácia v športe a v pohybovom myslení</span></a></li><li value="13"><a class="contents-link chapter-link" href="../../predmety/rrc/kapitoly/aerobne-pohybove-aktivity.html" aria-label="Kapitola 13. Aeróbne pohybové aktivity"><span class="year-chapter-number" aria-hidden="true">13</span><span class="chapter-link-title">Aeróbne pohybové aktivity</span></a></li></ol></section>
+<footer class="footer"><p><strong>Zdroj učiva:</strong> RRC.docx.</p><p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p></footer>
+    </main>
+  </div>
+
+<dialog id="search-dialog" aria-labelledby="search-title">
+  <div class="search-panel">
+    <div class="search-heading">
+      <h2 id="search-title">Hľadať v učebniciach</h2>
+      <form method="dialog">
+        <button type="submit" class="tool-button close-search">Zavrieť</button>
+      </form>
+    </div>
+    <label class="sr-only" for="search">Hľadaný výraz</label>
+    <input type="search" id="search" placeholder="Pojem, téma alebo otázka" autocomplete="off" enterkeyhint="search">
+    <fieldset class="search-filters">
+      <legend class="sr-only">Filtre vyhľadávania</legend>
+      <label class="search-filter-subject" hidden>Predmet
+        <select id="search-subject" disabled>
+          <option value="">Všetky predmety</option>
+        </select>
+      </label>
+      <label class="search-filter-year">Ročník
+        <select id="search-year" disabled>
+          <option value="">Všetky ročníky</option>
+        </select>
+      </label>
+      <label class="search-filter-chapter">Kapitola alebo podklad
+        <select id="search-chapter" disabled>
+          <option value="">Všetky kapitoly a podklady</option>
+        </select>
+      </label>
+      <label class="search-filter-type">Typ výsledku
+        <select id="search-type">
+          <option value="">Všetky typy</option>
+          <option value="text">Text učiva</option>
+          <option value="question">Otázky na zopakovanie</option>
+          <option value="term">Heslá slovníka</option>
+          <option value="table">Tabuľky</option>
+          <option value="figure">Obrázky</option>
+          <option value="heading">Názvy stránok a častí</option>
+        </select>
+      </label>
+    </fieldset>
+    <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+    <ol class="search-results" id="search-results" aria-label="Výsledky vyhľadávania"></ol>
+    <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    <button type="button" id="retry-search" class="tool-button" hidden>Znova načítať vyhľadávanie</button>
+  </div>
+</dialog>
+  <script>
+(() => {
+  const documentInfo = document.documentElement.dataset;
+  const currentUrl = new URL(window.location.href);
+  const rootPrefix = documentInfo.root || '';
+  if (!['https:', 'http:', 'file:'].includes(currentUrl.protocol) || !/^(?:\.\/|(?:\.\.\/)+)$/.test(rootPrefix)) return;
+
+  const rootUrl = new URL(rootPrefix, currentUrl);
+  const nativeApp = window.ucebniceApp;
+  const storagePrefix = `szs-ucebnice:reading-progress:v1:${rootUrl.pathname}:`;
+  const chapterPath = /^predmety\/([a-z0-9]+(?:-[a-z0-9]+)*)\/kapitoly\/[a-z0-9]+(?:-[a-z0-9]+)*\.html$/;
+  const anchorId = /^[a-z0-9][a-z0-9._:-]*$/i;
+  const storageKey = subject => storagePrefix + (subject ? `subject:${subject}` : 'latest');
+
+  async function readProgress(subject) {
+    try {
+      const progress = nativeApp
+        ? await nativeApp.loadReadingProgress(subject)
+        : JSON.parse(window.localStorage.getItem(storageKey(subject)));
+      if (!progress || typeof progress.page !== 'string' || typeof progress.topic !== 'string') return null;
+      const path = chapterPath.exec(progress.page);
+      if (!path || path[1] !== progress.subject || (subject && path[1] !== subject) || !anchorId.test(progress.topic)) return null;
+      if (![progress.chapter, progress.title, progress.section].every(label => typeof label === 'string' && label.trim())) return null;
+      return progress;
+    } catch {
+      // Private browsing or a restricted origin may block browser storage.
+      return null;
+    }
+  }
+
+  function saveProgress(progress) {
+    if (nativeApp) {
+      nativeApp.saveReadingProgress(progress).catch(() => {});
+      return;
+    }
+    try {
+      const serialized = JSON.stringify(progress);
+      window.localStorage.setItem(storageKey(progress.subject), serialized);
+      window.localStorage.setItem(storageKey(''), serialized);
+    } catch {
+      // Reading the chapter still works when browser storage is unavailable.
+    }
+  }
+
+  function label(element) {
+    return element?.textContent.replace(/\s+/g, ' ').trim() || '';
+  }
+
+  function labelledBy(section) {
+    const heading = document.getElementById(section.getAttribute('aria-labelledby') || '');
+    return section.contains(heading) ? label(heading) : '';
+  }
+
+  function visibleTopic(topic) {
+    if (!(topic instanceof HTMLElement) || !topic.isConnected || !topic.matches('.lesson.chapter-topic[data-original-lesson]')) return null;
+    const panel = topic.closest('#obsah [data-chapter-section]');
+    if (!panel || topic.closest('[hidden]') || !anchorId.test(topic.id)) return null;
+    if (window.getComputedStyle(topic).visibility !== 'visible') return null;
+    const bounds = topic.getBoundingClientRect();
+    if (bounds.bottom <= 0 || bounds.top >= window.innerHeight || !bounds.width || !bounds.height) return null;
+    return panel;
+  }
+
+  const page = documentInfo.page || '';
+  const pageMatch = chapterPath.exec(page);
+  const subject = documentInfo.subject;
+  if (documentInfo.view === 'chapter' && pageMatch && subject === pageMatch[1] && new URL(page, rootUrl).pathname === currentUrl.pathname) {
+    let activeTopic;
+
+    function rememberTopic() {
+      if (document.visibilityState !== 'visible' || document.querySelector('dialog[open]')) return;
+      const panel = visibleTopic(activeTopic);
+      if (!panel) return;
+      const chapter = label(document.getElementById('page-heading'));
+      const title = labelledBy(activeTopic);
+      const section = labelledBy(panel);
+      if (chapter && title && section) saveProgress({ subject, page, topic: activeTopic.id, chapter, title, section });
+    }
+
+    document.addEventListener('fyt:reading-topic', event => {
+      activeTopic = event.detail;
+      rememberTopic();
+    });
+    document.addEventListener('visibilitychange', rememberTopic);
+  }
+
+  const placeholders = [...document.querySelectorAll('[data-reading-resume]')];
+  if (!placeholders.length) return;
+
+  async function showReadingLinks() {
+    for (const [index, placeholder] of placeholders.entries()) {
+      const progress = await readProgress(placeholder.dataset.readingResume || '');
+      if (!progress) {
+        placeholder.hidden = true;
+        placeholder.replaceChildren();
+        continue;
+      }
+
+      const target = new URL(progress.page, rootUrl);
+      target.hash = progress.topic;
+      const heading = document.createElement('h2');
+      heading.id = `reading-resume-heading-${index + 1}`;
+      heading.textContent = 'Pokračovať v čítaní';
+
+      const link = document.createElement('a');
+      link.href = target.href;
+      link.className = 'continue-reading-link';
+
+      const context = document.createElement('span');
+      context.className = 'continue-reading-context';
+      context.textContent = progress.chapter === progress.title ? progress.section : `${progress.chapter} · ${progress.section}`;
+
+      const name = document.createElement('strong');
+      name.className = 'continue-reading-topic';
+      name.textContent = progress.title;
+      link.append(name, context);
+
+      placeholder.setAttribute('aria-labelledby', heading.id);
+      placeholder.replaceChildren(heading, link);
+      placeholder.hidden = false;
+    }
+  }
+
+  showReadingLinks();
+  window.addEventListener('pageshow', event => { if (event.persisted) showReadingLinks(); });
+  window.addEventListener('storage', event => {
+    if (!event.key || event.key.startsWith(storagePrefix)) showReadingLinks();
+  });
+})();
+(() => {
+  const dialog = document.querySelector('#search-dialog');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const menuSection = mobileSummary.querySelector('[data-current-section]');
+  const outlines = [...document.querySelectorAll('[data-topic-outline]')];
+  const chapterLinks = [...document.querySelectorAll('.nav-scroll a[href^="#"]')];
+  const topics = [...document.querySelectorAll('.lesson')];
+  const panels = [...document.querySelectorAll('[data-chapter-section]')];
+  const panelNav = document.querySelector('.chapter-section-nav');
+  const panelLinks = [...document.querySelectorAll('[data-section-link]')];
+  const reviewLinks = [...document.querySelectorAll('[data-current-review]')];
+  const defaultReview = reviewLinks[0]?.getAttribute('href');
+  let activePanel;
+  let activeTopic;
+  let navigationFrame = null;
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function showPanel(panel) {
+    if (!panel || panel === activePanel) return;
+    activePanel = panel;
+    for (const candidate of panels) candidate.hidden = candidate !== panel;
+    for (const outline of outlines) outline.hidden = outline.dataset.topicOutline !== panel.id;
+    for (const link of panelLinks) {
+      if (link.hash === '#' + panel.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+    menuSection.textContent = panelNav.querySelector('[aria-current]').textContent;
+    menuSection.hidden = false;
+    scheduleCurrentTopic();
+  }
+
+  function focusTarget(target) {
+    const anchor = target.matches('[data-chapter-section]') ? target : target.querySelector(
+      ':scope > [data-search-title], :scope > h2, :scope > .lesson-heading > :is(h2,h3,h4)'
+    ) || target;
+    anchor.focus({ preventScroll: true });
+    return anchor;
+  }
+
+  function goTo(target, emphasize = false) {
+    showPanel(target.closest('[data-chapter-section]'));
+    if (target.matches('details.question')) target.open = true;
+    const anchor = focusTarget(target);
+    const destination = target.matches('[data-chapter-section]') && panelNav ? panelNav : anchor;
+    destination.scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+    scheduleCurrentTopic();
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function syncFragment() {
+    const target = targetFrom(location.hash);
+    showPanel(target?.closest('[data-chapter-section]') || panels[0]);
+    if (target) goTo(target);
+  }
+
+  function markCurrentTopic() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const topic of topics) {
+      if (!topic.getClientRects().length) continue;
+      const bounds = topic.getBoundingClientRect();
+      if (bounds.top > line) break;
+      if (bounds.bottom >= line) active = topic;
+    }
+    if (activeTopic === active) return;
+    activeTopic = active;
+    if (active?.classList.contains('chapter-topic')) {
+      document.dispatchEvent(new CustomEvent('fyt:reading-topic', { detail: active }));
+    }
+    const topicId = active?.dataset.originalLesson || active?.id;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+    const topicReview = active?.dataset.review;
+    const reviewLabel = topicReview === '#' + topicId + '-review'
+      ? 'Otázky k tejto téme'
+      : 'Otázky k tematickému celku';
+    for (const link of reviewLinks) {
+      link.setAttribute('href', topicReview || defaultReview);
+      link.textContent = topicReview ? reviewLabel : 'Otázky v kapitole';
+    }
+  }
+
+  function scheduleCurrentTopic() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentTopic);
+  }
+
+  function measureTopbar() {
+    document.documentElement.style.setProperty('--topbar-height', topbar.offsetHeight + 'px');
+    scheduleCurrentTopic();
+  }
+
+  measureTopbar();
+  if (typeof ResizeObserver === 'function') new ResizeObserver(measureTopbar).observe(topbar);
+  window.addEventListener('hashchange', syncFragment);
+  window.addEventListener('scroll', scheduleCurrentTopic, { passive: true });
+  window.addEventListener('resize', scheduleCurrentTopic);
+  mobileContents.addEventListener('toggle', () => {
+    if (!mobileContents.open) return;
+    markCurrentTopic();
+    const pane = mobileContents.querySelector('.nav-scroll');
+    const current = pane?.querySelector('[aria-current="location"]');
+    if (!current) return;
+    const scrollArea = pane.scrollHeight > pane.clientHeight ? pane : pane.closest('.mobile-nav');
+    const paneBounds = scrollArea.getBoundingClientRect();
+    const linkBounds = current.getBoundingClientRect();
+    if (linkBounds.top < paneBounds.top || linkBounds.bottom > paneBounds.bottom) {
+      scrollArea.scrollTop += linkBounds.top - paneBounds.top - (scrollArea.clientHeight - linkBounds.height) / 2;
+    }
+  });
+  syncFragment();
+  scheduleCurrentTopic();
+})();
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const trigger = document.querySelector('[data-open-search]');
+  if (!trigger || typeof dialog?.showModal !== 'function') return;
+
+  const queryField = dialog.querySelector('#search');
+  const filters = dialog.querySelector('.search-filters');
+  const subjectField = dialog.querySelector('#search-subject');
+  const yearField = dialog.querySelector('#search-year');
+  const chapterField = dialog.querySelector('#search-chapter');
+  const typeField = dialog.querySelector('#search-type');
+  const status = dialog.querySelector('#search-status');
+  const results = dialog.querySelector('#search-results');
+  const moreButton = dialog.querySelector('#show-more');
+  const retryButton = dialog.querySelector('#retry-search');
+  const pageSize = 20;
+  const types = {
+    chapter: 'Kapitola', lesson: 'Časť kapitoly', term: 'Pojem', text: 'Učivo',
+    question: 'Otázka na zopakovanie', table: 'Tabuľka', figure: 'Obrázok',
+  };
+  const relevance = { chapter: -5, lesson: -8, term: 11, text: 10, question: 3, table: 5, figure: 1 };
+  const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '')
+    .toLocaleLowerCase('sk').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const hasWord = (text, word) => ` ${text} `.includes(` ${word} `);
+  let subjects = [];
+  let chapters = [];
+  let entries;
+  let loadState = 'idle';
+  let matches = [];
+  let drawn = 0;
+  let pendingFrame = 0;
+
+  function setOptions(field, allLabel, options) {
+    const selection = field.value;
+    field.replaceChildren(new Option(allLabel, ''), ...options);
+    if (options.some(option => option.value === selection)) field.value = selection;
+    field.disabled = !options.length;
+  }
+
+  function chaptersInSubject() {
+    const subject = subjectField.value;
+    return chapters.filter(chapter => !subject || chapter.subjectId === subject);
+  }
+
+  function updateYearOptions() {
+    const years = new Map(chaptersInSubject().map(chapter => [chapter.year, chapter.yearLabel]));
+    const labels = [...years].sort(([yearA], [yearB]) => {
+      if (!yearA || !yearB) return Number(!yearA) - Number(!yearB);
+      return yearA - yearB;
+    });
+    setOptions(yearField, 'Všetky ročníky', labels.map(([year, label]) => new Option(label, year)));
+  }
+
+  function updateChapterOptions() {
+    const year = yearField.value;
+    const showSubject = subjects.length > 1 && !subjectField.value;
+    const options = chaptersInSubject().filter(chapter => !year || String(chapter.year) === year).map(chapter => {
+      const label = showSubject ? `${chapter.title} (${chapter.subject.code || chapter.subject.title})` : chapter.title;
+      return new Option(label, chapter.id);
+    });
+    setOptions(chapterField, 'Všetky kapitoly a podklady', options);
+  }
+
+  function loadIndex() {
+    if (entries || loadState === 'loading') return;
+    loadState = 'loading';
+    retryButton.hidden = true;
+    const script = document.createElement('script');
+    function fail() {
+      script.remove();
+      loadState = 'error';
+      render();
+    }
+    script.src = doc.dataset.searchSrc;
+    script.onerror = fail;
+    script.onload = () => {
+      const index = window.fytSearchIndex;
+      if (!Array.isArray(index?.subjects) || !Array.isArray(index?.chapters) || !Array.isArray(index?.entries)) {
+        fail();
+        return;
+      }
+      subjects = index.subjects;
+      const bySubject = new Map(subjects.map(subject => [subject.id, subject]));
+      chapters = index.chapters.map(chapter => ({ ...chapter, subject: bySubject.get(chapter.subjectId) }));
+      const byId = new Map(chapters.map(chapter => [chapter.id, chapter]));
+      entries = index.entries.map(([chapterId, id, type, title, parts, lesson, aliases, context = '']) => {
+        const titleKey = normalize(title);
+        const partKeys = parts.map(normalize);
+        const aliasKeys = aliases.map(normalize);
+        const contextTitle = title || lesson || byId.get(chapterId).title;
+        return {
+          id, type, title: contextTitle, lesson, parts, aliases, titleKey, partKeys, aliasKeys, context,
+          chapter: byId.get(chapterId),
+          key: [titleKey, ...partKeys, ...aliasKeys].join(' '),
+        };
+      });
+      delete window.fytSearchIndex;
+      script.remove();
+      loadState = 'ready';
+      const multipleSubjects = subjects.length > 1;
+      filters.classList.toggle('has-subject-filter', multipleSubjects);
+      subjectField.closest('label').hidden = !multipleSubjects;
+      setOptions(subjectField, 'Všetky predmety', subjects.map(subject => {
+        const label = subject.code ? `${subject.code} · ${subject.title}` : subject.title;
+        return new Option(label, subject.id);
+      }));
+      updateYearOptions();
+      updateChapterOptions();
+      render();
+    };
+    document.head.append(script);
+  }
+
+  function score(entry, query, words) {
+    if (!words.every(word => entry.key.includes(word))) return -1;
+    const heading = entry.type === 'chapter' || entry.type === 'lesson';
+    const weight = relevance[entry.type];
+    const exactAlias = entry.aliasKeys.includes(query);
+    const titlePhrase = hasWord(entry.titleKey, query);
+    if (entry.titleKey === query) return (heading ? 105 : 130) + weight;
+    if (exactAlias) return 124 + weight;
+
+    const fullPassage = entry.partKeys.some(key => hasWord(key, query));
+    const partialPassage = entry.partKeys.some(key => key.includes(query));
+    if (fullPassage) return (titlePhrase ? 108 : 91) + weight;
+    if (titlePhrase) return (heading ? 83 : 102) + weight;
+    if (partialPassage) return 75 + weight;
+    if (entry.titleKey.includes(query)) return (heading ? 61 : 75) + weight;
+    const bestPart = entry.partKeys.some(key => words.every(word => key.includes(word)));
+    const allTitle = words.every(word => entry.titleKey.includes(word));
+    if (bestPart || allTitle) return 58 + weight;
+    return 40 + weight;
+  }
+
+  // Keep the original display positions while matching with the same folding
+  // as the index so diacritics and punctuation don't shift highlighted text.
+  function mappedText(text) {
+    let key = '';
+    let offset = 0;
+    const intervals = [];
+    for (const char of text) {
+      const folded = normalize(char);
+      if (folded) {
+        key += folded;
+        for (let i = 0; i < folded.length; i++) intervals.push([offset, offset + char.length]);
+      } else if (/\p{M}/u.test(char) && intervals.length) {
+        intervals.at(-1)[1] = offset + char.length;
+      } else if (key && !key.endsWith(' ')) {
+        key += ' ';
+        intervals.push([offset, offset + char.length]);
+      }
+      offset += char.length;
+    }
+    return { key, intervals };
+  }
+
+  function highlight(element, text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const needles = key.includes(query) ? [query, ...words.filter(word => word !== query)] : words;
+    const ranges = [];
+    for (const needle of needles) {
+      let hit = key.indexOf(needle);
+      while (hit !== -1) {
+        ranges.push([intervals[hit][0], intervals[hit + needle.length - 1][1]]);
+        hit = key.indexOf(needle, hit + needle.length);
+      }
+    }
+    ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+    const combined = [];
+    for (const range of ranges) {
+      const last = combined.at(-1);
+      if (last && last[1] >= range[0]) last[1] = Math.max(last[1], range[1]);
+      else combined.push(range);
+    }
+    let cursor = 0;
+    for (const [start, end] of combined) {
+      element.append(text.slice(cursor, start));
+      const mark = document.createElement('mark');
+      mark.textContent = text.slice(start, end);
+      element.append(mark);
+      cursor = end;
+    }
+    element.append(text.slice(cursor));
+  }
+
+  function cutSnippet(text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const exact = key.indexOf(query);
+    const partial = words.map(word => key.indexOf(word)).filter(index => index >= 0);
+    const position = exact >= 0 ? exact : partial.length ? Math.min(...partial) : 0;
+    const limit = 156;
+    if (text.length <= limit) return text;
+    const startHint = Math.max(0, intervals[position][0] - 42);
+    const nextGap = text.indexOf(' ', startHint);
+    const start = startHint && nextGap >= 0 && nextGap < intervals[position][0] ? nextGap + 1 : startHint;
+    const endHint = start + limit;
+    const previousGap = text.lastIndexOf(' ', endHint);
+    const end = endHint < text.length && previousGap > endHint - 24 ? previousGap : endHint;
+    return (start ? '…' : '') + text.slice(start, end).trim() + (end < text.length ? '…' : '');
+  }
+
+  function chooseExcerpt(entry, query, words) {
+    const title = normalize(entry.title);
+    if (hasWord(title, query)) {
+      const context = entry.parts.find(part => part.length >= 45 && normalize(part) !== title) || entry.context;
+      if (context) return cutSnippet(context, query, words);
+    }
+    let selected = '';
+    let bestScore = -1;
+    for (let index = 0; index < entry.parts.length; index++) {
+      const candidate = entry.parts[index];
+      const key = entry.partKeys[index];
+      if (!key || key === title) continue;
+      const matches = words.filter(word => key.includes(word)).length;
+      const whole = words.filter(word => hasWord(key, word)).length;
+      const phrase = key.includes(query) ? 18 : 0;
+      const context = Math.min(candidate.length, 100) / 25;
+      const rating = matches * 8 + whole * 2 + phrase + context;
+      if (rating > bestScore) {
+        selected = candidate;
+        bestScore = rating;
+      }
+    }
+    const excerpt = selected.length >= 45 ? selected : entry.context || selected;
+    return excerpt ? cutSnippet(excerpt, query, words) : '';
+  }
+
+  function displayTrail(entry) {
+    const title = normalize(entry.title);
+    const { subject, yearLabel } = entry.chapter;
+    const parts = [yearLabel, entry.chapter.title, entry.lesson];
+    if (subjects.length > 1) parts.unshift(subject.code || subject.title);
+    const trail = [];
+    const included = new Set([title]);
+    for (const label of parts) {
+      const key = normalize(label);
+      if (key && !included.has(key)) {
+        included.add(key);
+        trail.push(label);
+      }
+    }
+    return trail.join(' / ');
+  }
+
+  function resultRow(entry, query, words) {
+    const row = document.createElement('li');
+    const link = document.createElement('a');
+    const page = entry.type === 'term' ? entry.chapter.subject.glossaryPage : entry.chapter.page;
+    link.href = (page === doc.dataset.page ? '' : doc.dataset.root + page) + '#' + entry.id;
+
+    const meta = document.createElement('span');
+    meta.className = 'search-result-meta';
+    const type = document.createElement('span');
+    type.className = 'result-type';
+    if (entry.type === 'chapter' && entry.chapter.kind !== 'chapter') {
+      type.textContent = entry.chapter.kind === 'plan' ? 'Učebný plán' : 'Podklad';
+    } else if (entry.type === 'lesson' && entry.chapter.kind !== 'chapter') {
+      type.textContent = 'Časť podkladu';
+    } else {
+      type.textContent = types[entry.type];
+    }
+    const trail = document.createElement('span');
+    trail.textContent = displayTrail(entry);
+    meta.append(type, trail);
+
+    const title = document.createElement('strong');
+    title.className = 'result-title';
+    highlight(title, entry.title, query, words);
+    link.append(meta, title);
+    const aliasIndex = entry.aliasKeys.findIndex(key => key.includes(query));
+    const matchingAlias = aliasIndex >= 0 && !normalize(entry.title).includes(query);
+    const excerpt = chooseExcerpt(entry, query, words);
+    if (matchingAlias || excerpt) {
+      const snippet = document.createElement('span');
+      snippet.className = 'result-snippet';
+      if (matchingAlias) {
+        snippet.append('Súvisiaci výraz: ');
+        highlight(snippet, entry.aliases[aliasIndex], query, words);
+        if (excerpt) snippet.append(' · ');
+      }
+      if (excerpt) highlight(snippet, excerpt, query, words);
+      link.append(snippet);
+    }
+    row.append(link);
+    return row;
+  }
+
+  function drawPage(query, words) {
+    const end = Math.min(drawn + pageSize, matches.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of matches.slice(drawn, end)) fragment.append(resultRow(entry, query, words));
+    results.append(fragment);
+    drawn = end;
+    moreButton.hidden = drawn === matches.length;
+    status.textContent = matches.length
+      ? `Počet výsledkov: ${matches.length}${drawn < matches.length ? ` · zobrazených ${drawn}` : ''}`
+      : 'Žiadne výsledky. Skús iný tvar slova alebo uprav filtre.';
+  }
+
+  function render() {
+    if (pendingFrame) cancelAnimationFrame(pendingFrame);
+    pendingFrame = 0;
+    drawn = 0;
+    matches = [];
+    results.replaceChildren();
+    moreButton.hidden = true;
+    retryButton.hidden = loadState !== 'error';
+    if (loadState === 'error') {
+      status.textContent = 'Vyhľadávanie sa nenačítalo.';
+      return;
+    }
+    const query = normalize(queryField.value);
+    if (query.length < 2) {
+      status.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      status.textContent = 'Načítavam vyhľadávanie…';
+      return;
+    }
+    const words = query.split(' ');
+    const subject = subjectField.value;
+    const year = yearField.value;
+    const chapter = chapterField.value;
+    const type = typeField.value;
+    for (const entry of entries) {
+      if (subject && entry.chapter.subjectId !== subject) continue;
+      if (chapter && entry.chapter.id !== chapter) continue;
+      if (year && String(entry.chapter.year) !== year) continue;
+      const group = entry.type === 'chapter' || entry.type === 'lesson' ? 'heading' : entry.type;
+      if (type && group !== type) continue;
+      const rank = score(entry, query, words);
+      if (rank >= 0) matches.push({ entry, rank });
+    }
+    matches.sort((a, b) => b.rank - a.rank);
+    drawPage(query, words);
+  }
+
+  function scheduleRender() {
+    if (!pendingFrame) pendingFrame = requestAnimationFrame(render);
+  }
+
+  function fitViewport() {
+    if (window.visualViewport) {
+      dialog.style.setProperty('--visual-height', `${window.visualViewport.height}px`);
+    }
+  }
+
+  trigger.hidden = false;
+  trigger.addEventListener('click', () => {
+    const mobileContents = document.querySelector('#mobile-contents');
+    if (mobileContents?.open) mobileContents.open = false;
+    fitViewport();
+    trigger.focus({ preventScroll: true });
+    dialog.showModal();
+    queryField.focus();
+    queryField.select();
+    loadIndex();
+    render();
+  });
+  window.visualViewport?.addEventListener('resize', fitViewport);
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !event.isComposing) {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+  retryButton.addEventListener('click', () => {
+    loadIndex();
+    queryField.focus();
+    render();
+  });
+  subjectField.addEventListener('change', () => {
+    updateYearOptions();
+    updateChapterOptions();
+    render();
+  });
+  yearField.addEventListener('change', () => {
+    updateChapterOptions();
+    render();
+  });
+  chapterField.addEventListener('change', render);
+  typeField.addEventListener('change', render);
+  queryField.addEventListener('input', event => {
+    if (!event.isComposing) scheduleRender();
+  });
+  queryField.addEventListener('compositionend', scheduleRender);
+  queryField.addEventListener('keydown', event => {
+    if (event.isComposing || (event.key !== 'Enter' && event.key !== 'ArrowDown')) return;
+    if (pendingFrame) render();
+    const first = results.querySelector('a');
+    if (!first) return;
+    event.preventDefault();
+    if (event.key === 'Enter') first.click();
+    else first.focus();
+  });
+  results.addEventListener('keydown', event => {
+    const link = event.target.closest('a');
+    if (!link || (event.key !== 'ArrowDown' && event.key !== 'ArrowUp')) return;
+    const row = link.closest('li');
+    const next = event.key === 'ArrowDown'
+      ? row.nextElementSibling?.querySelector('a')
+      : row.previousElementSibling?.querySelector('a') || queryField;
+    if (next) {
+      event.preventDefault();
+      next.focus();
+    }
+  });
+  moreButton.addEventListener('click', () => {
+    if (pendingFrame) render();
+    const firstNew = drawn;
+    const query = normalize(queryField.value);
+    drawPage(query, query.split(' '));
+    results.children[firstNew]?.querySelector('a')?.focus();
+  });
+})();
+  </script>
+</body>
+</html>

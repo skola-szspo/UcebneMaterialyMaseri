@@ -1,0 +1,855 @@
+{
+  "id": "inovacia-v-sporte-a-v-pohybovom-mysleni",
+  "title": "Inovácia v športe a v pohybovom myslení",
+  "lessons": [
+    {
+      "id": "p1370",
+      "title": "Moderné športy",
+      "shortTitle": "Moderné športy",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p1371",
+          "kind": "text",
+          "paragraphs": [
+            "Moderné športy zahŕňajú širokú škálu fyzických aktivít, ktoré sa neustále vyvíjajú a prispôsobujú aktuálnym trendom, technológiám a potrebám spoločnosti. Oproti tradičným často využívajú nové formy tréningu, inovácie, technické vybavenie. Výhodou je zameranie na všestranný rozvoj fyzickej zdatnosti, zábavu, spoločenské kontakty.",
+            "CrossFit je funkčný tréningový systém, ktorý kombinuje silový tréning, kardio a gymnastické prvky. Je zameraný na rozvoj všestrannej fyzickej kondície a je veľmi populárny medzi ľuďmi všetkých vekových skupín. CrossFit cvičenia sa vykonávajú vo vysokom tempe, čo zvyšuje fyzickú výkonnosť a vytrvalosť. Často vedie k preťaženiu svalov a kĺbov. Maséri môžu pomôcť pri regenerácii svalov, prevencii zranení a obnove pohyblivosti.",
+            "TRX (Total Resistance Exercise) je tréningový systém, ktorý využíva popruhy na cvičenie s vlastnou váhou tela. Tento druh tréningu rozvíja hlavne stabilitu, silu stredu tela a koordináciu. Športovci vykonávajúci TRX tréning často potrebujú pomoc pri uvoľnení svalov stredu tela a zlepšení flexibility po intenzívnych tréningoch.",
+            "Spartan Race a iné prekážkové preteky spájajú vytrvalostný beh s prekonávaním rôznych prekážok. Účastníci musia preliezať steny, nosiť ťažké predmety, plaziť sa alebo preskakovať rôzne prekážky. Tento druh športu vyžaduje výbornú kondíciu, ale môže viesť k natiahnutiu svalov, zraneniam kĺbov alebo šliach. Masáž môže pomôcť pri regenerácii a prevencii ďalších zranení.",
+            "Parkour je forma pohybu, pri ktorej športovci prekonávajú mestské prekážky ako múry, zábradlia alebo strechy. Vyžaduje si vysokú mieru fyzickej zdatnosti, koordinácie a odvahy. Parkour môže spôsobovať nadmerné zaťaženie svalov dolných končatín a chrbtice. Maséri môžu pomôcť pri uvoľňovaní napätia v týchto oblastiach.",
+            "Indoor cycling alebo spinning je vysoko intenzívne kardio cvičenie na stacionárnych bicykloch. Je obľúbené v skupinových fitness centrách. Tento šport môže spôsobiť napätie v dolných končatinách a v oblasti bedrovej chrbtice. Masáže môžu zlepšiť regeneráciu po intenzívnych tréningoch.",
+            "Hoci e-športy (elektronické športy) nepatria medzi tradičné fyzické aktivity, stali sa významnou súčasťou modernej športovej scény. Profesionálni hráči často trávia dlhé hodiny pred obrazovkami, čo vedie k problémom s držaním tela, napätím svalov v krčnej a bedrovej oblasti. E-športovci často potrebujú masáže na uvoľnenie napätia v ramenách, krku a chrbte, ako aj prevenciu syndrómu karpálneho tunela.",
+            "Zdravotné benefity moderných športov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Moderné športy",
+                "bold": true
+              },
+              {
+                "text": " zahŕňajú širokú škálu fyzických aktivít, ktoré sa neustále vyvíjajú a prispôsobujú aktuálnym trendom, technológiám a potrebám spoločnosti. Oproti tradičným často využívajú nové formy tréningu, inovácie, technické vybavenie. "
+              },
+              {
+                "text": "Výhodou",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " je zameranie na všestranný rozvoj fyzickej zdatnosti, zábavu, spoločenské kontakty."
+              }
+            ],
+            [
+              {
+                "text": "CrossFit ",
+                "bold": true
+              },
+              {
+                "text": "je funkčný tréningový systém, ktorý kombinuje silový tréning, kardio a gymnastické prvky. Je zameraný na rozvoj všestrannej fyzickej kondície a je veľmi populárny medzi ľuďmi všetkých vekových skupín. CrossFit cvičenia sa vykonávajú vo vysokom tempe, čo zvyšuje fyzickú výkonnosť a vytrvalosť. Často vedie k preťaženiu svalov a kĺbov. Maséri môžu pomôcť pri regenerácii svalov, prevencii zranení a obnove pohyblivosti."
+              }
+            ],
+            [
+              {
+                "text": "TRX ",
+                "bold": true
+              },
+              {
+                "text": "(Total Resistance Exercise)",
+                "italic": true
+              },
+              {
+                "text": " je tréningový systém, ktorý využíva popruhy na cvičenie s vlastnou váhou tela. Tento druh tréningu rozvíja hlavne stabilitu, silu stredu tela a koordináciu. Športovci vykonávajúci TRX tréning často potrebujú pomoc pri uvoľnení svalov stredu tela a zlepšení flexibility po intenzívnych tréningoch."
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Parkour",
+                "bold": true
+              },
+              {
+                "text": " je forma pohybu, pri ktorej športovci prekonávajú mestské prekážky ako múry, zábradlia alebo strechy. Vyžaduje si vysokú mieru fyzickej zdatnosti, koordinácie a odvahy. Parkour môže spôsobovať nadmerné zaťaženie svalov dolných končatín a chrbtice. Maséri môžu pomôcť pri uvoľňovaní napätia v týchto oblastiach."
+              }
+            ],
+            [
+              {
+                "text": "Indoor cycling",
+                "bold": true
+              },
+              {
+                "text": " alebo "
+              },
+              {
+                "text": "spinning",
+                "bold": true
+              },
+              {
+                "text": " je vysoko intenzívne kardio cvičenie na stacionárnych bicykloch. Je obľúbené v  skupinových fitness centrách. Tento šport môže spôsobiť napätie v dolných končatinách a v oblasti bedrovej chrbtice. Masáže môžu zlepšiť regeneráciu po intenzívnych tréningoch."
+              }
+            ],
+            [
+              {
+                "text": "Hoci "
+              },
+              {
+                "text": "e-športy (elektronické športy)",
+                "bold": true
+              },
+              {
+                "text": " nepatria medzi tradičné fyzické aktivity, stali sa významnou súčasťou modernej športovej scény. Profesionálni hráči často trávia dlhé hodiny pred obrazovkami, čo vedie k problémom s držaním tela, napätím svalov v krčnej a bedrovej oblasti. E-športovci často potrebujú masáže na uvoľnenie napätia v ramenách, krku a chrbte, ako aj prevenciu syndrómu karpálneho tunela."
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p1379",
+          "kind": "text",
+          "items": [
+            "Rozvoj všestrannej kondície – moderné športy sú často zamerané na zlepšenie viacerých aspektov kondície, ako sú sila, rýchlosť, koordinácia a flexibilita.",
+            "Zlepšenie duševného zdravia – pravidelná fyzická aktivita pomáha znižovať stres, úzkosť a zlepšuje náladu.",
+            "Podpora spoločenskej interakcie – skupinové športy podporujú tímovú spoluprácu a spoločenské kontakty."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1382",
+          "kind": "text",
+          "paragraphs": [
+            "Riziká moderných športov"
+          ]
+        },
+        {
+          "id": "p1383",
+          "kind": "text",
+          "items": [
+            "Zranenia – nesprávna technika alebo preťaženie svalov môže viesť k zraneniam, ako sú natiahnuté svaly, preťaženie kĺbov alebo trhliny v šľachách.",
+            "Pretrénovanie – vysoká intenzita moderných športov môže viesť k pretrénovaniu, čo môže spôsobiť únavu, svalovú bolesť a dlhodobé zranenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1385",
+          "kind": "text",
+          "paragraphs": [
+            "Niektoré z kľúčových oblastí, kde masér môže pomôcť, zahŕňajú regeneráciu svalov (po intenzívnych tréningoch alebo pretekoch pomáhajú masáže znížiť svalové napätie a urýchliť regeneráciu), prevenciu zranení (masáže môžu pomôcť identifikovať a riešiť napäté alebo oslabené svaly skôr, než sa stanú problémom), zlepšenie pohyblivosti."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Niektoré z  kľúčových oblastí, kde masér môže pomôcť, zahŕňajú regeneráciu svalov (po intenzívnych tréningoch alebo pretekoch pomáhajú masáže znížiť svalové napätie a urýchliť regeneráciu), "
+              },
+              {
+                "text": "p",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "revenciu zranení",
+                "italic": true
+              },
+              {
+                "text": " (masáže môžu pomôcť identifikovať a riešiť napäté alebo oslabené svaly skôr, než sa stanú problémom), "
+              },
+              {
+                "text": "z",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "lepšenie pohyblivosti",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1386",
+      "title": "Nové športové hry",
+      "shortTitle": "Nové športové hry",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p1387",
+          "kind": "text",
+          "paragraphs": [
+            "Nové športové hry sú moderné formy fyzickej aktivity, ktoré sa často odlišujú od tradičných športov inovatívnymi pravidlami, vybavením alebo prostredím. Športy často kombinujú prvky tradičných hier s novými výzvami pre telo. Pracujú s rôznymi svalovými skupinami, podporujú koordináciu a celkovú pohyblivosť.",
+            "Spikeball je rýchlo rastúca tímová hra, ktorá sa hrá s malou sieťou umiestnenou na zemi a malou loptou. Hráči striedavo odbíjajú loptu o sieť s cieľom, aby druhý tím nestihol loptu spracovať. Spikeball zlepšuje koordináciu, rýchlosť a reflexy, pracuje s dynamickými pohybmi celého tela vrátane rúk, nôh a stredu tela. Spikeball zároveň vyžaduje rýchle pohyby a veľa rotácií trupu, čo môže viesť k napätiu v ramenách, spodnom chrbte a bedrách.",
+            "Kin-ball je tímová hra, pri ktorej sa používa obrovská nafukovacia lopta s priemerom asi 1,2 metra. Hra je zameraná na tímovú spoluprácu, kde cieľom je udržať loptu vo vzduchu a zabrániť tomu, aby padla na zem. Kin-ball posilňuje svaly stredu tela, paží a nôh, podporuje rýchlu koordináciu a spoluprácu v tíme. Pri hre môžu vzniknúť napätia v horných končatinách, krku a ramenách, čo vyžaduje pravidelnú starostlivosť o svalstvo týchto častí tela.",
+            "Bossaball je kombinácia volejbalu, futbalu, gymnastiky a trampolíny. Hrá sa na nafukovacom ihrisku s trampolínou v strede. Hráči skáču na trampolíne, aby odbíjali loptu a prekonali súpera. Bossaball rozvíja dynamiku, koordináciu a pohyblivosť, posilňuje svaly nôh, rúk a trupu vďaka opakovanému skákaniu a rýchlym reakciám. Športovci hrajúci Bossaball zaťažujú hlavne dolné končatiny a spodnú časť chrbta. Masáže môžu pomôcť predchádzať preťaženiu svalov dolných končatín a regenerovať po náročných pohybových aktivitách.",
+            "Teqball je šport, ktorý kombinuje prvky futbalu a stolného tenisu. Hrá sa na špeciálne zakrivenej doske a cieľom je odraziť loptu podobne ako v stolnom tenise, pričom hráči používajú rôzne časti tela okrem rúk. Zlepšuje koordináciu, pohyblivosť a reakčné schopnosti, posilňuje svaly nôh a trupu, najmä pri rýchlych zmenách smeru a odrazov lopty. Hráči Teqballu môžu potrebovať masáže na uvoľnenie svalov dolných končatín, bedrového kĺbu a stredu tela, kde sa najviac prejavuje námaha.",
+            "Ultimate Frisbee je tímová hra, pri ktorej sa hrá frisbee (lietajúci tanier) a cieľom je dostať ho do súperovej zóny podobne ako v americkom futbale. Hráči nemôžu behať s frisbee, musia prihrávať spoluhráčom. Hra rozvíja vytrvalosť, rýchlosť a agilitu, zlepšuje schopnosti rýchlych zmien smeru a pohybov celého tela. Šport môže spôsobiť napätie vo svaloch nôh, ramien a chrbta kvôli rýchlym behom, zmenám smeru a prudkým hádzaniam.",
+            "Zdravotné benefity športových hier"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nové športové hry",
+                "bold": true
+              },
+              {
+                "text": " sú moderné formy fyzickej aktivity, ktoré sa často odlišujú od tradičných športov inovatívnymi pravidlami, vybavením alebo prostredím. Športy často kombinujú prvky tradičných hier s novými výzvami pre telo. Pracujú s rôznymi svalovými skupinami, podporujú koordináciu a celkovú pohyblivosť. "
+              }
+            ],
+            [
+              {
+                "text": "Spikeball",
+                "bold": true
+              },
+              {
+                "text": " je rýchlo rastúca tímová hra, ktorá sa hrá s malou sieťou umiestnenou na zemi a malou loptou. Hráči striedavo odbíjajú loptu o sieť s cieľom, aby druhý tím nestihol loptu spracovať. Spikeball zlepšuje koordináciu, rýchlosť a reflexy, pracuje s dynamickými pohybmi celého tela vrátane rúk, nôh a stredu tela. Spikeball zároveň vyžaduje rýchle pohyby a veľa rotácií trupu, čo môže viesť k napätiu v ramenách, spodnom chrbte a bedrách. "
+              }
+            ],
+            [
+              {
+                "text": "Kin-ball ",
+                "bold": true
+              },
+              {
+                "text": "je tímová hra, pri ktorej sa používa obrovská nafukovacia lopta s priemerom asi 1,2 metra. Hra je zameraná na tímovú spoluprácu, kde cieľom je udržať loptu vo vzduchu a zabrániť tomu, aby padla na zem. Kin-ball posilňuje svaly stredu tela, paží a nôh, podporuje rýchlu koordináciu a spoluprácu v tíme. Pri hre môžu vzniknúť napätia v horných končatinách, krku a ramenách, čo vyžaduje pravidelnú starostlivosť o svalstvo týchto častí tela."
+              }
+            ],
+            [
+              {
+                "text": "Bossaball",
+                "bold": true
+              },
+              {
+                "text": " je kombinácia volejbalu, futbalu, gymnastiky a trampolíny. Hrá sa na nafukovacom ihrisku s  trampolínou v strede. Hráči skáču na trampolíne, aby odbíjali loptu a prekonali súpera. Bossaball rozvíja dynamiku, koordináciu a pohyblivosť, posilňuje svaly nôh, rúk a trupu vďaka opakovanému skákaniu a rýchlym reakciám. Športovci hrajúci Bossaball zaťažujú hlavne dolné končatiny a spodnú časť chrbta. Masáže môžu pomôcť predchádzať preťaženiu svalov dolných končatín a regenerovať po náročných pohybových aktivitách."
+              }
+            ],
+            [
+              {
+                "text": "Teqball ",
+                "bold": true
+              },
+              {
+                "text": "je šport, ktorý kombinuje prvky futbalu a stolného tenisu. Hrá sa na špeciálne zakrivenej doske a cieľom je odraziť loptu podobne ako v stolnom tenise, pričom hráči používajú rôzne časti tela okrem rúk. Zlepšuje koordináciu, pohyblivosť a reakčné schopnosti, posilňuje svaly nôh a trupu, najmä pri rýchlych zmenách smeru a odrazov lopty. Hráči Teqballu môžu potrebovať masáže na uvoľnenie svalov dolných končatín, bedrového kĺbu a stredu tela, kde sa najviac prejavuje námaha."
+              }
+            ],
+            [
+              {
+                "text": "Ultimate Frisbee",
+                "bold": true
+              },
+              {
+                "text": " je tímová hra, pri ktorej sa hrá frisbee (lietajúci tanier) a cieľom je dostať ho do súperovej zóny podobne ako v americkom futbale. Hráči nemôžu behať s frisbee, musia prihrávať spoluhráčom. Hra rozvíja vytrvalosť, rýchlosť a agilitu, zlepšuje schopnosti rýchlych zmien smeru a pohybov celého tela. Šport môže spôsobiť napätie vo svaloch nôh, ramien a chrbta kvôli rýchlym behom, zmenám smeru a prudkým hádzaniam."
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p1395",
+          "kind": "text",
+          "items": [
+            "Rozvoj všestrannej kondície – zapájajú celé telo a zlepšujú kondíciu, rýchlosť a koordináciu.",
+            "Zlepšenie sociálnych zručností – väčšina hier je založená na tímovej spolupráci.",
+            "Duševná pohoda – hry sú zábavné, menej formálne ako tradičné športy, čo môže znižovať stres a podporovať zábavu z pohybu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1398",
+          "kind": "text",
+          "paragraphs": [
+            "Riziká športových hier"
+          ]
+        },
+        {
+          "id": "p1399",
+          "kind": "text",
+          "items": [
+            "Zranenia svalov a kĺbov – intenzívne pohyby, skoky a prudké zmeny smeru môžu viesť k zraneniam, ako sú natiahnutia svalov, podvrtnutia členkov alebo preťaženie kĺbov.",
+            "Pretrénovanie – nadmerné zaťaženie pri častom hraní týchto hier môže viesť k svalovým problémom, ak nie je správne zabezpečená regenerácia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1401",
+          "kind": "text",
+          "paragraphs": [
+            "Maséri zohrávajú dôležitú úlohu pri udržiavaní fyzickej pohody športovcov, ktorí sa venujú novým športovým hrám. Tieto hry často zaťažujú rôzne svalové skupiny a môžu viesť k zraneniam. Masér môže pomôcť pre regeneráciu svalov (pravidelné masáže môžu pomôcť znížiť svalové napätie a zlepšiť obnovu po náročných tréningoch), pri prevencii zranení (identifikácia napätých alebo oslabených svalov, čím sa predíde väčším zraneniam), zlepšení pohyblivosti a flexibility (rôzne techniky masáže podporujú pružnosť svalov a uvoľňujú kĺby, čo pomáha športovcom dosiahnuť lepší výkon)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Maséri zohrávajú dôležitú úlohu pri udržiavaní fyzickej pohody športovcov, ktorí sa venujú novým športovým hrám. Tieto hry často zaťažujú rôzne svalové skupiny a môžu viesť k zraneniam. Masér môže pomôcť pre "
+              },
+              {
+                "text": "r",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "egeneráciu svalov",
+                "italic": true
+              },
+              {
+                "text": " (pravidelné masáže môžu pomôcť znížiť svalové napätie a zlepšiť obnovu po náročných tréningoch), pri "
+              },
+              {
+                "text": "p",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "revencii zranení ",
+                "italic": true
+              },
+              {
+                "text": "(identifikácia napätých alebo oslabených svalov, čím sa predíde väčším zraneniam), "
+              },
+              {
+                "text": "z",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "lepšení pohyblivosti a flexibility",
+                "italic": true
+              },
+              {
+                "text": " (rôzne techniky masáže podporujú pružnosť svalov a uvoľňujú kĺby, čo pomáha športovcom dosiahnuť lepší výkon)."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1402",
+      "title": "Nové metódy cvičenia",
+      "shortTitle": "Nové metódy cvičenia",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p1403",
+          "kind": "text",
+          "paragraphs": [
+            "V posledných desaťročiach sa cvičenie výrazne menilo a rozširovalo o nové prístupy. Inovatívne metódy cvičenia kombinujú fyzickú aktivitu s princípmi fyzioterapie, mindfulness (vedomá prítomnosť), ale aj s technológiami. Zameriavajú sa na posilnenie tela, na regeneráciu, zlepšenie mobility a udržanie psychickej pohody.",
+            "HIIT (High-Intensity Interval Training) je tréningová metóda, ktorá kombinuje krátke intervaly veľmi intenzívneho cvičenia s ešte kratšími fázami odpočinku alebo miernej aktivity. Tento druh tréningu pomáha rýchlo zvýšiť kondíciu, spáliť kalórie a zlepšiť kardiovaskulárne zdravie. Intervaly trvajú zvyčajne 20-30 sekúnd intenzívnej záťaže, striedané s 10-20 sekundami odpočinku. HIIT môže byť prispôsobený na rôzne typy cvičení: silové, kardio, bežecké alebo aj plavecké. HIIT môže spôsobovať zvýšené svalové napätie a únavu, najmä v dolných končatinách a v strede tela. Masáže môžu pomôcť pri regenerácii a prevencii svalovej bolesti.",
+            "Tabata je forma HIIT, ktorá obsahuje špecifický formát: 20 sekúnd intenzívnej aktivity a 10 sekúnd odpočinku, opakované v 8 cykloch. Tento typ cvičenia je veľmi krátky, trvá len 4 minúty, ale je extrémne náročný. Zameriava sa na maximálny výkon v krátkom čase, často sa používa na spaľovanie tuku a zlepšenie anaeróbnej kondície. Cvičenci môžu trpieť svalovou únavou a zraneniami z preťaženia, najmä pri nesprávnom prevedení cvikov. Masáž môže urýchliť.",
+            "Animal Flow je metóda cvičenia inšpirovaná pohybmi zvierat. Kombinuje prvky jogy, gymnastiky a kalisteniky. Tréning zahŕňa pohyby na všetkých štyroch končatinách, kde sa pracuje s vlastnou váhou tela. Je zameraný na posilnenie stredu tela, koordináciu, flexibilitu a mobilitu. Vysoký dôraz sa kladie na plynulosť pohybov a kontrolu nad telom. Využíva sa v športoch, ako je parkour, bojové umenia alebo tanec. Intenzívne zaťažovanie zápästí, ramien a trupu môže viesť k preťaženiu týchto oblastí.",
+            "EMS (Elektro-myo-stimulácia) tréning je metóda, pri ktorej sa používajú elektrické impulzy na stimuláciu svalov počas cvičenia. Cvičenie s EMS umožňuje intenzívnejšiu kontrakciu svalov, čo vedie k rýchlejšiemu budovaniu sily a vytrvalosti. Absolvujú sa kratšie tréningy (20-30 minút), ktoré zodpovedajú dlhšiemu tradičnému cvičeniu. Používa sa v rehabilitácii, na budovanie svalstva a redukciu tuku. Po EMS tréningu môže nastať svalová bolesť alebo svalové kŕče, preto masáže pomáhajú zlepšiť cirkuláciu a urýchliť regeneráciu.",
+            "Functional Training (Funkčný tréning) je metóda, ktorá sa zameriava na pohyby, ktoré napodobňujú každodenné činnosti. Cieľom je zlepšiť celkovú funkčnosť tela, vrátane koordinácie, stability, sily a flexibility. Tento druh tréningu často využíva cviky s vlastnou váhou, medicinbalmi, kettlebellmi alebo odporovými gumami. Zameriava sa na zlepšenie praktických pohybov (napr. zdvíhanie, tlačenie, ťahanie), pomáha zlepšovať držanie tela a koordináciu celého tela. Funkčný tréning môže zaťažovať kĺby a svaly celého tela. Masáže môžu pomôcť predchádzať zraneniam a uvoľniť napätie v kľúčových oblastiach, ako sú chrbát, ramená a boky.",
+            "Bodyweight Training (Cvičenie s vlastnou váhou) – bodyweight tréning (kalistenika) je metóda, ktorá využíva len hmotnosť vlastného tela na posilňovanie svalov. Cvičenia ako kliky, drepy, výpady a zhyby sú základom tejto metódy. Výhodou tohto tréningu je, že sa dá cvičiť kdekoľvek a bez potreby vybavenia. Je to jeden z najprirodzenejších spôsobov tréningu, ktorý podporuje celkový pohybový aparát, zlepšuje celkovú silu, rovnováhu a vytrvalosť. Tento tréning často vedie k napätiu v kĺboch a svaloch, najmä ak sa opakuje veľké množstvo opakovaní. Masáž pomáha uvoľniť preťažené oblasti a zlepšiť flexibilitu.",
+            "Barre tréning kombinuje prvky baletu, pilatesu a silového tréningu. Cvičenie sa zameriava na izolované pohyby a vysoké množstvo opakovaní, čo vedie k posilneniu svalov a zlepšeniu flexibility. Používa sa pri ňom aj baletná tyč, ktorá poskytuje podporu pri vykonávaní cvikov. Vysoký dôraz sa kladie na kontrolu, presnosť a správne držanie tela, zameriava sa na spevnenie svalov dolných končatín, trupu a chrbta. Dlhodobé opakovanie malých pohybov môže viesť k únave a napätiu svalov, najmä v oblasti dolných končatín a chrbta. Masáže môžu pomôcť obnoviť pružnosť svalov a uvoľniť napätie."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "HIIT (High-Intensity Interval Training) je tréningová metóda, ktorá kombinuje krátke intervaly veľmi intenzívneho cvičenia s ešte kratšími fázami odpočinku alebo miernej aktivity. Tento druh tréningu pomáha rýchlo zvýšiť kondíciu, spáliť kalórie a zlepšiť kardiovaskulárne zdravie. Intervaly trvajú zvyčajne 20-30 sekúnd intenzívnej záťaže, striedané s 10-20 sekundami odpočinku. HIIT môže byť prispôsobený na rôzne typy cvičení: "
+              },
+              {
+                "text": "silové, kardio, bežecké alebo aj plavecké",
+                "italic": true
+              },
+              {
+                "text": ". HIIT môže spôsobovať zvýšené svalové napätie a únavu, najmä v dolných končatinách a v strede tela. Masáže môžu pomôcť pri regenerácii a prevencii svalovej bolesti."
+              }
+            ],
+            [
+              {
+                "text": "Tabata",
+                "bold": true
+              },
+              {
+                "text": " je "
+              },
+              {
+                "text": "forma HIIT,",
+                "italic": true
+              },
+              {
+                "text": " ktorá obsahuje špecifický formát: 20 sekúnd intenzívnej aktivity a 10 sekúnd odpočinku, opakované v 8 cykloch. Tento typ cvičenia je veľmi krátky, trvá len 4 minúty, ale je extrémne náročný. Zameriava sa na maximálny výkon v krátkom čase, často sa používa na spaľovanie tuku a zlepšenie anaeróbnej kondície. Cvičenci môžu trpieť svalovou únavou a zraneniami z preťaženia, najmä pri nesprávnom prevedení cvikov. Masáž môže urýchliť."
+              }
+            ],
+            [
+              {
+                "text": "Animal Flow",
+                "bold": true
+              },
+              {
+                "text": " je metóda cvičenia inšpirovaná pohybmi zvierat. Kombinuje prvky jogy, gymnastiky a kalisteniky. Tréning zahŕňa pohyby na všetkých štyroch končatinách, kde sa pracuje s vlastnou váhou tela. Je zameraný na posilnenie stredu tela, koordináciu, flexibilitu a mobilitu. Vysoký dôraz sa kladie na plynulosť pohybov a kontrolu nad telom. Využíva sa v športoch, ako je parkour, bojové umenia alebo tanec. Intenzívne zaťažovanie zápästí, ramien a trupu môže viesť k preťaženiu týchto oblastí. "
+              }
+            ],
+            [
+              {
+                "text": "EMS ",
+                "bold": true
+              },
+              {
+                "text": "(Elektro-myo-stimulácia) "
+              },
+              {
+                "text": "tréning",
+                "bold": true
+              },
+              {
+                "text": " je metóda, pri ktorej sa používajú elektrické impulzy na stimuláciu svalov počas cvičenia. Cvičenie s EMS umožňuje intenzívnejšiu kontrakciu svalov, čo vedie k rýchlejšiemu budovaniu sily a vytrvalosti. Absolvujú sa kratšie tréningy (20-30 minút), ktoré zodpovedajú dlhšiemu tradičnému cvičeniu. Používa sa v rehabilitácii, na budovanie svalstva a redukciu tuku. Po EMS tréningu môže nastať svalová bolesť alebo svalové kŕče, preto masáže pomáhajú zlepšiť cirkuláciu a urýchliť regeneráciu."
+              }
+            ],
+            [
+              {
+                "text": "Functional Training (Funkčný tréning)",
+                "bold": true
+              },
+              {
+                "text": " je metóda, ktorá sa zameriava na pohyby, ktoré napodobňujú každodenné činnosti. Cieľom je zlepšiť celkovú funkčnosť tela, vrátane koordinácie, stability, sily a flexibility. Tento druh tréningu často využíva cviky s vlastnou váhou, medicinbalmi, kettlebellmi alebo odporovými gumami. Zameriava sa na zlepšenie praktických pohybov (napr. zdvíhanie, tlačenie, ťahanie), pomáha zlepšovať držanie tela a  koordináciu celého tela. Funkčný tréning môže zaťažovať kĺby a svaly celého tela. Masáže môžu pomôcť predchádzať zraneniam a uvoľniť napätie v kľúčových oblastiach, ako sú chrbát, ramená a boky."
+              }
+            ],
+            [
+              {
+                "text": "Bodyweight Training (Cvičenie s vlastnou váhou) ",
+                "bold": true
+              },
+              {
+                "text": "– bodyweight tréning (kalistenika) je metóda, ktorá využíva len hmotnosť vlastného tela na posilňovanie svalov. Cvičenia ako "
+              },
+              {
+                "text": "kliky, drepy, výpady a zhyby",
+                "italic": true
+              },
+              {
+                "text": " sú základom tejto metódy. Výhodou tohto tréningu je, že sa dá cvičiť kdekoľvek a bez potreby vybavenia. Je to jeden z najprirodzenejších spôsobov tréningu, ktorý podporuje celkový pohybový aparát, zlepšuje celkovú silu, rovnováhu a vytrvalosť. Tento tréning často vedie k napätiu v kĺboch a svaloch, najmä ak sa opakuje veľké množstvo opakovaní. Masáž pomáha uvoľniť preťažené oblasti a zlepšiť flexibilitu."
+              }
+            ],
+            [
+              {
+                "text": "Barre tréning",
+                "bold": true
+              },
+              {
+                "text": " kombinuje prvky baletu, pilatesu a silového tréningu. Cvičenie sa zameriava na izolované pohyby a vysoké množstvo opakovaní, čo vedie k posilneniu svalov a zlepšeniu flexibility. Používa sa pri ňom aj baletná tyč, ktorá poskytuje podporu pri vykonávaní cvikov. Vysoký dôraz sa kladie na kontrolu, presnosť a správne držanie tela, zameriava sa na spevnenie svalov dolných končatín, trupu a chrbta. Dlhodobé opakovanie malých pohybov môže viesť k únave a napätiu svalov, najmä v oblasti dolných končatín a chrbta. Masáže môžu pomôcť obnoviť pružnosť svalov a uvoľniť napätie."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1412",
+          "kind": "text",
+          "paragraphs": [
+            "Zdravotné benefity nových metód cvičenia"
+          ]
+        },
+        {
+          "id": "p1413",
+          "kind": "text",
+          "items": [
+            "Všestranný rozvoj – nové metódy cvičenia často kombinujú silu, vytrvalosť, flexibilitu a koordináciu, čo zlepšuje celkovú fyzickú zdatnosť.",
+            "Psychická pohoda – mnohé metódy cvičenia (napr. Animal Flow, Barre) sú spojené s mindfulness alebo vedomou prítomnosťou, čo pomáha znižovať stres.",
+            "Zlepšenie mobility – cvičenia ako funkčný tréning alebo Animal Flow pomáhajú zlepšiť pohyblivosť a uvoľniť kĺby."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1416",
+          "kind": "text",
+          "paragraphs": [
+            "Riziká"
+          ]
+        },
+        {
+          "id": "p1417",
+          "kind": "text",
+          "items": [
+            "Preťaženie svalov a kĺbov – nesprávna technika alebo nedostatok regenerácie môže viesť k preťaženiu a zraneniam.",
+            "Svalová únava – intenzívne metódy cvičenia ako HIIT alebo Tabata môžu viesť k nadmernému svalovému napätiu alebo únave, ak sa neprijmú správne opatrenia na regeneráciu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1419",
+          "kind": "text",
+          "paragraphs": [
+            "Nové metódy cvičenia predstavujú pre telo rôzne výzvy, ktoré môžu viesť k preťaženiu, únave alebo zraneniam. Maséri môžu pomôcť športovcom a klientom z týchto tréningov pri regenerácii svalov (rýchlejšie zotavenie po náročných tréningoch), prevencii zranení (včasné zistenie svalového napätia alebo preťaženia, zlepšení flexibility a pohyblivosti (masáže môžu zvýšiť pružnosť svalov a uvoľniť stuhnuté kĺby, čo zlepšuje celkovú výkonnosť).",
+            "Výber metódy cvičenia",
+            "Každý človek má jedinečné potreby, schopnosti a ciele, ktoré ovplyvňujú to, aký typ cvičenia je pre neho najvhodnejší. Správny výber metódy cvičenia môže zlepšiť fyzickú kondíciu, posilniť svalstvo, zlepšiť psychickú pohodu a minimalizovať riziko zranení. Pri výbere metódy cvičenia je potrebné zvážiť niekoľko dôležitých faktorov, ktoré určujú, ktorá metóda je pre jednotlivca najvhodnejšia. Ciele cvičenia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nové metódy cvičenia predstavujú pre telo rôzne výzvy, ktoré môžu viesť k preťaženiu, únave alebo zraneniam. Maséri môžu pomôcť športovcom a klientom z týchto tréningov pri "
+              },
+              {
+                "text": "r",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "egenerácii svalov",
+                "italic": true
+              },
+              {
+                "text": " (rýchlejšie zotavenie po náročných tréningoch), "
+              },
+              {
+                "text": "prevencii zranení",
+                "italic": true
+              },
+              {
+                "text": " (včasné zistenie svalového napätia alebo preťaženia, "
+              },
+              {
+                "text": "zlepšení flexibility",
+                "italic": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "a pohyblivosti",
+                "italic": true
+              },
+              {
+                "text": " (masáže môžu zvýšiť pružnosť svalov a uvoľniť stuhnuté kĺby, čo zlepšuje celkovú výkonnosť)."
+              }
+            ],
+            [
+              {
+                "text": "Výber metódy cvičenia",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Každý človek má jedinečné potreby, schopnosti a ciele, ktoré ovplyvňujú to, aký typ cvičenia je pre neho najvhodnejší. Správny výber metódy cvičenia môže zlepšiť fyzickú kondíciu, posilniť svalstvo, zlepšiť psychickú pohodu a minimalizovať riziko zranení. Pri výbere metódy cvičenia je potrebné zvážiť niekoľko dôležitých faktorov, ktoré určujú, ktorá metóda je pre jednotlivca najvhodnejšia. "
+              },
+              {
+                "text": "Ciele cvičenia",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1422",
+          "kind": "text",
+          "items": [
+            "Zlepšenie kondície: ak je cieľom zlepšenie kardiovaskulárneho zdravia a kondície, vhodné sú metódy ako HIIT (High-Intensity Interval Training), behanie alebo plávanie.",
+            "Budovanie svalovej hmoty: pre zvýšenie svalovej hmoty sú vhodné silové cvičenia, ako je tréning s činkami, kalistenika alebo funkčný tréning.",
+            "Zlepšenie flexibility a mobility: joga, pilates a strečingové programy sú vhodné pre ľudí, ktorí chcú zvýšiť pružnosť svalov a pohyblivosť kĺbov.",
+            "Redukcia stresu a relaxácia: mindfulness, jóga alebo pomalé, vedomé pohyby môžu byť prospešné pre klientov, ktorí potrebujú znížiť stres a napätie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1426",
+          "kind": "text",
+          "paragraphs": [
+            "Fyzické schopnosti a obmedzenia",
+            "Kondičná úroveň: je dôležité prispôsobiť intenzitu cvičenia podľa aktuálnej kondície. Začínajúci športovci by mali začať s menej intenzívnymi metódami, zatiaľ čo pokročilí môžu vyskúšať náročnejšie tréningové režimy.",
+            "Zdravotné problémy: ľudia so zdravotnými obmedzeniami, napríklad srdcovými problémami, vysokým krvným tlakom alebo problémami s chrbticou, musia byť pri výbere metódy cvičenia opatrní. Špeciálne odporúčané metódy zahŕňajú terapeutické cvičenia, vodné aerobiky alebo nízke zaťaženie, ako je joga.",
+            "Vek: starší ľudia môžu potrebovať jemnejšie cvičenia, ktoré kladú menší dôraz na intenzitu, napríklad tai chi alebo rehabilitačné cvičenia.",
+            "Sedavý spôsob života: Pre tých, ktorí vedú sedavý spôsob života, je dôležité zahrnúť do tréningu cvičenia zamerané na zlepšenie pohyblivosti, ako je strečing alebo joga, a na zlepšenie kardiovaskulárneho systému.",
+            "Fyzicky náročné povolanie: Pre ľudí s fyzicky náročnými zamestnaniami môžu byť vhodné cvičenia zamerané na regeneráciu a posilnenie stredu tela, napríklad pilates alebo funkčný tréning.",
+            "Záujem o cvičenie: Ak klient nemá rád určité druhy cvičenia, napríklad posilňovanie v posilňovni, je vhodné hľadať alternatívy ako kalistenika alebo cvičenie v prírode. Dôležité je nájsť spôsob cvičenia, ktorý ho bude baviť.",
+            "Skupinové alebo individuálne cvičenie: Niektorí ľudia preferujú skupinové tréningy, ako sú lekcie zumby alebo spinningu, iní preferujú individuálny prístup, napríklad behanie alebo posilňovanie doma."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Kondičná úroveň",
+                "italic": true
+              },
+              {
+                "text": ":",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " je dôležité prispôsobiť intenzitu cvičenia podľa aktuálnej kondície. Začínajúci športovci by mali začať s menej intenzívnymi metódami, zatiaľ čo pokročilí môžu vyskúšať náročnejšie tréningové režimy."
+              }
+            ],
+            [
+              {
+                "text": "Zdravotné problémy",
+                "italic": true
+              },
+              {
+                "text": ":",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ľudia so zdravotnými obmedzeniami, napríklad srdcovými problémami, vysokým krvným tlakom alebo problémami s chrbticou, musia byť pri výbere metódy cvičenia opatrní. Špeciálne odporúčané metódy zahŕňajú terapeutické cvičenia, vodné aerobiky alebo nízke zaťaženie, ako je joga."
+              }
+            ],
+            [
+              {
+                "text": "Vek",
+                "italic": true
+              },
+              {
+                "text": ":",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " starší ľudia môžu potrebovať jemnejšie cvičenia, ktoré kladú menší dôraz na intenzitu, napríklad tai chi alebo rehabilitačné cvičenia."
+              }
+            ],
+            [
+              {
+                "text": "Sedavý spôsob života",
+                "italic": true
+              },
+              {
+                "text": ":",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " Pre tých, ktorí vedú sedavý spôsob života, je dôležité zahrnúť do tréningu cvičenia zamerané na zlepšenie pohyblivosti, ako je strečing alebo joga, a na zlepšenie kardiovaskulárneho systému."
+              }
+            ],
+            [
+              {
+                "text": "Fyzicky náročné povolanie",
+                "italic": true
+              },
+              {
+                "text": ":",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " Pre ľudí s fyzicky náročnými zamestnaniami môžu byť vhodné cvičenia zamerané na regeneráciu a posilnenie stredu tela, napríklad pilates alebo funkčný tréning."
+              }
+            ],
+            [
+              {
+                "text": "Záujem o cvičenie",
+                "italic": true
+              },
+              {
+                "text": ":",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " Ak klient nemá rád určité druhy cvičenia, napríklad posilňovanie v posilňovni, je vhodné hľadať alternatívy ako kalistenika alebo cvičenie v prírode. Dôležité je nájsť spôsob cvičenia, ktorý ho bude baviť."
+              }
+            ],
+            [
+              {
+                "text": "Skupinové alebo individuálne cvičenie",
+                "italic": true
+              },
+              {
+                "text": ":",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " Niektorí ľudia preferujú skupinové tréningy, ako sú lekcie zumby alebo spinningu, iní preferujú individuálny prístup, napríklad behanie alebo posilňovanie doma."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1434",
+          "kind": "text",
+          "paragraphs": [
+            "Vybrané metódy cvičenia",
+            "Aeróbne cvičenia, ako sú behanie, plávanie, cyklistika a tanec, sú zamerané na zlepšenie kardiovaskulárnej kondície. Pomáhajú zlepšovať činnosť srdca, znižovať telesný tuk a zlepšovať celkovú vytrvalosť, zlepšujú kondíciu a spaľovanie kalórií, zlepšujú činnosť srdca a pľúc. Cvičenia sú vhodné pre ľudí, ktorí chcú zlepšiť svoju vytrvalosť a znížiť telesnú hmotnosť.",
+            "Silový tréning zahŕňa cvičenia s váhami alebo vlastným telom, ako sú činky, kettlebell, alebo zhyby a kliky. Cieľom je budovanie svalovej hmoty, zvýšenie sily a zlepšenie metabolizmu. Posilňujú svaly a kosti, zvyšujú bazálny metabolizmus. Sú vhodné pre tých, ktorí chcú zvýšiť svalovú hmotu alebo zlepšiť svoju silu.",
+            "Funkčný tréning sa zameriava na pohyby, ktoré sú podobné tým, ktoré človek vykonáva v každodennom živote. Pomáha zlepšiť koordináciu, stabilitu a celkovú pohyblivosť. Zlepšuje celkovú funkčnosť tela, zvyšuje koordináciu a rovnováhu. Je vhodný pre ľudí, ktorí chcú zlepšiť svoju schopnosť vykonávať bežné každodenné činnosti.",
+            "Flexibilita a strečing sú cvičenia zamerané na zlepšenie rozsahu pohybu svalov a kĺbov. Joga a pilates patria medzi metódy, ktoré sa zameriavajú nielen na flexibilitu, ale aj na posilnenie stredu tela. Zlepšujú flexibilitu a mobilitu, znižujú riziko zranení. Sú vhodné pre ľudí, ktorí chcú zlepšiť pohyblivosť a vyhnúť sa zraneniam.",
+            "Mind-body cvičenia (cvičenia mysle a tela) – patrí tu joga, pilates, tai chi a iné metódy, ktoré sa zameriavajú na rovnováhu medzi fyzickým a duševným zdravím. Tieto metódy pomáhajú znížiť stres a zlepšiť celkovú psychickú pohodu. Zlepšujú mentálne zdravie, znižujú stres, zvyšujú flexibilitu a rovnováhu. Sú vhodné pre ľudí, ktorí hľadajú harmóniu medzi fyzickým a duševným zdravím.",
+            "Maséri môžu identifikovať potreby klienta (na základe zdravotného stavu klienta maséri odporučia vhodné formy cvičenia, ktoré pomôžu klientovi dosiahnuť jeho ciele a zlepšiť zdravie), zabrániť preťaženiu (pomôcť klientovi pochopiť, ktoré cviky môžu viesť k preťaženiu alebo zraneniu a ako cvičiť bezpečne), podporiť regeneráciu (ponuka regeneračných techník a masáži, ktoré pomôžu urýchliť zotavenie po náročnom cvičení)."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Aeróbne cvičenia,",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ako sú "
+              },
+              {
+                "text": "behanie, plávanie, cyklistika a tanec,",
+                "italic": true
+              },
+              {
+                "text": " sú zamerané na zlepšenie kardiovaskulárnej kondície. Pomáhajú zlepšovať činnosť srdca, znižovať telesný tuk a zlepšovať celkovú vytrvalosť, zlepšujú kondíciu a spaľovanie kalórií, zlepšujú činnosť srdca a pľúc. Cvičenia sú vhodné pre ľudí, ktorí chcú zlepšiť svoju vytrvalosť a znížiť telesnú hmotnosť."
+              }
+            ],
+            [
+              {
+                "text": "Silový tréning",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " zahŕňa cvičenia s váhami alebo vlastným telom, ako sú "
+              },
+              {
+                "text": "činky, kettlebell, alebo zhyby a kliky",
+                "italic": true
+              },
+              {
+                "text": ". Cieľom je budovanie svalovej hmoty, zvýšenie sily a zlepšenie metabolizmu. Posilňujú svaly a kosti, zvyšujú bazálny metabolizmus. Sú vhodné pre tých, ktorí chcú zvýšiť svalovú hmotu alebo zlepšiť svoju silu."
+              }
+            ],
+            [
+              {
+                "text": "Funkčný tréning",
+                "bold": true
+              },
+              {
+                "text": " sa zameriava na pohyby, ktoré sú podobné tým, ktoré človek vykonáva v každodennom živote. Pomáha zlepšiť koordináciu, stabilitu a celkovú pohyblivosť. Zlepšuje celkovú funkčnosť tela, zvyšuje koordináciu a rovnováhu. Je vhodný pre ľudí, ktorí chcú zlepšiť svoju schopnosť vykonávať bežné každodenné činnosti."
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Mind-body cvičenia (cvičenia mysle a tela) – patrí tu "
+              },
+              {
+                "text": "joga, pilates, tai chi",
+                "italic": true
+              },
+              {
+                "text": " a iné metódy, ktoré sa zameriavajú na rovnováhu medzi fyzickým a duševným zdravím. Tieto metódy pomáhajú znížiť stres a zlepšiť celkovú psychickú pohodu. Zlepšujú mentálne zdravie, znižujú stres, zvyšujú flexibilitu a rovnováhu. Sú vhodné pre ľudí, ktorí hľadajú harmóniu medzi fyzickým a duševným zdravím."
+              }
+            ],
+            [
+              {
+                "text": "Maséri môžu "
+              },
+              {
+                "text": "identifikovať potreby klienta",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (na základe zdravotného stavu klienta maséri odporučia vhodné formy cvičenia, ktoré pomôžu klientovi dosiahnuť jeho ciele a zlepšiť zdravie), "
+              },
+              {
+                "text": "zabrániť preťaženiu",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (pomôcť klientovi pochopiť, ktoré cviky môžu viesť k preťaženiu alebo zraneniu a ako cvičiť bezpečne), "
+              },
+              {
+                "text": "podporiť regeneráciu ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "(ponuka regeneračných techník a masáži, ktoré pomôžu urýchliť zotavenie po náročnom cvičení)."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

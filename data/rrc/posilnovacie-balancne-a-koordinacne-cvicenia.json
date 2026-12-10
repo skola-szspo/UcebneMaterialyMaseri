@@ -1,0 +1,2128 @@
+{
+  "id": "posilnovacie-balancne-a-koordinacne-cvicenia",
+  "title": "Posilňovacie, balančné a koordinačné cvičenia",
+  "lessons": [
+    {
+      "id": "p1143",
+      "title": "Gravitácia a vlastná hmotnosť tela pri posilňovaní",
+      "shortTitle": "Gravitácia a vlastná hmotnosť tela pri posilňovaní",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p1144",
+          "kind": "text",
+          "paragraphs": [
+            "Gravitácia je sila, ktorá pôsobí na všetky objekty s hmotnosťou a ťahá ich smerom k stredu Zeme. Pri cvičení so zameraním na vlastnú hmotnosť je gravitácia jednou z hlavných síl, ktorú prekonávame. Každá časť tela je pod vplyvom gravitácie. Keď vykonávame rôzne cviky, musíme prispôsobiť našu silu na jej prekonanie. Posilňovanie s vlastnou hmotnosťou (kalistenika) je jednou z najprirodzenejších foriem tréningu, pri ktorom využívame váhu svojho tela na prekonanie gravitácie. Tento druh cvičenia zahŕňa cviky ako sú kliky, drepy, zhyby alebo planky, kde je telo samo záťažou.",
+            "Výhody posilňovania s vlastnou hmotnosťou"
+          ]
+        },
+        {
+          "id": "p1146",
+          "kind": "text",
+          "items": [
+            "Zlepšuje koordináciu a rovnováhu – pri pohybe bez vonkajšej záťaže je potrebné udržiavať rovnováhu a kontrolovať svoje telo.",
+            "Celkové spevnenie tela – pri cvikoch zapájame viac svalových skupín naraz, čo vedie k celkovej sile a vytrvalosti.",
+            "Dostupnosť – nevyžaduje žiadne špeciálne vybavenie, čo ho robí dostupným kdekoľvek."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1149",
+          "kind": "text",
+          "paragraphs": [
+            "Pri posilňovaní s vlastnou hmotnosťou musíme brať do úvahy, ako rôzne polohy tela menia rozloženie síl gravitácie. Napríklad:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pri posilňovaní s vlastnou hmotnosťou musíme brať do úvahy, ako rôzne polohy tela menia rozloženie síl gravitácie. "
+              },
+              {
+                "text": "Napríklad:",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1150",
+          "kind": "text",
+          "items": [
+            "Kliky (push-upy): gravitácia ťahá telo nadol, a preto musíme použiť svaly hrudníka, ramien a tricepsov, aby sme prekonali túto silu a vytlačili telo nahor.",
+            "Drepy: gravitácia pôsobí na celé telo, pričom pri návrate z dolnej polohy do stoja aktivujeme hlavne svaly stehien, zadku a jadra (core).",
+            "Zhyby (pull-upy): pri zhyboch gravitácia pôsobí smerom nadol na celé telo, takže sa musíme spoľahnúť na silu hornej časti tela a ramien, aby sme telo zdvihli nahor. Veľmi dôležitá je správna technika. Ak sa cvik vykonáva nesprávne, môže viesť k preťaženiu niektorých svalových skupín alebo k poškodeniu kĺbov. Správna poloha tela v každom cviku zabezpečí, že svaly pracujú efektívne, minimalizuje sa riziko zranenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1153",
+          "kind": "text",
+          "paragraphs": [
+            "Kľúčové body správnej techniky",
+            "Udržujte správne držanie tela: ramená uvoľnené, brucho spevnené, chrbtica v neutrálnom postavení.",
+            "Kontrolujte pohyb: vyhýbajte sa rýchlym a nekontrolovaným pohybom. Každý pohyb by mal byť plynulý a pod kontrolou.",
+            "Dýchajte správne: nádych pri príprave, výdych pri najväčšej námahe (napr. pri tlačení tela nahor).",
+            "Gravitácia a vlastná hmotnosť sú základnými faktormi pri cvičení a posilňovaní. Naučiť sa, ako efektívne pracovať so svojím telom a gravitáciou, nám umožňuje vybudovať funkčnú silu, zlepšiť držanie tela a celkovú kondíciu. Pri dodržaní správnej techniky a porozumení mechanizmov, ktoré ovplyvňujú naše telo, môžeme dosiahnuť optimálne výsledky bez potreby externých záťaží."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Udržujte správne držanie tela:",
+                "italic": true
+              },
+              {
+                "text": " ramená uvoľnené, brucho spevnené, chrbtica v neutrálnom postavení."
+              }
+            ],
+            [
+              {
+                "text": "Kontrolujte pohyb:",
+                "italic": true
+              },
+              {
+                "text": " vyhýbajte sa rýchlym a nekontrolovaným pohybom. Každý pohyb by mal byť plynulý a pod kontrolou."
+              }
+            ],
+            [
+              {
+                "text": "Dýchajte správne:",
+                "italic": true
+              },
+              {
+                "text": " nádych pri príprave, výdych pri najväčšej námahe (napr. pri tlačení tela nahor)."
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1158",
+      "title": "Posilňovacie cvičenia s využitím vonkajšej záťaže",
+      "shortTitle": "Posilňovacie cvičenia s využitím vonkajšej záťaže",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p1159",
+          "kind": "text",
+          "paragraphs": [
+            "Posilňovanie s vonkajšou záťažou zahŕňa cvičenia, pri ktorých využívame externé pomôcky na zvýšenie odporu a náročnosti pohybu. Medzi najčastejšie využívané vonkajšie záťaže patria činky, kettlebell, medicinbal, odporové gumy, záťažové vesty či stroje v posilňovni. Použitie vonkajšej záťaže umožňuje cielene zaťažovať jednotlivé svalové skupiny a zvyšuje celkovú efektivitu tréningu. Vďaka rôznorodosti pomôcok je možné precvičiť telo komplexne a zároveň zamerať tréning na špecifické potreby každého jednotlivca.",
+            "Posilňovanie s vonkajšou záťažou prináša viacero výhod, ktoré prispievajú k celkovej fyzickej kondícii a sile."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Posilňovanie s vonkajšou záťažou zahŕňa cvičenia, pri ktorých využívame externé pomôcky na zvýšenie odporu a náročnosti pohybu. Medzi najčastejšie využívané vonkajšie záťaže patria "
+              },
+              {
+                "text": "činky, kettlebell, medicinbal, odporové gumy, záťažové vesty či stroje v posilňovni.",
+                "italic": true
+              },
+              {
+                "text": " Použitie vonkajšej záťaže umožňuje cielene zaťažovať jednotlivé svalové skupiny a zvyšuje celkovú efektivitu tréningu. Vďaka rôznorodosti pomôcok je možné precvičiť telo komplexne a zároveň zamerať tréning na špecifické potreby každého jednotlivca."
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p1161",
+          "kind": "text",
+          "items": [
+            "Zvýšenie svalovej sily a vytrvalosti – vonkajšia záťaž kladie na svaly väčšie nároky, čím podporuje ich rast a zlepšuje výdrž.",
+            "Lepšia kontrola nad progresom – postupné zvyšovanie záťaže umožňuje sledovať vývoj výkonu a prispôsobiť intenzitu cvičenia podľa individuálnych cieľov.",
+            "Zlepšenie stability a koordinácie – pri cvičení s externou záťažou dochádza k zapojeniu stabilizačných svalov, čo pomáha zlepšovať celkovú rovnováhu.",
+            "Zvýšenie metabolickej aktivity – tréning s ťažšími záťažami zrýchľuje metabolizmus a podporuje spaľovanie kalórií aj po skončení tréningu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1165",
+          "kind": "text",
+          "paragraphs": [
+            "Pri posilňovaní s vonkajšou záťažou môžeme využiť rôzne náčinie, ktoré ponúka odlišné formy zaťaženia a spôsobu precvičenia svalov."
+          ]
+        },
+        {
+          "id": "p1166",
+          "kind": "text",
+          "items": [
+            "Jednoručné činky (dumbbells): univerzálne a všestranné pomôcky na posilňovanie všetkých svalových skupín. Využívajú sa na cviky ako bicepsové zdvihy, tlak nad hlavu alebo rumunské mŕtve ťahy.",
+            "Kettlebell: guľovitá záťaž s rukoväťou, ktorá sa používa pri dynamických cvikoch ako swingy, drepy s tlakom či mŕtve ťahy. Kettlebell zlepšuje výbušnú silu a koordináciu.",
+            "Odporové gumy (resistance bands): pružné gumy poskytujú progresívny odpor počas pohybu, čím svaly pracujú počas celého rozsahu pohybu. Používajú sa na posilňovanie svalov, rehabilitáciu, mobilizačné cvičenia.",
+            "Medicinbal: záťažové lopty sú pomôckou na rozvoj sily, výbušnosti a koordinácie. Môžu sa používať pri hádzaní, zdvíhaní či rotáciách.",
+            "Záťažové vesty: vestu s hmotnosťou je možné použiť na zintenzívnenie bežných cvikov, ako sú drepy, kliky alebo výpady, čím sa zvyšuje náročnosť cvičenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1171",
+          "kind": "text",
+          "paragraphs": [
+            "Pri práci s vonkajšou záťažou je dôležité venovať pozornosť správnej technike a bezpečnosti. Nesprávne vykonávanie cvikov môže viesť k zraneniam, preťaženiu kĺbov alebo svalov.",
+            "Kľúčové zásady pre bezpečné cvičenie s vonkajšou záťažou",
+            "Kontrola pohybu: cvičenie vykonávajte plynulo, kontrolujte celý rozsah pohybu a vyhýbajte sa rýchlym či trhavým pohybom.",
+            "Správne držanie tela: udržujte spevnené jadro (core) a správne postavenie chrbtice, aby ste predišli zraneniam spodného chrbta.",
+            "Primeraná záťaž: začínajte s menšou záťažou a postupne ju zvyšujte, aby ste predišli preťaženiu svalov či zraneniam.",
+            "Dýchacia technika: správne dýchanie je nevyhnutné – nádych pri príprave na pohyb a výdych pri vykonávaní najväčšej námahy (napríklad pri vytláčaní činky nahor).",
+            "Základné cviky, ktoré môžeme zahrnúť do tréningu s vonkajšou záťažou"
+          ],
+          "paragraphRuns": [
+            [],
+            [],
+            [
+              {
+                "text": "Kontrola pohybu:",
+                "italic": true
+              },
+              {
+                "text": " cvičenie vykonávajte plynulo, kontrolujte celý rozsah pohybu a vyhýbajte sa rýchlym či trhavým pohybom."
+              }
+            ],
+            [
+              {
+                "text": "Správne držanie tela:",
+                "italic": true
+              },
+              {
+                "text": " udržujte spevnené jadro (core) a správne postavenie chrbtice, aby ste predišli zraneniam spodného chrbta."
+              }
+            ],
+            [
+              {
+                "text": "Primeraná záťaž:",
+                "italic": true
+              },
+              {
+                "text": " začínajte s menšou záťažou a postupne ju zvyšujte, aby ste predišli preťaženiu svalov či zraneniam."
+              }
+            ],
+            [
+              {
+                "text": "Dýchacia technika:",
+                "italic": true
+              },
+              {
+                "text": " správne dýchanie je nevyhnutné – nádych pri príprave na pohyb a výdych pri vykonávaní najväčšej námahy (napríklad pri vytláčaní činky nahor)."
+              }
+            ],
+            [
+              {
+                "text": "Základné cviky, ktoré môžeme zahrnúť do tréningu s vonkajšou záťažou",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1178",
+          "kind": "text",
+          "items": [
+            "Drepy s činkami: Stojíme s nohami na šírku ramien, držíme činky pri bokoch alebo na ramenách, spustíme sa do drepu a vrátime sa späť do stoja.",
+            "Mŕtvy ťah s kettlebellom: S kettlebellom medzi nohami sa zohneme v bokoch s mierne pokrčenými kolenami, chrbát rovný, uchopíme kettlebell a vytiahneme ho smerom nahor až do stoja.",
+            "Bicepsový zdvih s činkami: Držíme činky pri bokoch, dlane smerujú dopredu, a zdvihneme činky smerom k ramenám, pričom dbáme na spevnené lakte pri tele.",
+            "Tlak nad hlavu s činkami: Stojíme s nohami na šírku ramien, činky držíme pri ramenách a tlačíme ich smerom nad hlavu, potom kontrolovane spustíme späť k ramenám."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1182",
+          "kind": "text",
+          "paragraphs": [
+            "Posilňovacie cvičenia s vonkajšou záťažou sú efektívnym spôsobom, ako zlepšiť svalovú silu, vytrvalosť a celkovú kondíciu. Pri práci s externou záťažou je kľúčové dodržiavať správnu techniku a dbať na bezpečnosť, aby sa predišlo zraneniam a zabezpečili sa optimálne výsledky. Vonkajšie záťaže poskytujú rôznorodosť a možnosť prispôsobiť tréning podľa individuálnych potrieb."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1183",
+      "title": "Pozitíva a negatíva cvičení na posilňovacích strojoch",
+      "shortTitle": "Pozitíva a negatíva cvičení na posilňovacích strojoch",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p1184",
+          "kind": "text",
+          "paragraphs": [
+            "Posilňovacie stroje patria medzi populárne pomôcky na precvičenie svalov v posilňovniach a fitness centrách. Sú navrhnuté tak, aby umožnili vykonávať rôzne cviky so zameraním na konkrétne svalové skupiny. Stroje poskytujú stabilnú oporu pre telo, umožňujú kontrolovanejšie pohyby, čo môže byť výhodné pre začiatočníkov alebo ľudí, ktorí sa zotavujú po zraneniach.",
+            "Pozitíva"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Posilňovacie stroje",
+                "bold": true
+              },
+              {
+                "text": " patria medzi populárne pomôcky na precvičenie svalov v posilňovniach a fitness centrách. Sú navrhnuté tak, aby umožnili vykonávať rôzne cviky so zameraním na konkrétne svalové skupiny. Stroje poskytujú stabilnú oporu pre telo, umožňujú kontrolovanejšie pohyby, čo môže byť výhodné pre začiatočníkov alebo ľudí, ktorí sa zotavujú po zraneniach."
+              }
+            ],
+            [
+              {
+                "text": "Pozitíva",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1186",
+          "kind": "text",
+          "items": [
+            "Stabilita a podpora: stroje poskytujú pevnú oporu pre telo, čo minimalizuje riziko straty rovnováhy alebo nesprávneho pohybu, čo je užitočné pre začiatočníkov, ktorí ešte nemajú dostatočnú stabilitu a koordináciu.",
+            "Zameranie na konkrétne svaly: väčšina strojov je navrhnutá na izoláciu konkrétnych svalových skupín, čo umožňuje presné a kontrolované precvičenie týchto svalov bez nadmerného zapájania iných svalových skupín. Napríklad leg press (stroj na drepy) cieli na svaly dolných končatín bez veľkého zaťaženia chrbta.",
+            "Bezpečnosť pri zdvíhaní záťaží: stroje umožňujú bezpečne zdvíhať väčšie váhy, pretože pohyb je kontrolovaný a často vedený v pevnej dráhe. Toto znižuje riziko nesprávnej techniky, ktorá môže viesť k zraneniam.",
+            "Jednoduchosť použitia: väčšina strojov je intuitívnych a jednoduchých na použitie, čo je výhodou pre začiatočníkov alebo tých, ktorí nemajú skúsenosti s cvičením s voľnými váhami.",
+            "Zotavenie po zranení: stroje umožňujú precvičiť určité svalové skupiny bez nadmerného zaťaženia zranených oblastí. Poskytujú tiež podporu a kontrolu nad pohybom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1191",
+          "kind": "text",
+          "paragraphs": [
+            "Negatíva"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Negatíva",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1192",
+          "kind": "text",
+          "items": [
+            "Obmedzený rozsah pohybu: väčšina strojov vedie cvičenca v pevne stanovenej dráhe, čo môže obmedzovať prirodzený pohyb tela. Tento obmedzený rozsah pohybu môže viesť k nerovnomernému rozvoju svalov alebo k zníženiu funkčnosti svalových skupín, ktoré sú potrebné v reálnych životných situáciách.",
+            "Nedostatočné zapojenie stabilizačných svalov: na rozdiel od cvičení s voľnými váhami, stroje často nevyžadujú zapojenie stabilizačných svalov, ktoré sú potrebné na udržanie rovnováhy a koordinácie. Dlhodobé cvičenie iba na strojoch môže viesť k tomu, že stabilizačné svaly ostanú menej rozvinuté.",
+            "Jednostranné zameranie: stroje sú často zamerané na izolované svalové skupiny, čo môže viesť k nevyváženému rozvoju svalov.",
+            "Obmedzené variácie cvičení: stroje ponúkajú obmedzený počet cvičení v porovnaní s voľnými váhami, kde je možné vytvoriť veľké množstvo variácií cvikov. Pre pokročilých cvičencov môže byť cvičenie na strojoch monotónne a nepostačujúce na ďalší progres.",
+            "Závislosť na vybavení: stroje sú veľké a často drahé, čo znamená, že sú dostupné len v špeciálne vybavených priestoroch, ako sú posilňovne. To môže byť nevýhodou pre ľudí, ktorí preferujú cvičenie doma alebo v prírode."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1197",
+          "kind": "text",
+          "paragraphs": [
+            "Cvičenie na strojoch môže byť vhodné pre určité situácie a typy cvičencov."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Cvičenie na strojoch môže byť vhodné "
+              },
+              {
+                "text": "pre určité situácie a typy cvičencov.",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1198",
+          "kind": "text",
+          "items": [
+            "Začiatočníci: ľudia, ktorí sú noví v posilňovaní, môžu profitovať zo strojov, pretože im umožňujú naučiť sa základné pohyby bez nutnosti zložitej techniky.",
+            "Zotavenie po zranení: pre osoby, ktoré sa zotavujú zo zranení alebo majú určité fyzické obmedzenia, stroje poskytujú bezpečnú formu cvičenia s kontrolovanými pohybmi.",
+            "Izolácia svalov: ak je cieľom precvičiť alebo spevniť konkrétnu svalovú skupinu (napr. kvadricepsy, tricepsy), stroje môžu byť efektívnym riešením."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1201",
+          "kind": "text",
+          "paragraphs": [
+            "Cvičenie na posilňovacích strojoch má svoje výhody najmä pre začiatočníkov, ľudí s obmedzenou koordináciou alebo pre tých, ktorí sa zotavujú po zranení. Stroje ponúkajú bezpečný a kontrolovaný spôsob cvičenia umožňujúci zamerať sa na konkrétne svaly. Na druhej strane, dlhodobé používanie strojov bez doplnkových cvičení môže viesť k nedostatočnému rozvoju stabilizačných svalov a funkčných pohybov."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1202",
+      "title": "Tréning v posilňovni",
+      "shortTitle": "Tréning v posilňovni",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p1203",
+          "kind": "text",
+          "paragraphs": [
+            "Posilňovňa je miesto vybavené rôznymi nástrojmi a strojmi na zlepšenie fyzickej kondície, sily a vytrvalosti. Tréning v posilňovni zahŕňa rôzne formy cvičení s použitím voľných váh, posilňovacích strojov, odporových gum a vlastnej váhy tela. Je to komplexný prístup k budovaniu svalovej sily, zlepšeniu fyzickej zdatnosti a prevencii zranení.",
+            "Základné princípy tréningu v posilňovni",
+            "Postupné zaťažovanie (progressive overload) – základný princíp silového tréningu, ktorý znamená postupné zvyšovanie záťaže na svaly, aby sa zlepšila ich sila a vytrvalosť. To sa dosahuje zvyšovaním hmotnosti, počtu opakovaní alebo intenzity cvičenia.",
+            "Špecifickosť tréningu (specificity) – tréning by mal byť navrhnutý tak, aby zodpovedal cieľom a potrebám cvičenca. Pre masérov je dôležité vedieť, že rôzne cviky a metódy môžu byť zamerané na špecifické svalové skupiny alebo pohyby potrebné pre každodenné aktivity alebo šport.",
+            "Vyváženosť (balance) – tréningový program by mal zahŕňať cviky na všetky hlavné svalové skupiny, aby sa predišlo svalovej nerovnováhe, ktorá môže viesť k zraneniam. Cvičenie by malo zahŕňať svaly horných a dolných končatín, jadra tela (core), chrbta a hrudníka.",
+            "Regenerácia – dostatočný odpočinok medzi tréningami je nevyhnutný pre obnovenie svalov a zlepšenie výkonu. Preťaženie bez regenerácie môže viesť k vyhoreniu a zraneniam.",
+            "Typy cvičení v posilňovni",
+            "a) Cvičenia s voľnými váhami – použitie činiek, jednoručiek, kettlebellov a barbells. Voľné váhy umožňujú väčší rozsah pohybu a vyžadujú zapojenie stabilizačných svalov, čo podporuje funkčný rozvoj sily."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Základné princípy tréningu v posilňovni",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              {
+                "text": "Typy cvičení v posilňovni",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "a) Cvičenia s voľnými váhami",
+                "italic": true
+              },
+              {
+                "text": " – použitie činiek, jednoručiek, kettlebellov a barbells. Voľné váhy umožňujú väčší rozsah pohybu a vyžadujú zapojenie stabilizačných svalov, čo podporuje funkčný rozvoj sily."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1212",
+          "kind": "text",
+          "paragraphs": [
+            "Príklady"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príklady",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1213",
+          "kind": "text",
+          "items": [
+            "Drepy s činkou: posilňujú dolné končatiny, najmä kvadricepsy, hamstringy a sedacie svaly.",
+            "Mŕtvy ťah: posilňuje chrbát, jadro tela a dolné končatiny.",
+            "Tlaky na lavičke: precvičujú prsia, ramená a tricepsy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1216",
+          "kind": "text",
+          "paragraphs": [
+            "b) Cvičenia na posilňovacích strojoch – stroje ponúkajú vedený pohyb a poskytujú stabilitu, čo je užitočné pre začiatočníkov alebo pre tých, ktorí chcú cieliť na konkrétne svalové skupiny. Stroje môžu byť menej náročné na techniku a znižujú riziko zranenia pri nesprávnom držaní tela.",
+            "Príklady"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "b) Cvičenia na posilňovacích strojoch",
+                "italic": true
+              },
+              {
+                "text": " – stroje ponúkajú vedený pohyb a poskytujú stabilitu, čo je užitočné pre začiatočníkov alebo pre tých, ktorí chcú cieliť na konkrétne svalové skupiny. Stroje môžu byť menej náročné na techniku a znižujú riziko zranenia pri nesprávnom držaní tela."
+              }
+            ],
+            [
+              {
+                "text": "Príklady",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1218",
+          "kind": "text",
+          "items": [
+            "Leg press: cieľom sú svaly dolných končatín (kvadricepsy, hamstringy, lýtka).",
+            "Lat pulldown: precvičuje chrbtové svaly, hlavne široký sval chrbtový (latissimus dorsi).",
+            "Chest press: precvičuje prsia, ramená a tricepsy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1221",
+          "kind": "text",
+          "paragraphs": [
+            "c) Cvičenia s vlastnou hmotnosťou – tieto cviky sú jednoduché, efektívne a často nevyžadujú žiadne špeciálne vybavenie. Posilňujú telo a rozvíjajú funkčnú silu.",
+            "Príklady"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "c) Cvičenia s vlastnou hmotnosťou",
+                "italic": true
+              },
+              {
+                "text": " – tieto cviky sú jednoduché, efektívne a často nevyžadujú žiadne špeciálne vybavenie. Posilňujú telo a rozvíjajú funkčnú silu."
+              }
+            ],
+            [
+              {
+                "text": "Príklady",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1223",
+          "kind": "text",
+          "items": [
+            "Kliky: precvičujú prsia, ramená a tricepsy.",
+            "Drepy: posilňujú dolné končatiny a jadro tela.",
+            "Plank: aktivuje svaly jadra tela, ramená a spodný chrbát."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1226",
+          "kind": "text",
+          "paragraphs": [
+            "Výhody tréningu v posilňovni"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Výhody tréningu v posilňovni",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1227",
+          "kind": "text",
+          "items": [
+            "Zlepšenie sily a vytrvalosti: pravidelný tréning vedie k zvýšeniu svalovej hmoty, sily a vytrvalosti, čo je nevyhnutné pre zlepšenie celkovej fyzickej výkonnosti.",
+            "Prevencia zranení: posilňovanie svalov okolo kĺbov a zlepšovanie stability znižuje riziko zranení v bežnom živote alebo pri športových aktivitách.",
+            "Zlepšenie metabolizmu: tréning s váhami zvyšuje bazálny metabolizmus, čo podporuje spaľovanie kalórií.",
+            "Psychická odolnosť: tréning v posilňovni prispieva k zlepšeniu sebavedomia a psychickej pohody, uvoľňuje endorfíny a znižuje stres."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1231",
+          "kind": "text",
+          "paragraphs": [
+            "Riziká spojené s tréningom v posilňovni"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Riziká spojené s tréningom v posilňovni",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1232",
+          "kind": "text",
+          "items": [
+            "Nesprávna technika: nesprávne vykonávanie cvikov môže viesť k preťaženiu svalov, kĺbov a šliach, čo môže spôsobiť zranenia. Dôležité je naučiť sa správnu techniku pod dohľadom trénera alebo inštruktora.",
+            "Pretrénovanie: nadmerné cvičenie bez dostatočnej regenerácie môže viesť k pretrénovaniu, čo sa prejavuje únavou, zníženým výkonom alebo dokonca zraneniami.",
+            "Nerovnomerný tréning: zameranie sa iba na určité svalové skupiny (napríklad iba na hornú časť tela) môže viesť k svalovej nerovnováhe, čo môže ovplyvniť držanie tela a funkčnosť pohybov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1235",
+          "kind": "text",
+          "paragraphs": [
+            "Správna technika a bezpečnosť v posilňovni"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Správna technika a bezpečnosť v posilňovni",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1236",
+          "kind": "text",
+          "items": [
+            "Rozcvička: pred každým tréningom je dôležité vykonať dynamickú rozcvičku, ktorá zahŕňa ľahké kardiocvičenie a dynamické strečingové cvičenia na zahriatie svalov.",
+            "Správne dýchanie: pri vykonávaní silových cvikov je potrebné dýchať plynule – nádych pri príprave na pohyb, výdych pri maximálnej námahe.",
+            "Postupné zvyšovanie záťaže: nikdy nezačínajte s príliš ťažkými váhami. Je dôležité začať s nižšou záťažou a postupne ju zvyšovať, aby ste predišli zraneniam.",
+            "Regenerácia: po náročnom tréningu sú dôležité odpočinkové dni, aby sa svaly mohli zotaviť a regenerovať."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1240",
+          "kind": "text",
+          "paragraphs": [
+            "Tréning v posilňovni je efektívny spôsob, ako zlepšiť fyzickú kondíciu, silu a zdravie svalov. Správne navrhnutý tréningový plán by mal byť vyvážený, zahŕňať všetky hlavné svalové skupiny a umožniť dostatočnú regeneráciu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1241",
+      "title": "Cvičenia na nestabilných plošinách",
+      "shortTitle": "Cvičenia na nestabilných plošinách",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p1242",
+          "kind": "text",
+          "paragraphs": [
+            "Nestabilné plošiny, ako napríklad bosu lopty, balančné podložky, wobble boardy či rôzne balančné disky, sú využívané v tréningoch na zlepšenie stability, rovnováhy a funkčnej sily. Cvičenia na týchto pomôckach sú určené pre rôzne úrovne zdatnosti a sú vhodné pre športovcov, rehabilitáciu po zranení, ale aj pre zlepšenie dennej funkčnosti pohybového aparátu. Cvičenia na nestabilných plošinách zlepšujú stabilizáciu kĺbov, aktiváciu svalov hlbokého stabilizačného systému a podporujú prevenciu pred zraneniami.",
+            "Význam cvičení na nestabilných plošinách",
+            "Aktivácia hlbokých svalov (core) – cvičenia na nestabilných povrchoch vyžadujú zapojenie hlbokých stabilizačných svalov, ako sú priečny brušný sval (transversus abdominis), svaly panvového dna a multifidi (hlboké svaly pozdĺž chrbtice). Tieto svaly sú dôležité pre správne držanie tela a prevenciu zranení chrbtice.",
+            "Zlepšenie rovnováhy a koordinácie – keďže plošina vytvára nestabilitu, telo musí neustále upravovať svoje postavenie, aby udržalo rovnováhu. To zlepšuje propriocepciu (schopnosť vnímať polohu tela v priestore) a zlepšuje koordináciu pohybov.",
+            "Zvýšenie svalovej sily a vytrvalosti – pri cvičení na nestabilných plošinách sa zvyšuje náročnosť cvikov, pretože svaly musia pracovať intenzívnejšie, aby telo udržali stabilné. Tým sa zvyšuje svalová sila a vytrvalosť.",
+            "Prevencia zranení – zlepšenie stability a rovnováhy pomáha predchádzať zraneniam, najmä pri športových aktivitách alebo náročnej fyzickej činnosti. Stabilné kĺby a pevné svaly sú menej náchylné na zranenia (vyvrtnutia, pády alebo natiahnutie svalov).",
+            "Typy cvičení na nestabilných plošinách",
+            "a) Cvičenia na bosu lopte"
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Význam cvičení na nestabilných plošinách",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              {
+                "text": "Typy cvičení na nestabilných plošinách",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "a)",
+                "italic": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "Cvičenia na bosu lopte",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1250",
+          "kind": "text",
+          "items": [
+            "Drepy na bosu lopte: stojte na plochej strane lopty, s nohami na šírku ramien. Pomaly sa spúšťajte do drepu a udržiavajte rovnováhu. Tento cvik posilňuje dolné končatiny a zlepšuje stabilitu kolien a členkov.",
+            "Plank na bosu lopte: predlaktia položte na plochú stranu lopty a vykonávajte plank (dosku). Tento cvik aktivuje svaly jadra a stabilizuje ramená."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1252",
+          "kind": "text",
+          "paragraphs": [
+            "b) Cvičenia na balančných podložkách (balance pads)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "b) Cvičenia na balančných podložkách (balance pads)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1253",
+          "kind": "text",
+          "items": [
+            "Výpady na balančnej podložke: položte jednu nohu na podložku a vykonávajte výpady. Cvik posilňuje svaly dolných končatín a zlepšuje stabilitu bedrových kĺbov.",
+            "Jednonožný drep: stojte na jednej nohe na podložke a pomaly vykonávajte drepy. Týmto cvičením posilníte stehenné a lýtkové svaly a zlepšíte propriocepciu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1255",
+          "kind": "text",
+          "paragraphs": [
+            "c) Cvičenia na wobble boarde (nestabilná doska)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "c) Cvičenia na wobble boarde (nestabilná doska)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1256",
+          "kind": "text",
+          "items": [
+            "Státie na wobble boarde: postavte sa na dosku s nohami na šírku ramien. Pokúste sa udržať rovnováhu bez toho, aby sa okraje dosky dotýkali podlahy. Cvik zlepšuje rovnováhu a stabilitu dolných končatín.",
+            "Kliky na wobble boarde: ruky položte na dosku a vykonávajte kliky. Cvik posilňuje ramená, prsia a tricepsy, pričom zlepšuje stabilitu ramien."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1258",
+          "kind": "text",
+          "paragraphs": [
+            "Výhody"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Výhody ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1259",
+          "kind": "text",
+          "items": [
+            "Komplexné zapojenie svalov: na rozdiel od klasických stabilných cvičení, nestabilné plošiny vyžadujú zapojenie viacerých svalových skupín naraz, čo vedie k celkovému posilneniu tela.",
+            "Zlepšenie svalovej koordinácie a synchronizácie: nestabilita núti svaly pracovať spoločne, čo zlepšuje koordináciu a efektivitu pohybu.",
+            "Zlepšenie stability kĺbov: cvičenia zamerané na kĺby, ako sú členky, kolená a ramená, pomáhajú zlepšiť ich stabilitu a tým predchádzať zraneniam.",
+            "Variabilita tréningu: použitie nestabilných plošín prináša do tréningu nové podnety a zvyšuje jeho variabilitu, čo môže byť motivujúce a zabraňuje monotónnosti."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1263",
+          "kind": "text",
+          "paragraphs": [
+            "Nevýhody a riziká"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nevýhody a riziká ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1264",
+          "kind": "text",
+          "items": [
+            "Zvýšené riziko pádu: pri nesprávnom vykonávaní cvikov alebo nedostatočnej stabilite môže byť cvičenie na nestabilných plošinách nebezpečné a viesť k pádu. Preto je dôležité začínať s jednoduchšími cvikmi a postupne zvyšovať náročnosť.",
+            "Náročnosť na koordináciu: pre začiatočníkov môžu byť tieto cvičenia náročné na zvládnutie, preto je dôležité vykonávať ich pod dohľadom inštruktora alebo trénera.",
+            "Preťaženie svalov a kĺbov: nadmerné používanie nestabilných plošín môže viesť k preťaženiu niektorých svalových skupín, najmä ak sa používajú nesprávne techniky alebo nie je dostatočná regenerácia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1267",
+          "kind": "text",
+          "paragraphs": [
+            "Odporúčania pre bezpečné cvičenie na nestabilných plošinách"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Odporúčania pre bezpečné cvičenie na nestabilných plošinách",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1268",
+          "kind": "text",
+          "items": [
+            "Postupnosť: začnite s jednoduchými cvičeniami a postupne zvyšujte náročnosť, keď si zvyknete na nestabilný povrch.",
+            "Správna technika: dôrazne dbajte na správne držanie tela a techniku vykonávania cvikov. Nesprávna technika môže viesť k zraneniam.",
+            "Asistencia pri cvičení: ak ste začiatočník, odporúča sa mať asistenciu v podobe trénera alebo inštruktora, aby vám pomohol udržať rovnováhu a správne vykonať cvičenie.",
+            "Regenerácia: po náročných tréningoch je dôležité venovať pozornosť regenerácii svalov a kĺbov, aby sa predišlo zraneniam a preťaženiu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1272",
+          "kind": "text",
+          "paragraphs": [
+            "Cvičenia na nestabilných plošinách sú účinným spôsobom, ako zlepšiť stabilitu, koordináciu a svalovú silu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1273",
+      "title": "Cvičenia s elastickými materiálmi",
+      "shortTitle": "Cvičenia s elastickými materiálmi",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p1274",
+          "kind": "text",
+          "paragraphs": [
+            "Cvičenia s elastickými materiálmi (odporové gumy, expanderi, therabandy) predstavujú jednoduchý, efektívny spôsob tréningu, ktorý sa dá prispôsobiť rôznym úrovniam zdatnosti a rehabilitačným potrebám. Pomôcky sa využívajú na zlepšenie sily, flexibility, mobility a stability svalov a kĺbov. Sú ľahko prenosné, cenovo dostupné, môžu byť použité prakticky kdekoľvek.",
+            "Význam cvičení",
+            "Variabilný odpor – odporové gumy poskytujú variabilný odpor – čím viac je guma natiahnutá, tým väčší odpor kladie. Tento dynamický odpor podporuje svaly, aby pracovali v celom rozsahu pohybu, čo zlepšuje silu a kontrolu.",
+            "Zlepšenie sily a vytrvalosti – cvičenia s elastickými materiálmi sú skvelé na budovanie svalovej sily a vytrvalosti. Pomáhajú posilňovať malé stabilizačné svaly, ktoré môžu byť prehliadané pri cvičení s tradičnými závažiami.",
+            "Zvýšenie flexibility a mobility – gumy sa používajú aj pri dynamickom a statickom strečingu, čo pomáha zlepšovať flexibilitu a rozsah pohybu v kĺboch.",
+            "Jednoduchosť použitia – cvičenia s elastickými materiálmi sú vhodné pre všetky úrovne zdatnosti, od začiatočníkov až po pokročilých. Vzhľadom na ich nízku záťaž na kĺby sú ideálne aj pre rehabilitačných pacientov a starších ľudí.",
+            "Typy elastických materiálov",
+            "a) Odporové gumy (Resistance bands) sú k dispozícii v rôznych úrovniach odporu, označené farbami, od ľahkého po ťažký odpor. Sú vhodné na rôzne typy cvičení, ako sú cviky na horné končatiny, dolné končatiny, či core."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Význam cvičení ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Variabilný odpor",
+                "italic": true
+              },
+              {
+                "text": " – odporové gumy poskytujú variabilný odpor – čím viac je guma natiahnutá, tým väčší odpor kladie. Tento dynamický odpor podporuje svaly, aby pracovali v celom rozsahu pohybu, čo zlepšuje silu a kontrolu."
+              }
+            ],
+            [
+              {
+                "text": "Zlepšenie sily a vytrvalosti",
+                "italic": true
+              },
+              {
+                "text": " – cvičenia s elastickými materiálmi sú skvelé na budovanie svalovej sily a vytrvalosti. Pomáhajú posilňovať malé stabilizačné svaly, ktoré môžu byť prehliadané pri cvičení s tradičnými závažiami."
+              }
+            ],
+            [
+              {
+                "text": "Zvýšenie flexibility a mobility",
+                "italic": true
+              },
+              {
+                "text": " – gumy sa používajú aj pri dynamickom a statickom strečingu, čo pomáha zlepšovať flexibilitu a rozsah pohybu v kĺboch."
+              }
+            ],
+            [
+              {
+                "text": "Jednoduchosť použitia",
+                "italic": true
+              },
+              {
+                "text": " – cvičenia s elastickými materiálmi sú vhodné pre všetky úrovne zdatnosti, od začiatočníkov až po pokročilých. Vzhľadom na ich nízku záťaž na kĺby sú ideálne aj pre rehabilitačných pacientov a starších ľudí."
+              }
+            ],
+            [
+              {
+                "text": "Typy elastických materiálov",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "a) Odporové gumy (Resistance bands)",
+                "italic": true
+              },
+              {
+                "text": " sú k dispozícii v rôznych úrovniach odporu, označené farbami, od ľahkého po ťažký odpor. Sú vhodné na rôzne typy cvičení, ako sú cviky na horné končatiny, dolné končatiny, či core."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1283",
+          "kind": "text",
+          "paragraphs": [
+            "b) Expanderi (Tube resistance bands) poskytujú možnosť pohodlného uchopenia pri vykonávaní ťahových cvikov, ako sú prítahy alebo rozpažovanie. Sú skvelé na posilnenie chrbta, ramien a horných končatín.",
+            "c) Therabandy sú ploché a elastické, často sa využívajú v rehabilitácii a fyzioterapii na zlepšenie mobility a sily. Sú veľmi flexibilné a možno ich ľahko prispôsobiť rôznym cvikom.",
+            "Cvičenia pre horné končatiny"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "b) Expanderi (Tube resistance bands)",
+                "italic": true
+              },
+              {
+                "text": " poskytujú možnosť pohodlného uchopenia pri vykonávaní ťahových cvikov, ako sú prítahy alebo rozpažovanie. Sú skvelé na posilnenie chrbta, ramien a horných končatín."
+              }
+            ],
+            [
+              {
+                "text": "c) Therabandy",
+                "italic": true
+              },
+              {
+                "text": " sú ploché a elastické, často sa využívajú v rehabilitácii a fyzioterapii na zlepšenie mobility a sily. Sú veľmi flexibilné a možno ich ľahko prispôsobiť rôznym cvikom."
+              }
+            ],
+            [
+              {
+                "text": "Cvičenia pre horné končatiny",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1286",
+          "kind": "text",
+          "items": [
+            "Prítahy odporovej gumy k telu (Rows): pripevnením gumy na pevnú podporu a ťahaním rukovätí k telu zapojíte chrbtové svaly, ramená a bicepsy. Pomáha zlepšiť držanie tela a stabilitu hornej časti chrbta.",
+            "Rozpažovanie s gumou (Lateral raises): držte gumu pred sebou oboma rukami a pomaly rozťahujte ruky do strán. Tento cvik posilňuje svaly ramien a hornú časť chrbta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1288",
+          "kind": "text",
+          "paragraphs": [
+            "Cvičenia pre dolné končatiny"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Cvičenia pre dolné končatiny",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1289",
+          "kind": "text",
+          "items": [
+            "Drepy s odporovou gumou (Squats with resistance band): položte odporovú gumu nad kolená a vykonávajte drepy. Guma vytvára odpor, ktorý zapája sedacie svaly a svaly stehien. Tento cvik zlepšuje stabilitu kolien a bedrových kĺbov.",
+            "Bočný výpad s gumou (Side steps with resistance band): umiestnite gumu nad kolená a vykonávajte bočné kroky. Týmto cvikom posilníte sedacie svaly, bedrá a svaly nôh."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1291",
+          "kind": "text",
+          "paragraphs": [
+            "Cvičenia pre jadro tela (Core)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Cvičenia pre jadro tela (Core)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1292",
+          "kind": "text",
+          "items": [
+            "Rotácie trupu s expanderom (Rotational twists): pripevnite expander na pevnú podporu vo výške trupu a držte rúčky oboma rukami. Otočte trup do strany, čím posilňujete šikmé brušné svaly a stabilitu jadra.",
+            "Plank s therabandom (Plank with resistance band): pripevnite theraband okolo zápästí a udržiavajte plankovú pozíciu. Guma vytvára odpor, čo núti ramená a jadro pracovať intenzívnejšie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1294",
+          "kind": "text",
+          "paragraphs": [
+            "Výhody"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Výhody ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1295",
+          "kind": "text",
+          "items": [
+            "Bezpečnosť a nízke riziko zranení: cvičenia sú menej náročné na kĺby a svaly, než cvičenia so závažiami. To ich robí ideálnymi pre ľudí s oslabeným pohybovým aparátom alebo tých, ktorí sa zotavujú zo zranení.",
+            "Prenositeľnosť a dostupnosť: elastické materiály sú ľahko prenosné a dajú sa použiť takmer kdekoľvek – doma, v posilňovni, na dovolenke, čo umožňuje pravidelný tréning.",
+            "Funkčný tréning: gumy pomáhajú zlepšovať pohyby a silu v každodennom živote. Tréning odporovými gumami zapája viacero svalových skupín naraz, čím sa podporuje rozvoj celkovej koordinácie a sily."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1298",
+          "kind": "text",
+          "paragraphs": [
+            "Nevýhody a riziká"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nevýhody a riziká ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1299",
+          "kind": "text",
+          "items": [
+            "Obmedzený rozsah odporu: gumy majú obmedzený rozsah odporu. Pre pokročilých cvičencov môže byť tento odpor nedostatočný na dosiahnutie maximálnej svalovej hypertrofie.",
+            "Opotrebenie materiálu: elastické materiály sa postupom času a používaním môžu opotrebovať alebo pretrhnúť. Je dôležité pravidelne kontrolovať stav gumy, aby sa predišlo zraneniam spôsobeným prasknutím počas cvičenia.",
+            "Nesprávna technika: rovnako ako pri iných cvičeniach, nesprávna technika môže viesť k zraneniam. Preto je dôležité sa naučiť správne vykonávať cviky pod dohľadom inštruktora alebo fyzioterapeuta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1302",
+          "kind": "text",
+          "paragraphs": [
+            "Odporúčania pre bezpečné cvičenie s elastickými materiálmi"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Odporúčania pre bezpečné cvičenie s elastickými materiálmi",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1303",
+          "kind": "text",
+          "items": [
+            "Správna technika: pri každom cvičení dbajte na správne vykonanie cviku, aby ste predišli preťaženiu svalov alebo kĺbov.",
+            "Postupné zvyšovanie odporu: začnite s ľahšími gumami, postupne zvyšujte odpor.",
+            "Kontrola gumy: pred každým tréningom skontrolujte stav gumy, či nie je poškodená alebo prasknutá.",
+            "Rozcvička a zahriatie: pred začatím tréningu s elastickými materiálmi sa vždy rozcvičte, aby ste pripravili svaly a kĺby na záťaž."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1307",
+          "kind": "text",
+          "paragraphs": [
+            "Cvičenia s elastickými materiálmi sú efektívnym spôsobom, ako posilniť svaly, zlepšiť stabilitu, flexibilitu a mobilitu, a to bez nutnosti používania ťažkých závaží."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1308",
+      "title": "Bodybuilding, Body toning",
+      "shortTitle": "Bodybuilding, Body toning",
+      "level": 2,
+      "number": 7,
+      "blocks": [
+        {
+          "id": "p1309",
+          "kind": "text",
+          "paragraphs": [
+            "Bodybuilding a body toning sú dva prístupy k fyzickému tréningu, ktoré majú za cieľ zlepšiť vzhľad tela, svalový tonus a fyzickú silu. Bodybuilding – budovanie svalovej hmoty a hypertrofiu, body toning – zlepšenie svalovej definície a spevnenie tela, bez výrazného nárastu svalovej hmoty. Izolované cviky sú zamerané na jednu svalovú skupinu (napr. bicepsový zdvih na posilnenie bicepsov). Komplexné cviky zapájajú viacero svalových skupín naraz.",
+            "Bodybuilding je špecializovaná forma cvičenia zameraná na zvýšenie svalovej hmoty a hypertrofiu pomocou štruktúrovaného tréningového plánu a stravy. Hlavným cieľom je zvýšiť veľkosť a symetriu svalových skupín, čo sa dosahuje kombináciou:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Bodybuilding",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "body toning",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " sú dva prístupy k fyzickému tréningu, ktoré majú za cieľ zlepšiť vzhľad tela, svalový tonus a fyzickú silu. "
+              },
+              {
+                "text": "Bodybuilding",
+                "italic": true
+              },
+              {
+                "text": " – budovanie svalovej hmoty a hypertrofiu, body"
+              },
+              {
+                "text": " toning",
+                "italic": true
+              },
+              {
+                "text": " – zlepšenie svalovej definície a spevnenie tela, bez výrazného nárastu svalovej hmoty. "
+              },
+              {
+                "text": "Izolované cviky",
+                "italic": true
+              },
+              {
+                "text": " sú zamerané na jednu svalovú skupinu (napr. bicepsový zdvih na posilnenie bicepsov). "
+              },
+              {
+                "text": "Komplexné cviky",
+                "italic": true
+              },
+              {
+                "text": " zapájajú viacero svalových skupín naraz."
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p1311",
+          "kind": "text",
+          "items": [
+            "Rezistentného tréningu: využíva váhy, činky, stroje a odporové gumy, ktoré vytvárajú záťaž pre svaly, čo vedie k ich adaptácii a rastu.",
+            "Špecifickej stravy: bodybuilderi často sledujú striktnú diétu s vysokým obsahom bielkovín, aby podporili regeneráciu a rast svalov.",
+            "Odpočinku a regenerácie: kľúčová časť tréningu zahŕňa dostatočný odpočinok, pretože svaly rastú počas regeneračných fáz."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1314",
+          "kind": "text",
+          "paragraphs": [
+            "Ciele bodybuildingu"
+          ]
+        },
+        {
+          "id": "p1315",
+          "kind": "text",
+          "items": [
+            "Zvýšiť svalovú hmotu a objem.",
+            "Zlepšiť celkovú silu a výkonnosť.",
+            "Dosiahnuť estetické ciele, ako je symetria a proporcie svalových skupín."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1318",
+          "kind": "text",
+          "paragraphs": [
+            "Body toning sa zameriava na spevnenie a tvarovanie tela, bez toho, aby sa dosiahol výrazný nárast svalovej hmoty. Ide o ľahší rezistentný tréning s vyšším počtom opakovaní, ktorý pomáha zlepšiť svalovú definíciu, vytrvalosť a pružnosť. Je vhodný pre tých, ktorí chcú zlepšiť svoje držanie tela, svalový tonus bez toho, aby získali masívne svaly. Vykonávajú sa cviky s vlastnou váhou (napr. plank, drepy, výpady) a cviky s vysokopočetným opakovaním s ľahkými závažiami (napr. 15 – 20 opakovaní na každú svalovú skupinu).",
+            "Tónovanie tela kombinuje"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Body toning sa zameriava na spevnenie a tvarovanie tela, bez toho, aby sa dosiahol výrazný nárast svalovej hmoty. Ide o ľahší rezistentný tréning s vyšším počtom opakovaní, ktorý pomáha zlepšiť svalovú definíciu, vytrvalosť a pružnosť. Je vhodný pre tých, ktorí chcú zlepšiť svoje držanie tela, svalový tonus bez toho, aby získali masívne svaly. Vykonávajú sa cviky s vlastnou váhou (napr. plank, drepy, výpady) a "
+              },
+              {
+                "text": "cviky ",
+                "bold": true
+              },
+              {
+                "text": "s  vysokopočetným opakovaním s ľahkými závažiami (napr. 15 – 20 opakovaní na každú svalovú skupinu)."
+              }
+            ],
+            [
+              {
+                "text": "Tónovanie tela kombinuje",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1320",
+          "kind": "text",
+          "items": [
+            "Ľahké závažia alebo vlastná hmotnosť tela pre menšie svalové zaťaženie.",
+            "Vyšší počet opakovaní cvikov s nižšou záťažou.",
+            "Dôraz na vytrvalosť a zlepšenie svalového tonusu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1323",
+          "kind": "text",
+          "paragraphs": [
+            "Ciele body toningu"
+          ]
+        },
+        {
+          "id": "p1324",
+          "kind": "text",
+          "items": [
+            "Spevniť a tvarovať svaly.",
+            "Zlepšiť svalovú vytrvalosť a kontrolu.",
+            "Znížiť telesný tuk a zlepšiť definíciu tela."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1327",
+          "kind": "caption",
+          "paragraphs": [
+            "Tabuľka 2 Základné rozdiely medzi Bodybuildingom a Body Toningom"
+          ]
+        },
+        {
+          "id": "table-3",
+          "kind": "table",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "Bodybuilding",
+                "Body toning"
+              ],
+              [
+                "Cieľ: Zvýšiť svalovú hmotu a silu.",
+                "Cieľ: Zlepšiť svalové napätie a spevniť telo."
+              ],
+              [
+                "Používa ťažké váhy a nižší počet opakovaní.",
+                "Používa ľahké váhy a vyšší počet opakovaní."
+              ],
+              [
+                "Dôraz na progresívne zaťaženie pre rast svalov.",
+                "Dôraz na vytrvalosť a kontrolu svalov."
+              ],
+              [
+                "Typické opakovania: 6-12 opakovaní.",
+                "Typické opakovania: 12-20 opakovaní."
+              ],
+              [
+                "Vyššia kalorická strava s dostatkom bielkovín.",
+                "Vyvážená strava s dôrazom na redukciu tuku\na udržanie svalovej hmoty."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p1328",
+          "kind": "text",
+          "paragraphs": [
+            "Tréningový základ im pomáha pri"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tréningový základ im pomáha pri",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1329",
+          "kind": "text",
+          "items": [
+            "Posudzovaní svalového napätia a funkcie: maséri by mali vedieť identifikovať, či je sval preťažený alebo naopak slabý, aby vedeli prispôsobiť svoje techniky.",
+            "Odporúčaní vhodných cvičení: pri práci s klientmi, ktorí potrebujú spevniť svaly alebo zlepšiť rehabilitáciu, môžu maséri navrhovať cvičenia s dôrazom na tónovanie alebo naopak na hypertrofiu (bodybuilding).",
+            "Rehabilitácii a prevencii zranení: pochopenie princípov tréningu pomáha masérom lepšie asistovať klientom v ich rehabilitácii alebo v predchádzaní zraneniam, ktoré môžu vzniknúť nesprávnym cvičením."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1332",
+          "kind": "caption",
+          "paragraphs": [
+            "Tabuľka 3 Výhody Bodybuildingu a Body Toningu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tabuľka 3 "
+              },
+              {
+                "text": "Výhody Bodybuildingu a",
+                "bold": true
+              },
+              {
+                "text": " Body Toningu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-4",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "Bodybuilding",
+              "Body toning"
+            ],
+            "rows": [
+              [
+                "Zvýšená svalová hmota: omáha budovať silné a funkčné svaly, čo zlepšuje celkovú fyzickú výkonnosť.",
+                "Zlepšená svalová definícia: Pomáha spevniť telo bez výrazného nárastu svalovej hmoty."
+              ],
+              [
+                "Zlepšená hustota kostí: Vysokointenzívny tréning podporuje rast kostí a zlepšuje ich hustotu.",
+                "Zlepšenie vytrvalosti a kardiovaskulárneho zdravia: Viac opakovaní s ľahšími váhami zlepšuje svalovú vytrvalosť a podporuje zdravie srdca."
+              ],
+              [
+                "Zlepšenie metabolizmu: Väčšie svaly zvyšujú bazálny metabolizmus, čo pomáha spáliť viac kalórií v pokoji.",
+                "Flexibilita a stabilita: Cvičenia s dôrazom na kontrolu pohybu pomáhajú zlepšiť flexibilitu a celkovú stabilitu."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p1333",
+          "kind": "caption",
+          "paragraphs": [
+            "Tabuľka 4 Nevýhody Bodybuildingu a Body Toningu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tabuľka 4 "
+              },
+              {
+                "text": "Nevýhody Bodybuildingu a",
+                "bold": true
+              },
+              {
+                "text": " Body Toningu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-5",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "Bodybuilding",
+              "Body toning"
+            ],
+            "rows": [
+              [
+                "Riziko zranení: Pri ťažkých váhach a nesprávnej technike sa zvyšuje riziko zranení svalov a kĺbov.",
+                "Obmedzený nárast svalovej hmoty: Pre tých, ktorí chcú výrazne zväčšiť svaly, nie je body toning dostatočne náročný."
+              ],
+              [
+                "Vyžaduje veľa času a disciplíny: Pre dosiahnutie viditeľných výsledkov je potrebný dlhodobý záväzok k tréningu a prísnej strave.",
+                "Pomalejšie výsledky: Spevňovanie svalov a redukcia telesného tuku môže trvať dlhšie, než sa prejaví."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p1334",
+          "kind": "text",
+          "paragraphs": [
+            "Odporúčania pre bezpečný tréning",
+            "Správna technika: pri oboch typoch tréningu je kľúčové vykonávať cviky správne, aby sa predišlo zraneniam.",
+            "Postupnosť: začínajte s nižšími záťažami a postupne zvyšujte intenzitu.",
+            "Dostatočná regenerácia: svaly potrebujú čas na zotavenie, preto nezabúdajte na dni odpočinku medzi náročnými tréningami."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Odporúčania pre bezpečný tréning",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Správna technika",
+                "italic": true
+              },
+              {
+                "text": ": pri oboch typoch tréningu je kľúčové vykonávať cviky správne, aby sa predišlo zraneniam."
+              }
+            ],
+            [
+              {
+                "text": "Postupnosť",
+                "italic": true
+              },
+              {
+                "text": ": začínajte s nižšími záťažami a postupne zvyšujte intenzitu."
+              }
+            ],
+            [
+              {
+                "text": "Dostatočná regenerácia",
+                "italic": true
+              },
+              {
+                "text": ": svaly potrebujú čas na zotavenie, preto nezabúdajte na dni odpočinku medzi náročnými tréningami."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1338",
+      "title": "Workout, kalistenika",
+      "shortTitle": "Workout, kalistenika",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p1339",
+          "kind": "text",
+          "paragraphs": [
+            "Workout a kalistenika sú moderné a populárne formy cvičenia, ktoré sa zakladajú na vlastnej telesnej váhe a sú ideálne pre zlepšenie fyzickej kondície, sily, flexibility a celkového zdravia. Sú tiež veľmi efektívne pre zlepšenie držania tela a zvýšenie svalového tonusu, čo je dôležité pre masérov, ktorí často pracujú v náročných fyzických podmienkach.",
+            "Workout je všeobecný pojem pre fyzickú aktivitu, ktorá zahŕňa rôzne cvičenia zamerané na rozvoj svalov, kondície a sily. Môže zahŕňať silový tréning, kardio, strečing a iné formy pohybu. Workouty môžu byť prispôsobené individuálnym potrebám – od začiatočníkov až po profesionálnych športovcov.",
+            "Kalistenika je typ cvičenia, pri ktorom sa využíva vlastná váha tela na posilnenie svalov. Tieto cvičenia rozvíjajú silu, vytrvalosť a koordináciu. Kalistenika má svoje korene už v antike a je vhodná pre všetky vekové skupiny, pretože môže byť ľahko prispôsobená fyzickým možnostiam jednotlivca.",
+            "Príklady kalistenických cvičení – kľuky (Push-ups), drepy (Squats), zhyby (Pull-ups), dipy (Dips), plank.",
+            "Výhody kalisteniky",
+            "Zlepšenie sily a stability – cvičenie s vlastnou váhou posilňuje svalové skupiny potrebné na udržanie správneho držania tela pri práci.",
+            "Flexibilita – zlepšená flexibilita svalov a kĺbov je dôležitá pre vykonávanie masážnych techník efektívne a bez rizika zranenia.",
+            "Zvýšenie výdrže – dlhé masážne terapie môžu byť fyzicky náročné, preto je dôležité zlepšiť svoju vytrvalosť."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Workout",
+                "bold": true
+              },
+              {
+                "text": " je všeobecný pojem pre fyzickú aktivitu, ktorá zahŕňa rôzne cvičenia zamerané na rozvoj svalov, kondície a sily. Môže zahŕňať silový tréning, kardio, strečing a iné formy pohybu. Workouty môžu byť prispôsobené individuálnym potrebám – od začiatočníkov až po profesionálnych športovcov."
+              }
+            ],
+            [
+              {
+                "text": "Kalistenika",
+                "bold": true
+              },
+              {
+                "text": " je typ cvičenia, pri ktorom sa využíva vlastná váha tela na posilnenie svalov. Tieto cvičenia rozvíjajú silu, vytrvalosť a koordináciu. Kalistenika má svoje korene už v antike a je vhodná pre všetky vekové skupiny, pretože môže byť ľahko prispôsobená fyzickým možnostiam jednotlivca."
+              }
+            ],
+            [
+              {
+                "text": "Príklady kalistenických cvičení",
+                "italic": true
+              },
+              {
+                "text": " – kľuky (Push-ups), drepy (Squats), zhyby (Pull-ups), dipy (Dips), plank."
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Zlepšenie sily a stability",
+                "italic": true
+              },
+              {
+                "text": " – cvičenie s vlastnou váhou posilňuje svalové skupiny potrebné na udržanie správneho držania tela pri práci."
+              }
+            ],
+            [
+              {
+                "text": "Flexibilita",
+                "italic": true
+              },
+              {
+                "text": " – zlepšená flexibilita svalov a kĺbov je dôležitá pre vykonávanie masážnych techník efektívne a bez rizika zranenia."
+              }
+            ],
+            [
+              {
+                "text": "Zvýšenie výdrže",
+                "italic": true
+              },
+              {
+                "text": " – dlhé masážne terapie môžu byť fyzicky náročné, preto je dôležité zlepšiť svoju vytrvalosť."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1347",
+          "kind": "text",
+          "paragraphs": [
+            "Prevencia zranení – silné a pružné telo je menej náchylné na zranenia spojené s preťažovaním svalov alebo nesprávnym držaním tela.",
+            "Zlepšenie koordinácie a rovnováhy – kalistenické cviky, ako sú drepy alebo plank, pomáhajú zlepšovať rovnováhu, čo je dôležité pri práci s klientom na masérskom stole.",
+            "Základné princípy kalistenického tréningu",
+            "Pre správne vykonávanie kalistenických cvičení je dôležité dodržiavať základné princípy, ktoré pomôžu maximalizovať výsledky a minimalizovať riziko zranení.",
+            "Technika a dýchanie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prevencia zranení",
+                "italic": true
+              },
+              {
+                "text": " – silné a pružné telo je menej náchylné na zranenia spojené s preťažovaním svalov alebo nesprávnym držaním tela."
+              }
+            ],
+            [
+              {
+                "text": "Zlepšenie koordinácie a rovnováhy",
+                "italic": true
+              },
+              {
+                "text": " – kalistenické cviky, ako sú drepy alebo plank, pomáhajú zlepšovať rovnováhu, čo je dôležité pri práci s klientom na masérskom stole."
+              }
+            ],
+            [],
+            [],
+            [
+              {
+                "text": "Technika a dýchanie",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1352",
+          "kind": "text",
+          "items": [
+            "Správna technika je kľúčom k efektívnemu cvičeniu. Nesprávna technika môže viesť k preťaženiu kĺbov a svalov.",
+            "Kontrolované pohyby – každé cvičenie by malo byť vykonávané plynulo a kontrolovane, bez náhlych pohybov.",
+            "Dýchanie – správne dýchanie zlepšuje výkon a pomáha pri regenerácii. Základné pravidlo: vydychujeme pri námahe (napr. pri zhybe), nadychujeme sa pri uvoľnení."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1355",
+          "kind": "text",
+          "paragraphs": [
+            "Postupné zvyšovanie záťaže – začnite so základnými cvikmi a pomaly zvyšujte počet opakovaní alebo záťaž. Postupné zvyšovanie náročnosti pomáha zlepšovať kondíciu bez rizika preťaženia.",
+            "Regenerácia a strečing – po každom tréningu je dôležité zahrnúť do rutiny strečing, ktorý pomáha uvoľniť svaly a zlepšuje flexibilitu. Regenerácia je dôležitá pre obnovu svalov a predchádzanie svalovej únave.",
+            "Zostava základných kalistenických cvičení pre masérov",
+            "1. Kľuky (Push-ups) posilňujú prsné svaly, ramená, triceps a stred tela.",
+            "Technika: ruky sú pod ramenami, telo v rovine. Pri zhybe sa nadýchneme, pri návrate do pôvodnej polohy vydýchneme.",
+            "2. Drepy (Squats) – cvičenie na posilnenie stehien, zadku a stabilizačných svalov.",
+            "Technika: stojíme s nohami na šírku ramien, klesáme do drepu a dbáme na to, aby kolená nepresahovali špičky.",
+            "3. Plank – výborný cvik na posilnenie stredu tela."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Postupné zvyšovanie záťaže",
+                "italic": true
+              },
+              {
+                "text": " – začnite so základnými cvikmi a pomaly zvyšujte počet opakovaní alebo záťaž. Postupné zvyšovanie náročnosti pomáha zlepšovať kondíciu bez rizika preťaženia."
+              }
+            ],
+            [
+              {
+                "text": "Regenerácia a strečing",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– po každom tréningu je dôležité zahrnúť do rutiny strečing, ktorý pomáha uvoľniť svaly a zlepšuje flexibilitu. Regenerácia je dôležitá pre obnovu svalov a predchádzanie svalovej únave. "
+              }
+            ],
+            [],
+            [
+              {
+                "text": "1. Kľuky (Push-ups) ",
+                "italic": true
+              },
+              {
+                "text": "posilňujú prsné svaly, ramená, triceps a stred tela."
+              }
+            ],
+            [
+              {
+                "text": "Technika:",
+                "italic": true
+              },
+              {
+                "text": " ruky sú pod ramenami, telo v rovine. Pri zhybe sa nadýchneme, pri návrate do pôvodnej polohy vydýchneme."
+              }
+            ],
+            [
+              {
+                "text": "2. Drepy (Squats) ",
+                "italic": true
+              },
+              {
+                "text": "– cvičenie na posilnenie stehien, zadku a stabilizačných svalov."
+              }
+            ],
+            [
+              {
+                "text": "Technika: ",
+                "italic": true
+              },
+              {
+                "text": "stojíme s nohami na šírku ramien, klesáme do drepu a dbáme na to, aby kolená nepresahovali špičky."
+              }
+            ],
+            [
+              {
+                "text": "3. Plank ",
+                "italic": true
+              },
+              {
+                "text": "– výborný cvik na posilnenie stredu tela."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1363",
+          "kind": "text",
+          "paragraphs": [
+            "Technika: telo je v jednej línii od hlavy po päty, lakte sú pod ramenami. Držíme polohu čo najdlhšie, dýchame plynulo.",
+            "4. Zhyby (Pull-ups) posilňujú svaly chrbta a paží.",
+            "Technika: chyťte sa hrazdy nadhmatom, zhyb vykonávajte kontrolovane.",
+            "5. Dipy (Dips) posilňujú triceps, ramená a prsné svaly.",
+            "Technika: na stoličke alebo lavičke vykonávame klesanie tela a následne návrat hore."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Technika:",
+                "italic": true
+              },
+              {
+                "text": " telo je v jednej línii od hlavy po päty, lakte sú pod ramenami. Držíme polohu čo najdlhšie, dýchame plynulo."
+              }
+            ],
+            [
+              {
+                "text": "4. Zhyby (Pull-ups) ",
+                "italic": true
+              },
+              {
+                "text": "posilňujú svaly chrbta a paží."
+              }
+            ],
+            [
+              {
+                "text": "Technika:",
+                "italic": true
+              },
+              {
+                "text": " chyťte sa hrazdy nadhmatom, zhyb vykonávajte kontrolovane."
+              }
+            ],
+            [
+              {
+                "text": "5. Dipy (Dips) ",
+                "italic": true
+              },
+              {
+                "text": "posilňujú triceps, ramená a prsné svaly."
+              }
+            ],
+            [
+              {
+                "text": "Technika:",
+                "italic": true
+              },
+              {
+                "text": " na stoličke alebo lavičke vykonávame klesanie tela a následne návrat hore."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

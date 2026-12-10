@@ -1,0 +1,402 @@
+{
+  "id": "aerobne-pohybove-aktivity",
+  "title": "Aeróbne pohybové aktivity",
+  "lessons": [
+    {
+      "id": "p1442-text",
+      "title": "Aeróbne pohybové aktivity",
+      "shortTitle": "Aeróbne pohybové aktivity",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p1442",
+          "kind": "text",
+          "paragraphs": [
+            "Aeróbne cvičenia sú formou fyzickej aktivity, ktorá zvyšuje tepovú frekvenciu a podporuje činnosť srdca a pľúc. Vďaka neustálej dodávke kyslíka do svalov pomáhajú zlepšiť kardiovaskulárny systém, zvyšujú kondíciu a pomáhajú spaľovaniu tukov. Aeróbne cvičenia sú dôležitou súčasťou rekondičného cvičenia a celkového zdravého životného štýlu. Zhŕňajú pohyb, ktorý:"
+          ]
+        },
+        {
+          "id": "p1443",
+          "kind": "text",
+          "items": [
+            "Zvyšuje tepovú frekvenciu: zvyšovanie srdcovej činnosti zlepšuje kapacitu srdca a pľúc.",
+            "Podporuje výdrž: dlhodobé vykonávanie cvičení zvyšuje celkovú telesnú výdrž.",
+            "Spaľuje kalórie: zlepšuje metabolizmus a podporuje redukciu telesného tuku.",
+            "Zapája veľké svalové skupiny: typicky sa pri týchto aktivitách zapájajú svaly nôh, trupu a rúk."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p1447",
+          "kind": "text",
+          "paragraphs": [
+            "Chôdza je jednou z najjednoduchších a najprirodzenejších foriem aeróbnej aktivity. Môže byť vykonávaná kdekoľvek a je vhodná pre všetky vekové skupiny a úrovne zdatnosti. Prínosom je nízka záťaž na kĺby, vhodná pre ľudí so zdravotnými obmedzeniami. Zlepšuje kondíciu a podporuje spaľovanie kalórií. Je ideálna na začiatok pre tých, ktorí nemajú pravidelnú fyzickú aktivitu, vhodná pre všetky vekové skupiny, najmä pre začiatočníkov, starších ľudí alebo tých so zraneniami.",
+            "Beh je intenzívnejšia forma pohybu, ktorá zlepšuje kardiovaskulárne zdravie, zvyšuje vytrvalosť a spaľuje veľké množstvo kalórií. Je jednou z najúčinnejších aeróbnych aktivít. Prínosom je výrazné zlepšenie srdcovej a pľúcnej kapacity, zvýšenie svalovej sily a vytrvalosti, výrazné spaľovanie kalórií a podpora redukcie hmotnosti. Beh je vhodný pre ľudí s dobrou kondíciou a zdravými kĺbmi, ktorí hľadajú intenzívny tréning.",
+            "Cyklistika je efektívna aeróbna aktivita, ktorá môže byť vykonávaná vonku na bicykli alebo v posilňovni na stacionárnom bicykli. Poskytuje skvelú možnosť zlepšiť kondíciu pri menšom zaťažení kĺbov s posilnením dolných končatín, najmä stehien a lýtok. Zlepšuje kardiovaskulárnu kondíciu a vytrvalosť, tvorí nízku záťaž na kĺby, je vhodná pre ľudí so zraneniami dolných končatín a pre všetky vekové kategórie, najmä pre tých, ktorí majú problémy s kĺbmi alebo uprednostňujú menej náročné aktivity.",
+            "Plávanie je komplexná aeróbna aktivita, ktorá zapája celé telo. Vďaka vode je záťaž na kĺby minimálna, čo robí plávanie vhodným pre ľudí so zraneniami alebo zdravotnými obmedzeniami. Zlepšuje celkovú kondíciu kardiovaskulárneho zdravia, prispieva k posilňovaniu svalstva celého tela, vrátane chrbta a ramien, je ideálne pre rehabilitáciu po zraneniach. Plávanie je vhodné pre všetky vekové kategórie, najmä pre ľudí s kĺbovými problémami alebo tých, ktorí hľadajú jemnú, ale efektívnu formu cvičenia.",
+            "Aerobik je forma cvičenia vykonávaná často v skupinových lekciách za sprievodu hudby. Zahŕňa rôzne pohybové kombinácie, ktoré zlepšujú koordináciu, vytrvalosť a spaľujú kalórie. Prínosom je zlepšenie celkovej kondície a koordinácie, možnosť prispôsobenia intenzity podľa úrovne zdatnosti, je to motivujúce skupinové cvičenie s hudbou. Je vhodný pre všetky vekové kategórie, najmä pre ľudí, ktorí preferujú cvičenie v skupine a za sprievodu hudby.",
+            "Tanec (tanečný aerobik) – tanečné formy aerobiku, ako napríklad Zumba, sú obľúbené vďaka svojej zábavnej a dynamickej povahe. Spájajú prvky tanca a cvičenia, čím zlepšujú kondíciu a zároveň poskytujú radosť z pohybu. Tanec prináša zlepšenie kardiovaskulárnej kondície a spaľovanie kalórií, je to zábavná forma cvičenia, ktorá podporuje pravidelnosť, zlepšuje koordináciu a rytmus. Je vhodný pre tých, ktorí uprednostňujú zábavné a dynamické formy pohybu, ideálne pre všetky vekové kategórie.",
+            "Skákanie cez švihadlo je vysoko intenzívna aeróbna aktivita, ktorá zlepšuje kardiovaskulárnu kondíciu, koordináciu a vytrvalosť. Hoci je skákanie náročné, poskytuje skvelé výsledky v krátkom čase. Prínosom je zlepšenie kondície, vytrvalosti a koordinácie, intenzívne spaľovanie kalórií, zlepšenie sily dolných končatín a stabilizácie stredu tela. Je vhodné pre ľudí s dobrou kondíciou, ktorí hľadajú rýchly a efektívny spôsob cvičenia.",
+            "Vodný aerobik kombinuje tradičné pohyby aerobiku s odolnosťou vody. Cvičenie je šetrné ku kĺbom, často využívané pri rehabilitácii alebo pre starších ľudí. Prínosom je nízka záťaž na kĺby, ideálne pre ľudí s bolesťami alebo obmedzeniami, zlepšenie svalovej sily vďaka odolnosti vody, vhodné na zlepšenie celkovej kondície a vytrvalosti. Je vhodný pre starších ľudí, ľudí s kĺbovými problémami alebo tých, ktorí potrebujú jemnejšie formy cvičenia."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Chôdza",
+                "bold": true
+              },
+              {
+                "text": " je jednou z najjednoduchších a najprirodzenejších foriem aeróbnej aktivity. Môže byť vykonávaná kdekoľvek a je vhodná pre všetky vekové skupiny a úrovne zdatnosti. Prínosom je nízka záťaž na kĺby, vhodná pre ľudí so zdravotnými obmedzeniami. Zlepšuje kondíciu a podporuje spaľovanie kalórií. Je ideálna na začiatok pre tých, ktorí nemajú pravidelnú fyzickú aktivitu, vhodná pre všetky vekové skupiny, najmä pre začiatočníkov, starších ľudí alebo tých so zraneniami."
+              }
+            ],
+            [
+              {
+                "text": "Beh",
+                "bold": true
+              },
+              {
+                "text": " je intenzívnejšia forma pohybu, ktorá zlepšuje kardiovaskulárne zdravie, zvyšuje vytrvalosť a spaľuje veľké množstvo kalórií. Je jednou z najúčinnejších aeróbnych aktivít. Prínosom je výrazné zlepšenie srdcovej a pľúcnej kapacity, zvýšenie svalovej sily a vytrvalosti, výrazné spaľovanie kalórií a podpora redukcie hmotnosti. Beh je vhodný pre ľudí s dobrou kondíciou a zdravými kĺbmi, ktorí hľadajú intenzívny tréning."
+              }
+            ],
+            [
+              {
+                "text": "Cyklistika",
+                "bold": true
+              },
+              {
+                "text": " je efektívna aeróbna aktivita, ktorá môže byť vykonávaná vonku na bicykli alebo v posilňovni na stacionárnom bicykli. Poskytuje skvelú možnosť zlepšiť kondíciu pri menšom zaťažení kĺbov s posilnením dolných končatín, najmä stehien a lýtok. Zlepšuje kardiovaskulárnu kondíciu a vytrvalosť, tvorí nízku záťaž na kĺby, je vhodná pre ľudí so zraneniami dolných končatín a pre všetky vekové kategórie, najmä pre tých, ktorí majú problémy s kĺbmi alebo uprednostňujú menej náročné aktivity."
+              }
+            ],
+            [
+              {
+                "text": "Plávanie ",
+                "bold": true
+              },
+              {
+                "text": "je komplexná aeróbna aktivita, ktorá zapája celé telo. Vďaka vode je záťaž na kĺby minimálna, čo robí plávanie vhodným pre ľudí so zraneniami alebo zdravotnými obmedzeniami. Zlepšuje celkovú kondíciu kardiovaskulárneho zdravia, prispieva k posilňovaniu svalstva celého tela, vrátane chrbta a ramien, je ideálne pre rehabilitáciu po zraneniach. Plávanie je vhodné pre všetky vekové kategórie, najmä pre ľudí s kĺbovými problémami alebo tých, ktorí hľadajú jemnú, ale efektívnu formu cvičenia."
+              }
+            ],
+            [
+              {
+                "text": "Aerobik ",
+                "bold": true
+              },
+              {
+                "text": "je forma cvičenia vykonávaná často v skupinových lekciách za sprievodu hudby. Zahŕňa rôzne pohybové kombinácie, ktoré zlepšujú koordináciu, vytrvalosť a spaľujú kalórie. Prínosom je zlepšenie celkovej kondície a koordinácie, možnosť prispôsobenia intenzity podľa úrovne zdatnosti, je to motivujúce skupinové cvičenie s hudbou. Je vhodný pre všetky vekové kategórie, najmä pre ľudí, ktorí preferujú cvičenie v skupine a za sprievodu hudby."
+              }
+            ],
+            [
+              {
+                "text": "Tanec (tanečný aerobik) – tanečné formy aerobiku, ako napríklad "
+              },
+              {
+                "text": "Zumba,",
+                "italic": true
+              },
+              {
+                "text": " sú obľúbené vďaka svojej zábavnej a dynamickej povahe. Spájajú prvky tanca a cvičenia, čím zlepšujú kondíciu a zároveň poskytujú radosť z pohybu. Tanec prináša zlepšenie kardiovaskulárnej kondície a spaľovanie kalórií, je to zábavná forma cvičenia, ktorá podporuje pravidelnosť, zlepšuje koordináciu a rytmus. Je vhodný pre tých, ktorí uprednostňujú zábavné a dynamické formy pohybu, ideálne pre všetky vekové kategórie."
+              }
+            ],
+            [
+              {
+                "text": "Skákanie cez švihadlo",
+                "bold": true
+              },
+              {
+                "text": " je vysoko intenzívna aeróbna aktivita, ktorá zlepšuje kardiovaskulárnu kondíciu, koordináciu a vytrvalosť. Hoci je skákanie náročné, poskytuje skvelé výsledky v krátkom čase. Prínosom je zlepšenie kondície, vytrvalosti a koordinácie, intenzívne spaľovanie kalórií, zlepšenie sily dolných končatín a stabilizácie stredu tela. Je vhodné pre ľudí s dobrou kondíciou, ktorí hľadajú rýchly a efektívny spôsob cvičenia."
+              }
+            ],
+            [
+              {
+                "text": "Vodný aerobik",
+                "bold": true
+              },
+              {
+                "text": " kombinuje tradičné pohyby aerobiku s odolnosťou vody. Cvičenie je šetrné ku kĺbom, často využívané pri rehabilitácii alebo pre starších ľudí. Prínosom je nízka záťaž na kĺby, ideálne pre ľudí s bolesťami alebo obmedzeniami, zlepšenie svalovej sily vďaka odolnosti vody, vhodné na zlepšenie celkovej kondície a vytrvalosti. Je vhodný pre starších ľudí, ľudí s kĺbovými problémami alebo tých, ktorí potrebujú jemnejšie formy cvičenia."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1456",
+          "kind": "text",
+          "paragraphs": [
+            "Pravidelné vykonávanie aeróbnych aktivít prináša mnoho zdravotných výhod, ktoré sú dôležité pre celkovú pohodu:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pravidelné vykonávanie aeróbnych aktivít prináša mnoho "
+              },
+              {
+                "text": "zdravotných výhod,",
+                "bold": true
+              },
+              {
+                "text": " ktoré sú dôležité pre celkovú pohodu:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1457",
+          "kind": "text",
+          "items": [
+            "Zlepšenie srdcovej činnosti: aeróbne aktivity posilňujú srdce a zlepšujú jeho efektivitu pri pumpovaní krvi.",
+            "Zlepšenie funkcie pľúc: zvýšená kapacita pľúc a ich schopnosť efektívnejšie dodávať kyslík do tela.",
+            "Spaľovanie tukov: aeróbne cvičenia podporujú spaľovanie kalórií a tukov, čo pomáha pri redukcii telesnej hmotnosti.",
+            "Zlepšenie nálady a zníženie stresu: pravidelné cvičenie uvoľňuje endorfíny, ktoré zlepšujú náladu a znižujú stres.",
+            "Podpora imunity: aeróbne aktivity môžu zlepšiť obranyschopnosť organizmu a pomôcť v prevencii chorôb."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1462",
+      "title": "Vytrvalostné aktivity (pešia turistika, severská chôdza, jogging, cykloturistika, plávanie, tanec)",
+      "shortTitle": "Vytrvalostné aktivity (pešia turistika, severská chôdza, jogging, cykloturistika, plávanie, tanec)",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p1463",
+          "kind": "text",
+          "paragraphs": [
+            "Vytrvalostné aktivity sú športové a pohybové činnosti, ktoré si vyžadujú nepretržitú aktivitu strednej až vysokej intenzity dlhší čas. Aktivity sú prospešné pre kardiovaskulárny systém, zlepšujú funkčnosť pľúc, podporujú metabolizmus, redukujú stres a prispievajú k zlepšeniu psychického zdravia. Vhodné sú pre osoby rôzneho veku a fyzickej kondície.",
+            "Pešia turistika je forma aktívneho pohybu, pri ktorom sa pohybujeme vo voľnej prírode, často v náročnejšom teréne. Podporuje kardiovaskulárne zdravie, posilňuje svalstvo dolných končatín a zlepšuje psychickú odolnosť. Výhodou turistiky je možnosť výberu rôznej náročnosti trás podľa fyzických schopností. Prínosom pre organizmus je zlepšenie aeróbnej kondície, posilnenie svalov nôh a chrbta, zníženie stresu a napätia, kontakt s prírodou a pozitívny vplyv na duševné zdravie.",
+            "Severská chôdza (Nordic walking) je forma chôdze, pri ktorej sa používajú špeciálne palice. Jej výhodou je to, že do pohybu zapája celé telo, čím dochádza k lepšiemu posilneniu svalstva, najmä svalov horných končatín, chrbta a brucha. Vhodná je aj pre staršie osoby alebo osoby s obmedzenou pohyblivosťou. Prínosom je zlepšenie funkcie kardiovaskulárneho systému, zvýšenie svalovej sily hornej časti tela, redukcia bolesti chrbta a zlepšenie postoja, efektívne spaľovanie kalórií.",
+            "Jogging je ľahká forma behu, ktorá sa odporúča ako pravidelná aktivita na udržanie a zlepšenie kondície. Ide o aeróbnu aktivitu, ktorá posilňuje srdcovo-cievny systém, zvyšuje kapacitu pľúc a zlepšuje náladu vďaka uvoľňovaniu endorfínov. Prínosom je zlepšenie vytrvalosti a aeróbnej kondície, zvýšenie svalovej sily dolných končatín, zlepšenie metabolizmu a spaľovanie tukov, pozitívne ovplyvnenie psychickej pohody.",
+            "Cykloturistika je forma vytrvalostnej aktivity na bicykli, ktorá zahŕňa jazdu na dlhé vzdialenosti, často aj v prírodnom prostredí. Podporuje srdcovo-cievne zdravie, zlepšuje kondíciu a poskytuje aj možnosti relaxácie a spoznávania prírody. Prínosom je zlepšenie aeróbnej kapacity a svalovej výkonnosti nôh, posilnenie vytrvalosti a svalovej koordinácie, ochrana kĺbov (nižší dopad na kĺby ako pri behu), zvýšenie psychickej odolnosti.",
+            "Plávanie je komplexná vytrvalostná aktivita, pri ktorej sa rovnomerne zapájajú svaly celého tela. Voda zároveň poskytuje odľahčenie pre kĺby, čo znižuje riziko zranení. Je to ideálna aktivita pre všetky vekové skupiny a pre ľudí s rôznymi úrovňami fyzickej kondície. Prínosom je posilnenie kardiovaskulárneho systému, zlepšenie svalovej sily a flexibility, minimálne riziko poranenia kĺbov, podpora psychickej pohody a odbúranie stresu.",
+            "Tanec je obľúbená forma pohybu, ktorá kombinuje vytrvalostnú aktivitu s rytmom a koordináciou. Má pozitívne účinky na telesnú kondíciu, zlepšuje svalovú silu a flexibilitu a zároveň podporuje kreativitu a sebavyjadrenie. Zapojiť sa do tanca môžu ľudia rôzneho veku a tanečné štýly možno prispôsobiť individuálnym potrebám. Prínosom je zlepšenie aeróbnej kondície a vytrvalosti, zvýšenie flexibility a koordinácie, podpora mentálneho zdravia (uvoľňovanie endorfínov), podpora kreativity a tímovej spolupráce pri skupinových tancoch.",
+            "Vytrvalostné aktivity sú pre ľudské telo a psychiku veľmi prospešné. Ich pravidelným vykonávaním sa zvyšuje fyzická kondícia, znižuje riziko civilizačných ochorení a zlepšuje psychická odolnosť."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vytrvalostné aktivity",
+                "bold": true
+              },
+              {
+                "text": " sú športové a pohybové činnosti, ktoré si vyžadujú nepretržitú aktivitu strednej až vysokej intenzity dlhší čas. Aktivity sú prospešné pre kardiovaskulárny systém, zlepšujú funkčnosť pľúc, podporujú metabolizmus, redukujú stres a prispievajú k zlepšeniu psychického zdravia. Vhodné sú pre osoby rôzneho veku a fyzickej kondície. "
+              }
+            ],
+            [
+              {
+                "text": "Pešia turistika",
+                "bold": true
+              },
+              {
+                "text": " je forma aktívneho pohybu, pri ktorom sa pohybujeme vo voľnej prírode, často v náročnejšom teréne. Podporuje kardiovaskulárne zdravie, posilňuje svalstvo dolných končatín a zlepšuje psychickú odolnosť. Výhodou turistiky je možnosť výberu rôznej náročnosti trás podľa fyzických schopností. Prínosom pre organizmus je zlepšenie aeróbnej kondície, posilnenie svalov nôh a chrbta, zníženie stresu a napätia, kontakt s prírodou a pozitívny vplyv na duševné zdravie."
+              }
+            ],
+            [
+              {
+                "text": "Severská chôdza (Nordic walking) ",
+                "bold": true
+              },
+              {
+                "text": "je forma chôdze, pri ktorej sa používajú špeciálne palice. Jej výhodou je to, že do pohybu zapája celé telo, čím dochádza k lepšiemu posilneniu svalstva, najmä svalov horných končatín, chrbta a brucha. Vhodná je aj pre staršie osoby alebo osoby s obmedzenou pohyblivosťou. Prínosom je zlepšenie funkcie kardiovaskulárneho systému, zvýšenie svalovej sily hornej časti tela, redukcia bolesti chrbta a zlepšenie postoja, efektívne spaľovanie kalórií."
+              }
+            ],
+            [
+              {
+                "text": "Jogging",
+                "bold": true
+              },
+              {
+                "text": " je ľahká forma behu, ktorá sa odporúča ako pravidelná aktivita na udržanie a zlepšenie kondície. Ide o aeróbnu aktivitu, ktorá posilňuje srdcovo-cievny systém, zvyšuje kapacitu pľúc a zlepšuje náladu vďaka uvoľňovaniu endorfínov. Prínosom je zlepšenie vytrvalosti a aeróbnej kondície, zvýšenie svalovej sily dolných končatín, zlepšenie metabolizmu a spaľovanie tukov, pozitívne ovplyvnenie psychickej pohody."
+              }
+            ],
+            [
+              {
+                "text": "Cykloturistika",
+                "bold": true
+              },
+              {
+                "text": " je forma vytrvalostnej aktivity na bicykli, ktorá zahŕňa jazdu na dlhé vzdialenosti, často aj v prírodnom prostredí. Podporuje srdcovo-cievne zdravie, zlepšuje kondíciu a poskytuje aj možnosti relaxácie a spoznávania prírody. Prínosom je zlepšenie aeróbnej kapacity a svalovej výkonnosti nôh, posilnenie vytrvalosti a svalovej koordinácie, ochrana kĺbov (nižší dopad na kĺby ako pri behu), zvýšenie psychickej odolnosti."
+              }
+            ],
+            [
+              {
+                "text": "Plávanie",
+                "bold": true
+              },
+              {
+                "text": " je komplexná vytrvalostná aktivita, pri ktorej sa rovnomerne zapájajú svaly celého tela. Voda zároveň poskytuje odľahčenie pre kĺby, čo znižuje riziko zranení. Je to ideálna aktivita pre všetky vekové skupiny a pre ľudí s rôznymi úrovňami fyzickej kondície. Prínosom je posilnenie kardiovaskulárneho systému, zlepšenie svalovej sily a flexibility, minimálne riziko poranenia kĺbov, podpora psychickej pohody a odbúranie stresu."
+              }
+            ],
+            [
+              {
+                "text": "Tanec",
+                "bold": true
+              },
+              {
+                "text": " je obľúbená forma pohybu, ktorá kombinuje vytrvalostnú aktivitu s rytmom a koordináciou. Má pozitívne účinky na telesnú kondíciu, zlepšuje svalovú silu a flexibilitu a zároveň podporuje kreativitu a sebavyjadrenie. Zapojiť sa do tanca môžu ľudia rôzneho veku a tanečné štýly možno prispôsobiť individuálnym potrebám. Prínosom je zlepšenie aeróbnej kondície a vytrvalosti, zvýšenie flexibility a koordinácie, podpora mentálneho zdravia (uvoľňovanie endorfínov), podpora kreativity a tímovej spolupráce pri skupinových tancoch."
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1472",
+      "title": "Vplyv aeróbnych aktivít pre srdcovocievny a dýchací systém človeka",
+      "shortTitle": "Vplyv aeróbnych aktivít pre srdcovocievny a dýchací systém človeka",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p1473",
+          "kind": "text",
+          "paragraphs": [
+            "Aeróbne aktivity predstavujú formu cvičenia, ktorá zlepšuje okysličovanie organizmu a posilňuje kardiovaskulárny a dýchací systém. Pri aeróbnych aktivitách, ako sú beh, chôdza, plávanie, cyklistika či tanec, je zaťažený najmä srdcový sval a pľúca, ktoré musia intenzívnejšie pracovať na zásobovaní svalov kyslíkom a živinami.",
+            "Srdcovocievny systém"
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Srdcovocievny systém",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1475",
+          "kind": "text",
+          "items": [
+            "Posilnenie srdcového svalu: Pravidelné aeróbne cvičenie vedie k hypertrofii srdca, čo znamená, že sa zvyšuje jeho objem a sila. Srdce tak môže pri jednom údere vypudiť väčší objem krvi, čím sa znižuje počet úderov za minútu (pokojová tepová frekvencia) a zlepšuje sa efektivita jeho práce.",
+            "Zlepšenie cirkulácie krvi: Pri aeróbnych aktivitách dochádza k rozšíreniu ciev a lepšiemu prekrveniu celého tela. Zvyšuje sa množstvo červených krviniek, ktoré prenášajú kyslík, a tým dochádza k lepšiemu zásobovaniu orgánov a tkanív kyslíkom a živinami.",
+            "Znižovanie krvného tlaku: Vďaka pravidelnej aeróbnej záťaži dochádza k zlepšeniu pružnosti ciev, čo pomáha znižovať krvný tlak. Tým sa znižuje riziko hypertenzie, ktorá je jedným z hlavných rizikových faktorov pre rozvoj srdcovocievnych ochorení.",
+            "Redukcia cholesterolu a zníženie rizika aterosklerózy: Aeróbne aktivity prispievajú k zvýšeniu hladiny „dobrého“ HDL cholesterolu a znižovaniu „zlého“ LDL cholesterolu, čím sa znižuje riziko vzniku aterosklerotických plakov v cievach. Prevencia aterosklerózy je kľúčová pre zníženie rizika infarktu myokardu a mozgovej mŕtvice.",
+            "Zníženie rizika srdcovocievnych ochorení: Všetky vyššie spomenuté pozitívne vplyvy spolu prispievajú k výraznému zníženiu rizika ochorení, ako sú ischemická choroba srdca, infarkt, mozgová príhoda a ďalšie srdcovocievne problémy."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            }
+          ]
+        },
+        {
+          "id": "p1480",
+          "kind": "text",
+          "paragraphs": [
+            "Dýchací systém"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Dýchací systém",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p1481",
+          "kind": "text",
+          "items": [
+            "Zvýšenie kapacity pľúc: Aeróbne cvičenie vedie k zlepšeniu kapacity pľúc, čo znamená, že dokážu prijať a spracovať väčšie množstvo vzduchu. To je spôsobené zvýšenou pružnosťou pľúc a zlepšením efektivity dýchania.",
+            "Zlepšenie výmeny kyslíka a oxidu uhličitého: Pri aeróbnych aktivitách sú pľúca efektívnejšie v prenose kyslíka do krvi a odstraňovaní oxidu uhličitého. Vďaka tomu je krv lepšie okysličená a telo dokáže účinnejšie odstraňovať odpadové látky z metabolizmu.",
+            "Posilnenie dýchacích svalov: Pravidelné cvičenie pomáha posilňovať dýchacie svaly (najmä bránicu a medzirebrové svaly), čo zlepšuje hĺbku a účinnosť dýchania.",
+            "Zlepšenie prietoku vzduchu: Pri aeróbnych aktivitách dochádza k zväčšeniu priechodnosti dýchacích ciest, čo vedie k zlepšeniu prietoku vzduchu do pľúc. Tým sa uľahčuje dýchanie, najmä pri záťaži, znižuje sa riziko vzniku dýchavičnosti.",
+            "Redukcia rizika dýchacích ochorení: Pravidelné aeróbne cvičenie znižuje riziko chronických ochorení pľúc, ako sú astma a chronická obštrukčná choroba pľúc (CHOCHP), a zlepšuje kvalitu života u ľudí s miernymi respiračnými problémami."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            }
+          ]
+        },
+        {
+          "id": "p1486",
+          "kind": "text",
+          "paragraphs": [
+            "Aeróbne aktivity sú neoddeliteľnou súčasťou zdravého životného štýlu, pretože prinášajú početné výhody pre srdcovocievny a dýchací systém. Pri pravidelnom vykonávaní môžu významne zlepšiť kvalitu života, predĺžiť dĺžku života a znížiť riziko mnohých civilizačných ochorení. Preto sa odporúča zaradiť ich do každodenného života a vykonávať ich v intenzite, ktorá zodpovedá individuálnej kondícii a zdravotnému stavu."
+          ]
+        }
+      ]
+    }
+  ]
+}

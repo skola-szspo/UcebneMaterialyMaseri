@@ -1,0 +1,346 @@
+{
+  "id": "zivotosprava",
+  "title": "Životospráva",
+  "lessons": [
+    {
+      "id": "p866-text",
+      "title": "Životospráva",
+      "shortTitle": "Životospráva",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p866",
+          "kind": "text",
+          "paragraphs": [
+            "Kvalita prežitého života sa dá ovplyvniť – to, ako svoj život človek prežije a aký kvalitatívny (hodnotový) a kvantitatívny (dĺžka) rozmer nadobudne, závisí od viacerých faktorov."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kvalita prežitého života",
+                "bold": true
+              },
+              {
+                "text": " sa dá ovplyvniť – to, ako svoj život človek prežije a aký kvalitatívny (hodnotový) a kvantitatívny (dĺžka) rozmer nadobudne, závisí od viacerých faktorov."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p867",
+          "kind": "text",
+          "items": [
+            "Genetický (biologický) faktor – vrodená (dedičná) predispozícia – vrodené fyzické a psychické vlastnosti zdedené genetickou informáciou po predkoch – telesná konštitúcia, povaha, vrodené choroby – nemožno ich zmeniť, možno ich do určitej miery ovplyvniť.",
+            "Sociálny (spoločenský) faktor – získaná dispozícia – prostredie, v ktorom žijeme, vplýva na formovanie života človeka. Tradície, hodnoty, zvyky a kultúra sa prenášajú z pokolenia na pokolenie. Spoločnosť významne ovplyvňuje spôsob života jedinca. Človek preberá spoločenské, kultúrne, pracovné a hodnotové normy cez vplyv rodiny, školy, pracovného prostredia, spoločenského zriadenia a pravidiel krajiny, v ktorej žije – zákon.",
+            "Osobný faktor – životospráva (spôsob života) – súbor postojov, návykov a činností realizujúcich život človeka, jeho kvalitu a dĺžku. Spočíva v udržiavaní osobného zdravia a dosiahnutí úžitku a prospechu pre spoločnosť."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p870",
+          "kind": "text",
+          "paragraphs": [
+            "V zmysle správnej životosprávy je potrebné klásť dôraz na tri základné zložky:"
+          ]
+        },
+        {
+          "id": "p871",
+          "kind": "text",
+          "items": [
+            "správne stravovanie aktívny životný štýl zdravý spánok"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p872",
+          "kind": "text",
+          "paragraphs": [
+            "Strava a pitný režim – dopĺňanie energie pre svoju fyzickú existenciu. Dôležité je zloženie, objem, kvalita potravín (nutričná hodnota). Vyvážená a pestrá strava smeruje k zdraviu a vitalite. Zloženie stravy: 50 % sacharidy, 30 % tuky, 15 % proteíny + vláknina, vitamíny, minerály, voda.",
+            "Nedostatky a chyby v stravovaní vedú k rôznym negatívnym javom a komplikáciám ovplyvňujúcim zdravie človeka – obezita, metabolické poruchy, poruchy tráviaceho systému, ochorenia srdca a ciev, poruchy sústredenia a koncentrácie, degeneratívne ochorenia kĺbov a chrbtice. Najčastejšími nesprávnymi návykmi sú – prejedanie sa (väčšie množstvo jedla ako telo potrebuje), nevhodné zloženie stravy (presladené, presolené, mastné, sladené nápoje, málo ovocia a zeleniny, veľa údenín) a nepravidelnosť v stravovaní (nárazové prijímanie jedla v nepravidelnom čase, nepravidelný počet jedál za deň – dobiehanie večer).",
+            "Aktívny životný štýl – životný postoj sprevádza človeka od detstva a naplno sa rozvíja v dospelosti. Súvisí s naplnením života a životného poslania človeka a ovplyvňuje ho:",
+            "a) rodina a vzťahy – zázemie a pohoda pomáha udržiavať emocionálnu rovnováhu – podporuje dobrú psychickú kondíciu, dobré vzťahy pomáhajú odbúravať stres a napätie – prispieva k udržiavaniu a znovu – nadobudnutiu zdravia,",
+            "b) práca a vzdelanie – pre prežitie kvalitného a zdravého života je podstatné, aby práca uživila, bavila aj tešila – zmysel práce ovplyvňuje psychickú rovnováhu a tým aj fyzické zdravie,",
+            "c) životná filozofia (viera) a záujmy a záľuby.",
+            "Zdravý spánok je neoddeliteľnou a nenahraditeľnou súčasťou správnej (zdravej) životosprávy. Nočný spánok je nevyhnutnou a prirodzenou potrebou. Dochádza tu k dôkladnej regenerácii psychických a fyzických zdrojov, rýchlejšie prebiehajú liečebné procesy. Spánok je prirodzený stav organizmu mimo vedomia – elektrická činnosť mozgu prebieha rytmickejšie, než v bdelom stave a je znížená reakcia na vonkajšie podnety, delí sa na:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Strava a pitný režim",
+                "bold": true
+              },
+              {
+                "text": " – dopĺňanie energie pre svoju fyzickú existenciu. Dôležité je "
+              },
+              {
+                "text": "zloženie, objem, kvalita",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " potravín (nutričná hodnota). Vyvážená a pestrá strava smeruje k zdraviu a vitalite. "
+              },
+              {
+                "text": "Zloženie stravy: ",
+                "italic": true
+              },
+              {
+                "text": "50 % sacharidy, 30 % tuky, 15 % proteíny + vláknina, vitamíny, minerály, voda."
+              }
+            ],
+            [
+              {
+                "text": "Nedostatky a chyby v stravovaní",
+                "bold": true
+              },
+              {
+                "text": " vedú k rôznym negatívnym javom a komplikáciám ovplyvňujúcim zdravie človeka – obezita, metabolické poruchy, poruchy tráviaceho systému, ochorenia srdca a ciev, poruchy sústredenia a koncentrácie, degeneratívne ochorenia kĺbov a chrbtice. Najčastejšími nesprávnymi"
+              },
+              {
+                "text": " návykmi",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " sú – "
+              },
+              {
+                "text": "prejedanie sa ",
+                "italic": true
+              },
+              {
+                "text": "(väčšie množstvo jedla ako telo potrebuje), "
+              },
+              {
+                "text": "nevhodné zloženie stravy",
+                "italic": true
+              },
+              {
+                "text": " (presladené, presolené, mastné, sladené nápoje, málo ovocia a zeleniny, veľa údenín) a "
+              },
+              {
+                "text": "nepravidelnosť v stravovaní",
+                "italic": true
+              },
+              {
+                "text": " (nárazové prijímanie jedla v nepravidelnom čase, nepravidelný počet jedál za deň – dobiehanie večer)."
+              }
+            ],
+            [
+              {
+                "text": "Aktívny životný štýl ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " životný postoj ",
+                "bold": true
+              },
+              {
+                "text": "sprevádza človeka od detstva a naplno sa rozvíja v dospelosti. Súvisí s naplnením života a životného poslania človeka a ovplyvňuje ho:"
+              }
+            ],
+            [
+              {
+                "text": "a) rodina a vzťahy",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – zázemie a pohoda pomáha udržiavať emocionálnu rovnováhu – podporuje dobrú psychickú kondíciu, dobré vzťahy pomáhajú odbúravať stres a napätie – prispieva k udržiavaniu a znovu – nadobudnutiu zdravia,"
+              }
+            ],
+            [
+              {
+                "text": "b) práca a vzdelanie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – pre prežitie kvalitného a zdravého života je podstatné, aby práca uživila, bavila aj tešila – zmysel práce ovplyvňuje psychickú rovnováhu a tým aj fyzické zdravie,"
+              }
+            ],
+            [
+              {
+                "text": "c) životná filozofia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (viera) a záujmy a záľuby."
+              }
+            ],
+            [
+              {
+                "text": "Zdravý spánok",
+                "bold": true
+              },
+              {
+                "text": " je neoddeliteľnou a nenahraditeľnou súčasťou správnej (zdravej) životosprávy. Nočný spánok je nevyhnutnou a prirodzenou potrebou. Dochádza tu k dôkladnej regenerácii psychických a fyzických zdrojov, rýchlejšie prebiehajú liečebné procesy. "
+              },
+              {
+                "text": "Spáno",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "k",
+                "italic": true
+              },
+              {
+                "text": " je prirodzený stav organizmu mimo vedomia – elektrická činnosť mozgu prebieha rytmickejšie, než v bdelom stave a je znížená reakcia na vonkajšie podnety, delí sa na:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p879",
+          "kind": "text",
+          "items": [
+            "hlboký spánok – dochádza k najdokonalejšej regenerácii organizmu,",
+            "krátke okamihy plytkého spánku sprevádzané rýchlymi pohybmi očí a snívaním."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            }
+          ]
+        },
+        {
+          "id": "p881",
+          "kind": "text",
+          "paragraphs": [
+            "Množstvo spánku je individuálne, s vekom klesá, dospelý potrebuje 6 – 8 hodín, mladší 9 a viac hodín – dostatočný a hodnotný spánok je dôležitý pre vývoj človeka, jeho zdravie a udržanie vitality aj kvality života.",
+            "Denný režim je určité usporiadanie a prežitie dňa v závislosti od druhu a rozsahu aktivít človeka a jeho biologických potrieb – biorytmu. Pracovný deň je významnou a aktívnou náplňou života (materiálne zabezpečenie), jeho štruktúra a rozvrhnutie závisí od druhu a charakteru. Profesia sa zvyčajne delí na manuálnu a intelektuálnu, od jej charakteru závisí spôsob a trvanie odpočinku. Rodina, chod domácnosti plní dôležitú úlohu v režime dňa (súčasný rýchly štýl – nie je čas na relaxáciu). Voľnočasové aktivity majú upokojujúci, regeneračný, kompenzačný účinok."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Denný režim",
+                "bold": true
+              },
+              {
+                "text": " je určité usporiadanie a prežitie dňa v závislosti od druhu a rozsahu aktivít človeka a jeho biologických potrieb – biorytmu. "
+              },
+              {
+                "text": "Pracovný deň",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " je významnou a aktívnou náplňou života (materiálne zabezpečenie), jeho štruktúra a rozvrhnutie závisí od druhu a charakteru. "
+              },
+              {
+                "text": "Profesia",
+                "italic": true
+              },
+              {
+                "text": " sa zvyčajne delí na manuálnu a intelektuálnu, od jej charakteru závisí spôsob a trvanie odpočinku. "
+              },
+              {
+                "text": "Rodina, chod domácnosti",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " plní dôležitú úlohu v režime dňa (súčasný rýchly štýl – nie je čas na relaxáciu). "
+              },
+              {
+                "text": "Voľnočasové aktivity",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " majú upokojujúci, regeneračný, kompenzačný účinok. "
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p884",
+      "title": "Varovanie pred užívaním drog",
+      "shortTitle": "Varovanie pred užívaním drog",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p885",
+          "kind": "text",
+          "paragraphs": [
+            "Drogy – nelegálne vyrábané omamné, psychotropné, halucinogénne a návykové látky extrémne nebezpečné pre vplyv a dopad ich užívania na zdravie, život človeka a kvalitu života. Zvláštnou skupinou sú lieky s účinkami ovplyvňujúcimi psychiku človeka, tzv. „legálne drogy“. Droga – prírodná alebo umelo vyrobená látka – všetky sú návykové, dlhodobé a nadmerné užívanie poškodzuje organizmus a môže spôsobiť aj smrť. Najznámejšie, najužívanejšie drogy – amfetamíny (extáza), halucinogény (LSD), ópium, kokaín, hašiš, marihuana, heroín.",
+            "Ťažké drogy – silne návykové, deštrukčný vplyv na zdravie, užívanie končí tragicky.",
+            "Ľahké drogy sú spoločensky tolerované – nikotín, alkohol, kofeín, energetické nápoje, cukor."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Drogy",
+                "bold": true
+              },
+              {
+                "text": " – nelegálne vyrábané omamné, psychotropné, halucinogénne a návykové látky extrémne nebezpečné pre vplyv a dopad ich užívania na zdravie, život človeka a kvalitu života. Zvláštnou skupinou sú lieky s účinkami ovplyvňujúcimi psychiku človeka, tzv. „legálne drogy“. Droga – prírodná alebo umelo vyrobená látka – všetky sú návykové, dlhodobé a nadmerné užívanie poškodzuje organizmus a môže spôsobiť aj smrť. "
+              },
+              {
+                "text": "Najznámejšie, najužívanejšie drogy ",
+                "italic": true
+              },
+              {
+                "text": "– amfetamíny (extáza), halucinogény (LSD), ópium, kokaín, hašiš, marihuana, heroín. "
+              }
+            ],
+            [
+              {
+                "text": "Ťažké drogy",
+                "bold": true
+              },
+              {
+                "text": " – silne návykové, deštrukčný vplyv na zdravie, užívanie končí tragicky."
+              }
+            ],
+            [
+              {
+                "text": "Ľahké drogy",
+                "bold": true
+              },
+              {
+                "text": " sú spoločensky tolerované – nikotín, alkohol, kofeín, energetické nápoje, cukor."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1456 @@
+{
+  "id": "svalova-cinnost",
+  "title": "Svalová činnosť",
+  "lessons": [
+    {
+      "id": "p457",
+      "title": "Typy svalovej činnosti",
+      "shortTitle": "Typy svalovej činnosti",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p458",
+          "kind": "text",
+          "paragraphs": [
+            "Svalové vlákno – základná morfologická aj funkčná jednotka kostrového priečne pruhovaného svalstva. Jeho hlavnou funkciou je schopnosť skrátenia → K O N T R A K C I A."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Svalové vlákno – ",
+                "bold": true
+              },
+              {
+                "text": "základná morfologická aj funkčná jednotka "
+              },
+              {
+                "text": "kostrového priečne pruhovaného svalstva. ",
+                "bold": true
+              },
+              {
+                "text": "Jeho hlavnou funkciou je"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "schopnosť skrátenia "
+              },
+              {
+                "text": "→ K O N T R A K C I A. ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p459-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image57-crop-0-0-0-7657.jpg",
+            "alt": "Obrázok z časti Typy svalovej činnosti",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p459-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image58-crop-0-0-0-5509.jpg",
+            "alt": "Obrázok 5 Stavba kostrového svalu",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p460",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 5 Stavba kostrového svalu"
+          ]
+        },
+        {
+          "id": "p461",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Pohybová sústava človeka. In http://bio-che.szm.com/pohybovasustava.htm)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Pohybová sústava človeka. In http://bio-che.szm.com/pohybovasustava.htm) ",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p462",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 6 Svalové vlákna"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "    Obrázok 6 Svalové vlákna",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p463",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: W. H. Freeman and Compyny, Muscle Contraction."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: W. H. Freeman and Compyny, Muscle Contraction. ",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p463-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image59.jpg",
+            "alt": "Obrázok z časti Typy svalovej činnosti",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p464",
+          "kind": "text",
+          "paragraphs": [
+            "In http://www.allometric.com/tom/courses/bil255/bil255goods/21_muscle.html)",
+            "Delenie podľa zmeny dĺžky al. napätia svalového vlákna",
+            "a) izotonická – mení sa dĺžka, napätie je rovnaké,",
+            "b) izometrická – pevné konce, sval sa neskráti, zmení sa napätie,",
+            "c) excentrická – svalové vlákno prekonávajúc odpor proti natiahnutiu napokon",
+            "predlžuje proti odporu."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "In http://www.allometric.com/tom/courses/bil255/bil255goods/21_muscle.html)",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Delenie podľa zmeny dĺžky al. napätia svalového vlákna",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "a) izotonická ",
+                "bold": true
+              },
+              {
+                "text": "– mení sa dĺžka, napätie je rovnaké,"
+              }
+            ],
+            [
+              {
+                "text": "b) izometrická ",
+                "bold": true
+              },
+              {
+                "text": "– pevné konce, sval sa neskráti, zmení sa napätie,"
+              }
+            ],
+            [
+              {
+                "text": "c) excentrická ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "svalové vlákno prekonávajúc odpor proti natiahnutiu napokon "
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p470",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 7 Delenie podľa napätia svalu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obrázok 7 Delenie podľa napätia svalu"
+              },
+              {
+                "text": " ",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p471-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image60.jpg",
+            "alt": "Obrázok 8 Delenie podľa zmeny dĺžky svalu",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p472",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 8 Delenie podľa zmeny dĺžky svalu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obrázok 8 Delenie podľa zmeny dĺžky svalu"
+              },
+              {
+                "text": " ",
+                "italic": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p473",
+      "title": "Druhy svalových vlákien",
+      "shortTitle": "Druhy svalových vlákien",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p473-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image61.jpg",
+            "alt": "Obrázok 9 Svalové tkanivo",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p474",
+          "kind": "text",
+          "paragraphs": [
+            "Svalové vlákna sa líšia hrúbkou a farbou (biele a červené). Farbenie vyplýva z pomeru myofibríl → k sarkoplazme obsahujúcej myoglobín.",
+            "Posturálne svaly – červené vlákna.",
+            "Svaly zabezpečujúce rýchly pohyb – biele vlákna."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Svalové vlákna sa líšia "
+              },
+              {
+                "text": "hrúbkou",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "a"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "farbou",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (",
+                "bold": true
+              },
+              {
+                "text": "biele a červené). Farbenie vyplýva z pomeru myofibríl → k "
+              },
+              {
+                "text": "sarkoplazme ",
+                "bold": true
+              },
+              {
+                "text": "obsahujúcej "
+              },
+              {
+                "text": "myoglobín. ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Posturálne svaly ",
+                "bold": true
+              },
+              {
+                "text": "– červené vlákna."
+              }
+            ],
+            [
+              {
+                "text": "Svaly zabezpečujúce rýchly pohyb ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "biele vlákna."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p478",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 9 Svalové tkanivo"
+          ]
+        },
+        {
+          "id": "p479",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Svalová tkáň. In https://slideplayer.cz/slide/12737737/)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Svalová tkáň. In https://slideplayer.cz/slide/12737737/)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p480",
+          "kind": "text",
+          "paragraphs": [
+            "Delenie podľa fyziologických vlastností"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Delenie podľa fyziologických vlastností",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p480-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image62.jpg",
+            "alt": "Obrázok z časti Druhy svalových vlákien",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p481",
+          "kind": "text",
+          "items": [
+            "glykotické vlákna (FG) – biele vlákna s vysokou schopnosťou anaeróbnej aktivity, rýchla kontrakcia, ale rýchla únava,",
+            "oxidačno – glykotické vlákna (FOG) – aeróbno – anaeróbna kapacita, rýchla kontrakcia,",
+            "oxidatívne vlákna (SO) – vlákna pre pomalý pohyb, vysoká aeróbna aktivita, pomalá kontrakcia, trvá dlhšie, kým sa unavia,"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p484",
+          "kind": "text",
+          "items": [
+            "všetky sú rozptýlené vo svaloch tak, že najčastejšie sa vyskytuje v jednom svale asi polovica rýchlych a pomalých vlákien,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p485",
+          "kind": "text",
+          "paragraphs": [
+            "Pomalé vlákna – dlhotrvajúca svalová činnosť nižšej intenzity, energia sa získava oxidáciou z tukov al. glycidov – aeróbne procesy.",
+            "Rýchle vlákna – cvičenia pri submaximálnej a maximálnej intenzite, rýchle oxidatívne vlákna sú v prevahe v činnosti energeticky krytej oxidáciou glukózy – cvičenia pri submax. intenzite – 20-40 sekúnd – 3 minúty, rýchle glykotické vlákna sú v činnosti pri výkonoch max. intenzity trvajúcej niekoľko sekúnd – energeticky kryjú takmer úplne anaeróbnym rozpadom glukózy.",
+            "Pomer vlákien"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pomalé vlákna ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "dlhotrvajúca svalová činnosť nižšej intenzity, energia sa získava oxidáciou z tukov al. glycidov – aeróbne procesy. "
+              }
+            ],
+            [
+              {
+                "text": "Rýchle vlákna ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "cvičenia pri submaximálnej a maximálnej intenzite, rýchle oxidatívne vlákna sú v prevahe v činnosti energeticky krytej oxidáciou glukózy – cvičenia pri submax. intenzite – 20-40 sekúnd – 3 minúty, rýchle glykotické vlákna sú v činnosti pri výkonoch max. intenzity trvajúcej niekoľko sekúnd – energeticky kryjú takmer úplne anaeróbnym rozpadom glukózy."
+              }
+            ],
+            [
+              {
+                "text": "Pomer vlákien ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p487-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image63.jpg",
+            "alt": "Obrázok z časti Druhy svalových vlákien",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p488",
+          "kind": "text",
+          "items": [
+            "jednotlivých druhov vlákien v svaloch je charakteristický pre daný sval,",
+            "cvičením ho možno len čiastočne ovplyvniť – určený je geneticky,",
+            "využíva sa pri hľadaní talentov – šprint,",
+            "dlhodobý tréning ovplyvňuje typy vlákien rozdielne,",
+            "pri vytrvalostnom tréningu môžu rýchle glykotické vlákna získať vlastnosti rýchlych oxidatívnych, čím sa zvyšujú predpoklady na vytrvalostný výkon – najmä vytrvalosť v rýchlosti,",
+            "pomalé sa nemenia na rýchle."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p494",
+          "kind": "text",
+          "paragraphs": [
+            "Svalový tonus"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Svalový tonus",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p495",
+          "kind": "text",
+          "items": [
+            "každý sval je neustále – aj v pokoji – v stave určitého napätia,",
+            "pokojové napätie – svalový tonus – zabezpečuje pre sval určitý stav pohotovosti a práve vďaka nemu môže nastať okamžitá pohybová reakcia – rozcvičovanie, zabránenie prechladeniu svalov,",
+            "napätie vymizne len po smrti alebo po strate inervácie (prer. n. spojení),",
+            "výška pokojového napätia nie je stálou hodnotou,",
+            "ani jeho primeraná výška nie je u všetkých rovnaká – rozličné držanie tela,",
+            "↓ sa v spánku, v bezvedomí, narkóze,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p501",
+          "kind": "text",
+          "items": [
+            "napätie u človeka jednotlivých svalov nie je rovnako vysoké"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p502",
+          "kind": "text",
+          "items": [
+            "posturálne antigravitačné, vzpriamené držanie tela, vyšší tonus, väčšia tendencia ku skracovaniu,"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            }
+          ]
+        },
+        {
+          "id": "p503",
+          "kind": "text",
+          "items": [
+            "fázické sklon k ochabovaniu, je potrebné ich primerane posilňovať,"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            }
+          ]
+        },
+        {
+          "id": "p503-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image64.png",
+            "alt": "Obrázok z časti Druhy svalových vlákien",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p504",
+          "kind": "text",
+          "paragraphs": [
+            "najviac ochabujú brušné a sedacie svaly.",
+            "Sval je jedným z hlavných zdrojov tepla.",
+            "Na pokojové napätie má vplyv teplota prostredia – teplé tonus ↓, chladné ↑ Fázické svaly",
+            "1. flexory krku",
+            "2. m. rhomboideus",
+            "3. m. deltoideus",
+            "4. sedacie",
+            "5. brušné svaly"
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Sval je jedným z "
+              },
+              {
+                "text": "hlavných zdrojov ",
+                "bold": true
+              },
+              {
+                "text": "tepla. "
+              }
+            ],
+            [
+              {
+                "text": "Na pokojové napätie má vplyv teplota prostredia",
+                "italic": true
+              },
+              {
+                "text": " – ",
+                "bold": true
+              },
+              {
+                "text": "teplé tonus ↓, chladné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ↑     Fázické svaly",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "id": "p512",
+          "kind": "text",
+          "paragraphs": [
+            "6. m. quadriceps femoris"
+          ]
+        },
+        {
+          "id": "p513",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 10 Fázické svaly"
+          ]
+        },
+        {
+          "id": "p514",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Správne držanie tela. 2016. In https://www.phyourmotion.sk/l/spravne-drzanie-tela/)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Správne držanie tela. 2016. In https://www.phyourmotion.sk/l/spravne-drzanie-tela/)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p515",
+          "kind": "text",
+          "paragraphs": [
+            "Posturálne svaly"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Posturálne svaly ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p516",
+          "kind": "text",
+          "items": [
+            "horné vlákna m. trapezius"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            }
+          ]
+        },
+        {
+          "id": "p516-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image65.png",
+            "alt": "Obrázok z časti Druhy svalových vlákien",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p517",
+          "kind": "text",
+          "items": [
+            "vnútorné svaly chrbta a šije",
+            "m. levator scapulae",
+            "m. pectoralis major",
+            "m. quadratus lumborum",
+            "m. iliopsoas",
+            "m. rectus femoris",
+            "m. tensor fascie latae",
+            "adduktory stehna"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            },
+            {
+              "level": 0,
+              "label": "6."
+            },
+            {
+              "level": 0,
+              "label": "7."
+            },
+            {
+              "level": 0,
+              "label": "8."
+            },
+            {
+              "level": 0,
+              "label": "9."
+            }
+          ]
+        },
+        {
+          "id": "p525",
+          "kind": "text",
+          "items": [
+            "flexory KK",
+            "m. triceps surae",
+            "m. tib. posterior, m. pirif., hk flexory"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "10."
+            },
+            {
+              "level": 0,
+              "label": "11."
+            },
+            {
+              "level": 0,
+              "label": "12."
+            }
+          ]
+        },
+        {
+          "id": "p528",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 11 Posturálne svaly"
+          ]
+        },
+        {
+          "id": "p529",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Arthrocare. In https://www.google.com/search?q=postur%C3%A1lne+svaly&client=firefox-b-d&sca...)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Arthrocare. In https://www.google.com/search?q=postur%C3%A1lne+svaly&client=firefox-b-d&sca...)",
+                "italic": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p530",
+      "title": "Energetické zdroje svalovej činnosti",
+      "shortTitle": "Energetické zdroje svalovej činnosti",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p530-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image66-crop-0-13898-0-0.jpg",
+            "alt": "Obrázok 12 Energetický systém organizmu",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p531",
+          "kind": "text",
+          "paragraphs": [
+            "Začiatočná fáza práce, výkon svalstva a trvanie závisia od zásob ATP (adenozíntrifosfát) je najdôležitejším zásobníkom a prenášačom energie v tele. Pri intenzívnej svalovej činnosti stačí táto zásoba asi na 10 sekúnd. Ak výkon pokračuje ďalej, energia na obnovu z ATP sa získava z CP (kreatínfosfátu) – zásoby sa tréningom zvýšia – výkon sa predĺži až na 20 sekúnd."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Začiatočná fáza práce, výkon svalstva a trvanie závisia od zásob"
+              },
+              {
+                "text": " ATP (adenozíntrifosfát) ",
+                "bold": true
+              },
+              {
+                "text": "je"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "najdôležitejším "
+              },
+              {
+                "text": "zásobníkom a prenášačom energie ",
+                "bold": true
+              },
+              {
+                "text": "v tele. Pri intenzívnej svalovej činnosti stačí táto zásoba asi na 10 sekúnd. Ak výkon pokračuje ďalej, energia na obnovu z ATP sa získava z CP (kreatínfosfátu) – zásoby sa tréningom zvýšia – výkon sa predĺži až na 20 sekúnd."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p532",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 12 Energetický systém organizmu"
+          ]
+        },
+        {
+          "id": "p533",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Energy system in the body. In https://www.sportzyogi.com/energy-system-in-the-body/)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Energy system in the body. In https://www.sportzyogi.com/energy-system-in-the-body/)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p534",
+          "kind": "text",
+          "paragraphs": [
+            "Na krátkodobé výkony má ešte organizmus dve nádrže s látkami na vytrvalostný šport"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Na krátkodobé výkony má ešte organizmus dve nádrže s látkami na vytrvalostný šport",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p535",
+          "kind": "text",
+          "items": [
+            "zásobáreň tuku – ľahký, obrovský zdroj energie, vystačí na 20 maratónov,",
+            "sacharidy – zásoby sú obmedzené uložené v pečeni a v svalstve, dodávajú rýchlo energiu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p537",
+          "kind": "text",
+          "paragraphs": [
+            "Dlhšia svalová práca si vyžaduje získať energiu štiepením sv. glykogénu, príp. glukózy, mastných kyselín, aminokyselín privádzaných do svalu krvou"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Dlhšia svalová práca ",
+                "bold": true
+              },
+              {
+                "text": "si vyžaduje "
+              },
+              {
+                "text": "získať energiu štiepením sv. glykogénu",
+                "bold": true
+              },
+              {
+                "text": ", príp. "
+              },
+              {
+                "text": "glukózy",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "mastných kyselín",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "aminokyselín",
+                "bold": true
+              },
+              {
+                "text": " privádzaných "
+              },
+              {
+                "text": "do svalu krvou",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p538",
+          "kind": "text",
+          "items": [
+            "zásoby glykogénu a glukózy sa priebežne dopĺňajú zo zásob glykogénu z pečene,",
+            "pri dostatku O2 prebieha aeróbna oxidačná glykolýza,",
+            "zisk ATP je pri nej 20x ↑ než pri anaeróbnej – kyselina pyrohroznová sa mení na mliečnu,",
+            "organizmus vie využiť aj kyselinu mliečnu na syntézu glykogénu, ale až po skončení práce."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p542",
+          "kind": "text",
+          "paragraphs": [
+            "a) pri anaeróbnej glykolýze"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "a) pri anaeróbnej glykolýze ",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p543",
+          "kind": "text",
+          "items": [
+            "výkon trvajúci 1-2 minúty sa vo svale hromadí kyselina mliečna, ktorá sa vyplavuje do krvi – posun pH krvi na kyslú stranu, nedostatok O2 sa po skončení práce nahradí ako kyslíkový dlh."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p544",
+          "kind": "text",
+          "paragraphs": [
+            "b) aeróbna glykolýza sa uplatňuje pri výkonoch trvajúcich viac ako 2 minúty"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "b) aeróbna glykolýza",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "sa uplatňuje pri výkonoch trvajúcich "
+              },
+              {
+                "text": "viac ako 2 minúty",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p545",
+          "kind": "text",
+          "items": [
+            "po 30 minútach už prevažuje získavanie energie z tukov,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p546",
+          "kind": "text",
+          "items": [
+            "dlhodobá vyčerpávajúca svalová práca – vytrvalostný beh – maratón,",
+            "bežec len s glykogénom vydržal bežať 90 minút."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p548",
+          "kind": "text",
+          "paragraphs": [
+            "TUKY – dostatok – dlhodobé palivo pri menších a stredných rýchlostiach"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "TUKY ",
+                "bold": true
+              },
+              {
+                "text": "– dostatok – "
+              },
+              {
+                "text": "dlhodobé palivo ",
+                "bold": true
+              },
+              {
+                "text": "pri menších a stredných rýchlostiach"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p549",
+          "kind": "text",
+          "items": [
+            "bežci majú množstvo cukrov a dobrý metabolizmus tukov,",
+            "na použité množstvo O2 sacharidy dodávajú viac energie ako tuky,",
+            "dôvod, kedy organizmus využíva zvýšené množstvo sacharidov, keď nestačí dych,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p552",
+          "kind": "text",
+          "items": [
+            "zásoby sa neukladajú len v podkožnom tukovom tkanive v oblasti brucha,",
+            "u bežcov na dlhé trate sú lipidové kvapky pripravené ako rýchlo-disponibilné funkčné tuky priamo vo svalových bunkách."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p554",
+          "kind": "text",
+          "paragraphs": [
+            "Redukcia tuku (lipolýza) prebieha rozštiepením sa na glycerín a mastné kyseliny, oxidujú s O2 (aeróbny) v mitochondriách (elektráreň buniek) s cieľom získať energiu,"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Redukcia tuku (lipolýza) ",
+                "bold": true
+              },
+              {
+                "text": "prebieha "
+              },
+              {
+                "text": "rozštiepením sa na glycerín a mastné kyseliny, ",
+                "bold": true
+              },
+              {
+                "text": "oxidujú s O"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": " (aeróbny) v mitochondriách (elektráreň buniek) s cieľom "
+              },
+              {
+                "text": "získať energiu,",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p555",
+          "kind": "text",
+          "items": [
+            "telu vlastný karnitín podporuje vniknutie mastných kyselín do mitochondrií,",
+            "pri viachodinových zaťaženiach sa môže až 90 % spotreby energie pokryť z rozkladania tukov, u maratóncov je to aspoň 70 %,",
+            "svedčí o dôležitosti pre bežcov na dlhé vzdialenosti pokojné vytrvalostné behy – tréning metabolizmu tukov, pri nadmernom muskulárnom prekyslení sa rozkladanie tukov spomaľuje,",
+            "mnohí rekreační bežci trénujú v neefektívnom zaťažení, aby schudli,",
+            "pri vysokej intenzite sa síce spotrebuje viac nesprávnych kalórií,",
+            "nejde o tukové vankúšiky, ale o zásoby cukru, ktoré sa vzápätí rýchlo dopĺňajú,",
+            "kto chce schudnúť – trénovať pomalšie a dlhšie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p562",
+      "title": "Patofyziologické deje svalovej činnosti",
+      "shortTitle": "Patofyziologické deje svalovej činnosti",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p563",
+          "kind": "text",
+          "paragraphs": [
+            "Svalová dysbalancia – nerovnováha medzi posturálnymi (skracovanie a hypertónia) a fázickými svalmi (oslabovanie, hypotónia). Vyvolávajú ju hyperaktívne svalové skupiny silne zaťažované pri určitom športe vo vzťahu k hypoaktívnym svalom – sú menej zaťažované. Ide najmä o vrcholový šport (jednostranne preťažované svalové skupiny, bez využitia ich antagonistov pri pohybe). Nesprávna pohybová životospráva v bežnej populácii – prevaha statického zaťažovania v nefyziologických polohách.",
+            "Hypokinéza spôsobuje disharmonický rozvoj organizmu – pohybová sústava reaguje svalovou dysbalanciou. Určité svalové skupiny sa uprednostňujú a zanedbávané ochabujú. Jednostrannosť a nedostatok fyzických činností vytvárajú podmienky pre vznik hypoaktívnych svalov, najmä svaly s prevahou fázickej činnosti majú tendenciu k zníženej aktivite – sedacie svaly, svaly brušnej steny, dolné fixátory lopatiek, hĺbkové flexory krku, hlavy, chrbtové svaly. Oslabené svaly sa nedokážu vyrovnať hyperaktívnym svalom, je potrebné ich správnym spôsobom posilňovať. Veľmi skrátené a hypertonické treba naťahovať a uvoľňovať."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Svalová dysbalancia",
+                "bold": true
+              },
+              {
+                "text": " – nerovnováha medzi "
+              },
+              {
+                "text": "posturálnymi (",
+                "bold": true
+              },
+              {
+                "text": "skracovanie a hypertónia) "
+              },
+              {
+                "text": "a fázickými",
+                "bold": true
+              },
+              {
+                "text": " svalmi (oslabovanie, hypotónia). Vyvolávajú ju "
+              },
+              {
+                "text": "hyperaktívne svalové skupiny ",
+                "bold": true
+              },
+              {
+                "text": "silne zaťažované pri určitom športe vo vzťahu "
+              },
+              {
+                "text": "k hypoaktívnym svalom ",
+                "bold": true
+              },
+              {
+                "text": "– sú menej zaťažované. Ide najmä o vrcholový šport (jednostranne preťažované svalové skupiny, bez využitia ich antagonistov pri pohybe). "
+              },
+              {
+                "text": "Nesprávna pohybová životospráva v bežnej populácii ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "prevaha "
+              },
+              {
+                "text": "statického zaťažovania v",
+                "bold": true
+              },
+              {
+                "text": " nefyziologických polohách.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Hypokinéza ",
+                "bold": true
+              },
+              {
+                "text": "spôsobuje "
+              },
+              {
+                "text": "disharmonický rozvoj ",
+                "bold": true
+              },
+              {
+                "text": "organizmu – pohybová sústava reaguje svalovou dysbalanciou. Určité svalové skupiny sa "
+              },
+              {
+                "text": "uprednostňujú a zanedbávané ochabujú. ",
+                "bold": true
+              },
+              {
+                "text": "Jednostrannosť a nedostatok fyzických činností vytvárajú podmienky pre vznik "
+              },
+              {
+                "text": "hypoaktívnych svalov, ",
+                "bold": true
+              },
+              {
+                "text": "najmä svaly s prevahou fázickej činnosti majú tendenciu k zníženej aktivite – sedacie svaly, svaly brušnej steny, dolné fixátory lopatiek, hĺbkové flexory krku, hlavy, chrbtové svaly. Oslabené svaly sa nedokážu "
+              },
+              {
+                "text": "vyrovnať hyperaktívnym ",
+                "bold": true
+              },
+              {
+                "text": "svalom, je potrebné ich správnym spôsobom "
+              },
+              {
+                "text": "posilňovať. ",
+                "bold": true
+              },
+              {
+                "text": "Veľmi "
+              },
+              {
+                "text": "skrátené a hypertonické treba",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "naťahovať a uvoľňovať.",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p565-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image67-crop-5534-13897-2400-6429.jpg",
+            "alt": "Obrázok z časti Patofyziologické deje svalovej činnosti",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p565-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image68-crop-2621-5586-2026-7181.jpg",
+            "alt": "Obrázok 13 Zaťaženie pôsobiace na krčnú chrbticu pri rôznych sklonoch hlavy",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p566",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 13 Zaťaženie pôsobiace na krčnú chrbticu pri rôznych sklonoch hlavy"
+          ]
+        },
+        {
+          "id": "p567",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Bolest krční páteře: „Text neck syndrom“ – fenomén současnosti. 2016)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Bolest krční páteře: „Text neck syndrom“ – fenomén současnosti. 2016)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p568",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 14 Držanie tela"
+          ]
+        },
+        {
+          "id": "p569",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Vaše držanie tela prezradí oveľa viac, než si myslíte: Veľký vplyv ma život i zdravie! 2022)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Vaše držanie tela prezradí oveľa viac, než si myslíte: Veľký vplyv ma život i zdravie! 2022)",
+                "italic": true
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

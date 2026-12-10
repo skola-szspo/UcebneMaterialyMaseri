@@ -1,0 +1,55 @@
+{
+  "id": "literatura",
+  "title": "Literatúra",
+  "lessons": [
+    {
+      "id": "p1488-text",
+      "title": "Literatúra",
+      "shortTitle": "Literatúra",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p1488",
+          "kind": "text",
+          "paragraphs": [
+            "American Heart Association. (n.d.). Benefits of Physical Activity. Retrieved from https://www.heart.org",
+            "Centers for Disease Control and Prevention. (2020). How much physical activity do adults need?. Retrieved from https://www.cdc.gov",
+            "KENNEY, W. L., WILMORE, J. H., & COSTILL, D. L. (2015). Physiology of Sport and Exercise. Champaign, IL: Human Kinetics.",
+            "Mayo Clinic Staff. (n.d.). Exercise: 7 benefits of regular physical activity. Mayo Clinic. Retrieved from https://www.mayoclinic.org",
+            "McARDLE, W. D., KATCH, F. I., & KATCH, V. L. (2014). Exercise Physiology: Nutrition, Energy, and Human Performance. Philadelphia, PA: Wolters Kluwer."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Centers for Disease Control and Prevention. (2020). How much physical activity do adults need?"
+              },
+              {
+                "text": ".",
+                "bold": true
+              },
+              {
+                "text": " Retrieved from https://www.cdc.gov"
+              }
+            ],
+            [],
+            [],
+            [
+              {
+                "text": "McARDLE, W. D., KATCH, F. I., & KATCH, V. L. (2014). Exercise Physiology: Nutrition, Energy, and Human Performance"
+              },
+              {
+                "text": ".",
+                "bold": true
+              },
+              {
+                "text": " Philadelphia, PA: Wolters Kluwer."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

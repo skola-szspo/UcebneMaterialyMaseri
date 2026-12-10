@@ -1,0 +1,128 @@
+{
+  "title": "Rekondično-relaxačné cvičenia",
+  "source": {
+    "file": "RRC.docx",
+    "relatedFile": "tvvp rrc.docx",
+    "note": "Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov."
+  },
+  "chapters": [
+    {
+      "id": "uvod-do-problematiky-rekondicno-relaxacnych-cviceni",
+      "title": "Úvod do problematiky rekondično-relaxačných cvičení",
+      "year": 3,
+      "file": "uvod-do-problematiky-rekondicno-relaxacnych-cviceni.json",
+      "kind": "chapter",
+      "number": 1
+    },
+    {
+      "id": "pohybova-aktivita",
+      "title": "Pohybová aktivita",
+      "year": 3,
+      "file": "pohybova-aktivita.json",
+      "kind": "chapter",
+      "number": 2
+    },
+    {
+      "id": "terminologia-telesnych-cviceni",
+      "title": "Terminológia telesných cvičení",
+      "year": 3,
+      "file": "terminologia-telesnych-cviceni.json",
+      "kind": "chapter",
+      "number": 3
+    },
+    {
+      "id": "svalova-cinnost",
+      "title": "Svalová činnosť",
+      "year": 3,
+      "file": "svalova-cinnost.json",
+      "kind": "chapter",
+      "number": 4
+    },
+    {
+      "id": "priprava-sportovca",
+      "title": "Príprava športovca",
+      "year": 3,
+      "file": "priprava-sportovca.json",
+      "kind": "chapter",
+      "number": 5
+    },
+    {
+      "id": "relaxacne-aktivity",
+      "title": "Relaxačné aktivity",
+      "year": 3,
+      "file": "relaxacne-aktivity.json",
+      "kind": "chapter",
+      "number": 6
+    },
+    {
+      "id": "regeneracia",
+      "title": "Regenerácia",
+      "year": 3,
+      "file": "regeneracia.json",
+      "kind": "chapter",
+      "number": 7
+    },
+    {
+      "id": "zivotosprava",
+      "title": "Životospráva",
+      "year": 3,
+      "file": "zivotosprava.json",
+      "kind": "chapter",
+      "number": 8
+    },
+    {
+      "id": "hygiena",
+      "title": "Hygiena",
+      "year": 3,
+      "file": "hygiena.json",
+      "kind": "chapter",
+      "number": 9
+    },
+    {
+      "id": "problematika-svalovych-disbalancii",
+      "title": "Problematika svalových disbalancií",
+      "year": 4,
+      "file": "problematika-svalovych-disbalancii.json",
+      "kind": "chapter",
+      "number": 10
+    },
+    {
+      "id": "posilnovacie-balancne-a-koordinacne-cvicenia",
+      "title": "Posilňovacie, balančné a koordinačné cvičenia",
+      "year": 4,
+      "file": "posilnovacie-balancne-a-koordinacne-cvicenia.json",
+      "kind": "chapter",
+      "number": 11
+    },
+    {
+      "id": "inovacia-v-sporte-a-v-pohybovom-mysleni",
+      "title": "Inovácia v športe a v pohybovom myslení",
+      "year": 4,
+      "file": "inovacia-v-sporte-a-v-pohybovom-mysleni.json",
+      "kind": "chapter",
+      "number": 12
+    },
+    {
+      "id": "aerobne-pohybove-aktivity",
+      "title": "Aeróbne pohybové aktivity",
+      "year": 4,
+      "file": "aerobne-pohybove-aktivity.json",
+      "kind": "chapter",
+      "number": 13
+    },
+    {
+      "id": "literatura",
+      "title": "Literatúra",
+      "year": 0,
+      "file": "literatura.json",
+      "kind": "appendix"
+    },
+    {
+      "id": "ciele-vzdelavania",
+      "title": "Ciele a vzdelávacie štandardy",
+      "year": 0,
+      "file": "ciele-vzdelavania.json",
+      "kind": "appendix"
+    }
+  ]
+}

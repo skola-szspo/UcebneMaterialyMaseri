@@ -1,0 +1,2052 @@
+{
+  "id": "terminologia-telesnych-cviceni",
+  "title": "Terminológia telesných cvičení",
+  "lessons": [
+    {
+      "id": "p309",
+      "title": "Odborný popis cvičebných prvkov",
+      "shortTitle": "Odborný popis cvičebných prvkov",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p310",
+          "kind": "text",
+          "paragraphs": [
+            "Telesné cvičenia – opakované pohybové činnosti. Cieľom je osvojiť si nepracovné pohybové zručnosti na zvýšenie a udržanie pohybovej výkonnosti a kondície a na upevňovanie a zlepšenie zdravotného stavu.",
+            "Odborná terminológia – používaná v TV, profesionálna komunikácia s pacientom.",
+            "Hlavné cvičebné druhy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Telesné cvičenia – ",
+                "bold": true
+              },
+              {
+                "text": "opakované pohybové činnosti. Cieľom je osvojiť si "
+              },
+              {
+                "text": "nepracovné",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pohybové zručnosti na "
+              },
+              {
+                "text": "zvýšenie a udržanie ",
+                "italic": true
+              },
+              {
+                "text": "pohybovej výkonnosti a kondície a na "
+              },
+              {
+                "text": "upevňovanie a zlepšenie",
+                "italic": true
+              },
+              {
+                "text": " zdravotného stavu."
+              }
+            ],
+            [
+              {
+                "text": "Odborná terminológia ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "používaná v TV, profesionálna komunikácia s pacientom. "
+              }
+            ],
+            [
+              {
+                "text": "Hlavné cvičebné druhy",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p313",
+          "kind": "text",
+          "items": [
+            "pohyby,",
+            "stoje a postoje,",
+            "kľaky,",
+            "sedy, ľahy,",
+            "podpory,",
+            "obraty,",
+            "chôdze,"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            },
+            {
+              "level": 0,
+              "label": "6."
+            },
+            {
+              "level": 0,
+              "label": "7."
+            }
+          ]
+        },
+        {
+          "id": "p319-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image6.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p320",
+          "kind": "text",
+          "items": [
+            "skoky,",
+            "behy."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "8."
+            },
+            {
+              "level": 0,
+              "label": "9."
+            }
+          ]
+        },
+        {
+          "id": "p322",
+          "kind": "text",
+          "paragraphs": [
+            "Pohyby",
+            "Delenie – pohyby",
+            "a) horných končatín (vystreté, krčené, sprievodné – vystreté pohyby len v pletencoch najväčších kĺbov),",
+            "b) dolných končatín (vystreté, krčené, sprievodné – vystreté pohyby len v pletencoch najväčších kĺbov),",
+            "c) trupu a panvy,",
+            "d) hlavy.",
+            "Delenie podľa smeru pohybu končatín"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pohyby ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Delenie ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "pohyby",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "a) horných končatín ",
+                "italic": true
+              },
+              {
+                "text": "(vystreté, krčené, sprievodné – "
+              },
+              {
+                "text": "vystreté",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "pohyby",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " len v pletencoch najväčších kĺbov),"
+              }
+            ],
+            [
+              {
+                "text": "b) dolných končatín ",
+                "italic": true
+              },
+              {
+                "text": "(vystreté, krčené, sprievodné – "
+              },
+              {
+                "text": "vystreté pohyby",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " len v pletencoch najväčších kĺbov),"
+              }
+            ],
+            [
+              {
+                "text": "c) trupu a panvy,",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "d) hlavy.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Delenie podľa smeru pohybu končatín",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p329",
+          "kind": "text",
+          "items": [
+            "smer dopredu – pred telo, vedľa tela, dozadu – za telo. Sú to priame rovné (priame) smery + šikmé smery"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p330",
+          "kind": "text",
+          "paragraphs": [
+            "a) Pohyby HK predpažiť upažiť zapažiť vzpažiť"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "a) Pohyby HK   predpažiť  upažiť    zapažiť  vzpažiť",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p331-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image7-crop-10001-15616-16091-0.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p331-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image8.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p331-obr3",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image9-crop-8794-2559-7641-4029.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p331-obr4",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image10-crop-31282-1357-10256-11313.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p332",
+          "kind": "text",
+          "paragraphs": [
+            "b) Pohyby DK prednožiť zanožiť unožiť"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "b) Pohyby DK  prednožiť   zanožiť   unožiť",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p333-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image11.jpg",
+            "alt": "page3image4016",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p333-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image12-crop-0-0-48617-0.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p333-obr3",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image13.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p333-obr4",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image14-crop-6497-3663-7083-4752.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p334",
+          "kind": "text",
+          "paragraphs": [
+            "Šikmé smery – skrížené pohyby, vychýlenia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Šikmé smery – skrížené pohyby, vychýlenia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p335",
+          "kind": "text",
+          "items": [
+            "vychýlenia – odchýlky od priamych alebo šikmých plôch",
+            "povyše, poniže, vpred, vzad"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p336-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image15.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p337",
+          "kind": "text",
+          "paragraphs": [
+            "c) Pohyby trupu a panvy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "c) Pohyby trupu a panvy",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p338",
+          "kind": "text",
+          "items": [
+            "klony – predklon, úklon, záklon",
+            "otočenie trupu – vpravo, vľavo",
+            "krúženie (ant. cirkum-dukcia)"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p341",
+          "kind": "text",
+          "paragraphs": [
+            "cez všetky klony"
+          ]
+        },
+        {
+          "id": "p341-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image16-crop-21277-0-13928-0.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p342-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image17-crop-19266-0-16682-0.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p342-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image18.png",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p342-obr3",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image19.png",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p343",
+          "kind": "text",
+          "paragraphs": [
+            "d) Pohyby hlavy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "d) Pohyby hlavy",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p344",
+          "kind": "text",
+          "items": [
+            "klony hlavy – predklon, úklon, záklon"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p345",
+          "kind": "text",
+          "items": [
+            "otáčania hlavy – vpravo, vľavo"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p346",
+          "kind": "text",
+          "items": [
+            "klony s otáčaním hlavy"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p347",
+          "kind": "text",
+          "paragraphs": [
+            "Stoje",
+            "Telo spočíva na základni"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stoje",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Telo spočíva "
+              },
+              {
+                "text": "na základni",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p349",
+          "kind": "text",
+          "items": [
+            "celými chodidlami",
+            "na špičkách",
+            "iných častiach chodidla"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p352-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image20-crop-0-0-23709-0.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p352-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image21.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p352-obr3",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image22.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p352-obr4",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image23.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p352-obr5",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image24.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p353",
+          "kind": "text",
+          "paragraphs": [
+            "Postoje – vystreté a skrčené",
+            "Podriadené druhy postojov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Postoje – vystreté a skrčené",
+                "bold": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p354-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image25-crop-16187-7165-16563-5593.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p355",
+          "kind": "text",
+          "paragraphs": [
+            "a) znožné – hmotnosť tela je na oboch chodidlách – podľa uloženia –",
+            "spojný spätný rozpätý merný"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "a) znožné ",
+                "bold": true
+              },
+              {
+                "text": "– hmotnosť tela je "
+              },
+              {
+                "text": "na oboch chodidlách ",
+                "bold": true
+              },
+              {
+                "text": "– podľa uloženia – "
+              }
+            ],
+            [
+              {
+                "text": "             spojný   spätný  rozpätý merný",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p357-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image26-crop-6215-0-3521-17499.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p357-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image27-crop-9237-0-3186-16340.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p358",
+          "kind": "text",
+          "paragraphs": [
+            "b) rozkročné – nohy sa vzďaľujú, váhu preberajú rovnako, hmotnosť je rozdelená",
+            "c) nožné"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "b) rozkročné ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "nohy sa "
+              },
+              {
+                "text": "vzďaľujú, váhu preberajú rovnako, ",
+                "bold": true
+              },
+              {
+                "text": "hmotnosť je rozdelená"
+              }
+            ],
+            [
+              {
+                "text": "c) nožné",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p360",
+          "kind": "text",
+          "items": [
+            "postoje vystreté pohybom jednej nohy",
+            "zo stoja znožného prednožíme prsty sa dotýkajú zeme"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p362",
+          "kind": "text",
+          "paragraphs": [
+            "stoj pred-nožný"
+          ]
+        },
+        {
+          "id": "p363",
+          "kind": "text",
+          "items": [
+            "pohybom jednej nohy alebo prenesením hmotnosti tela na druhú nohu a to aj do zanoženia"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p364",
+          "kind": "text",
+          "paragraphs": [
+            "d) kročné"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "d) kročné",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p364-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image28.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p364-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image29.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p364-obr3",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image30-crop-4651-6910-0-10826.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p365",
+          "kind": "text",
+          "items": [
+            "hmotnosť sa prenáša na pohybujúcu nohu",
+            "stojná sa opiera o podložku len časťou chodidla"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p367",
+          "kind": "text",
+          "paragraphs": [
+            "e) výkročné",
+            "Skrčené postoje",
+            "a) podpery – predkolenie zviera so stehnom uhol do 90 stupňov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "e) výkročné",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Skrčené postoje",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "a) podpery",
+                "bold": true
+              },
+              {
+                "text": " – predkolenie zviera so stehnom "
+              },
+              {
+                "text": "uhol do 90 stupňov",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p370-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image31.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p371-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image32-crop-0-18980-0-11426.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p371-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image33.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p371-obr3",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image34-crop-9640-4682-9838-3811.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p372",
+          "kind": "text",
+          "paragraphs": [
+            "b) drepy – uhol menej ako 90 stupňov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "b) drepy ",
+                "bold": true
+              },
+              {
+                "text": "– uhol"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "menej ako 90 stupňov",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p372-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image35.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p372-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image36.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p373",
+          "kind": "text",
+          "paragraphs": [
+            "Pohyby do stojov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pohyby do stojov",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p374",
+          "kind": "text",
+          "items": [
+            "najkratšie pohyby - z iných polôh tela do určitého stoja",
+            "sun, prenos, výkrok, prísun, predkrok, úkrok, zákrok, výpad",
+            "pohyb z nižších polôh do stoja – vztyk"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p377",
+          "kind": "text",
+          "paragraphs": [
+            "Kľaky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kľaky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p377-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image37.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p378",
+          "kind": "text",
+          "paragraphs": [
+            "znožné, rozkročné, nožné (pred-, za-, u-), kročné, výkročné"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "znožné, rozkročné, nožné (pred-, za-, u-), kročné, výkročné",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p379",
+          "kind": "text",
+          "items": [
+            "prenesenie hmotnosti, či zmena polohy sa deje cez opornú bázu – kk",
+            "podľa uhla v Kk sa rozlišujú kľaky vzpriamené, skrčmo, sedmo"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p381-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image38-crop-18467-3880-15577-4947.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p381-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image39-crop-0-17205-10733-12925.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p381-obr3",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image40-crop-5316-15958-4272-13253.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p382",
+          "kind": "text",
+          "paragraphs": [
+            "Pohyby do kľakov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pohyby do kľakov",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p383",
+          "kind": "text",
+          "items": [
+            "najkratšie pohyby, kt. sa dostávame z iných polôh do kľaku",
+            "zo stojov sa prechádza do kľakov cez podrepy a drepy",
+            "ak je telo naklonené dopredu – náklon vpred, dozadu – náklon vzad"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p385-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image41-crop-2388-29603-6568-9903.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p386",
+          "kind": "text",
+          "paragraphs": [
+            "Sedy",
+            "Delenie spočívania hmotnosti na oboch alebo jednej DK"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Sedy ",
+                "bold": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p388",
+          "kind": "text",
+          "items": [
+            "glut., stehno, lýtko – sedy jednonožné (prekážkový), obojnožné",
+            "vzhľadom na polohu DK voči sebe – sedy znožné, roznožné, skrížené"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p389-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image42-crop-0-26529-2952-13669.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p391",
+          "kind": "text",
+          "paragraphs": [
+            "Ľahy",
+            "Delenie – podľa toho, v akej polohe je trup vzhľadom k podlahe, pri všetkých sú HK pripažené"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ľahy",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Delenie – podľa toho, v akej polohe je "
+              },
+              {
+                "text": "trup vzhľadom k podlahe, ",
+                "bold": true
+              },
+              {
+                "text": "pri všetkých sú HK pripažené"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p393",
+          "kind": "text",
+          "items": [
+            "ľahy vpredu – na bruchu"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p393-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image43-crop-7044-36075-7189-14477.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p394",
+          "kind": "text",
+          "items": [
+            "ľahy vzadu – na chrbte",
+            "ľahy bokom, ľah vznesmo"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p396",
+          "kind": "text",
+          "paragraphs": [
+            "Podpory na pätných pažiach – vzpor",
+            "Delenie – podľa polohy tela – podpor stojmo, drepmo, kľačmo, sedmo, ležmo"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podpory na pätných pažiach – vzpor",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Delenie – podľa "
+              },
+              {
+                "text": "polohy tela ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "podpor stojmo, drepmo, kľačmo, sedmo, ležmo",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p398-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image44-crop-6140-34946-0-13211.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p398-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image45-crop-0-20905-1507-20942.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p399",
+          "kind": "text",
+          "paragraphs": [
+            "Na pokrčených alebo skrčených pažiach – kľuk →podpor ležmo vpredu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Na pokrčených alebo skrčených pažiach ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "kľuk ",
+                "bold": true
+              },
+              {
+                "text": "→podpor ležmo vpredu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p400-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image46-crop-0-13566-0-16366.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p400-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image47-crop-0-20184-0-15595.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p400-obr3",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image48.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p401",
+          "kind": "text",
+          "paragraphs": [
+            "Pohyby do podporov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pohyby do podporov",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p402",
+          "kind": "text",
+          "items": [
+            "najkratšie pohyby do určitého podporu",
+            "spôsob, kt. sa zmeny podporov vykonávajú - posun, odraz, poskok",
+            "pohybovať z miesta rúčkovaním, lezením, plazením",
+            "podpor ležmo vzadu – vzpor"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p406-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image49-crop-0-19022-0-5705.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p406-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image50-crop-0-38190-0-11756.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p407",
+          "kind": "text",
+          "paragraphs": [
+            "Obraty",
+            "Delenie – podľa rozsahu obratu, o ktorý sa obráti cvičenec okolo pozdĺžnej osi svojho tela na"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obraty",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Delenie – podľa "
+              },
+              {
+                "text": "rozsahu obratu",
+                "bold": true
+              },
+              {
+                "text": ", o ktorý sa obráti cvičenec "
+              },
+              {
+                "text": "okolo pozdĺžnej osi svojho tela na",
+                "bold": true
+              },
+              {
+                "text": " "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p409",
+          "kind": "text",
+          "items": [
+            "štvrťobraty – 90 stupňov",
+            "polobraty – 180 stupňov"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p410-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image51.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p411",
+          "kind": "text",
+          "items": [
+            "celé obraty – 360 stupňov",
+            "dvojité obraty – 720 stupňov"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p413",
+          "kind": "text",
+          "paragraphs": [
+            "Chôdza",
+            "Delenie – podľa smeru – vpred, vzad, bokom"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Chôdza ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Delenie – podľa smeru – "
+              },
+              {
+                "text": "vpred, vzad, bokom",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p415",
+          "kind": "text",
+          "items": [
+            "základom chôdze je krok – pohyb tela z miesta vznikajúci pohybom nôh s postupným prenášaním hmotnosti tela z jednej nohy na druhú"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p415-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image52.png",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p416",
+          "kind": "text",
+          "items": [
+            "aspoň jedno chodidlo sa vždy dotýka základne"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p417-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image53-crop-16906-7639-34931-9281.jpg",
+            "alt": "Obrázok z časti Odborný popis cvičebných prvkov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p418",
+          "kind": "text",
+          "paragraphs": [
+            "Skoky a behy",
+            "Pohyby celého tela – základom je bežecký skok (telo ostáva na chvíľu bez kontaktu so základňou)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Skoky a behy",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Pohyby celého tela – "
+              },
+              {
+                "text": "základom je bežecký skok ",
+                "bold": true
+              },
+              {
+                "text": "(telo ostáva na chvíľu  "
+              },
+              {
+                "text": "bez kontaktu so základňou",
+                "italic": true
+              },
+              {
+                "text": ")"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p420",
+          "kind": "text",
+          "items": [
+            "pri prostých cvičeniach sa uplatňuje klus",
+            "výraz beh sa využíva v atletike – beh prísunný (bokom) – cval"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p422",
+          "kind": "text",
+          "paragraphs": [
+            "Chôdze a behy sú podľa spôsobu výmeny nôh – obyčajné, prísunné, premenné.",
+            "Každý šport má špecifickú terminológiu. Odborné výrazy vybraných druhov športov – v aerobiku, joge, aikide."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Chôdze a behy sú podľa spôsobu výmeny nôh ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "obyčajné, prísunné, premenné."
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p425",
+      "title": "Spájanie cvičebných prvkov do zostáv",
+      "shortTitle": "Spájanie cvičebných prvkov do zostáv",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p426",
+          "kind": "text",
+          "paragraphs": [
+            "Stoj spojný – pripažiť Kľak – vzpažiť Stoj rozkročný – prepažiť"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stoj spojný – pripažiť  Kľak – vzpažiť  Stoj rozkročný – prepažiť",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p427-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image54-crop-16027-15890-14524-8142.jpg",
+            "alt": "Obrázok z časti Spájanie cvičebných prvkov do zostáv",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p428",
+          "kind": "text",
+          "paragraphs": [
+            "Stoj spojný – rovný predklon – vzpažiť Stoj spätý – hlboký ohnutý predklon – ruky na členky Stoj rozkročný – úklon vľavo – pokrčiť vzpažmo pravou, ľavá v bok"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stoj spojný – rovný predklon – vzpažiť  Stoj spätý – hlboký ohnutý predklon – ruky na členky  Stoj rozkročný – úklon vľavo – pokrčiť vzpažmo pravou, ľavá v bok",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p429-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image55-crop-9274-23521-4949-14307.jpg",
+            "alt": "Obrázok z časti Spájanie cvičebných prvkov do zostáv",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p430",
+          "kind": "text",
+          "paragraphs": [
+            "Ľah na bruchu roznožný – hlboký záklon – vzpažiť vzad Stoj prednožný pravou – hrudný záklon – záklon hlavy – predpažiť Kľak – hlboký záklon – pokrčiť vzpažmo"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ľah na bruchu roznožný – hlboký záklon – vzpažiť vzad Stoj prednožný pravou – hrudný záklon – záklon hlavy – predpažiť Kľak – hlboký záklon – pokrčiť vzpažmo",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p431-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/rrc-image56-crop-3449-8284-4111-6455.jpg",
+            "alt": "Obrázok z časti Spájanie cvičebných prvkov do zostáv",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p432",
+          "kind": "text",
+          "paragraphs": [
+            "Cvičebné zostavy pri vytváraní krátkych cvičebných jednotiek",
+            "Pri tvorbe krátkych cvičebných jednotiek je dôležité vychádzať z niekoľkých základných princípov, ktoré zohľadňujú ich fyzickú pripravenosť a potreby budúcej praxe.",
+            "Základné východiská"
+          ],
+          "paragraphRuns": [
+            [],
+            [],
+            [
+              {
+                "text": "Základné východiská",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p435",
+          "kind": "text",
+          "items": [
+            "Zohľadnenie profesijných potrieb"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            }
+          ]
+        },
+        {
+          "id": "p436",
+          "kind": "text",
+          "paragraphs": [
+            "Funkčnosť: Zamerajte sa na posilnenie rúk, chrbta, ramien a celkovej telesnej stability, pretože tieto časti tela sú pri masírovaní najviac zaťažované.",
+            "Prevencia únavy a zranení: Cvičebné jednotky by mali zahŕňať cviky na flexibilitu, správne držanie tela a prevenciu svalového napätia."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Funkčnosť:",
+                "bold": true
+              },
+              {
+                "text": " Zamerajte sa na posilnenie rúk, chrbta, ramien a celkovej telesnej stability, pretože tieto časti tela sú pri masírovaní najviac zaťažované."
+              }
+            ],
+            [
+              {
+                "text": "Prevencia únavy a zranení:",
+                "bold": true
+              },
+              {
+                "text": " Cvičebné jednotky by mali zahŕňať cviky na flexibilitu, správne držanie tela a prevenciu svalového napätia."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p438",
+          "kind": "text",
+          "items": [
+            "Individuálne prispôsobenie"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "2."
+            }
+          ]
+        },
+        {
+          "id": "p439",
+          "kind": "text",
+          "paragraphs": [
+            "Rozdielna úroveň kondície: je dôležité vytvoriť cvičebné jednotky, ktoré môžu byť prispôsobené individuálnej úrovni fyzickej kondície.",
+            "Modifikácie cvikov: Pri náročnejších cvikoch je dobré ponúknuť alternatívy, aby všetci študenti mohli efektívne cvičiť bez rizika zranenia."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rozdielna úroveň kondície:",
+                "bold": true
+              },
+              {
+                "text": " je dôležité vytvoriť cvičebné jednotky, ktoré môžu byť prispôsobené individuálnej úrovni fyzickej kondície."
+              }
+            ],
+            [
+              {
+                "text": "Modifikácie cvikov:",
+                "bold": true
+              },
+              {
+                "text": " Pri náročnejších cvikoch je dobré ponúknuť alternatívy, aby všetci študenti mohli efektívne cvičiť bez rizika zranenia."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p441",
+          "kind": "text",
+          "items": [
+            "Postupnosť a plynulosť cvičení"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p442",
+          "kind": "text",
+          "paragraphs": [
+            "Striedanie záťaže: Cvičenia by mali plynulo prechádzať od rozcvičky, cez záťažové cviky, až po uvoľnenie a strečing. Táto postupnosť zabezpečí, že telo bude pripravené na záťaž a zároveň predchádzate preťaženiu svalov.",
+            "Časová efektivita: Každá cvičebná jednotka by mala byť navrhnutá tak, aby sa zmestila do 30-40 minút, pričom jednotlivé bloky by nemali presahovať 10-15 minút."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Striedanie záťaže:",
+                "bold": true
+              },
+              {
+                "text": " Cvičenia by mali plynulo prechádzať od rozcvičky, cez záťažové cviky, až po uvoľnenie a strečing. Táto postupnosť zabezpečí, že telo bude pripravené na záťaž a zároveň predchádzate preťaženiu svalov."
+              }
+            ],
+            [
+              {
+                "text": "Časová efektivita:",
+                "bold": true
+              },
+              {
+                "text": " Každá cvičebná jednotka by mala byť navrhnutá tak, aby sa zmestila do 30-40 minút, pričom jednotlivé bloky by nemali presahovať 10-15 minút."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p444",
+          "kind": "text",
+          "items": [
+            "Dôraz na správnu techniku a pohybovú vzdelanosť"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "4."
+            }
+          ]
+        },
+        {
+          "id": "p445",
+          "kind": "text",
+          "paragraphs": [
+            "Precízne vykonávanie cvikov: Zlé návyky môžu viesť k problémom s pohybovým aparátom.",
+            "Základné pohybové vzory: Zamerajte sa na cviky, ktoré podporujú dobré držanie tela, pohybové stereotypy a správne pohybové mechanizmy (napr. drepy, výpady, stabilizačné cviky)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Precízne vykonávanie cvikov: Zlé",
+                "bold": true
+              },
+              {
+                "text": " návyky môžu viesť k problémom s pohybovým aparátom."
+              }
+            ],
+            [
+              {
+                "text": "Základné pohybové vzory:",
+                "bold": true
+              },
+              {
+                "text": " Zamerajte sa na cviky, ktoré podporujú dobré držanie tela, pohybové stereotypy a správne pohybové mechanizmy (napr. drepy, výpady, stabilizačné cviky)."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p447",
+          "kind": "text",
+          "items": [
+            "Flexibilita a mobilita"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "5."
+            }
+          ]
+        },
+        {
+          "id": "p448",
+          "kind": "text",
+          "paragraphs": [
+            "Strečingové a uvoľňovacie cvičenia: Zostavy by mali obsahovať cviky na flexibilitu a mobilitu, ktoré zlepšujú pohyblivosť kĺbov a pružnosť svalov. Flexibilné telo lepšie zvláda dlhodobú záťaž pri masážnych technikách.",
+            "Relaxácia a uvoľnenie: Po cvičení by mala nasledovať krátka fáza uvoľnenia, aby sa svaly po námahe regenerovali."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Strečingové a uvoľňovacie cvičenia:",
+                "bold": true
+              },
+              {
+                "text": " Zostavy by mali obsahovať cviky na flexibilitu a mobilitu, ktoré zlepšujú pohyblivosť kĺbov a pružnosť svalov. Flexibilné telo lepšie zvláda dlhodobú záťaž pri masážnych technikách."
+              }
+            ],
+            [
+              {
+                "text": "Relaxácia a uvoľnenie:",
+                "bold": true
+              },
+              {
+                "text": " Po cvičení by mala nasledovať krátka fáza uvoľnenia, aby sa svaly po námahe regenerovali."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p450",
+          "kind": "text",
+          "items": [
+            "Podpora fyzickej a mentálnej rovnováhy"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "6."
+            }
+          ]
+        },
+        {
+          "id": "p451",
+          "kind": "text",
+          "paragraphs": [
+            "Mindfulness a dýchacie techniky: Integrácia jednoduchých dýchacích cvičení alebo techník zameraných na sústredenie (mindfulness) pomáha študentom lepšie sa koncentrovať, čo je kľúčové pre prácu maséra, kde je potrebná trpezlivosť a vnímavosť."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Mindfulness a dýchacie techniky:",
+                "bold": true
+              },
+              {
+                "text": " Integrácia jednoduchých dýchacích cvičení alebo techník zameraných na sústredenie (mindfulness) pomáha študentom lepšie sa koncentrovať, čo je kľúčové pre prácu maséra, kde je potrebná trpezlivosť a vnímavosť."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p452",
+          "kind": "text",
+          "items": [
+            "Praktickosť a bezpečnosť"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "7."
+            }
+          ]
+        },
+        {
+          "id": "p453",
+          "kind": "text",
+          "paragraphs": [
+            "Zameranie na bezpečné vykonávanie cvikov: Zamerajte sa na jednoduché, ale účinné cviky, ktoré nevyžadujú špeciálne vybavenie a dajú sa vykonávať v triede alebo doma.",
+            "Upozornenie na kontraindikácie: Je dôležité dbať na individuálne zdravotné obmedzenia.",
+            "Tieto základné východiská vám umožnia vytvárať efektívne cvičebné jednotky, ktoré sú nielen prospešné pre fyzickú kondíciu študentov, ale ich zároveň pripravujú na profesijné výzvy."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zameranie na bezpečné vykonávanie cvikov:",
+                "bold": true
+              },
+              {
+                "text": " Zamerajte sa na jednoduché, ale účinné cviky, ktoré nevyžadujú špeciálne vybavenie a dajú sa vykonávať v triede alebo doma."
+              }
+            ],
+            [
+              {
+                "text": "Upozornenie na kontraindikácie:",
+                "bold": true
+              },
+              {
+                "text": " Je dôležité dbať na individuálne zdravotné obmedzenia."
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    }
+  ]
+}

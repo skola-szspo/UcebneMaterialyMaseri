@@ -1,0 +1,360 @@
+{
+  "id": "hygiena",
+  "title": "Hygiena",
+  "lessons": [
+    {
+      "id": "p889-text",
+      "title": "Hygiena",
+      "shortTitle": "Hygiena",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p889",
+          "kind": "text",
+          "paragraphs": [
+            "Hygiena telesných aktivít je súčasťou telovýchovného lekárstva – vedný odbor zaoberajúci sa reakciami a adaptáciou zdravého, oslabeného a chorého človeka na pohybovú činnosť. Je klinicky orientované prevažne preventívne. Cieľom je ovplyvňovať zdravie, zdatnosť a výkonnosť človeka primeranou pohybovou aktivitou, prenášať vedecké poznatky do životosprávy obyvateľstva aj do telovýchovnej praxe. Hodnotí výkonnosť s ohľadom na vek, pohlavie, trénovanosť a zdravotný stav. Telovýchovné lekárstvo určuje vhodný rozsah telesného zaťažovania v športe a pri TV, v zamestnaní a v každodennom živote. Nadstavbový špecializovaný odbor interného a detského lekárstva, s ktorým telovýchovné lekárstvo spolupracuje.",
+            "Cieľom hygieny je využiť priaznivé účinky cvičení a faktorov prírodného prostredia na posilnenie zdravia, vypracúvať hygienické zásady cvičenia a športovania vrátane zásad správnej životosprávy, určovať požiadavky na hygienu telovýchovného prostredia, náradí, náčiní, výstroja, odevu, obuvi, aby sa predišlo poškodeniu zdravia.",
+            "Hygiena telesnej výchovy nadväzuje na hygienu, epidemiológiu, lekársku kontrolu a traumatológiu.",
+            "Hygiena telovýchovného prostredia sa zaoberá hygienou pôdy, ovzdušia, vody ako všeobecnými faktormi vonkajšieho prostredia, ktoré majú pri rôznej telesnej činnosti svoje špecifiká. Skúma výhody a nevýhody rozličných povrchov športoviska a požiadavky na ich udržiavanie (ideálny je udržiavaný trávnik – i keď športovanie v interiéroch pre vhodnosť podmienok a zmeny počasia prevažuje nad vonkajším prostredím).",
+            "Telesné aktivity na čerstvom vzduchu aj za rôznych klimatických podmienok zvyšujú imunitu človeka. Masové stretnutia žien cvičiacich aerobik na betónovom povrchu prikrytom kobercom by mali byť minulosťou. Vhodným variantom sú umelé, dobre umývateľné, odpružené povrchy.",
+            "Hygiena ovzdušia – problém čistoty vzduchu a jeho znečisťovania chemickými prísadami, najmä oxidom uhoľnatým a siričitým a inými plynmi a pevnými časticami (prach, sadze, mikróby). V súčasnosti sú požiadavky na úpravu vzduchu v uzavretých športových objektoch (vetranie, čistenie, vykurovanie, klimatizácia).",
+            "Hygiena vody (požiadavky na pitnú vodu) – odstraňovanie odpadových vôd a znečisťovanie povrchových vôd má vplyv na vodné športy. Špecifické sú hygienické podmienky kúpalísk a krytých plavární. Rozlišujú sa prírodné kúpaliská a bazény (otvorené, kryté). Pri uplatňovaní hygienických požiadaviek je základným kritériom prevencia alimentárnych a kožných infekčných ochorení, v krytých plavárňach aj z prechladnutia. Umelé bazény sa budujú pre deti, pre neplavcov a plavcov – musia byť dobre čistiteľné a prepadové žliabky, vstup cez brodisko, sprcha, voda sa dezinfikuje. V krytých bazénoch sa používa pitná voda, denne sa má vymeniť 1/10, kvalita sa udržiava recirkuláciou, čistením a dezinfekciou – všetka voda má prejsť úpravou za 4 – 6 hodín. Voda sa chlóruje podľa predpisov, teplota 24 – 26°. Hala má mať priame vetranie aj osvetlenie, vodné pary sa nesmú zrážať na skle okien, protihlukové opatrenia. Prevádzka sa delí na čistú a nečistú časť a šatne.",
+            "Osobitná časť hygieny telesnej výchovy – epidemiológia TV upozorňuje na potrebu udržiavať vysokú odolnosť, otužilosť, imunitu proti niektorým infekčným chorobám. Najčastejšími ochoreniami u športovcov sú zápaly HDC šíriace sa vzdušnou cestou a kožné plesne šíriace sa predmetmi spoločného používania. Osobná a intímna hygiena rieši problematiku týkajúcu sa každého jednotlivca."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hygiena telesných aktivít",
+                "bold": true
+              },
+              {
+                "text": " je súčasťou "
+              },
+              {
+                "text": "telovýchovného lekárstva",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– vedný odbor zaoberajúci sa "
+              },
+              {
+                "text": "reakciami a adaptáciou",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "zdravého, oslabeného a chorého človeka na pohybovú činnosť. ",
+                "italic": true
+              },
+              {
+                "text": "Je klinicky orientované prevažne preventívne. "
+              },
+              {
+                "text": "Cieľom",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " je ovplyvňovať zdravie, zdatnosť a výkonnosť človeka primeranou pohybovou aktivitou, prenášať vedecké poznatky do životosprávy obyvateľstva aj do telovýchovnej praxe. Hodnotí výkonnosť s ohľadom na vek, pohlavie, trénovanosť a zdravotný stav. Telovýchovné lekárstvo určuje vhodný rozsah telesného zaťažovania v športe a pri TV, v zamestnaní a v každodennom živote. Nadstavbový špecializovaný odbor "
+              },
+              {
+                "text": "interného a detského lekárstva,",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "s ktorým telovýchovné lekárstvo spolupracuje."
+              }
+            ],
+            [
+              {
+                "text": "Cieľom hygieny",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "je využiť "
+              },
+              {
+                "text": "priaznivé účinky cvičení a faktorov prírodného prostredia na posilnenie zdravia,",
+                "italic": true
+              },
+              {
+                "text": " vypracúvať hygienické zásady cvičenia a športovania vrátane zásad správnej životosprávy, určovať požiadavky na hygienu telovýchovného prostredia, náradí, náčiní, výstroja, odevu, obuvi, aby sa predišlo poškodeniu zdravia. "
+              }
+            ],
+            [
+              {
+                "text": "Hygiena telesnej výchovy",
+                "bold": true
+              },
+              {
+                "text": " nadväzuje na hygienu, epidemiológiu, lekársku kontrolu a traumatológiu. "
+              }
+            ],
+            [
+              {
+                "text": "Hygiena telovýchovného prostredia",
+                "bold": true
+              },
+              {
+                "text": " sa zaoberá hygienou pôdy, ovzdušia, vody ako všeobecnými faktormi vonkajšieho prostredia, ktoré majú pri rôznej telesnej činnosti svoje špecifiká. Skúma výhody a nevýhody rozličných povrchov športoviska a požiadavky na ich udržiavanie (ideálny je udržiavaný trávnik – i keď športovanie v interiéroch pre vhodnosť podmienok a zmeny počasia prevažuje nad vonkajším prostredím)."
+              }
+            ],
+            [
+              {
+                "text": "Telesné aktivity na čerstvom vzduchu",
+                "bold": true
+              },
+              {
+                "text": " aj za rôznych klimatických podmienok zvyšujú imunitu človeka. Masové stretnutia žien cvičiacich aerobik na betónovom povrchu prikrytom kobercom by mali byť minulosťou. Vhodným variantom sú umelé, dobre umývateľné, odpružené povrchy."
+              }
+            ],
+            [
+              {
+                "text": "Hygiena ovzdušia ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "problém čistoty vzduchu a jeho znečisťovania chemickými prísadami, najmä oxidom uhoľnatým a siričitým a inými plynmi a pevnými časticami (prach, sadze, mikróby). V súčasnosti sú požiadavky na úpravu vzduchu v uzavretých športových objektoch (vetranie, čistenie, vykurovanie, klimatizácia). "
+              }
+            ],
+            [
+              {
+                "text": "Hygiena vody",
+                "bold": true
+              },
+              {
+                "text": " (požiadavky na pitnú vodu) – odstraňovanie odpadových vôd a znečisťovanie povrchových vôd má vplyv na vodné športy. Špecifické sú hygienické podmienky kúpalísk a krytých plavární. Rozlišujú sa prírodné kúpaliská a bazény (otvorené, kryté). Pri uplatňovaní hygienických požiadaviek je základným kritériom prevencia alimentárnych a kožných infekčných ochorení, v krytých plavárňach aj z prechladnutia. Umelé bazény sa budujú pre deti, pre neplavcov a plavcov – musia byť dobre čistiteľné a prepadové žliabky, vstup cez brodisko, sprcha, voda sa dezinfikuje. V krytých bazénoch sa používa pitná voda, denne sa má vymeniť 1/10, kvalita sa udržiava recirkuláciou, čistením a dezinfekciou – všetka voda má prejsť úpravou za 4 – 6 hodín. Voda sa chlóruje podľa predpisov, teplota 24 – 26°. Hala má mať priame vetranie aj osvetlenie, vodné pary sa nesmú zrážať na skle okien, protihlukové opatrenia. Prevádzka sa delí na čistú a nečistú časť a šatne."
+              }
+            ],
+            [
+              {
+                "text": "Osobitná časť hygieny telesnej výchovy",
+                "bold": true
+              },
+              {
+                "text": " – epidemiológia TV upozorňuje na potrebu udržiavať vysokú odolnosť, otužilosť, imunitu proti niektorým infekčným chorobám. Najčastejšími ochoreniami u športovcov sú zápaly HDC šíriace sa vzdušnou cestou a kožné plesne šíriace sa predmetmi spoločného používania. Osobná a intímna hygiena rieši problematiku týkajúcu sa každého jednotlivca."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p897",
+      "title": "Rozdiely medzi hygienou pohlaví",
+      "shortTitle": "Rozdiely medzi hygienou pohlaví",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p898",
+          "kind": "text",
+          "paragraphs": [
+            "Hygiena je kľúčová súčasť starostlivosti o telo, najmä pri pravidelnej fyzickej aktivite. Muži a ženy majú určité odlišné potreby v oblasti hygieny v súvislosti s pohybovými aktivitami, ktorým by mal masér rozumieť a brať do úvahy.",
+            "Muži"
+          ]
+        },
+        {
+          "id": "p900",
+          "kind": "text",
+          "items": [
+            "Potenie: muži majú v priemere viac potných žliaz a intenzívnejšie sa potia, čo môže viesť k zvýšenému riziku podráždenia pokožky alebo zápachu. Dôkladná hygiena po tréningu, vrátane pravidelného sprchovania a používania antiperspirantov, je nevyhnutná.",
+            "Starostlivosť o intímne partie – potenie a trenie v oblasti slabín môže viesť k podráždeniu pokožky alebo vzniku plesňových infekcií. Je dôležité používať priedušné oblečenie a udržiavať túto oblasť suchú."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p902",
+          "kind": "text",
+          "paragraphs": [
+            "Ženy"
+          ]
+        },
+        {
+          "id": "p903",
+          "kind": "text",
+          "items": [
+            "Menštruačný cyklus – ženy počas fyzickej aktivity musia venovať zvýšenú pozornosť hygiene, najmä v období menštruácie. Pravidelné vymieňanie hygienických potrieb, správna intímna hygiena pomáhajú predchádzať podráždeniu a infekciám.",
+            "Podprsenky – športové podprsenky musia byť pohodlné a z priedušného materiálu, aby sa predišlo podráždeniu pokožky a hromadeniu potu, čo môže viesť ku kožným problémom.",
+            "Starostlivosť o intímne partie – ženy sú náchylnejšie na infekcie močových a pohlavných ciest, najmä po fyzickej aktivite. Udržiavanie tejto oblasti čistej a suchej, spolu s nosením priedušného oblečenia, je veľmi dôležité."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p906",
+      "title": "Následky nedodržiavania hygienických pravidiel",
+      "shortTitle": "Následky nedodržiavania hygienických pravidiel",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p907",
+          "kind": "text",
+          "paragraphs": [
+            "Nedodržiavanie hygienických pravidiel pri pohybových aktivitách môže viesť k rôznym zdravotným problémom, ktoré negatívne ovplyvnia nielen tréning, ale aj celkové zdravie športovca."
+          ]
+        },
+        {
+          "id": "p908",
+          "kind": "text",
+          "items": [
+            "Kožné infekcie – nedostatočná hygiena môže spôsobiť rôzne kožné problémy, ako sú plesňové infekcie (napr. mykózy), zápaly potných žliaz, akné alebo podráždenie pokožky. Pot a nečistoty, ktoré sa hromadia na koži, vytvárajú ideálne prostredie pre baktérie a plesne.",
+            "Infekcie močových ciest – u žien i mužov môže nedostatočná hygiena po fyzickej aktivite, najmä v oblasti intímnych partií, viesť k vzniku infekcií močových ciest. Tieto infekcie sa môžu prejaviť bolesťou, pálením pri močení a nepríjemným pocitom.",
+            "Nepríjemný telesný zápach – nedostatočné sprchovanie a nevhodné oblečenie, ktoré nedovoľuje pokožke dýchať, môže viesť k hromadeniu potu a baktérií, čo spôsobuje nepríjemný telesný zápach.",
+            "Zvýšené riziko zranení – zanedbanie hygieny môže spôsobiť podráždenie kože, ktoré pri opakovanom trení alebo tlaku vedie k vzniku pľuzgierov, odrenín a menších zranení. Tieto problémy môžu zhoršiť výkon a predĺžiť dobu regenerácie.",
+            "Plesňové infekcie nôh a nechtov (mykóza) – nedostatočná starostlivosť o nohy, najmä v prostredí, kde sa používajú spoločné šatne alebo sprchy, môže viesť k vzniku plesňových infekcií. Tie sa často prejavujú svrbením, začervenaním a nepríjemným zápachom."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p913",
+      "title": "BOZP pri pohybovej činnosti",
+      "shortTitle": "BOZP pri pohybovej činnosti",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p914",
+          "kind": "text",
+          "paragraphs": [
+            "Bezpečnosť a ochrana zdravia pri práci (BOZP) pri pohybovej činnosti zahŕňa základné pravidlá:"
+          ]
+        },
+        {
+          "id": "p915",
+          "kind": "text",
+          "items": [
+            "Bezpečný priestor – cvičebné prostredie musí byť čisté, bez prekážok a s vhodným vybavením.",
+            "Vhodné oblečenie a obuv – žiaci majú nosiť športové oblečenie a vhodnú obuv alebo cvičiť naboso podľa typu aktivity.",
+            "Zahriatie – pred cvičením je nutné zahriatie svalov a kĺbov.",
+            "Správna technika – dôraz na správne prevedenie cvikov, postupné zvyšovanie záťaže a vyhýbanie sa preťaženým cvikom.",
+            "Dohľad a prvá pomoc – učiteľ musí dohliadať na cvičenie a byť pripravený poskytnúť prvú pomoc.",
+            "Pitný režim a uvoľnenie – dodržiavanie hydratácie a strečingu po cvičení na regeneráciu."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            },
+            {
+              "level": 0,
+              "label": "6."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p921",
+      "title": "Všeobecná teória a pokyny pri realizovaní jednotlivých pohybových činností a exkurzií",
+      "shortTitle": "Všeobecná teória a pokyny pri realizovaní jednotlivých pohybových činností a exkurzií",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p922",
+          "kind": "text",
+          "paragraphs": [
+            "Pochopenie fyziologických princípov – žiaci sa učia, ako rôzne pohyby a fyzická aktivita ovplyvňujú svaly, kĺby a obehový systém.",
+            "Rozvoj manuálnej zručnosti – cvičenia zahŕňajú nácvik rôznych techník masáže, pohybov a dotykov, ktoré budú študenti potrebovať v praxi.",
+            "Upevnenie praktických skúseností – exkurzie, najmä do zdravotníckych zariadení alebo športových inštitúcií, poskytujú študentom možnosť vidieť reálne aplikácie masáže a fyzioterapie.",
+            "Podpora zdravého životného štýlu – fyzické aktivity pomáhajú študentom uvedomiť si význam telesnej kondície a jej vplyvu na ich prácu a celkové zdravie."
+          ]
+        }
+      ]
+    }
+  ]
+}
