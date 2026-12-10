@@ -1543,14 +1543,17 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   if (!['https:', 'http:', 'file:'].includes(currentUrl.protocol) || !/^(?:\.\/|(?:\.\.\/)+)$/.test(rootPrefix)) return;
 
   const rootUrl = new URL(rootPrefix, currentUrl);
+  const nativeApp = window.ucebniceApp;
   const storagePrefix = `szs-ucebnice:reading-progress:v1:${rootUrl.pathname}:`;
   const chapterPath = /^predmety\/([a-z0-9]+(?:-[a-z0-9]+)*)\/kapitoly\/[a-z0-9]+(?:-[a-z0-9]+)*\.html$/;
   const anchorId = /^[a-z0-9][a-z0-9._:-]*$/i;
   const storageKey = subject => storagePrefix + (subject ? `subject:${subject}` : 'latest');
 
-  function readProgress(subject) {
+  async function readProgress(subject) {
     try {
-      const progress = JSON.parse(window.localStorage.getItem(storageKey(subject)));
+      const progress = nativeApp
+        ? await nativeApp.loadReadingProgress(subject)
+        : JSON.parse(window.localStorage.getItem(storageKey(subject)));
       if (!progress || typeof progress.page !== 'string' || typeof progress.topic !== 'string') return null;
       const path = chapterPath.exec(progress.page);
       if (!path || path[1] !== progress.subject || (subject && path[1] !== subject) || !anchorId.test(progress.topic)) return null;
@@ -1563,6 +1566,10 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   }
 
   function saveProgress(progress) {
+    if (nativeApp) {
+      nativeApp.saveReadingProgress(progress).catch(() => {});
+      return;
+    }
     try {
       const serialized = JSON.stringify(progress);
       window.localStorage.setItem(storageKey(progress.subject), serialized);
@@ -1617,9 +1624,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   const placeholders = [...document.querySelectorAll('[data-reading-resume]')];
   if (!placeholders.length) return;
 
-  function showReadingLinks() {
+  async function showReadingLinks() {
     for (const [index, placeholder] of placeholders.entries()) {
-      const progress = readProgress(placeholder.dataset.readingResume || '');
+      const progress = await readProgress(placeholder.dataset.readingResume || '');
       if (!progress) {
         placeholder.hidden = true;
         placeholder.replaceChildren();
@@ -2446,15 +2453,32 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   async function copyWorksheet() {
     const href = worksheetUrl(mode).href;
     try {
-      await navigator.clipboard.writeText(href);
+      if (window.ucebniceApp) await window.ucebniceApp.copyWorksheet(href);
+      else await navigator.clipboard.writeText(href);
       setStatus(previewStatus, 'Odkaz je skopírovaný.');
     } catch {
+      if (window.ucebniceApp) {
+        setStatus(previewStatus, 'Odkaz sa nepodarilo skopírovať.');
+        return;
+      }
       const field = page.querySelector('#worksheet-share-url');
       field.closest('label').hidden = false;
       field.value = href;
       field.focus();
       field.select();
       setStatus(previewStatus, 'Skopíruj označený odkaz z poľa.');
+    }
+  }
+
+  async function printWorksheet() {
+    if (!window.ucebniceApp) {
+      window.print();
+      return;
+    }
+    try {
+      await window.ucebniceApp.printWorksheet();
+    } catch {
+      setStatus(previewStatus, 'Tlač sa nepodarilo otvoriť.');
     }
   }
 
@@ -2467,7 +2491,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     page.dataset.worksheetMode = mode;
     preview.hidden = false;
     page.querySelector('#worksheet-edit').href = worksheetUrl();
-    printButton.addEventListener('click', () => window.print());
+    printButton.addEventListener('click', printWorksheet);
     page.querySelector('#worksheet-copy').addEventListener('click', copyWorksheet);
     retryButton.addEventListener('click', loadAnswers);
     if (mode === 'ucitel') loadAnswers();

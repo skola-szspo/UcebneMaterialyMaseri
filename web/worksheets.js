@@ -220,15 +220,32 @@
   async function copyWorksheet() {
     const href = worksheetUrl(mode).href;
     try {
-      await navigator.clipboard.writeText(href);
+      if (window.ucebniceApp) await window.ucebniceApp.copyWorksheet(href);
+      else await navigator.clipboard.writeText(href);
       setStatus(previewStatus, 'Odkaz je skopírovaný.');
     } catch {
+      if (window.ucebniceApp) {
+        setStatus(previewStatus, 'Odkaz sa nepodarilo skopírovať.');
+        return;
+      }
       const field = page.querySelector('#worksheet-share-url');
       field.closest('label').hidden = false;
       field.value = href;
       field.focus();
       field.select();
       setStatus(previewStatus, 'Skopíruj označený odkaz z poľa.');
+    }
+  }
+
+  async function printWorksheet() {
+    if (!window.ucebniceApp) {
+      window.print();
+      return;
+    }
+    try {
+      await window.ucebniceApp.printWorksheet();
+    } catch {
+      setStatus(previewStatus, 'Tlač sa nepodarilo otvoriť.');
     }
   }
 
@@ -241,7 +258,7 @@
     page.dataset.worksheetMode = mode;
     preview.hidden = false;
     page.querySelector('#worksheet-edit').href = worksheetUrl();
-    printButton.addEventListener('click', () => window.print());
+    printButton.addEventListener('click', printWorksheet);
     page.querySelector('#worksheet-copy').addEventListener('click', copyWorksheet);
     retryButton.addEventListener('click', loadAnswers);
     if (mode === 'ucitel') loadAnswers();

@@ -30,6 +30,12 @@ Ak potrebujete znova načítať učivo z Wordu, použite `python3 scripts/import
 
 Uložte jeho katalóg a dáta do vlastného podpriečinka v `data/`. Pridajte záznam s jedinečným `id`, skratkou `code` a cestou `catalog` do `data/subjects.json`. Časti `reviews`, `glossary`, `figurePresentation` a `tablePresentation` sú voliteľné. Súbory obsahu sa vyhľadávajú vzhľadom na priečinok katalógu predmetu. Heslá v samostatnom slovníku môžu pôvodnú kapitolu uviesť poľom `chapter_id`. Po zostavení pribudne predmet v knižnici, vlastné stránky ročníkov a jeho obsah vo vyhľadávaní.
 
-## Použitie v mobilnej aplikácii
+## Aplikácia pre iPhone
+
+Otvorte [projekt Učebnice v Xcode](ios/Ucebnice.xcodeproj), vyberte schému `Ucebnice` a spustite ju na simulátore iPhonu s iOS 17 alebo novším. Xcode pri zostavení zabalí aktuálny vygenerovaný web do aplikácie. Po úprave učiva alebo webových súborov pred ďalším zostavením spustite `python3 scripts/build.py`.
+
+Knižnica, vyhľadávanie, obrázky, otázky aj pracovné listy sú uložené v aplikácii a fungujú offline. Pozícia čítania sa ukladá v aplikácii na danom zariadení. Skopírovaný odkaz na pracovný list používa verejnú webovú adresu, aby sa dal otvoriť aj mimo aplikácie.
+
+Pre simulátor netreba nastavovať podpisový tím. Identifikátor `sk.szspo.ucebnice` je pracovný identifikátor projektu. Pri spúšťaní na fyzickom iPhone vyberte v Xcode svoj podpisový tím.
 
 Mobilná aplikácia môže použiť ten istý katalóg, súbory v `data/` a priečinok `assets/`. Údaje obsahujú text a štruktúru bez HTML. Každá podkapitola, blok, otázka a heslo má ID. Pri úprave textu ID ponechajte, aby odkazy zo slovníka a uložené odkazy na učivo ostali platné.
