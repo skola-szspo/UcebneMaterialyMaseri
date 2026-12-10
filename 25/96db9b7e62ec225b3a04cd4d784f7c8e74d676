@@ -1,0 +1,21 @@
+ios/Ucebnice.xcodeproj/project.pbxproj
+  s_37849fb2cb83d5::t_bd538421aa564f 4-5,29-30,58-60,76-79,93,95-97,104-108,113-115,136-137,147-149,172,174-191,193,196-202,204,206,215,217-234,236,238-244,247,257,265-268,285,293-296,314-317,323-326
+ios/Ucebnice.xcodeproj/xcshareddata/xcschemes/Ucebnice.xcscheme
+  s_37849fb2cb83d5::t_bd538421aa564f 2-7,9-21,25-51,54-68,71-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2596db9b7e62ec225b3a04cd4d784f7c8e74d676",
+  "prompts": {},
+  "sessions": {
+    "s_37849fb2cb83d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26182-3dca-7880-aabc-401242e2a80a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Michal Kovacik <michal.kovacik@telekom.com>"
+    }
+  }
+}
