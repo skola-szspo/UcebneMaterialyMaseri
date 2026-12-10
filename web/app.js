@@ -107,6 +107,13 @@
     if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentTopic);
   }
 
+  function measureTopbar() {
+    document.documentElement.style.setProperty('--topbar-height', topbar.offsetHeight + 'px');
+    scheduleCurrentTopic();
+  }
+
+  measureTopbar();
+  if (typeof ResizeObserver === 'function') new ResizeObserver(measureTopbar).observe(topbar);
   window.addEventListener('hashchange', syncFragment);
   window.addEventListener('scroll', scheduleCurrentTopic, { passive: true });
   window.addEventListener('resize', scheduleCurrentTopic);

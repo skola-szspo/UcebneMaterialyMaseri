@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sk" data-root="../../../" data-page="predmety/fyt/kapitoly/reflexna-masaz.html" data-view="chapter" data-search-src="../../../vyhladavanie.js?v=46181ccc8d">
+<html lang="sk" data-root="../../../" data-page="predmety/fyt/kapitoly/reflexna-masaz.html" data-view="chapter" data-search-src="../../../vyhladavanie.js?v=b9fd71d58f">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -19,10 +19,11 @@
   --line: #cbd9d7;
   --focus: #a63d11;
   --header-height: 4.25rem;
+  --topbar-height: calc(var(--header-height) + env(safe-area-inset-top));
   --gutter: clamp(1rem, 3.2vw, 2.5rem);
   --text-width: 46rem;
   font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
-  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+  scroll-padding-top: calc(var(--topbar-height) + 1rem);
 }
 
 *, *::after, *::before { box-sizing: border-box; }
@@ -71,6 +72,7 @@ img { max-width: 100%; }
 }
 .topbar-inner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   min-height: var(--header-height);
@@ -100,7 +102,15 @@ img { max-width: 100%; }
   letter-spacing: .04em;
 }
 .brand span { font-size: .92rem; font-weight: 650; }
-.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.topbar-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  max-width: 100%;
+  margin-inline-start: auto;
+  gap: .5rem;
+}
 .tool-button {
   display: inline-flex;
   align-items: center;
@@ -146,8 +156,8 @@ img { max-width: 100%; }
 .sidebar { min-width: 0; }
 .desktop-nav {
   position: sticky;
-  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
-  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  top: calc(var(--topbar-height) + 1.25rem);
+  max-height: calc(100dvh - var(--topbar-height) - 2.5rem);
   overflow: auto;
   padding: .25rem .25rem 1rem;
 }
@@ -194,8 +204,8 @@ img { max-width: 100%; }
   right: max(.75rem, env(safe-area-inset-right));
   left: max(.75rem, env(safe-area-inset-left));
   max-width: 27rem;
-  max-height: calc(100vh - var(--header-height) - 1rem);
-  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  max-height: calc(100vh - var(--topbar-height) - 1rem);
+  max-height: calc(100dvh - var(--topbar-height) - env(safe-area-inset-bottom) - 1rem);
   margin-left: auto;
   display: flex;
   flex-direction: column;
@@ -329,6 +339,11 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 }
 @media (max-width: 38rem) {
   .glossary dl { grid-template-columns: 1fr; }
+  .topbar-inner {
+    padding-inline: max(min(var(--gutter), 5vw), env(safe-area-inset-left))
+                    max(min(var(--gutter), 5vw), env(safe-area-inset-right));
+  }
+  .topbar-tools .tool-button { padding-inline: min(.8rem, 3vw); }
   table { font-size: .95rem; }
   th, td { padding: .52rem; }
 }
@@ -556,6 +571,13 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 .book-table { table-layout: fixed; overflow-wrap: break-word; }
 .book-table th { inline-size: auto; }
 .book-table-label { display: none; }
+.book-table-caption {
+  padding-block-end: .55rem;
+  text-align: start;
+  color: var(--navy);
+  font-weight: 750;
+}
+.book-table-missing { color: var(--subtle); font-style: italic; }
 .book-table[data-columns="2"] col:first-child { inline-size: 34%; }
 .book-table--study-plan col:nth-child(1) { inline-size: 21%; }
 .book-table--study-plan col:nth-child(2) { inline-size: 13%; }
@@ -567,6 +589,7 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 
 @media screen and (max-width: 46rem) {
   .book-table,
+  .book-table caption,
   .book-table thead,
   .book-table tr,
   .book-table th,
@@ -619,6 +642,58 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
   }
   .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
   .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+
+  .book-table tbody + tbody { margin-block-start: .75rem; }
+  .book-table .book-table-program-pair {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table .book-table-program-pair tr {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+  .book-table .book-table-program-pair tr + tr { border-block-start: 1px solid var(--line); }
+  .book-table .book-table-program-pair th:first-child {
+    padding-block-end: .15rem;
+    background: transparent;
+  }
+  .book-table .book-table-program-pair td {
+    padding-block-start: 0;
+    border-block-start: 0;
+  }
+
+  .book-table .book-table-bibliography { display: block; }
+  .book-table .book-table-bibliography tr {
+    border: 0;
+    background: transparent;
+  }
+  .book-table .book-table-bibliography .book-table-source-heading {
+    border: 1px solid var(--line);
+    border-block-end: 0;
+    border-radius: .48rem .48rem 0 0;
+    background: #e5f1ee;
+  }
+  .book-table .book-table-bibliography tr:last-child {
+    display: flex;
+    flex-direction: column;
+    reading-flow: flex-visual;
+  }
+  .book-table .book-table-bibliography .book-table-source-other,
+  .book-table .book-table-bibliography .book-table-source-main {
+    border: 1px solid var(--line);
+    background: var(--white);
+  }
+  .book-table .book-table-bibliography .book-table-source-other {
+    order: -1;
+    border-radius: 0 0 .48rem .48rem;
+  }
+  .book-table .book-table-bibliography .book-table-source-main {
+    margin-block-start: .75rem;
+    border-radius: .48rem;
+  }
 }
 .block .lesson-label {
   margin: 1.05rem 0 .4rem;
@@ -1443,6 +1518,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentTopic);
   }
 
+  function measureTopbar() {
+    document.documentElement.style.setProperty('--topbar-height', topbar.offsetHeight + 'px');
+    scheduleCurrentTopic();
+  }
+
+  measureTopbar();
+  if (typeof ResizeObserver === 'function') new ResizeObserver(measureTopbar).observe(topbar);
   window.addEventListener('hashchange', syncFragment);
   window.addEventListener('scroll', scheduleCurrentTopic, { passive: true });
   window.addEventListener('resize', scheduleCurrentTopic);

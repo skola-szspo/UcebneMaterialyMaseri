@@ -29,6 +29,7 @@ def block_text(block):
     parts.extend(block.get('trailingParagraphs', []))
     table = block.get('table')
     if table:
+        parts.append(table.get('caption', ''))
         rows = [table.get('headers', []), *table['rows']]
         parts.extend(' · '.join(clean(cell) for cell in row if cell.strip()) for row in rows)
     figure = block.get('figure')
@@ -83,10 +84,13 @@ def lesson_entries(chapter_id, data, reviews):
             parts = block_text(block)
             heading = source_heading(block, parts)
             kind = 'table' if 'table' in block else 'figure' if 'figure' in block else 'text'
-            caption = CAPTION_TYPE.match(parts[0]) if block.get('kind') == 'caption' and parts else None
+            caption_text = (block.get('table') or block.get('figure') or {}).get('caption', '')
+            if not caption_text and block.get('kind') == 'caption' and parts:
+                caption_text = parts[0]
+            caption = CAPTION_TYPE.match(caption_text)
             if caption:
                 kind = 'figure' if caption[1].casefold() == 'obrázok' else 'table'
-                heading = parts[0]
+                heading = clean(caption_text)
             if parts:
                 # Do not repeat the title in the excerpt.
                 distinct = [part for part in parts if part.casefold().rstrip('.: ') != heading.casefold().rstrip('.: ')]

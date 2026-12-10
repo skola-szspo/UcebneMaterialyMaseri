@@ -235,3 +235,23 @@ def prepare_lessons(lessons, caption_images=None):
             blocks.extend(relocated)
         lesson["blocks"] = blocks
         mark_following_lists(blocks)
+
+
+def prepare_table_captions(lessons, presentation):
+    """Keep Word table captions with their corresponding grid or raster image."""
+    blocks = {
+        f'{lesson["id"]}-{block["id"]}': (lesson["blocks"], block)
+        for lesson in lessons for block in lesson["blocks"]
+    }
+    for anchor, settings in presentation.items():
+        _, target = blocks[anchor]
+        if "caption" in settings:
+            target["table"]["caption"] = settings["caption"]
+        if source_anchor := settings.get("captionFrom"):
+            siblings, source = blocks[source_anchor]
+            if source["kind"] != "caption" or len(source.get("paragraphs", [])) != 1:
+                raise ValueError(f"Očakávaný samostatný popis tabuľky: {source_anchor}")
+            target["figure"]["caption"] = source["paragraphs"][0]
+            target["figure"]["alt"] = settings["alt"]
+            target.setdefault("presentationAliases", []).append(source_anchor)
+            siblings.remove(source)

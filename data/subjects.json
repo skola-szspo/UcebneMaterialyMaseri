@@ -8,6 +8,7 @@
       "reviews": ["review-years-1-2.json", "review-years-3-4.json"],
       "glossary": "glossary-book.json",
       "figurePresentation": "figure-presentation.json",
+      "tablePresentation": "table-presentation.json",
       "legacy": true
     }
   ]
