@@ -29,8 +29,11 @@
       if (link.hash === '#' + panel.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
-    menuSection.textContent = panelNav.querySelector('[aria-current]').textContent;
-    menuSection.hidden = false;
+    const activeSectionLink = panelNav?.querySelector('[aria-current]');
+    if (activeSectionLink) {
+      menuSection.textContent = activeSectionLink.textContent;
+      menuSection.hidden = false;
+    }
     scheduleCurrentTopic();
   }
 

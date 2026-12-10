@@ -1,0 +1,122 @@
+.shelf-year-links { display: none; }
+
+@media screen {
+  html:not([data-app-platform="ios"]) .library-shelf {
+    gap: clamp(.85rem, 2vw, 1.35rem);
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-item {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    background: var(--white);
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book {
+    position: relative;
+    min-height: 0;
+    border: 0;
+    border-radius: .45rem .45rem 0 0;
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book.has-cover {
+    grid-template-columns: minmax(4.5rem, 26%) minmax(0, 1fr);
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book .cover-plate {
+    grid-area: 1 / 1;
+    height: 100%;
+    min-height: 5.75rem;
+    aspect-ratio: auto;
+    border-radius: .45rem 0 0 0;
+    --plate-inset: clamp(.34rem, 1.45vw, .65rem);
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book.has-cover .shelf-copy { grid-area: 1 / 2; }
+
+  html:not([data-app-platform="ios"]) .shelf-copy {
+    padding: .8rem 1.95rem .85rem clamp(.62rem, 2.4vw, 1.2rem);
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-copy .library-code { font-size: .79rem; }
+
+  html:not([data-app-platform="ios"]) .shelf-title {
+    font-size: clamp(1.43rem, 5.1vw, 2.35rem);
+    line-height: 1.06;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book:is(:hover, :focus-visible) .shelf-title {
+    text-decoration: underline;
+    text-decoration-thickness: .055em;
+    text-underline-offset: .15em;
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book::after {
+    position: absolute;
+    inset-inline-end: .9rem;
+    inset-block-start: 50%;
+    width: .43rem;
+    height: .43rem;
+    border: solid var(--white);
+    border-width: 1.5px 1.5px 0 0;
+    transform: translateY(-50%) rotate(45deg);
+    content: "";
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-copy > .shelf-action,
+  html:not([data-app-platform="ios"]) .shelf-year-summary { display: none; }
+
+  html:not([data-app-platform="ios"]) .shelf-year-links { display: block; }
+
+  .shelf-year-links ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 .2rem;
+    margin: 0;
+    padding: .15rem .45rem;
+    list-style: none;
+  }
+
+  .shelf-year-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    min-width: 2.75rem;
+    padding-inline: .27rem;
+    border-radius: .23rem;
+    font-size: .86rem;
+    font-weight: 650;
+  }
+
+  .shelf-year-links a:hover { background: var(--wash); }
+}
+
+@media screen and (min-width: 48rem) {
+  html:not([data-app-platform="ios"]) .library-shelf {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book.has-cover {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book.has-cover .shelf-copy {
+    grid-area: 2 / 1;
+    align-self: start;
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-book .cover-plate {
+    height: clamp(8.5rem, 17vw, 11rem);
+    border-radius: .45rem .45rem 0 0;
+    --plate-inset: .8rem;
+  }
+
+  html:not([data-app-platform="ios"]) .shelf-copy { padding: 1rem 2.4rem 1.08rem 1.25rem; }
+  html:not([data-app-platform="ios"]) .shelf-book::after { inset-inline-end: 1.15rem; inset-block: auto 1.4rem; }
+  .shelf-year-links ul { padding-inline: .75rem; }
+}

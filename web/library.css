@@ -197,7 +197,7 @@
   margin-bottom: .3rem;
 }
 .contents-heading h2 { margin: 0; }
-.year-worksheet {
+.year-worksheet, .year-standards {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;

@@ -277,27 +277,33 @@ def render_glossary(book, prefix):
 def render_chapter_outline(book, meta, sections, prefix):
     if not sections:
         return ""
-    shortcuts = [
-        f'<li><a href="#{escape(section_id)}" data-section-link>{escape(label)}</a></li>'
-        for section_id, label, _ in sections
-    ]
+    multiple_sections = len(sections) > 1
+    switcher = ""
+    if multiple_sections:
+        shortcuts = [
+            f'<li><a href="#{escape(section_id)}" data-section-link>{escape(label)}</a></li>'
+            for section_id, label, _ in sections
+        ]
+        switcher = f'<ul class="nav-category-links">{"".join(shortcuts)}</ul>'
     review = ""
     if any(section_id == REVIEW for section_id, _, _ in sections):
         review = (
             '<a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a>'
         )
-    outlines = "".join(
-        f'<div data-topic-outline="{escape(section_id)}"><p class="nav-section-label">{escape(label)}</p>{links}</div>'
-        for section_id, label, links in sections
-    )
+    outlines = []
+    for section_id, label, links in sections:
+        section_label = f'<p class="nav-section-label">{escape(label)}</p>' if multiple_sections else ""
+        outlines.append(f'<div data-topic-outline="{escape(section_id)}">{section_label}{links}</div>')
     year = meta.get("year")
     catalogue = year_path(book["id"], year) if year else subject_path(book["id"])
     back_label = "Kapitoly ročníka" if year else "Prehľad učebnice"
     return (
         '<div class="nav-local"><p class="nav-label">Témy kapitoly</p>'
-        f'<ul class="nav-category-links">{"".join(shortcuts)}</ul>{review}'
-        f'<div class="nav-scroll">{outlines}</div>'
-        f'<a class="nav-chapters-back" href="{prefix}{catalogue}#kapitoly">{back_label}</a></div>'
+        f'{switcher}{review}'
+        f'<div class="nav-scroll">{"".join(outlines)}</div>'
+        '<div class="nav-chapter-actions">'
+        f'<a class="nav-chapters-back" href="{prefix}{catalogue}#kapitoly">{back_label}</a>'
+        f'<a href="{prefix}index.html#subjects-heading">Všetky predmety</a></div></div>'
     )
 
 
@@ -376,6 +382,8 @@ def write_page(template, page, title, main, nav, view, book=None, early_script="
         css += "\n" + template["worksheets_css"]
     if view in {"library", "app-info"}:
         css += "\n" + template["app_info_css"]
+    if view == "library":
+        css += "\n" + template["library_shelf_css"]
     brand = book["code"] if book else "SZŠ"
     brand_text = "Učebnica" if book else "Učebnice"
     brand_home = subject_path(book["id"]) if book else "index.html"
@@ -551,6 +559,7 @@ def build():
         "worksheets_css": (WEB / "worksheets.css").read_text(encoding="utf-8").rstrip(),
         "worksheets_script": (WEB / "worksheets.js").read_text(encoding="utf-8").rstrip(),
         "app_info_css": (WEB / "app-info.css").read_text(encoding="utf-8").rstrip(),
+        "library_shelf_css": (WEB / "library-shelf.css").read_text(encoding="utf-8").rstrip(),
     }
     write_page(template, "index.html", library["title"], library_main(library["title"], books),
                "", "library", early_script=legacy_library_router(legacy[0]) if legacy else "")

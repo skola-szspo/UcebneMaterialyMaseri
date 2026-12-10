@@ -260,12 +260,17 @@ def render_chapter_sections(meta, lessons, reviews, prefix, render_block, render
     available = [(category, label) for category, label in SECTIONS if any(category in topic["available"] for topic in topics)]
     if not available:
         return "", available
-    nav = [f'<li><a data-section-link href="#{category}">{label}</a></li>' for category, label in available]
-    html = ['<nav class="chapter-section-nav" aria-label="Časti kapitoly"><ul>', *nav, "</ul></nav>"]
+    multiple_sections = len(available) > 1
+    html = []
+    if multiple_sections:
+        nav = [f'<li><a data-section-link href="#{category}">{label}</a></li>' for category, label in available]
+        html.extend(['<nav class="chapter-section-nav" aria-label="Časti kapitoly"><ul>', *nav, "</ul></nav>"])
+    single_section = "" if multiple_sections else " data-only-section"
     for category, label in available:
         heading = f"{category}-heading"
         html.extend([
-            f'<section class="chapter-content-section" data-chapter-section id="{category}" aria-labelledby="{heading}" tabindex="-1">',
+            f'<section class="chapter-content-section" data-chapter-section{single_section} '
+            f'id="{category}" aria-labelledby="{heading}" tabindex="-1">',
             f'<h2 id="{heading}" data-search-title tabindex="-1">{label}</h2>',
         ])
         if category == PROCEDURES and any(section == ALERTS for section, _ in available):

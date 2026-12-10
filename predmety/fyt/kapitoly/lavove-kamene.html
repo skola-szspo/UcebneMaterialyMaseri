@@ -646,7 +646,7 @@ figcaption {
   margin-bottom: .3rem;
 }
 .contents-heading h2 { margin: 0; }
-.year-worksheet {
+.year-worksheet, .year-standards {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
@@ -978,10 +978,12 @@ figcaption {
   font-size: .86rem;
   font-weight: 700;
 }
-.chapter-nav .nav-chapters-back {
+.chapter-nav .nav-chapter-actions {
   flex: 0 0 auto;
   margin-top: .5rem;
   border-block-start: 1px solid var(--line);
+}
+.chapter-nav .nav-chapter-actions a {
   color: var(--accent);
   font-weight: 700;
 }
@@ -1027,7 +1029,8 @@ figcaption {
 .chapter-topic > .lesson-heading > .review-jump { margin-top: .1rem; }
 
 @media screen {
-  [data-view="chapter"]:has(.chapter-section-nav [aria-current]) .chapter-content-section > h2:not(:focus):not(:target),
+  :is([data-view="chapter"]:has(.chapter-section-nav [aria-current]) .chapter-content-section,
+      .chapter-content-section[data-only-section]) > h2:not(:focus):not(:target),
   .review-heading:not(:focus):not(:target) {
     position: absolute;
     width: 1px;
@@ -1041,6 +1044,12 @@ figcaption {
 }
 @media (min-width: 55.001rem) {
   .chapter-nav.desktop-nav .nav-category-links { display: none; }
+}
+@media (max-width: 55rem) {
+  .chapter-nav .nav-chapter-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (max-width: 36rem) {
   .chapter-section-nav { margin-block: .55rem .6rem; }
@@ -1214,7 +1223,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
         <details id="mobile-contents" class="mobile-contents">
           <summary class="tool-button"><span>Obsah</span> <span class="menu-section" data-current-section hidden></span></summary>
           <nav class="chapter-nav mobile-nav" aria-label="Navigácia v učebnici">
-<div class="nav-local"><p class="nav-label">Témy kapitoly</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><div data-topic-outline="vyklad"><p class="nav-section-label">Výklad</p><ul><li><a href="#p1754"><span class="nav-index">7.1</span> <span>Chlad, teplo a lávové kamene</span></a></li><li><a href="#p1825"><span class="nav-index">7.3</span> <span>Účinky a aplikačné techniky s využitím lávových kameňov</span></a></li></ul></div><div data-topic-outline="postupy"><p class="nav-section-label">Postupy</p><ul><li><a href="#p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#p1867"><span class="nav-index">7.5</span> <span>Zostavy masáží lávovými kameňmi</span></a><ul class="nav-sub"><li><a href="#p1912"><span class="nav-index">7.6</span> <span>Zostava pre šiju a plecia v sede, v ľahu na chrbte a na bruchu</span></a></li><li><a href="#p1953"><span class="nav-index">7.7</span> <span>Zostava pre dolnú končatinu spredu</span></a></li><li><a href="#p1973"><span class="nav-index">7.8</span> <span>Zostava pre dolnú končatinu zozadu</span></a></li><li><a href="#p1996"><span class="nav-index">7.9</span> <span>Zostava pre hornú končatinu</span></a></li><li><a href="#p2016"><span class="nav-index">7.10</span> <span>Zostava pre tvár</span></a></li><li><a href="#p2031"><span class="nav-index">7.11</span> <span>Zostava pre hlavu</span></a></li></ul></li></ul></div><div data-topic-outline="upozornenia"><p class="nav-section-label">Upozornenia</p><ul><li><a href="#upozornenia-p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#p1845"><span class="nav-index">7.4</span> <span>Indikácie a kontraindikácie lávových kameňov</span></a></li></ul></div><div data-topic-outline="otazky"><p class="nav-section-label">Otázky</p><ul><li><a href="#otazky-p1754"><span class="nav-index">7.1</span> <span>Chlad, teplo a lávové kamene</span></a></li><li><a href="#otazky-p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#otazky-p1825"><span class="nav-index">7.3</span> <span>Účinky a aplikačné techniky s využitím lávových kameňov</span></a></li><li><a href="#otazky-p1845"><span class="nav-index">7.4</span> <span>Indikácie a kontraindikácie lávových kameňov</span></a></li><li><a href="#otazky-p1867"><span class="nav-index">7.5</span> <span>Zostavy masáží lávovými kameňmi</span></a></li></ul></div></div><a class="nav-chapters-back" href="../../../predmety/fyt/rocnik-2.html#kapitoly">Kapitoly ročníka</a></div>
+<div class="nav-local"><p class="nav-label">Témy kapitoly</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><div data-topic-outline="vyklad"><p class="nav-section-label">Výklad</p><ul><li><a href="#p1754"><span class="nav-index">7.1</span> <span>Chlad, teplo a lávové kamene</span></a></li><li><a href="#p1825"><span class="nav-index">7.3</span> <span>Účinky a aplikačné techniky s využitím lávových kameňov</span></a></li></ul></div><div data-topic-outline="postupy"><p class="nav-section-label">Postupy</p><ul><li><a href="#p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#p1867"><span class="nav-index">7.5</span> <span>Zostavy masáží lávovými kameňmi</span></a><ul class="nav-sub"><li><a href="#p1912"><span class="nav-index">7.6</span> <span>Zostava pre šiju a plecia v sede, v ľahu na chrbte a na bruchu</span></a></li><li><a href="#p1953"><span class="nav-index">7.7</span> <span>Zostava pre dolnú končatinu spredu</span></a></li><li><a href="#p1973"><span class="nav-index">7.8</span> <span>Zostava pre dolnú končatinu zozadu</span></a></li><li><a href="#p1996"><span class="nav-index">7.9</span> <span>Zostava pre hornú končatinu</span></a></li><li><a href="#p2016"><span class="nav-index">7.10</span> <span>Zostava pre tvár</span></a></li><li><a href="#p2031"><span class="nav-index">7.11</span> <span>Zostava pre hlavu</span></a></li></ul></li></ul></div><div data-topic-outline="upozornenia"><p class="nav-section-label">Upozornenia</p><ul><li><a href="#upozornenia-p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#p1845"><span class="nav-index">7.4</span> <span>Indikácie a kontraindikácie lávových kameňov</span></a></li></ul></div><div data-topic-outline="otazky"><p class="nav-section-label">Otázky</p><ul><li><a href="#otazky-p1754"><span class="nav-index">7.1</span> <span>Chlad, teplo a lávové kamene</span></a></li><li><a href="#otazky-p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#otazky-p1825"><span class="nav-index">7.3</span> <span>Účinky a aplikačné techniky s využitím lávových kameňov</span></a></li><li><a href="#otazky-p1845"><span class="nav-index">7.4</span> <span>Indikácie a kontraindikácie lávových kameňov</span></a></li><li><a href="#otazky-p1867"><span class="nav-index">7.5</span> <span>Zostavy masáží lávovými kameňmi</span></a></li></ul></div></div><div class="nav-chapter-actions"><a class="nav-chapters-back" href="../../../predmety/fyt/rocnik-2.html#kapitoly">Kapitoly ročníka</a><a href="../../../index.html#subjects-heading">Všetky predmety</a></div></div>
           </nav>
         </details>
         <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
@@ -1227,7 +1236,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   <div class="layout">
     <aside class="sidebar">
       <nav class="chapter-nav desktop-nav" aria-label="Navigácia v učebnici">
-<div class="nav-local"><p class="nav-label">Témy kapitoly</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><div data-topic-outline="vyklad"><p class="nav-section-label">Výklad</p><ul><li><a href="#p1754"><span class="nav-index">7.1</span> <span>Chlad, teplo a lávové kamene</span></a></li><li><a href="#p1825"><span class="nav-index">7.3</span> <span>Účinky a aplikačné techniky s využitím lávových kameňov</span></a></li></ul></div><div data-topic-outline="postupy"><p class="nav-section-label">Postupy</p><ul><li><a href="#p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#p1867"><span class="nav-index">7.5</span> <span>Zostavy masáží lávovými kameňmi</span></a><ul class="nav-sub"><li><a href="#p1912"><span class="nav-index">7.6</span> <span>Zostava pre šiju a plecia v sede, v ľahu na chrbte a na bruchu</span></a></li><li><a href="#p1953"><span class="nav-index">7.7</span> <span>Zostava pre dolnú končatinu spredu</span></a></li><li><a href="#p1973"><span class="nav-index">7.8</span> <span>Zostava pre dolnú končatinu zozadu</span></a></li><li><a href="#p1996"><span class="nav-index">7.9</span> <span>Zostava pre hornú končatinu</span></a></li><li><a href="#p2016"><span class="nav-index">7.10</span> <span>Zostava pre tvár</span></a></li><li><a href="#p2031"><span class="nav-index">7.11</span> <span>Zostava pre hlavu</span></a></li></ul></li></ul></div><div data-topic-outline="upozornenia"><p class="nav-section-label">Upozornenia</p><ul><li><a href="#upozornenia-p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#p1845"><span class="nav-index">7.4</span> <span>Indikácie a kontraindikácie lávových kameňov</span></a></li></ul></div><div data-topic-outline="otazky"><p class="nav-section-label">Otázky</p><ul><li><a href="#otazky-p1754"><span class="nav-index">7.1</span> <span>Chlad, teplo a lávové kamene</span></a></li><li><a href="#otazky-p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#otazky-p1825"><span class="nav-index">7.3</span> <span>Účinky a aplikačné techniky s využitím lávových kameňov</span></a></li><li><a href="#otazky-p1845"><span class="nav-index">7.4</span> <span>Indikácie a kontraindikácie lávových kameňov</span></a></li><li><a href="#otazky-p1867"><span class="nav-index">7.5</span> <span>Zostavy masáží lávovými kameňmi</span></a></li></ul></div></div><a class="nav-chapters-back" href="../../../predmety/fyt/rocnik-2.html#kapitoly">Kapitoly ročníka</a></div>
+<div class="nav-local"><p class="nav-label">Témy kapitoly</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><div data-topic-outline="vyklad"><p class="nav-section-label">Výklad</p><ul><li><a href="#p1754"><span class="nav-index">7.1</span> <span>Chlad, teplo a lávové kamene</span></a></li><li><a href="#p1825"><span class="nav-index">7.3</span> <span>Účinky a aplikačné techniky s využitím lávových kameňov</span></a></li></ul></div><div data-topic-outline="postupy"><p class="nav-section-label">Postupy</p><ul><li><a href="#p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#p1867"><span class="nav-index">7.5</span> <span>Zostavy masáží lávovými kameňmi</span></a><ul class="nav-sub"><li><a href="#p1912"><span class="nav-index">7.6</span> <span>Zostava pre šiju a plecia v sede, v ľahu na chrbte a na bruchu</span></a></li><li><a href="#p1953"><span class="nav-index">7.7</span> <span>Zostava pre dolnú končatinu spredu</span></a></li><li><a href="#p1973"><span class="nav-index">7.8</span> <span>Zostava pre dolnú končatinu zozadu</span></a></li><li><a href="#p1996"><span class="nav-index">7.9</span> <span>Zostava pre hornú končatinu</span></a></li><li><a href="#p2016"><span class="nav-index">7.10</span> <span>Zostava pre tvár</span></a></li><li><a href="#p2031"><span class="nav-index">7.11</span> <span>Zostava pre hlavu</span></a></li></ul></li></ul></div><div data-topic-outline="upozornenia"><p class="nav-section-label">Upozornenia</p><ul><li><a href="#upozornenia-p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#p1845"><span class="nav-index">7.4</span> <span>Indikácie a kontraindikácie lávových kameňov</span></a></li></ul></div><div data-topic-outline="otazky"><p class="nav-section-label">Otázky</p><ul><li><a href="#otazky-p1754"><span class="nav-index">7.1</span> <span>Chlad, teplo a lávové kamene</span></a></li><li><a href="#otazky-p1783"><span class="nav-index">7.2</span> <span>Charakteristika aplikačných techník s využitím lávových kameňov</span></a></li><li><a href="#otazky-p1825"><span class="nav-index">7.3</span> <span>Účinky a aplikačné techniky s využitím lávových kameňov</span></a></li><li><a href="#otazky-p1845"><span class="nav-index">7.4</span> <span>Indikácie a kontraindikácie lávových kameňov</span></a></li><li><a href="#otazky-p1867"><span class="nav-index">7.5</span> <span>Zostavy masáží lávovými kameňmi</span></a></li></ul></div></div><div class="nav-chapter-actions"><a class="nav-chapters-back" href="../../../predmety/fyt/rocnik-2.html#kapitoly">Kapitoly ročníka</a><a href="../../../index.html#subjects-heading">Všetky predmety</a></div></div>
       </nav>
     </aside>
     <main id="obsah" tabindex="-1">
@@ -1775,7 +1784,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
         </select>
       </label>
     </fieldset>
-    <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+    <p class="search-status" id="search-status" role="status" tabindex="-1">Zadaj aspoň dva znaky.</p>
+    <button type="button" id="broaden-search" class="tool-button" hidden>Hľadať vo všetkých predmetoch</button>
     <ol class="search-results" id="search-results" aria-label="Výsledky vyhľadávania"></ol>
     <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
     <button type="button" id="retry-search" class="tool-button" hidden>Znova načítať vyhľadávanie</button>
@@ -1941,8 +1951,11 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       if (link.hash === '#' + panel.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
-    menuSection.textContent = panelNav.querySelector('[aria-current]').textContent;
-    menuSection.hidden = false;
+    const activeSectionLink = panelNav?.querySelector('[aria-current]');
+    if (activeSectionLink) {
+      menuSection.textContent = activeSectionLink.textContent;
+      menuSection.hidden = false;
+    }
     scheduleCurrentTopic();
   }
 
@@ -2070,6 +2083,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   const chapterField = dialog.querySelector('#search-chapter');
   const typeField = dialog.querySelector('#search-type');
   const status = dialog.querySelector('#search-status');
+  const broadenButton = dialog.querySelector('#broaden-search');
   const results = dialog.querySelector('#search-results');
   const moreButton = dialog.querySelector('#show-more');
   const retryButton = dialog.querySelector('#retry-search');
@@ -2164,6 +2178,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
         const label = subject.code ? `${subject.code} · ${subject.title}` : subject.title;
         return new Option(label, subject.id);
       }));
+      if (multipleSubjects && bySubject.has(doc.dataset.subject)) subjectField.value = doc.dataset.subject;
       updateYearOptions();
       updateChapterOptions();
       render();
@@ -2364,6 +2379,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     matches = [];
     results.replaceChildren();
     moreButton.hidden = true;
+    broadenButton.hidden = true;
     retryButton.hidden = loadState !== 'error';
     if (loadState === 'error') {
       status.textContent = 'Vyhľadávanie sa nenačítalo.';
@@ -2394,6 +2410,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     }
     matches.sort((a, b) => b.rank - a.rank);
     drawPage(query, words);
+    broadenButton.hidden = !!matches.length || !subject || subjects.length < 2;
   }
 
   function scheduleRender() {
@@ -2433,10 +2450,19 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     queryField.focus();
     render();
   });
-  subjectField.addEventListener('change', () => {
+  function updateSubjectScope() {
     updateYearOptions();
     updateChapterOptions();
     render();
+  }
+
+  subjectField.addEventListener('change', updateSubjectScope);
+  broadenButton.addEventListener('click', () => {
+    subjectField.value = '';
+    yearField.value = '';
+    chapterField.value = '';
+    updateSubjectScope();
+    status.focus({ preventScroll: true });
   });
   yearField.addEventListener('change', () => {
     updateChapterOptions();

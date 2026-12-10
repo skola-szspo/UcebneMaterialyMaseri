@@ -75,19 +75,29 @@ def tool_link(prefix, href, title, detail=""):
 
 def shelf_book(book):
     plate = cover_plate(book, "./")
-    years = len(subject_years(book))
-    detail = chapter_count(book)
+    years = subject_years(book)
+    detail = escape(chapter_count(book))
+    year_shortcuts = ""
     if years:
-        detail = f'{term_count(years, "ročník", "ročníky", "ročníkov")} · {detail}'
+        year_count = term_count(len(years), "ročník", "ročníky", "ročníkov")
+        detail = f'<span class="shelf-year-summary">{year_count} · </span>{detail}'
+        links = "".join(
+            f'<li><a href="./{year_path(book["id"], year)}">{year}. ročník</a></li>'
+            for year in years
+        )
+        year_shortcuts = (
+            f'<nav class="shelf-year-links" aria-label="Ročníky učebnice {escape(book["title"])}">'
+            f'<ul>{links}</ul></nav>'
+        )
     style = " has-cover" if plate else ""
     return (
-        f'<li><a class="library-card shelf-book{style}" href="./{subject_path(book["id"])}">'
+        f'<li class="shelf-item"><a class="library-card shelf-book{style}" href="./{subject_path(book["id"])}">'
         '<span class="shelf-copy">'
         f'<span class="library-code">{escape(book["code"])}</span>'
         f'<span class="shelf-title">{escape(book["title"])}</span>'
-        f'<span class="library-detail">{escape(detail)}</span>'
+        f'<span class="library-detail">{detail}</span>'
         '<span class="shelf-action">Otvoriť učebnicu</span>'
-        f'</span>{plate}</a></li>'
+        f'</span>{plate}</a>{year_shortcuts}</li>'
     )
 
 
@@ -191,11 +201,19 @@ def year_main(book, year):
         f'<a class="year-worksheet" href="{prefix}{book["worksheet_page"]}?rocnik={year}">'
         'Vytvoriť pracovný list</a>'
     ) if book["worksheet_page"] else ""
+    standards = []
+    for meta, _ in book["chapters"]:
+        anchor = meta.get("yearAnchors", {}).get(str(year))
+        if anchor:
+            standards.append(
+                f'<a class="year-standards" href="{prefix}{escape(meta["page"])}#{escape(anchor)}">'
+                'Vzdelávacie štandardy</a>'
+            )
     return (
         overview_header(prefix, parents, f"{year}. ročník")
         + '<section class="library-section" id="kapitoly" aria-labelledby="chapters-heading">'
         + '<div class="contents-heading"><h2 id="chapters-heading" tabindex="-1">Kapitoly</h2>'
-        + worksheets + '</div>'
+        + worksheets + "".join(standards) + '</div>'
         + '<ol class="contents-list year-chapters" role="list">' + "".join(chapters) + "</ol></section>"
         + supplemental
     )
