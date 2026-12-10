@@ -5,6 +5,8 @@
   if (!trigger || typeof dialog?.showModal !== 'function') return;
 
   const queryField = dialog.querySelector('#search');
+  const filters = dialog.querySelector('.search-filters');
+  const subjectField = dialog.querySelector('#search-subject');
   const yearField = dialog.querySelector('#search-year');
   const chapterField = dialog.querySelector('#search-chapter');
   const typeField = dialog.querySelector('#search-type');
@@ -21,6 +23,7 @@
   const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '')
     .toLocaleLowerCase('sk').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const hasWord = (text, word) => ` ${text} `.includes(` ${word} `);
+  let subjects = [];
   let chapters = [];
   let entries;
   let loadState = 'idle';
@@ -28,18 +31,35 @@
   let drawn = 0;
   let pendingFrame = 0;
 
+  function setOptions(field, allLabel, options) {
+    const selection = field.value;
+    field.replaceChildren(new Option(allLabel, ''), ...options);
+    if (options.some(option => option.value === selection)) field.value = selection;
+    field.disabled = !options.length;
+  }
+
+  function chaptersInSubject() {
+    const subject = subjectField.value;
+    return chapters.filter(chapter => !subject || chapter.subjectId === subject);
+  }
+
+  function updateYearOptions() {
+    const years = new Map(chaptersInSubject().map(chapter => [chapter.year, chapter.yearLabel]));
+    const labels = [...years].sort(([yearA], [yearB]) => {
+      if (!yearA || !yearB) return Number(!yearA) - Number(!yearB);
+      return yearA - yearB;
+    });
+    setOptions(yearField, 'Všetky ročníky', labels.map(([year, label]) => new Option(label, year)));
+  }
+
   function updateChapterOptions() {
-    const selected = chapterField.value;
     const year = yearField.value;
-    const options = [new Option('Všetky kapitoly', '')];
-    for (const chapter of chapters) {
-      if (!year || Number(year) === chapter.year) {
-        options.push(new Option(chapter.title, chapter.id));
-      }
-    }
-    chapterField.replaceChildren(...options);
-    if (options.some(option => option.value === selected)) chapterField.value = selected;
-    chapterField.disabled = !chapters.length;
+    const showSubject = subjects.length > 1 && !subjectField.value;
+    const options = chaptersInSubject().filter(chapter => !year || String(chapter.year) === year).map(chapter => {
+      const label = showSubject ? `${chapter.title} (${chapter.subject.code || chapter.subject.title})` : chapter.title;
+      return new Option(label, chapter.id);
+    });
+    setOptions(chapterField, 'Všetky kapitoly', options);
   }
 
   function loadIndex() {
@@ -56,11 +76,13 @@
     script.onerror = fail;
     script.onload = () => {
       const index = window.fytSearchIndex;
-      if (!Array.isArray(index?.chapters) || !Array.isArray(index?.entries)) {
+      if (!Array.isArray(index?.subjects) || !Array.isArray(index?.chapters) || !Array.isArray(index?.entries)) {
         fail();
         return;
       }
-      chapters = index.chapters;
+      subjects = index.subjects;
+      const bySubject = new Map(subjects.map(subject => [subject.id, subject]));
+      chapters = index.chapters.map(chapter => ({ ...chapter, subject: bySubject.get(chapter.subjectId) }));
       const byId = new Map(chapters.map(chapter => [chapter.id, chapter]));
       entries = index.entries.map(([chapterId, id, type, title, parts, lesson, aliases, context = '']) => {
         const titleKey = normalize(title);
@@ -76,6 +98,14 @@
       delete window.fytSearchIndex;
       script.remove();
       loadState = 'ready';
+      const multipleSubjects = subjects.length > 1;
+      filters.classList.toggle('has-subject-filter', multipleSubjects);
+      subjectField.closest('label').hidden = !multipleSubjects;
+      setOptions(subjectField, 'Všetky predmety', subjects.map(subject => {
+        const label = subject.code ? `${subject.code} · ${subject.title}` : subject.title;
+        return new Option(label, subject.id);
+      }));
+      updateYearOptions();
       updateChapterOptions();
       render();
     };
@@ -198,10 +228,11 @@
 
   function displayTrail(entry) {
     const title = normalize(entry.title);
-    const yearLabel = entry.chapter.year ? `${entry.chapter.year}. ročník` : 'Podklady a literatúra';
-    const parts = [entry.chapter.title, entry.lesson];
-    const trail = [yearLabel];
-    const included = new Set([title, normalize(yearLabel)]);
+    const { subject, yearLabel } = entry.chapter;
+    const parts = [yearLabel, entry.chapter.title, entry.lesson];
+    if (subjects.length > 1) parts.unshift(subject.code || subject.title);
+    const trail = [];
+    const included = new Set([title]);
     for (const label of parts) {
       const key = normalize(label);
       if (key && !included.has(key)) {
@@ -215,7 +246,7 @@
   function resultRow(entry, query, words) {
     const row = document.createElement('li');
     const link = document.createElement('a');
-    const page = entry.type === 'term' ? 'index.html' : entry.chapter.page;
+    const page = entry.type === 'term' ? entry.chapter.subject.glossaryPage : entry.chapter.page;
     link.href = (page === doc.dataset.page ? '' : doc.dataset.root + page) + '#' + entry.id;
 
     const meta = document.createElement('span');
@@ -283,12 +314,14 @@
       return;
     }
     const words = query.split(' ');
+    const subject = subjectField.value;
     const year = yearField.value;
     const chapter = chapterField.value;
     const type = typeField.value;
     for (const entry of entries) {
+      if (subject && entry.chapter.subjectId !== subject) continue;
       if (chapter && entry.chapter.id !== chapter) continue;
-      if (year && entry.chapter.year !== Number(year)) continue;
+      if (year && String(entry.chapter.year) !== year) continue;
       const group = entry.type === 'chapter' || entry.type === 'lesson' ? 'heading' : entry.type;
       if (type && group !== type) continue;
       const rank = score(entry, query, words);
@@ -333,6 +366,11 @@
   retryButton.addEventListener('click', () => {
     loadIndex();
     queryField.focus();
+    render();
+  });
+  subjectField.addEventListener('change', () => {
+    updateYearOptions();
+    updateChapterOptions();
     render();
   });
   yearField.addEventListener('change', () => {

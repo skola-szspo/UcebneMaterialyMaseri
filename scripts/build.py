@@ -7,14 +7,18 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from chapter_sections import prepare_section_blocks, render_chapter_sections
 from lesson_presentation import list_item_class, prepare_lessons, render_paragraph
+from library_pages import (
+    breadcrumb, chapter_path, legacy_library_router, legacy_page, library_main, overview_header,
+    plans_main, render_book_nav, root_prefix, subject_main, subject_path, subject_years, year_main, year_path,
+)
 from render_tables import render_table
 from search_index import build_entries
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
 DATA = ROOT / "data"
-INTRO = "uvod"
 KIND_LABELS = {
     "definition": "Definícia",
     "rule": "Pravidlo",
@@ -28,8 +32,11 @@ CLINICAL_HEADING = re.compile(
 RULE_HEADING = re.compile(r"^(?:základné princípy|zásady bezpečnosti|hygienické zásady)\b", re.I)
 
 
-def read_data(filename):
-    return json.loads((DATA / filename).read_text(encoding="utf-8"))
+def read_data(filename, directory=DATA):
+    path = (directory / filename).resolve()
+    if not path.is_relative_to(DATA):
+        raise ValueError(f"Neplatná cesta k učivu: {filename}")
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def lines(value):
@@ -167,7 +174,7 @@ def render_block(lesson_id, block, prefix, heading, lesson_title, first_block):
     text.append(render_list(block))
 
     if "table" in block:
-        label_id = f"{block_id}-title" if title else f"{lesson_id}-heading"
+        label_id = f"{block_id}-title" if title else block.get("sectionHeadingId", f"{lesson_id}-heading")
         text.append(render_table(block["table"], label_id))
 
     if "timeline" in block:
@@ -229,275 +236,283 @@ def review_link(href, label, count=None):
     return f'<a class="review-jump" href="{href}">{label}{badge}</a>'
 
 
-def render_lesson(meta, lesson, prefix, children, reviews, level=2, show_title=True, parent_review=""):
-    lesson_id = escape(lesson["id"])
-    title = escape(lesson["title"])
-    number = lesson_number(meta, lesson) if level == 2 else ""
-    label = f'<span class="lesson-index">{number}</span> ' if number else ""
-    sub_class = " sublesson" if level > 2 else ""
-    questions = questions_for(lesson, reviews)
-    review = f"#{lesson_id}-review" if questions else parent_review
-    title_markup = f'<h{level} id="{lesson_id}-heading" tabindex="-1">{label}{title}</h{level}>' if show_title else ""
-    review_markup = ""
-    if review:
-        action = "Otázky na zopakovanie" if questions else "Otázky k celku"
-        review_markup = review_link(review, action, len(questions))
-    text = [
-        f'<section class="lesson{sub_class}" id="{lesson_id}" aria-labelledby="{lesson_id}-heading"'
-        f' data-review="{review}" tabindex="-1">',
-        f'<header class="lesson-heading">{title_markup}{review_markup}</header>' if title_markup or review_markup else "",
-        *(render_block(lesson_id, block, prefix, f"h{level + 1}", lesson["title"], index == 0)
-          for index, block in enumerate(lesson["blocks"])),
-        *(render_lesson(meta, child, prefix, children, reviews, level + 1, parent_review=review)
-          for child in children[lesson["id"]]),
-        render_review(lesson, questions, f"h{level + 1}"),
-        "</section>",
-    ]
-    return "\n".join(text)
-
-
-def render_nav(meta, lessons, prefix, catalogue, reviews, plan_table):
-    is_home = meta["id"] == INTRO
-    home = "" if is_home else f"{prefix}index.html"
-    years = sorted({chapter["year"] for chapter in catalogue if chapter.get("year")})
-    book = [
-        '<div class="nav-book">',
-        '<p class="nav-label">Celá učebnica</p>',
-        '<div class="nav-book-links">',
-        f'<a class="nav-home" href="{home}#kapitoly">Všetky kapitoly</a>',
-        f'<a class="glossary-link" href="{home}#glossary">Slovník pojmov</a>',
-        '</div>',
-        '<ul class="nav-years">',
-    ]
-    for year in years:
-        selected = ' aria-current="true"' if not is_home and year == meta.get("year") else ""
-        book.append(f'<li><a href="{home}#rocnik-{year}"{selected}>{year}. ročník</a></li>')
-    book.extend(["</ul>", "</div>"])
-
-    top, children = group_lessons(lessons)
-    first_review = next((lesson for lesson in top if questions_for(lesson, reviews)), None)
-    intro = ' data-intro-nav' if is_home else ""
-    contents_title = "Úvod do fyzikálnej terapie" if is_home else "V tejto kapitole"
-    local = [f'<div class="nav-local"{intro}><p class="nav-label">{contents_title}</p>']
-    if first_review:
-        href = f'#{escape(first_review["id"])}-review'
-        local.append(f'<a class="nav-review" href="{href}" data-current-review>Otázky v aktuálnom celku</a>')
-    if plan_table:
-        local.append(f'<a class="nav-review" href="#{plan_table}">Vzdelávacie štandardy</a>')
-    local.append('<div class="nav-scroll"><ul>')
-    for lesson in top:
-        if plan_table and len(top) == 1 and not children[lesson["id"]]:
-            continue
-        lesson_id = escape(lesson["id"])
-        title = escape(lesson.get("shortTitle") or lesson["title"])
-        number = lesson_number(meta, lesson)
-        label = f'<span class="nav-index">{number}</span>' if number else ""
-        nested = "".join(
-            f'<li><a href="#{escape(child["id"])}">{escape(child.get("shortTitle") or child["title"])}</a></li>'
-            for child in children[lesson["id"]]
-        )
-        child_list = f'<ul class="nav-sub">{nested}</ul>' if nested else ""
-        local.append(f'<li><a href="#{lesson_id}">{label}<span>{title}</span></a>{child_list}</li>')
-    local.append("</ul></div></div>")
-    return "\n".join(book + local)
-
-
-def chapter_path(meta):
-    return "index.html" if meta["id"] == INTRO else f'kapitoly/{meta["id"]}.html'
-
-
-def render_glossary(glossary):
-    terms = ["<dl>"]
-    for entry in glossary:
-        term = escape(entry["term"])
-        item_id = f'pojem-{escape(entry["id"])}'
-        target = f'{escape(entry["lessonId"])}-{escape(entry["blockId"])}'
-        page = escape(entry.get("page", ""))
-        terms.append(
-            f'<div class="term" id="{item_id}">'
-            f'<dt data-search-title tabindex="-1">{term}</dt><dd>{lines(entry["definition"])} '
-            f'<a href="{page}#{target}">Prejsť na výklad</a></dd></div>'
-        )
-    terms.append("</dl>")
-    return "\n".join(terms)
-
-
-def render_catalog(chapters):
-    years = defaultdict(list)
-    supplements = []
-    for meta in chapters:
-        year = meta.get("year", 0)
-        if year:
-            years[year].append(meta)
-        else:
-            supplements.append(meta)
-    entries = [
-        '<section class="catalog" id="kapitoly" aria-labelledby="catalog-heading">',
-        '<h2 id="catalog-heading" tabindex="-1">Kapitoly podľa ročníkov</h2>',
-        '<nav aria-label="Výber ročníka" class="year-nav"><ul>',
-        '<li><a href="#kapitoly" aria-current="true">Všetky ročníky</a></li>',
-    ]
-    entries.extend(f'<li><a href="#rocnik-{year}">{year}. ročník</a></li>' for year in sorted(years))
-    entries.extend(["</ul></nav>", '<div class="year-grid">'])
-    for year, group in sorted(years.items()):
-        entries.extend([
-            f'<section id="rocnik-{year}" class="year-section" aria-labelledby="rocnik-{year}-title">',
-            f'<h3 id="rocnik-{year}-title" data-search-title tabindex="-1">{year}. ročník</h3>',
-            '<ul class="catalog-links">',
-        ])
-        for meta in group:
-            link = "#kapitola-1" if meta["id"] == INTRO else chapter_path(meta)
-            label = f'<span class="catalog-number">{meta["number"]}</span>' if meta.get("number") else ""
-            entries.append(f'<li><a href="{escape(link)}">{label}{escape(meta["title"])}</a></li>')
-        entries.extend(["</ul></section>"])
-    entries.append("</div>")
-    if supplements:
-        entries.append('<h3>Podklady a literatúra</h3><ul class="catalog-links supplements">')
-        entries.extend(f'<li><a href="{chapter_path(meta)}">{escape(meta["title"])}</a></li>' for meta in supplements)
-        entries.append("</ul>")
-    entries.append("</section>")
-    return "\n".join(entries)
-
-
-def render_cover(kicker, title, action, meta=None):
-    info = f'<p class="cover-meta">{escape(meta)}</p>' if meta else ""
-    return (
-        f'<header class="cover"><p class="cover-kicker">{escape(kicker)}</p>'
-        f'<h1>{escape(title)}</h1>{info}{action}</header>'
-    )
-
-
-def render_chapter_pager(meta, chapters, prefix, compact=False):
-    teaching = [chapter for chapter in chapters if chapter["kind"] == "chapter"]
-    if meta not in teaching:
-        return ""
-    index = teaching.index(meta)
-
-    def chapter_link(chapter, direction):
-        href = f"{prefix}{chapter_path(chapter)}"
-        if chapter["id"] == INTRO:
-            href += "#kapitola-1"
-        title = escape(chapter["title"])
-        if compact:
-            short = "Predchádzajúca" if direction.startswith("Predchádzajúca") else "Nasledujúca"
-            return f'<a href="{href}" aria-label="{direction}: {title}">{short}</a>'
-        return f'<a href="{href}"><span>{direction}</span>{title}</a>'
-
-    before = chapter_link(teaching[index - 1], "Predchádzajúca kapitola") if index else ""
-    after = chapter_link(teaching[index + 1], "Nasledujúca kapitola") if index + 1 < len(teaching) else ""
-    variant = " chapter-pager--compact" if compact else ""
-    name = "Rýchly prechod medzi kapitolami" if compact else "Prechod medzi kapitolami"
-    return f'<nav class="chapter-pager{variant}" aria-label="{name}">{before}{after}</nav>'
-
-
-def render_page(template, meta, data, book, glossary, reviews, search_src, stylesheet, script):
-    is_home = meta["id"] == INTRO
-    prefix = "./" if is_home else "../"
-    top, children = group_lessons(data["lessons"])
-    cover_heading = "page-heading"
-    synthetic_lesson = None
-    plan_table = ""
-    if meta["kind"] != "chapter" and len(top) == 1 and top[0]["title"] == meta["title"]:
-        synthetic_lesson = top[0]["id"]
-        cover_heading = f"{escape(synthetic_lesson)}-heading"
-    if meta["kind"] == "plan":
-        plan_table = next((
-            f'{escape(lesson["id"])}-{escape(block["id"])}'
-            for lesson in data["lessons"] for block in lesson["blocks"] if "table" in block
-        ), "")
-    body = []
-    if is_home:
-        action = '<a class="cover-link" href="#kapitoly">Prejsť na kapitoly <span aria-hidden="true">↓</span></a>'
-        body.append(render_cover(
-            "Digitálna učebnica", book["title"], action, "Stredná zdravotnícka škola · odbor masér/masérka"
-        ))
-        body.append(render_catalog(book["chapters"]))
-        body.append(
-            '<header class="intro-chapter" id="kapitola-1">'
-            '<p class="chapter-kicker">1. ročník / Kapitola 1</p>'
-            f'<h2 data-search-title tabindex="-1">{escape(meta["title"])}</h2></header>'
-        )
-    else:
-        year = meta.get("year")
-        parent = (
-            f'<a href="../index.html#rocnik-{year}">{year}. ročník</a>'
-            if year and meta["kind"] != "plan" else '<a href="../index.html#kapitoly">Kapitoly</a>'
-        )
-        number = f' <span aria-hidden="true">/</span> Kapitola {meta["number"]}' if meta.get("number") else ""
-        action = review_link(f"#{plan_table}", "Vzdelávacie štandardy") if plan_table else ""
-        body.append(
-            '<header class="chapter-intro">'
-            f'<p class="chapter-kicker">{parent}{number}</p>'
-            f'<h1 id="{cover_heading}">{escape(meta["title"])}</h1>'
-            f'{action}{render_chapter_pager(meta, book["chapters"], prefix, compact=True)}'
-            '</header>'
-        )
-    body.extend(
-        render_lesson(meta, lesson, prefix, children, reviews, show_title=lesson["id"] != synthetic_lesson)
-        for lesson in top
-    )
-    body.append(render_chapter_pager(meta, book["chapters"], prefix))
-    if is_home:
-        body.append(
-            '<section id="glossary" class="glossary" aria-labelledby="glossary-heading">'
-            '<h2 id="glossary-heading" tabindex="-1">Slovník pojmov</h2>'
-            + render_glossary(glossary) + "</section>"
-        )
-
-    source = book["source"]
-    replacements = {
-        "ROOT": prefix,
-        "PAGE": escape(chapter_path(meta)),
-        "SEARCH_SRC": prefix + search_src,
-        "HOME": "#obsah" if is_home else "../index.html",
-        "TITLE": escape(book["title"] if is_home else meta["title"]),
-        "CSS": stylesheet,
-        "SCRIPT": script,
-        "NAV": render_nav(meta, data["lessons"], prefix, book["chapters"], reviews, plan_table),
-        "MAIN": "\n".join(body),
-        "SOURCE": escape(source["file"]) + ".",
-        "SOURCE_NOTE": escape(source.get("note", "")),
-    }
-    return re.sub(r"@@([A-Z_]+)@@", lambda marker: replacements[marker[1]], template)
-
-
 def write_if_changed(path, content):
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists() or path.read_text(encoding="utf-8") != content:
         path.write_text(content, encoding="utf-8")
 
 
-def build():
-    book = read_data("catalog.json")
+def render_resource_lesson(lesson, prefix, children, level=2, show_title=True):
+    lesson_id = escape(lesson["id"])
+    title = escape(lesson["title"])
+    heading = f'<h{level} id="{lesson_id}-heading" tabindex="-1">{title}</h{level}>' if show_title else ""
+    section_class = "lesson sublesson" if level > 2 else "lesson"
+    return "\n".join([
+        f'<section class="{section_class}" id="{lesson_id}" aria-labelledby="{lesson_id}-heading" tabindex="-1">',
+        f'<header class="lesson-heading">{heading}</header>' if heading else "",
+        *(render_block(lesson_id, block, prefix, f"h{level + 1}", lesson["title"], index == 0)
+          for index, block in enumerate(lesson["blocks"])),
+        *(render_resource_lesson(child, prefix, children, level + 1) for child in children[lesson["id"]]),
+        "</section>",
+    ])
+
+
+def render_glossary(book, prefix):
+    terms = ["<dl>"]
+    for entry in book["glossary"]:
+        term = escape(entry["term"])
+        item_id = f'pojem-{escape(entry["id"])}'
+        target = f'{escape(entry["lessonId"])}-{escape(entry["blockId"])}'
+        page = escape(entry["page"])
+        terms.append(
+            f'<div class="term" id="{item_id}">'
+            f'<dt data-search-title tabindex="-1">{term}</dt><dd>{lines(entry["definition"])} '
+            f'<a href="{prefix}{page}#{target}">Prejsť na výklad</a></dd></div>'
+        )
+    terms.append("</dl>")
+    return (
+        overview_header(prefix, [(book["title"], subject_path(book["id"]))], "Slovník pojmov")
+        + '<section id="glossary" class="glossary standalone-glossary" aria-labelledby="page-heading" tabindex="-1">'
+        + '<span id="glossary-heading" class="anchor-alias" tabindex="-1"></span>'
+        + "\n".join(terms) + "</section>"
+    )
+
+
+def render_chapter_outline(meta, lessons, reviews, sections):
+    if not sections:
+        return ""
+    top, children = group_lessons(lessons)
+    shortcuts = [
+        f'<li><a href="#{escape(section_id)}" data-section-link>{escape(label)}</a></li>'
+        for section_id, label in sections
+    ]
+    first_review = next((lesson for lesson in lessons if questions_for(lesson, reviews)), None)
+    review = ""
+    if first_review:
+        review = (
+            f'<a class="nav-review" href="#{escape(first_review["id"])}-review"'
+            f' data-current-review>Otázky v aktuálnom celku</a>'
+        )
+    links = []
+    for lesson in top:
+        key = escape(lesson["id"])
+        title = escape(lesson.get("shortTitle") or lesson["title"])
+        number = lesson_number(meta, lesson)
+        label = f'<span class="nav-index">{number}</span>' if number else ""
+        sub = "".join(
+            f'<li><a href="#{escape(child["id"])}">{escape(child.get("shortTitle") or child["title"])}</a></li>'
+            for child in children[lesson["id"]]
+        )
+        nested = f'<ul class="nav-sub">{sub}</ul>' if sub else ""
+        links.append(f'<li><a href="#{key}">{label}<span>{title}</span></a>{nested}</li>')
+    return (
+        '<div class="nav-local"><p class="nav-label">V tejto kapitole</p>'
+        f'<ul class="nav-category-links">{"".join(shortcuts)}</ul>{review}'
+        f'<div class="nav-scroll"><ul>{"".join(links)}</ul></div></div>'
+    )
+
+
+def render_chapter_pager(meta, book, prefix):
+    teaching = [chapter for chapter, _ in book["chapters"]
+                if chapter["kind"] == "chapter" and chapter["year"] == meta["year"]]
+    position = teaching.index(meta)
+
+    def chapter_link(chapter, direction):
+        return f'<a href="{prefix}{chapter["page"]}"><span>{direction}</span>{escape(chapter["title"])}</a>'
+
+    before = chapter_link(teaching[position - 1], "Predchádzajúca kapitola") if position else ""
+    after = chapter_link(teaching[position + 1], "Nasledujúca kapitola") if position + 1 < len(teaching) else ""
+    if not before and not after:
+        return ""
+    return f'<nav class="chapter-pager" aria-label="Prechod medzi kapitolami">{before}{after}</nav>'
+
+
+def chapter_parents(book, meta):
+    parents = [(book["title"], subject_path(book["id"]))]
+    if year := meta.get("year"):
+        parents.append((f"{year}. ročník", year_path(book["id"], year)))
+    return parents
+
+
+def render_chapter(book, meta, data, prefix):
+    content, sections = render_chapter_sections(
+        meta, data["lessons"], book["reviews"], prefix, render_block, render_review
+    )
+    label = f'Kapitola {meta["number"]}' if meta.get("number") else ""
+    header = overview_header(prefix, chapter_parents(book, meta), meta["title"], label)
+    return (
+        header + content + render_chapter_pager(meta, book, prefix),
+        render_chapter_outline(meta, data["lessons"], book["reviews"], sections),
+    )
+
+
+def render_resource(book, meta, data, prefix):
+    top, children = group_lessons(data["lessons"])
+    synthetic = top[0]["id"] if len(top) == 1 and top[0]["title"] == meta["title"] else None
+    cover_heading = f"{escape(synthetic)}-heading" if synthetic else "page-heading"
+    plan_table = ""
+    if meta["kind"] == "plan":
+        plan_table = next((
+            f'{escape(lesson["id"])}-{escape(block["id"])}'
+            for lesson in data["lessons"] for block in lesson["blocks"] if "table" in block
+        ), "")
+    jump = review_link(f"#{plan_table}", "Vzdelávacie štandardy") if plan_table else ""
+    body = [
+        '<header class="chapter-intro">',
+        breadcrumb(prefix, chapter_parents(book, meta)),
+        f'<h1 id="{cover_heading}" tabindex="-1">{escape(meta["title"])}</h1>',
+        jump,
+        "</header>",
+        *(render_resource_lesson(lesson, prefix, children, show_title=lesson["id"] != synthetic) for lesson in top),
+    ]
+    return "\n".join(body), jump
+
+
+def source_footer(book):
+    source = book["source"]
+    return (
+        '<footer class="footer">'
+        f'<p><strong>Zdroj učiva:</strong> {escape(source["file"])}.</p>'
+        f'<p>{escape(source.get("note", ""))}</p>'
+        '</footer>'
+    )
+
+
+def write_page(template, page, title, main, nav, view, book=None, early_script=""):
+    prefix = root_prefix(page)
+    replacements = {
+        "ROOT": prefix,
+        "PAGE": escape(page),
+        "VIEW": view,
+        "SEARCH_SRC": prefix + template["search_src"],
+        "EARLY_SCRIPT": early_script,
+        "HOME": prefix + "index.html" if page != "index.html" else "#obsah",
+        "BRAND": escape(book["code"]) if book else "SZŠ",
+        "TITLE": escape(f'{title} | {book["code"]}' if book else title),
+        "CSS": template["css"],
+        "SCRIPT": template["script"],
+        "NAV": nav,
+        "MAIN": main,
+        "FOOTER": source_footer(book) if book else "",
+    }
+    output = re.sub(r"@@([A-Z_]+)@@", lambda marker: replacements[marker[1]], template["html"])
+    write_if_changed(ROOT / page, output)
+
+
+def safe_slug(value):
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", value):
+        raise ValueError(f"Neplatný identifikátor: {value}")
+    return value
+
+
+def load_book(spec):
+    subject_id = safe_slug(spec["id"])
+    catalog = read_data(spec["catalog"])
+    directory = (DATA / spec["catalog"]).resolve().parent
+    captions = read_data(spec["figurePresentation"], directory) if spec.get("figurePresentation") else None
     reviews = {}
-    for review_file in sorted(DATA.glob("review-years-*.json")):
-        reviews.update(read_data(review_file.name))
-    chapters = [(meta, read_data(meta["file"])) for meta in book["chapters"]]
-    for _, data in chapters:
+    for review_file in spec.get("reviews", []):
+        reviews.update(read_data(review_file, directory))
+    chapters = []
+    glossary = []
+    for original in catalog["chapters"]:
+        safe_slug(original["id"])
+        meta = {**original, "page": chapter_path(subject_id, original)}
+        data = read_data(meta["file"], directory)
         top, _ = group_lessons(data["lessons"])
         for number, lesson in enumerate(top, 1):
             lesson["number"] = number
-        prepare_lessons(data["lessons"])
-    intro = next(data for meta, data in chapters if meta["id"] == INTRO)
-    glossary = list(intro.get("glossary", []))
-    for file in sorted(DATA.glob("glossary-book.json")):
-        glossary.extend(read_data(file.name))
+        prepare_lessons(data["lessons"], captions)
+        if meta["kind"] == "chapter":
+            prepare_section_blocks(data["lessons"])
+        chapters.append((meta, data))
+        glossary.extend({**entry, "chapter_id": meta["id"], "page": meta["page"]}
+                        for entry in data.get("glossary", []))
+    by_id = {meta["id"]: meta for meta, _ in chapters}
+    if len(by_id) != len(chapters):
+        raise ValueError(f"Opakované identifikátory kapitol pre predmet {subject_id}")
+    pages = [meta["page"] for meta, _ in chapters]
+    if len(set(pages)) != len(pages):
+        raise ValueError(f"Opakované adresy kapitol pre predmet {subject_id}")
+    if sidecar := spec.get("glossary"):
+        for entry in read_data(sidecar, directory):
+            origin = entry.get("chapter_id") or Path(entry.get("page", "")).stem
+            if origin not in by_id:
+                raise ValueError(f"Chýbajúca kapitola pre heslo {entry['id']}: {origin}")
+            glossary.append({**entry, "chapter_id": origin, "page": by_id[origin]["page"]})
     glossary.sort(key=lambda entry: (entry["term"].casefold(), entry["id"]))
-    payload = json.dumps(build_entries(chapters, glossary, reviews), ensure_ascii=False, separators=(",", ":"))
+    return {
+        "id": subject_id,
+        "code": spec["code"],
+        "title": catalog["title"],
+        "source": catalog["source"],
+        "catalogue": [meta for meta, _ in chapters],
+        "chapters": chapters,
+        "reviews": reviews,
+        "glossary": glossary,
+        "glossary_page": f"predmety/{subject_id}/slovnik.html",
+        "legacy": spec.get("legacy", False),
+    }
+
+
+def write_book(template, book):
+    page = subject_path(book["id"])
+    write_page(template, page, book["title"], subject_main(book),
+               render_book_nav(book, root_prefix(page)), "subject", book)
+    for year in subject_years(book):
+        page = year_path(book["id"], year)
+        write_page(template, page, f"{year}. ročník", year_main(book, year),
+                   render_book_nav(book, root_prefix(page), year), "year", book)
+    if book["glossary"]:
+        page = book["glossary_page"]
+        prefix = root_prefix(page)
+        write_page(template, page, "Slovník pojmov", render_glossary(book, prefix),
+                   render_book_nav(book, prefix, active_page=page), "glossary", book)
+    if any(meta["kind"] == "plan" for meta, _ in book["chapters"]):
+        page = f'predmety/{book["id"]}/ucebne-plany.html'
+        write_page(template, page, "Učebné plány", plans_main(book, page),
+                   render_book_nav(book, root_prefix(page)), "resource", book)
+
+    for meta, data in book["chapters"]:
+        page = meta["page"]
+        prefix = root_prefix(page)
+        is_chapter = meta["kind"] == "chapter"
+        render = render_chapter if is_chapter else render_resource
+        main, local_nav = render(book, meta, data, prefix)
+        nav = render_book_nav(book, prefix, active_year=meta.get("year")) + local_nav
+        write_page(template, page, meta["title"], main, nav, "chapter" if is_chapter else "resource", book)
+        if book["legacy"] and meta["id"] != "uvod":
+            write_if_changed(ROOT / "kapitoly" / f'{meta["id"]}.html',
+                             legacy_page(f"../{page}", meta["title"]))
+
+
+def build():
+    library = read_data("subjects.json")
+    books = [load_book(spec) for spec in library["subjects"]]
+    if len({book["id"] for book in books}) != len(books):
+        raise ValueError("Identifikátory predmetov sa nesmú opakovať")
+    legacy = [book for book in books if book["legacy"]]
+    if len(legacy) > 1:
+        raise ValueError("Staré adresy môže používať iba jeden predmet")
+
+    payload = json.dumps(build_entries(books), ensure_ascii=False, separators=(",", ":"))
     version = hashlib.sha256(payload.encode()).hexdigest()[:10]
-    search_src = f"vyhladavanie.js?v={version}"
     write_if_changed(ROOT / "vyhladavanie.js", f"window.fytSearchIndex = {payload};\n")
 
     template = (WEB / "index.template.html").read_text(encoding="utf-8")
-    stylesheet = "\n".join((WEB / file).read_text(encoding="utf-8").rstrip()
-                           for file in ("styles.css", "tables.css", "lesson-presentation.css", "search.css"))
-    script = "\n".join((WEB / file).read_text(encoding="utf-8").rstrip()
-                       for file in ("app.js", "search.js"))
     search_dialog = (WEB / "search.template.html").read_text(encoding="utf-8").rstrip()
-    template = template.replace("@@SEARCH_DIALOG@@", search_dialog)
-    for meta, data in chapters:
-        page = render_page(template, meta, data, book, glossary, reviews, search_src, stylesheet, script)
-        write_if_changed(ROOT / chapter_path(meta), page)
+    template = {
+        "html": template.replace("@@SEARCH_DIALOG@@", search_dialog),
+        "search_src": f"vyhladavanie.js?v={version}",
+        "css": "\n".join((WEB / file).read_text(encoding="utf-8").rstrip() for file in (
+            "styles.css", "library.css", "tables.css", "lesson-presentation.css", "chapter-sections.css", "search.css"
+        )),
+        "script": "\n".join((WEB / file).read_text(encoding="utf-8").rstrip() for file in ("app.js", "search.js")),
+    }
+    write_page(template, "index.html", library["title"], library_main(library["title"], books),
+               "", "library", early_script=legacy_library_router(legacy[0]) if legacy else "")
+    for book in books:
+        write_book(template, book)
 
 
 if __name__ == "__main__":
