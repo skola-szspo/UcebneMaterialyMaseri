@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sk" data-root="./" data-page="index.html" data-search-src="./vyhladavanie.js?v=0290e91aa7">
+<html lang="sk" data-root="./" data-page="index.html" data-search-src="./vyhladavanie.js?v=996734ac28">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -150,8 +150,8 @@ img { max-width: 100%; }
   overflow: auto;
   padding: .25rem .25rem 1rem;
 }
-.chapter-nav h2 {
-  margin: .55rem 0 .65rem .65rem;
+.nav-label {
+  margin: .55rem 0 .3rem .65rem;
   color: var(--subtle);
   font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
 }
@@ -170,21 +170,23 @@ img { max-width: 100%; }
   line-height: 1.35;
   text-decoration: none;
 }
-.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+.chapter-nav a:hover, .chapter-nav a[aria-current] {
   border-color: #b7d1cb;
   background: #e3f0ed;
 }
 .nav-index {
-  flex: 0 0 1.7rem;
+  flex: 0 0 2.45rem;
   color: var(--teal);
   font-size: .84rem;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
-.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.chapter-nav a.glossary-link { font-weight: 650; }
 .mobile-contents { display: none; }
 .mobile-contents summary { list-style: none; }
 .mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-contents:not([open]) .mobile-nav { display: none; }
 .mobile-nav {
   position: absolute;
   top: calc(100% + .35rem);
@@ -194,7 +196,9 @@ img { max-width: 100%; }
   max-height: calc(100vh - var(--header-height) - 1rem);
   max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
   margin-left: auto;
-  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
   padding: .55rem;
   border: 1px solid #adbfbd;
   border-radius: .5rem;
@@ -228,7 +232,8 @@ main { min-width: 0; width: min(100%, 61rem); }
   padding-top: 1.1rem;
   border-top: 1px solid #9db8b3;
 }
-.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-heading { margin: 0 0 1.25rem; }
+.lesson-heading > h2, .lesson-heading > h3, .glossary > h2 { margin: 0 0 .55rem; }
 .lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
 .block { max-width: var(--text-width); margin-block: 0 1.45rem; }
 .block h3 { margin: 0 0 .62rem; }
@@ -250,7 +255,6 @@ main { min-width: 0; width: min(100%, 61rem); }
 .kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
 .block > :last-child { margin-bottom: 0; }
 
-.table-wrap { margin-top: 1rem; overflow-x: auto; }
 table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
 th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
@@ -334,43 +338,6 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
   font-size: .9rem;
 }
 
-#search-dialog {
-  max-width: 100%;
-  width: min(39rem, calc(100% - 1.5rem));
-  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
-  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
-  padding: 0;
-  overflow: auto;
-  border: 1px solid #afc5c1;
-  border-radius: .62rem;
-  background: var(--white);
-  color: var(--ink);
-}
-#search-dialog:not([open]) { display: none; }
-#search-dialog::backdrop { background: #102b39aa; }
-body:has(#search-dialog[open]) { overflow: hidden; }
-.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
-.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
-.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
-#search {
-  width: 100%;
-  min-height: 2.9rem;
-  margin-top: 1rem;
-  padding: .58rem .75rem;
-  border: 1px solid #809c98;
-  border-radius: .38rem;
-  background: var(--white);
-  color: var(--ink);
-  font-size: 1rem;
-}
-.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
-.search-results { padding: 0; margin: 0; list-style: none; }
-.search-results li { border-top: 1px solid var(--line); }
-.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
-.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
-.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
-.result-title { display: block; color: var(--navy); font-weight: 750; }
-.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
 [data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
 
 @media (max-width: 55rem) {
@@ -378,7 +345,6 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   .sidebar { display: none; }
   .mobile-contents { display: block; }
   main { margin: auto; }
-  #search-dialog { --search-top: 0px; }
 }
 @media (max-width: 38rem) {
   .glossary dl { grid-template-columns: 1fr; }
@@ -401,9 +367,24 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   .glossary dl { display: block; }
 }
 
-.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.nav-book { flex: 0 0 auto; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
+.nav-home { font-weight: 750; }
+.chapter-nav .nav-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
+.chapter-nav .nav-years li { margin: 0; }
+.chapter-nav .nav-years a { justify-content: center; padding-inline: .35rem; white-space: nowrap; }
+.nav-local { display: flex; flex-direction: column; min-height: 0; }
+.nav-local .nav-review { flex: 0 0 auto; color: var(--teal); font-weight: 750; }
+.mobile-nav .nav-scroll { overflow: auto; overscroll-behavior: contain; scroll-padding-block: .35rem; }
+.mobile-nav > .nav-book:last-child { padding-bottom: 0; border-bottom: 0; }
+.mobile-nav .nav-book-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
+.mobile-nav .nav-years { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mobile-nav .nav-years a { padding-inline: .14rem; font-size: .82rem; }
 .chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
 .chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+@media (max-width: 55rem) and (max-height: 28rem) {
+  .mobile-nav { display: block; overflow: auto; overscroll-behavior: contain; }
+  .mobile-nav .nav-scroll { overflow: visible; }
+}
 
 .catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
 .catalog h2 { margin: 0 0 .85rem; }
@@ -418,7 +399,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   background: #e5f1ee;
   font-weight: 700;
 }
+.year-nav a[aria-current="true"] { border-color: var(--navy); background: var(--navy); color: var(--white); }
 .year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-grid:has(> [hidden]) { grid-template-columns: minmax(0, var(--text-width)); }
 .year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
 .year-section h3 { margin: 0 0 .45rem; }
 .catalog-links { margin: 0; padding: 0; list-style: none; }
@@ -447,21 +430,50 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 .intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
 .intro-chapter h2 { margin: 0; }
 .chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.chapter-intro { padding: .2rem 0 1rem; border-bottom: 1px solid #9db8b3; }
+.chapter-intro .chapter-kicker { margin-bottom: .45rem; }
+.chapter-intro h1 { margin: 0; max-width: 29ch; font-size: clamp(1.95rem, 5vw, 3.25rem); }
+.chapter-intro + .lesson { margin-top: 0; border-top: 0; }
+.chapter-intro .review-jump { margin-top: .55rem; }
+.review-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.8rem;
+  padding: .35rem .7rem;
+  border: 1px solid #a9c5be;
+  border-radius: .4rem;
+  background: #e8f1ef;
+  font-size: .9rem;
+  font-weight: 750;
+}
+.review-count {
+  min-width: 1.4rem;
+  border-radius: .75rem;
+  padding: 0 .3rem;
+  background: var(--white);
+  text-align: center;
+}
 .sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
-.sublesson > h3 { font-size: 1.34rem; }
+.sublesson > .lesson-heading > h3 { font-size: 1.34rem; }
 .block-caption > p { color: var(--subtle); font-size: .93rem; }
 .block figure { margin-top: .4rem; }
 .word-list { list-style: none; }
 .list-label { color: var(--teal); font-weight: 700; }
 .list-level-1 { margin-left: .65rem; }
 .list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
-.wide-table { min-width: 35rem; table-layout: auto; }
-.wide-table th { width: auto; }
-.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
 .chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
 .chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
 .chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
-#show-more { margin-top: .75rem; }
+.chapter-pager--compact { margin: .5rem 0 0; }
+.chapter-pager--compact a {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
+  min-height: 2.8rem;
+  padding: .3rem .55rem;
+  font-size: .9rem;
+}
 .block:target, .question:target, .term:target, .timeline li:target {
   outline: 2px solid #a76b16;
   outline-offset: .26rem;
@@ -469,11 +481,220 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 40rem) {
   .year-grid { grid-template-columns: 1fr; }
-  .table-hint { display: block; }
 }
 @media print {
-  .catalog, .chapter-pager, .table-hint { display: none; }
-  .wide-table { min-width: 0; }
+  .catalog, .chapter-pager { display: none; }
+}
+.book-table-wrap { margin-block-start: 1rem; }
+.book-table { table-layout: fixed; overflow-wrap: break-word; }
+.book-table th { inline-size: auto; }
+.book-table-label { display: none; }
+.book-table[data-columns="2"] col:first-child { inline-size: 34%; }
+.book-table--study-plan col:nth-child(1) { inline-size: 21%; }
+.book-table--study-plan col:nth-child(2) { inline-size: 13%; }
+.book-table--study-plan col:nth-child(3) { inline-size: 31%; }
+.book-table--numbered col:first-child { inline-size: 10%; }
+.book-table--numbered col:nth-child(2) { inline-size: 50%; }
+.book-table--sources col:first-child { inline-size: 18%; }
+.book-table--sources col:nth-child(2) { inline-size: 32%; }
+
+@media screen and (max-width: 46rem) {
+  .book-table,
+  .book-table thead,
+  .book-table tr,
+  .book-table th,
+  .book-table td { display: block; }
+  .book-table { background: transparent; }
+  .book-table colgroup { display: none; }
+  .book-table tbody { display: grid; gap: .75rem; }
+
+  /* Keep the native header associations available to assistive technology. */
+  .book-table thead:not(.book-table-group-title),
+  .book-table tbody .book-table-empty {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .book-table-group-title { margin-block-end: .75rem; border-radius: .4rem; }
+  .book-table-group-title th { border-radius: inherit; }
+  .book-table tbody tr {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table tbody :is(th, td):not(.book-table-empty) {
+    padding: .65rem .85rem;
+    border: 0;
+  }
+  .book-table tbody th:first-child {
+    border-radius: .42rem .42rem 0 0;
+    background: #e5f1ee;
+    font-size: 1rem;
+  }
+  .book-table tbody th:only-child { border-radius: .42rem; }
+  .book-table tbody :is(th, td):not(.book-table-empty) ~ :is(th, td):not(.book-table-empty) {
+    border-block-start: 1px solid var(--line);
+  }
+  .book-table-label {
+    display: block;
+    margin-block-end: .16rem;
+    color: var(--subtle);
+    font-size: .86rem;
+    font-weight: 750;
+  }
+  .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
+  .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+}
+.block .lesson-label {
+  margin: 1.05rem 0 .4rem;
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 1.12rem;
+  font-weight: 750;
+  line-height: 1.4;
+}
+.block .lesson-label:first-child { margin-top: 0; }
+.block:has(> .lesson-label:last-child) { margin-bottom: .45rem; }
+.block .lesson-label > strong { font-weight: inherit; }
+
+.clinical-heading, .clinical-note, .list-note-clinical {
+  --note-ink: #75321e;
+  --note-fill: #fff3ea;
+  --note-line: #b66953;
+}
+.safety-heading, .safety-note, .list-note-safety {
+  --note-ink: #634307;
+  --note-fill: #fff6db;
+  --note-line: #a47d2c;
+}
+.block .clinical-heading, .block .safety-heading { color: var(--note-ink); }
+.block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+  padding: .62rem .82rem;
+  border-inline-start: .22rem solid var(--note-line);
+  border-radius: .2rem .38rem .38rem .2rem;
+  background-color: var(--note-fill);
+  color: var(--note-ink);
+}
+.block :is(ul, ol):is(.list-note-clinical, .list-note-safety) { padding-inline-start: 1.8rem; }
+.block :is(.word-list):is(.list-note-clinical, .list-note-safety) { padding-inline-start: .82rem; }
+.block-alert .clinical-note,
+.block-alert .list-note-clinical,
+.block-rule .safety-note,
+.block-rule .list-note-safety {
+  padding-block: 0;
+  border-inline-start: 0;
+  background: transparent;
+}
+
+.anchor-alias { display: block; height: 0; }
+.block-figure:has(img[aria-describedby]) { margin-bottom: .5rem; }
+.block-figure figcaption[id] { font-weight: 650; }
+.block-figure figcaption[id] .figure-credit { font-weight: 400; }
+.block-figure figcaption[id] .figure-open { margin-inline-start: .3rem; }
+
+@media print {
+  .block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+    color: #000;
+    background: transparent;
+  }
+  .block .lesson-label { break-after: avoid-page; }
+}
+#search-dialog {
+  --search-inset: max(.75rem, env(safe-area-inset-top), var(--search-top, 7vh));
+  width: min(45rem, calc(100% - 1.5rem));
+  max-width: 100%;
+  max-height: min(44rem, calc(var(--visual-height, 100dvh) - var(--search-inset) - max(.75rem, env(safe-area-inset-bottom))));
+  margin: var(--search-inset) auto 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search, .search-filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+#search { margin-top: .9rem; }
+.search-filters {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.65fr) minmax(0, 1.2fr);
+  gap: .55rem;
+  min-width: 0;
+  margin: .75rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.search-filters label {
+  display: grid;
+  gap: .2rem;
+  min-width: 0;
+  color: var(--navy);
+  font-size: .83rem;
+  font-weight: 700;
+}
+.search-filters select { font-weight: 500; text-overflow: ellipsis; }
+.search-filters select:disabled { background: var(--paper); color: var(--subtle); }
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a {
+  display: block;
+  padding: .67rem .3rem;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.search-result-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .5rem;
+  color: var(--subtle);
+  font-size: .78rem;
+  line-height: 1.4;
+}
+.search-result-meta .result-type { color: var(--teal); font-weight: 750; }
+.result-title { display: block; margin-top: .16rem; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .92rem; line-height: 1.45; }
+.search-results mark {
+  padding-inline: .04em;
+  border-radius: .16em;
+  background: #ffe4a0;
+  color: #242119;
+}
+#show-more, #retry-search { margin-top: .7rem; }
+@media (max-width: 55rem) {
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .search-filters { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .search-filter-type { grid-column: span 2; }
 }
   </style>
 </head>
@@ -485,8 +706,30 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       <div class="topbar-tools">
         <details id="mobile-contents" class="mobile-contents">
           <summary class="tool-button">Obsah</summary>
-          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
-<ul><li><a class="nav-home" href="#kapitoly">Všetky kapitoly</a></li><li><a href="#zaklady"><span class="nav-index">1.1</span><span>Rehabilitácia a fyzikálna terapia</span></a></li><li><a href="#historia"><span class="nav-index">1.2</span><span>História fyzikálnej terapie</span></a></li><li><a href="#odvetvia"><span class="nav-index">1.3</span><span>Odvetvia, účinky a kontraindikácie</span></a></li><li><a href="#aplikacia"><span class="nav-index">1.4</span><span>Aplikácia, kompetencie a predpis</span></a></li><li><a href="#organizacia"><span class="nav-index">1.5</span><span>FRO a kúpeľné zariadenia</span></a></li><li><a href="#tim"><span class="nav-index">1.6</span><span>Masér v zdravotníckom tíme</span></a></li><li><a class="glossary-link" href="#glossary">Slovník pojmov</a></li></ul>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah učebnice">
+<div class="nav-book">
+<p class="nav-label">Celá učebnica</p>
+<div class="nav-book-links">
+<a class="nav-home" href="#kapitoly">Všetky kapitoly</a>
+<a class="glossary-link" href="#glossary">Slovník pojmov</a>
+</div>
+<ul class="nav-years">
+<li><a href="#rocnik-1">1. ročník</a></li>
+<li><a href="#rocnik-2">2. ročník</a></li>
+<li><a href="#rocnik-3">3. ročník</a></li>
+<li><a href="#rocnik-4">4. ročník</a></li>
+</ul>
+</div>
+<div class="nav-local" data-intro-nav><p class="nav-label">Úvod do fyzikálnej terapie</p>
+<a class="nav-review" href="#zaklady-review" data-current-review>Otázky v aktuálnom celku</a>
+<div class="nav-scroll"><ul>
+<li><a href="#zaklady"><span class="nav-index">1.1</span><span>Rehabilitácia a fyzikálna terapia</span></a></li>
+<li><a href="#historia"><span class="nav-index">1.2</span><span>História fyzikálnej terapie</span></a></li>
+<li><a href="#odvetvia"><span class="nav-index">1.3</span><span>Odvetvia, účinky a kontraindikácie</span></a></li>
+<li><a href="#aplikacia"><span class="nav-index">1.4</span><span>Aplikácia, kompetencie a predpis</span></a></li>
+<li><a href="#organizacia"><span class="nav-index">1.5</span><span>FRO a kúpeľné zariadenia</span></a></li>
+<li><a href="#tim"><span class="nav-index">1.6</span><span>Masér v zdravotníckom tíme</span></a></li>
+</ul></div></div>
           </nav>
         </details>
         <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
@@ -498,9 +741,30 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 
   <div class="layout">
     <aside class="sidebar">
-      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
-        <h2 id="desktop-nav-title">Obsah</h2>
-<ul><li><a class="nav-home" href="#kapitoly">Všetky kapitoly</a></li><li><a href="#zaklady"><span class="nav-index">1.1</span><span>Rehabilitácia a fyzikálna terapia</span></a></li><li><a href="#historia"><span class="nav-index">1.2</span><span>História fyzikálnej terapie</span></a></li><li><a href="#odvetvia"><span class="nav-index">1.3</span><span>Odvetvia, účinky a kontraindikácie</span></a></li><li><a href="#aplikacia"><span class="nav-index">1.4</span><span>Aplikácia, kompetencie a predpis</span></a></li><li><a href="#organizacia"><span class="nav-index">1.5</span><span>FRO a kúpeľné zariadenia</span></a></li><li><a href="#tim"><span class="nav-index">1.6</span><span>Masér v zdravotníckom tíme</span></a></li><li><a class="glossary-link" href="#glossary">Slovník pojmov</a></li></ul>
+      <nav class="chapter-nav desktop-nav" aria-label="Obsah učebnice">
+<div class="nav-book">
+<p class="nav-label">Celá učebnica</p>
+<div class="nav-book-links">
+<a class="nav-home" href="#kapitoly">Všetky kapitoly</a>
+<a class="glossary-link" href="#glossary">Slovník pojmov</a>
+</div>
+<ul class="nav-years">
+<li><a href="#rocnik-1">1. ročník</a></li>
+<li><a href="#rocnik-2">2. ročník</a></li>
+<li><a href="#rocnik-3">3. ročník</a></li>
+<li><a href="#rocnik-4">4. ročník</a></li>
+</ul>
+</div>
+<div class="nav-local" data-intro-nav><p class="nav-label">Úvod do fyzikálnej terapie</p>
+<a class="nav-review" href="#zaklady-review" data-current-review>Otázky v aktuálnom celku</a>
+<div class="nav-scroll"><ul>
+<li><a href="#zaklady"><span class="nav-index">1.1</span><span>Rehabilitácia a fyzikálna terapia</span></a></li>
+<li><a href="#historia"><span class="nav-index">1.2</span><span>História fyzikálnej terapie</span></a></li>
+<li><a href="#odvetvia"><span class="nav-index">1.3</span><span>Odvetvia, účinky a kontraindikácie</span></a></li>
+<li><a href="#aplikacia"><span class="nav-index">1.4</span><span>Aplikácia, kompetencie a predpis</span></a></li>
+<li><a href="#organizacia"><span class="nav-index">1.5</span><span>FRO a kúpeľné zariadenia</span></a></li>
+<li><a href="#tim"><span class="nav-index">1.6</span><span>Masér v zdravotníckom tíme</span></a></li>
+</ul></div></div>
       </nav>
     </aside>
     <main id="obsah" tabindex="-1">
@@ -508,6 +772,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="catalog" id="kapitoly" aria-labelledby="catalog-heading">
 <h2 id="catalog-heading" tabindex="-1">Kapitoly podľa ročníkov</h2>
 <nav aria-label="Výber ročníka" class="year-nav"><ul>
+<li><a href="#kapitoly" aria-current="true">Všetky ročníky</a></li>
 <li><a href="#rocnik-1">1. ročník</a></li>
 <li><a href="#rocnik-2">2. ročník</a></li>
 <li><a href="#rocnik-3">3. ročník</a></li>
@@ -563,8 +828,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </ul>
 </section>
 <header class="intro-chapter" id="kapitola-1"><p class="chapter-kicker">1. ročník / Kapitola 1</p><h2 data-search-title tabindex="-1">Úvod do fyzikálnej terapie</h2></header>
-<section class="lesson" id="zaklady" aria-labelledby="zaklady-heading">
-<h2 id="zaklady-heading" tabindex="-1"><span class="lesson-index">1.1</span> Rehabilitácia ako medicínsky odbor. Fyzikálna terapia</h2>
+<section class="lesson" id="zaklady" aria-labelledby="zaklady-heading" data-review="#zaklady-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="zaklady-heading" tabindex="-1"><span class="lesson-index">1.1</span> Rehabilitácia ako medicínsky odbor. Fyzikálna terapia</h2><a class="review-jump" href="#zaklady-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">5</span></a></header>
 <div class="block block-definition" id="zaklady-fblr">
 <span class="kind-label">Definícia</span>
 <h3 id="zaklady-fblr-title" data-search-title tabindex="-1">Fyziatria, balneológia a liečebná rehabilitácia</h3>
@@ -587,8 +852,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p>Metódy FYT sa uplatňujú pri:</p>
 <ul><li>udržiavaní a podpore zdravia/prevencii</li><li>liečbe chorôb a patologických stavov</li><li>obnove stratených funkcií a schopností</li></ul>
 </div>
-<section class="review" aria-labelledby="zaklady-review">
-<h3 id="zaklady-review">Otázky na zopakovanie</h3>
+<section class="review" id="zaklady-review" aria-labelledby="zaklady-review-heading">
+<h3 id="zaklady-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="zaklady-otazka-fblr-skratka"><summary data-search-title>Čo znamená skratka FBLR a na čo tento odbor využíva prostriedky svojich pododborov?</summary><div class="answer"><p>Fyziatria, balneológia a liečebná rehabilitácia. Ide o medicínsky odbor, ktorý ich využíva na prevenciu, diagnostiku, liečbu a výskum porúch zdravia a ich následkov.</p></div></details>
 <details class="question" id="zaklady-otazka-fblr-ciel"><summary data-search-title>Čo je cieľom odboru FBLR?</summary><div class="answer"><p>Maximálna možná obnova, zachovanie, resp. zlepšenie telesných, duševných, sociálnych funkcií, pracovných zručností a schopností zameraných na urýchlenie reintegrácie pacienta do domáceho prostredia/pracovného zaradenia.</p></div></details>
@@ -597,8 +862,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <details class="question" id="zaklady-otazka-metody"><summary data-search-title>Pri čom sa uplatňujú metódy fyzikálnej terapie?</summary><div class="answer"><p>Pri udržiavaní a podpore zdravia/prevencii, pri liečbe chorôb a patologických stavov a pri obnove stratených funkcií a schopností.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="historia" aria-labelledby="historia-heading">
-<h2 id="historia-heading" tabindex="-1"><span class="lesson-index">1.2</span> História fyzikálnej terapie</h2>
+<section class="lesson" id="historia" aria-labelledby="historia-heading" data-review="#historia-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="historia-heading" tabindex="-1"><span class="lesson-index">1.2</span> História fyzikálnej terapie</h2><a class="review-jump" href="#historia-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">7</span></a></header>
 <div class="block block-text" id="historia-najstarsie-formy">
 <h3 id="historia-najstarsie-formy-title" data-search-title tabindex="-1">Najstaršie formy fyzikálnej terapie</h3>
 <p>Najstaršie formy FT boli využívané na liečebné účely – mechanické podnety – mechanoterapia (masáž) a vodoliečba – hydroterapia.</p>
@@ -659,8 +924,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p>Cmunt, Přerovský, Hupka, Kolesár, Lánik.</p></li>
 </ol>
 </div>
-<section class="review" aria-labelledby="historia-review">
-<h3 id="historia-review">Otázky na zopakovanie</h3>
+<section class="review" id="historia-review" aria-labelledby="historia-review-heading">
+<h3 id="historia-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="historia-otazka-najstarsie"><summary data-search-title>Ktoré najstaršie formy fyzikálnej terapie sa využívali na liečbu?</summary><div class="answer"><p>Najstaršie formy FT boli využívané na liečebné účely – mechanické podnety – mechanoterapia (masáž) a vodoliečba – hydroterapia.</p></div></details>
 <details class="question" id="historia-otazka-egypt"><summary data-search-title>Ako sa podľa učebného textu využívala masáž a elektrické výboje raje v starovekom Egypte?</summary><div class="answer"><p>Ebersov papyrus uvádza masáž ako terapeutický prostriedok. Okolo roku 2500 p. n. l. sa uvádzajú masáže, trakcie a využitie elektrických výbojov raje pri liečbe periférnych paréz.</p></div></details>
@@ -671,12 +936,12 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <details class="question" id="historia-otazka-cesko-slovensko"><summary data-search-title>Ktoré osobnosti sa uvádzajú pri rozvoji fyzikálnej terapie v Česku a na Slovensku?</summary><div class="answer"><p>Cmunt, Přerovský, Hupka, Kolesár a Lánik.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="odvetvia" aria-labelledby="odvetvia-heading">
-<h2 id="odvetvia-heading" tabindex="-1"><span class="lesson-index">1.3</span> Charakteristika a rozdelenie fyzikálnej terapie. Účinky fyzikálnych podnetov na orgány a systémy ľudského tela</h2>
+<section class="lesson" id="odvetvia" aria-labelledby="odvetvia-heading" data-review="#odvetvia-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="odvetvia-heading" tabindex="-1"><span class="lesson-index">1.3</span> Charakteristika a rozdelenie fyzikálnej terapie. Účinky fyzikálnych podnetov na orgány a systémy ľudského tela</h2><a class="review-jump" href="#odvetvia-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">9</span></a></header>
 <div class="block block-definition" id="odvetvia-druhy-ft">
 <span class="kind-label">Definícia</span>
 <h3 id="odvetvia-druhy-ft-title" data-search-title tabindex="-1">Odvetvia FT podľa použitých podnetov</h3>
-<div class="table-wrap"><table aria-labelledby="odvetvia-druhy-ft-title"><thead><tr><th scope="col">Názov</th><th scope="col">Popis</th></tr></thead><tbody><tr><th scope="row">Mechanoterapia</th><td>liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom)</td></tr><tr><th scope="row">Hydroterapia</th><td>liečba vodou</td></tr><tr><th scope="row">Termoterapia</th><td>liečba teplom</td></tr><tr><th scope="row">Elektroterapia</th><td>liečba elektrickým prúdom</td></tr><tr><th scope="row">Fototerapia</th><td>liečba svetlom</td></tr><tr><th scope="row">Balneoterapia</th><td>liečba liečivými vodami a bahnami</td></tr><tr><th scope="row">Klimatoterapia</th><td>liečba klimatickými faktormi</td></tr></tbody></table></div>
+<div class="book-table-wrap"><table class="book-table book-table--standard" role="table" aria-labelledby="odvetvia-druhy-ft-title" data-columns="2"><colgroup><col><col></colgroup><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Názov</th><th role="columnheader" scope="col">Popis</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Mechanoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom)</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Hydroterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba vodou</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Termoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba teplom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Elektroterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba elektrickým prúdom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Fototerapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba svetlom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Balneoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba liečivými vodami a bahnami</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Klimatoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba klimatickými faktormi</td></tr></tbody></table></div>
 </div>
 <div class="block block-text" id="odvetvia-prostriedky-ft">
 <h3 id="odvetvia-prostriedky-ft-title" data-search-title tabindex="-1">Fyzikálne liečebné prostriedky</h3>
@@ -740,8 +1005,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <h3 id="odvetvia-reaktivita-title" data-search-title tabindex="-1">Individuálna reaktivita</h3>
 <p>Reaktivita (schopnosť organizmu reagovať) na fyzikálne podnety je individuálna.</p>
 </div>
-<section class="review" aria-labelledby="odvetvia-review">
-<h3 id="odvetvia-review">Otázky na zopakovanie</h3>
+<section class="review" id="odvetvia-review" aria-labelledby="odvetvia-review-heading">
+<h3 id="odvetvia-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="odvetvia-otazka-odvetvia"><summary data-search-title>Ktoré odvetvia fyzikálnej terapie sú v tabuľke a aký fyzikálny podnet využívajú?</summary><div class="answer"><p>Mechanoterapia – liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom). Hydroterapia – liečba vodou. Termoterapia – liečba teplom. Elektroterapia – liečba elektrickým prúdom. Fototerapia – liečba svetlom. Balneoterapia – liečba liečivými vodami a bahnami. Klimatoterapia – liečba klimatickými faktormi.</p></div></details>
 <details class="question" id="odvetvia-otazka-prostriedky"><summary data-search-title>Do ktorých troch skupín sa delia fyzikálne liečebné prostriedky?</summary><div class="answer"><p>Prírodné zdroje, umelo pripravované prostriedky a manuálne výkony.</p></div></details>
@@ -754,12 +1019,12 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <details class="question" id="odvetvia-otazka-hyperemia-ucinky"><summary data-search-title>Ktoré liečebné účinky hyperémie sa uvádzajú a ako sa prejavujú?</summary><div class="answer"><p>trofický – prejavuje sa zlepšením výživy – zlepšením funkcie prekrveného orgánu/oblasti<br>resorpčný – prejavuje sa zvýšeným vstrebávaním produktov metabolizmu<br>baktericídny a antiflogistický (ničí baktérie, protizápalový) – prejavuje sa zvýšeným prívodom obranných látok a zrýchlením toku krvi a lymfy<br>analgetický – zmiernenie alebo úplné odstránenie bolesti<br>spazmolytický – uvoľnenie spazmov priečne pruhovaného, hladkého svalstva</p></div></details>
 </section>
 </section>
-<section class="lesson" id="aplikacia" aria-labelledby="aplikacia-heading">
-<h2 id="aplikacia-heading" tabindex="-1"><span class="lesson-index">1.4</span> Zásady a princípy aplikácie procedúr fyzikálnej terapie. Zásady bezpečnosti pri procedúrach fyzikálnej terapie</h2>
+<section class="lesson" id="aplikacia" aria-labelledby="aplikacia-heading" data-review="#aplikacia-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="aplikacia-heading" tabindex="-1"><span class="lesson-index">1.4</span> Zásady a princípy aplikácie procedúr fyzikálnej terapie. Zásady bezpečnosti pri procedúrach fyzikálnej terapie</h2><a class="review-jump" href="#aplikacia-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">6</span></a></header>
 <div class="block block-role" id="aplikacia-kompetencie">
 <span class="kind-label">Kompetencie a úlohy</span>
 <h3 id="aplikacia-kompetencie-title" data-search-title tabindex="-1">Aplikácia procedúr podľa profesie</h3>
-<div class="table-wrap"><table aria-labelledby="aplikacia-kompetencie-title"><thead><tr><th scope="col">Profesia</th><th scope="col">Procedúry FT</th></tr></thead><tbody><tr><th scope="row">Masér</th><td>Samostatne aplikuje procedúry klasickej masáže, balneoterapie, hydroterapie, termoterapie a fototerapie.<br>Pod vedením fyzioterapeuta vykonáva reflexnú masáž a manuálnu lymfodrenáž.<br>Neaplikuje procedúry elektroterapie.</td></tr><tr><th scope="row">Sestra s rozdielovou skúškou z FT</th><td>Aplikuje procedúry termoterapie, hydroterapie, elektroterapie, fototerapie, balneoterapie.</td></tr><tr><th scope="row">Fyzioterapeut<br>Lekár s predpísanou špecializáciou</th><td></td></tr></tbody></table></div>
+<div class="book-table-wrap"><table class="book-table book-table--standard" role="table" aria-labelledby="aplikacia-kompetencie-title" data-columns="2"><colgroup><col><col></colgroup><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Profesia</th><th role="columnheader" scope="col">Procedúry FT</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Masér</th><td role="cell"><span class="book-table-label" aria-hidden="true">Procedúry FT</span>Samostatne aplikuje procedúry klasickej masáže, balneoterapie, hydroterapie, termoterapie a fototerapie.<br>Pod vedením fyzioterapeuta vykonáva reflexnú masáž a manuálnu lymfodrenáž.<br>Neaplikuje procedúry elektroterapie.</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Sestra s rozdielovou skúškou z FT</th><td role="cell"><span class="book-table-label" aria-hidden="true">Procedúry FT</span>Aplikuje procedúry termoterapie, hydroterapie, elektroterapie, fototerapie, balneoterapie.</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Fyzioterapeut<br>Lekár s predpísanou špecializáciou</th><td role="cell" class="book-table-empty"></td></tr></tbody></table></div>
 </div>
 <div class="block block-rule" id="aplikacia-bezpecnost">
 <span class="kind-label">Pravidlo</span>
@@ -783,8 +1048,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <h3 id="aplikacia-odmietnutie-title" data-search-title tabindex="-1">Kontraindikácia tesne pred procedúrou alebo počas kúry</h3>
 <p>Pacienta s kontraindikáciou musí odmietnuť aj vtedy, keď vznikla tesne pred procedúrou alebo počas kúry (napr. horúčka).</p>
 </div>
-<section class="review" aria-labelledby="aplikacia-review">
-<h3 id="aplikacia-review">Otázky na zopakovanie</h3>
+<section class="review" id="aplikacia-review" aria-labelledby="aplikacia-review-heading">
+<h3 id="aplikacia-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="aplikacia-otazka-kompetencie"><summary data-search-title>Ktoré procedúry masér aplikuje samostatne, ktoré vykonáva pod vedením fyzioterapeuta a ktoré neaplikuje?</summary><div class="answer"><p>Samostatne aplikuje procedúry klasickej masáže, balneoterapie, hydroterapie, termoterapie a fototerapie.<br>Pod vedením fyzioterapeuta vykonáva reflexnú masáž a manuálnu lymfodrenáž.<br>Neaplikuje procedúry elektroterapie.</p></div></details>
 <details class="question" id="aplikacia-otazka-bezpecnost"><summary data-search-title>Aká povinnosť pri kontakte s pacientom platí pri všetkých procedúrach?</summary><div class="answer"><p>Pri všetkých procedúrach FT platí povinnosť udržiavať nepretržitý kontakt s pacientom a komunikovať s ním o jeho aktuálnom stave.</p></div></details>
@@ -794,8 +1059,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <details class="question" id="aplikacia-otazka-kontraindikacia"><summary data-search-title>Čo musí urobiť masér, ak kontraindikácia vznikne tesne pred procedúrou alebo počas kúry?</summary><div class="answer"><p>Pacienta s kontraindikáciou musí odmietnuť. Zdroj uvádza napríklad horúčku.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="organizacia" aria-labelledby="organizacia-heading">
-<h2 id="organizacia-heading" tabindex="-1"><span class="lesson-index">1.5</span> Organizácia práce na FRO v nemocniciach a kúpeľných zariadeniach</h2>
+<section class="lesson" id="organizacia" aria-labelledby="organizacia-heading" data-review="#organizacia-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="organizacia-heading" tabindex="-1"><span class="lesson-index">1.5</span> Organizácia práce na FRO v nemocniciach a kúpeľných zariadeniach</h2><a class="review-jump" href="#organizacia-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">6</span></a></header>
 <div class="block block-text" id="organizacia-ambulancia">
 <h3 id="organizacia-ambulancia-title" data-search-title tabindex="-1">Ambulancia a rehabilitačné pracovisko</h3>
 <p>Ambulancia sa zaoberá vyšetrením a diagnostikou z oblasti liečebnej, preventívnej a psychosociálnej rehabilitácie so zameraním na ochorenia muskuloskeletálneho systému, ochorenia neurologického pôvodu, poúrazové a pooperačné stavy, polytraumy, funkčné zhodnotenie celého pohybového systému, iné ochorenia.</p>
@@ -838,8 +1103,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <h3 id="organizacia-financovanie-title" data-search-title tabindex="-1">Systém financovania zariadenia</h3>
 <ul><li>zdravotná starostlivosť – služba poskytovaná jednotlivcom v prípadoch, keď si to vyžaduje ich zdravotný stav</li><li>aj zdravotné služby majú svoju cenu ako každá iná služba</li><li>tá je hodnotovým vyjadrením nákladov za poskytnuté služby</li><li>poistenci určitej krajiny predstavujú subjekty, ktoré tieto služby prijímajú a pokrývajú náklady za ich poskytnutie</li><li>cieľom každého zdravotného systému je zabezpečiť, aby celkové náklady za služby zdravotnej starostlivosti boli finančne kryté zo zdrojov poistencov, ktorí tieto služby využívajú</li></ul>
 </div>
-<section class="review" aria-labelledby="organizacia-review">
-<h3 id="organizacia-review">Otázky na zopakovanie</h3>
+<section class="review" id="organizacia-review" aria-labelledby="organizacia-review-heading">
+<h3 id="organizacia-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="organizacia-otazka-ambulancia"><summary data-search-title>Na aké oblasti sa zameriava ambulancia FRO?</summary><div class="answer"><p>Ambulancia sa zaoberá vyšetrením a diagnostikou z oblasti liečebnej, preventívnej a psychosociálnej rehabilitácie so zameraním na ochorenia muskuloskeletálneho systému, ochorenia neurologického pôvodu, poúrazové a pooperačné stavy, polytraumy, funkčné zhodnotenie celého pohybového systému, iné ochorenia.</p></div></details>
 <details class="question" id="organizacia-otazka-priebeh"><summary data-search-title>Ako je usporiadaný priebeh starostlivosti od objednania po určenie ďalšieho postupu?</summary><div class="answer"><p>1. objednávanie: telefonicky alebo osobne na základe odporúčania obvodného alebo odborného lekára<br>2. vstupné vyšetrenie RHB lekárom, načasovanie na procedúry<br>3. po absolvovaní procedúr kontrolné vyšetrenie<br>4. po zhodnotení zdravotného stavu lekár určí ďalší postup liečby</p></div></details>
@@ -849,8 +1114,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <details class="question" id="organizacia-otazka-financovanie"><summary data-search-title>Ako učebný text vysvetľuje cenu zdravotných služieb a krytie ich nákladov?</summary><div class="answer"><p>Cena vyjadruje náklady na poskytnuté služby. Cieľom zdravotného systému je zabezpečiť, aby celkové náklady boli finančne kryté zo zdrojov poistencov, ktorí služby využívajú.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="tim" aria-labelledby="tim-heading">
-<h2 id="tim-heading" tabindex="-1"><span class="lesson-index">1.6</span> Osobnosť maséra v tíme zdravotníckych pracovníkov</h2>
+<section class="lesson" id="tim" aria-labelledby="tim-heading" data-review="#tim-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="tim-heading" tabindex="-1"><span class="lesson-index">1.6</span> Osobnosť maséra v tíme zdravotníckych pracovníkov</h2><a class="review-jump" href="#tim-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">6</span></a></header>
 <div class="block block-role" id="tim-multidisciplinarny-tim">
 <span class="kind-label">Kompetencie a úlohy</span>
 <h3 id="tim-multidisciplinarny-tim-title" data-search-title tabindex="-1">Multidisciplinárny tím zdravotníckych pracovníkov</h3>
@@ -883,8 +1148,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p>Najlepšie je nájsť rovnováhu medzi sebaistotou, že viem dobre masírovať a mám čo odovzdať, a pokorou, že ešte zďaleka neviem všetko. Som stále ochotný sa učiť od každého klienta a pristupujem ku každému s úctou ako k individualite, a to sa týka nielen klientovho tela, ale aj jeho psychiky, osobnosti, zázemia, minulosti.</p>
 <p>Ak sa chceme pokúsiť zostaviť etický kódex maséra, nemôžeme zostať iba pri bežných vyjadreniach typu dodržiavanie masážnych postupov, hygienických nariadení a pravidiel slušnosti. Pri masírovaní ide o viac a dobrí maséri si to s pokorou uvedomujú pri každom jednom klientovi.</p>
 </div>
-<section class="review" aria-labelledby="tim-review">
-<h3 id="tim-review">Otázky na zopakovanie</h3>
+<section class="review" id="tim-review" aria-labelledby="tim-review-heading">
+<h3 id="tim-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="tim-otazka-tim"><summary data-search-title>Kto je v strede schémy zdravotníckeho tímu a ktoré profesie sú okolo neho?</summary><div class="answer"><p>Pacient. Schéma uvádza tieto profesie: odborný lekár, zdravotná sestra, masér, fyzioterapeut, zdravotný asistent, ergoterapeut, logopéd, dietetik, psychológ.</p></div></details>
 <details class="question" id="tim-otazka-spolupraca"><summary data-search-title>Kto spolupracuje pri poskytovaní zdravotnej starostlivosti a čo touto spoluprácou sleduje?</summary><div class="answer"><p>Úzka spolupráca celého tímu, pacienta a rodinných príslušníkov zabezpečí kvalitné poskytovanie zdravotnej starostlivosti, čo smeruje ku konečnému terapeutickému maximu. Kvalitne poskytnutá zdravotná starostlivosť minimalizuje vzniknuté poruchy, predchádza možným komplikáciám, uľahčí pacientovi návrat do normálneho života.</p></div></details>
@@ -945,47 +1210,74 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     </main>
   </div>
 
-  <dialog id="search-dialog" aria-labelledby="search-title">
-    <div class="search-panel">
-      <div class="search-heading">
-        <h2 id="search-title">Hľadať v učebnici</h2>
-        <form method="dialog">
-          <button type="submit" class="tool-button close-search">Zavrieť</button>
-        </form>
-      </div>
-      <label class="sr-only" for="search">Hľadaný výraz</label>
-      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
-      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
-      <ol class="search-results" id="search-results"></ol>
-      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+<dialog id="search-dialog" aria-labelledby="search-title">
+  <div class="search-panel">
+    <div class="search-heading">
+      <h2 id="search-title">Hľadať v učebnici</h2>
+      <form method="dialog">
+        <button type="submit" class="tool-button close-search">Zavrieť</button>
+      </form>
     </div>
-  </dialog>
+    <label class="sr-only" for="search">Hľadaný výraz</label>
+    <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+    <fieldset class="search-filters">
+      <legend class="sr-only">Filtre vyhľadávania</legend>
+      <label class="search-filter-year">Ročník
+        <select id="search-year">
+          <option value="">Všetky ročníky</option>
+          <option value="1">1. ročník</option>
+          <option value="2">2. ročník</option>
+          <option value="3">3. ročník</option>
+          <option value="4">4. ročník</option>
+          <option value="0">Podklady a literatúra</option>
+        </select>
+      </label>
+      <label class="search-filter-chapter">Kapitola
+        <select id="search-chapter" disabled>
+          <option value="">Všetky kapitoly</option>
+        </select>
+      </label>
+      <label class="search-filter-type">Typ výsledku
+        <select id="search-type">
+          <option value="">Všetky typy</option>
+          <option value="text">Text učiva</option>
+          <option value="question">Otázky na zopakovanie</option>
+          <option value="term">Slovník pojmov</option>
+          <option value="table">Tabuľky</option>
+          <option value="figure">Obrázky</option>
+          <option value="heading">Názvy kapitol a častí</option>
+        </select>
+      </label>
+    </fieldset>
+    <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+    <ol class="search-results" id="search-results" aria-label="Výsledky vyhľadávania"></ol>
+    <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    <button type="button" id="retry-search" class="tool-button" hidden>Znova načítať vyhľadávanie</button>
+  </div>
+</dialog>
   <script>
 (() => {
-  const doc = document.documentElement;
   const dialog = document.querySelector('#search-dialog');
-  const searchButton = document.querySelector('[data-open-search]');
-  const searchInput = document.querySelector('#search');
-  const searchStatus = document.querySelector('#search-status');
-  const searchResults = document.querySelector('#search-results');
-  const showMore = document.querySelector('#show-more');
   const topbar = document.querySelector('.topbar');
   const mobileContents = document.querySelector('#mobile-contents');
   const mobileSummary = mobileContents.querySelector('summary');
-  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const chapterLinks = [...document.querySelectorAll('.nav-scroll a[href^="#"]')];
   const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
-  const normalize = value => value.normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLocaleLowerCase('sk')
-    .replace(/\s+/g, ' ')
-    .trim();
-
+  const intro = document.querySelector('#kapitola-1');
+  const glossary = document.querySelector('#glossary');
+  const introMenus = [...document.querySelectorAll('[data-intro-nav]')];
+  const reviewLinks = [...document.querySelectorAll('[data-current-review]')];
+  const defaultReview = reviewLinks[0]?.getAttribute('href');
+  const years = [...document.querySelectorAll('.year-section')];
+  const yearLinks = [...document.querySelectorAll('.year-nav a, .nav-book .nav-years a[href^="#"]')];
   function targetFrom(hash) {
     return document.getElementById(hash.slice(1));
   }
 
   function focusTarget(target) {
-    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    const anchor = target.querySelector(
+      ':scope > [data-search-title], :scope > h2, :scope > .lesson-heading > h2, :scope > .lesson-heading > h3'
+    ) || target;
     anchor.focus({ preventScroll: true });
     return anchor;
   }
@@ -1006,6 +1298,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     const fromSearch = !!link.closest('#search-dialog');
     if (fromSearch) dialog.close();
     if (mobileContents.open) mobileContents.open = false;
+    selectYear(link.hash);
     if (location.hash !== link.hash) history.pushState(null, '', link.hash);
     document.querySelector('[data-found]')?.removeAttribute('data-found');
     goTo(target, fromSearch);
@@ -1030,10 +1323,28 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     target.scrollIntoView({ block: 'start' });
   }
 
-  window.addEventListener('hashchange', openLinkedQuestion);
-  openLinkedQuestion();
-  const initialTarget = targetFrom(location.hash);
-  if (initialTarget) focusTarget(initialTarget);
+  function selectYear(hash) {
+    if (!years.length) return;
+    const year = years.find(section => '#' + section.id === hash);
+    if (!year && hash !== '#kapitoly' && hash !== '') return;
+    for (const section of years) section.hidden = !!year && section !== year;
+    for (const link of yearLinks) {
+      if (link.hash === (year ? hash : '#kapitoly')) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    return year;
+  }
+
+  function syncFragment() {
+    const year = selectYear(location.hash);
+    if (year) year.scrollIntoView({ block: 'start' });
+    openLinkedQuestion();
+    const target = targetFrom(location.hash);
+    if (target) focusTarget(target);
+  }
+
+  window.addEventListener('hashchange', syncFragment);
+  syncFragment();
 
   let navigationFrame = null;
   let activeSection = null;
@@ -1043,14 +1354,24 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     const line = topbar.getBoundingClientRect().bottom + 56;
     let active = null;
     for (const section of sections) {
-      if (section.getBoundingClientRect().top > line) break;
-      active = section;
+      const bounds = section.getBoundingClientRect();
+      if (bounds.top > line) break;
+      if (bounds.bottom >= line) active = section;
+    }
+    if (intro) {
+      const introStarted = intro.getBoundingClientRect().top <= line;
+      const readingIntro = introStarted && glossary.getBoundingClientRect().top > line;
+      for (const menu of introMenus) menu.hidden = !readingIntro;
     }
     if (activeSection === active) return;
     activeSection = active;
     for (const link of chapterLinks) {
       if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
+    }
+    const href = active?.dataset.review || defaultReview;
+    for (const link of reviewLinks) {
+      if (href) link.setAttribute('href', href);
     }
   }
 
@@ -1060,166 +1381,396 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 
   window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
   window.addEventListener('resize', scheduleCurrentSection);
+  mobileContents.addEventListener('toggle', () => {
+    if (!mobileContents.open) return;
+    markCurrentSection();
+    const pane = mobileContents.querySelector('.nav-scroll');
+    const current = pane.querySelector('[aria-current="location"]');
+    if (!current) return;
+    const scrollArea = pane.scrollHeight > pane.clientHeight ? pane : pane.closest('.mobile-nav');
+    const paneBounds = scrollArea.getBoundingClientRect();
+    const linkBounds = current.getBoundingClientRect();
+    if (linkBounds.top < paneBounds.top || linkBounds.bottom > paneBounds.bottom) {
+      scrollArea.scrollTop += linkBounds.top - paneBounds.top - (scrollArea.clientHeight - linkBounds.height) / 2;
+    }
+  });
   scheduleCurrentSection();
 
-  if (typeof dialog.showModal !== 'function') return;
+})();
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const trigger = document.querySelector('[data-open-search]');
+  if (!trigger || typeof dialog?.showModal !== 'function') return;
 
-  const pageSize = 24;
+  const queryField = dialog.querySelector('#search');
+  const yearField = dialog.querySelector('#search-year');
+  const chapterField = dialog.querySelector('#search-chapter');
+  const typeField = dialog.querySelector('#search-type');
+  const status = dialog.querySelector('#search-status');
+  const results = dialog.querySelector('#search-results');
+  const moreButton = dialog.querySelector('#show-more');
+  const retryButton = dialog.querySelector('#retry-search');
+  const pageSize = 20;
+  const types = {
+    chapter: 'Kapitola', lesson: 'Časť kapitoly', term: 'Pojem', text: 'Učivo',
+    question: 'Otázka na zopakovanie', table: 'Tabuľka', figure: 'Obrázok',
+  };
+  const relevance = { chapter: -5, lesson: -8, term: 11, text: 10, question: 3, table: 5, figure: 1 };
+  const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '')
+    .toLocaleLowerCase('sk').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const hasWord = (text, word) => ` ${text} `.includes(` ${word} `);
+  let chapters = [];
   let entries;
-  let loading = false;
-  let searchError = false;
-  let lastQuery = undefined;
-  let hits = [];
+  let loadState = 'idle';
+  let matches = [];
   let drawn = 0;
+  let pendingFrame = 0;
 
-  function loadSearch() {
-    if (entries || loading) return;
-    loading = true;
-    searchError = false;
-    const indexScript = document.createElement('script');
-    function fail() {
-      loading = false;
-      searchError = true;
-      indexScript.remove();
-      renderSearch();
+  function updateChapterOptions() {
+    const selected = chapterField.value;
+    const year = yearField.value;
+    const options = [new Option('Všetky kapitoly', '')];
+    for (const chapter of chapters) {
+      if (!year || Number(year) === chapter.year) {
+        options.push(new Option(chapter.title, chapter.id));
+      }
     }
-    indexScript.src = doc.dataset.searchSrc;
-    indexScript.onerror = fail;
-    indexScript.onload = () => {
-      if (!Array.isArray(window.fytSearchIndex)) {
+    chapterField.replaceChildren(...options);
+    if (options.some(option => option.value === selected)) chapterField.value = selected;
+    chapterField.disabled = !chapters.length;
+  }
+
+  function loadIndex() {
+    if (entries || loadState === 'loading') return;
+    loadState = 'loading';
+    retryButton.hidden = true;
+    const script = document.createElement('script');
+    function fail() {
+      script.remove();
+      loadState = 'error';
+      render();
+    }
+    script.src = doc.dataset.searchSrc;
+    script.onerror = fail;
+    script.onload = () => {
+      const index = window.fytSearchIndex;
+      if (!Array.isArray(index?.chapters) || !Array.isArray(index?.entries)) {
         fail();
         return;
       }
-      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
-        page, id, title, text, kind, context,
-        titleKey: normalize(title),
-        textKey: normalize(title + ' ' + text + ' ' + aliases),
-      }));
+      chapters = index.chapters;
+      const byId = new Map(chapters.map(chapter => [chapter.id, chapter]));
+      entries = index.entries.map(([chapterId, id, type, title, parts, lesson, aliases, context = '']) => {
+        const titleKey = normalize(title);
+        const partKeys = parts.map(normalize);
+        const aliasKeys = aliases.map(normalize);
+        const contextTitle = title || lesson || byId.get(chapterId).title;
+        return {
+          id, type, title: contextTitle, lesson, parts, aliases, titleKey, partKeys, aliasKeys, context,
+          chapter: byId.get(chapterId),
+          key: [titleKey, ...partKeys, ...aliasKeys].join(' '),
+        };
+      });
       delete window.fytSearchIndex;
-      loading = false;
-      renderSearch();
+      script.remove();
+      loadState = 'ready';
+      updateChapterOptions();
+      render();
     };
-    document.head.append(indexScript);
+    document.head.append(script);
   }
 
-  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+  function score(entry, query, words) {
+    if (!words.every(word => entry.key.includes(word))) return -1;
+    const heading = entry.type === 'chapter' || entry.type === 'lesson';
+    const weight = relevance[entry.type];
+    const exactAlias = entry.aliasKeys.includes(query);
+    const titlePhrase = hasWord(entry.titleKey, query);
+    if (entry.titleKey === query) return (heading ? 105 : 130) + weight;
+    if (exactAlias) return 124 + weight;
 
-  function rank(entry, query, words) {
-    if (!words.every(word => entry.textKey.includes(word))) return -1;
-    const weight = kindWeights[entry.kind];
-    if (entry.kind !== 'passage') {
-      if (entry.titleKey === query) return 40 + weight;
-      if (entry.titleKey.startsWith(query)) return 30 + weight;
-      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
-    }
-    if (entry.textKey.includes(query)) return 10 + weight;
-    return weight;
+    const fullPassage = entry.partKeys.some(key => hasWord(key, query));
+    const partialPassage = entry.partKeys.some(key => key.includes(query));
+    if (fullPassage) return (titlePhrase ? 108 : 91) + weight;
+    if (titlePhrase) return (heading ? 83 : 102) + weight;
+    if (partialPassage) return 75 + weight;
+    if (entry.titleKey.includes(query)) return (heading ? 61 : 75) + weight;
+    const bestPart = entry.partKeys.some(key => words.every(word => key.includes(word)));
+    const allTitle = words.every(word => entry.titleKey.includes(word));
+    if (bestPart || allTitle) return 58 + weight;
+    return 40 + weight;
   }
 
-  function excerpt(text, query) {
-    const key = normalize(text);
-    const exact = key.indexOf(query);
-    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
-    const start = Math.max(0, hit - 34);
-    const end = Math.min(text.length, start + 140);
-    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
-  }
-
-  function drawNextPage(query) {
-    const end = Math.min(drawn + pageSize, hits.length);
-    const fragment = document.createDocumentFragment();
-    for (const { entry } of hits.slice(drawn, end)) {
-      const row = document.createElement('li');
-      const link = document.createElement('a');
-      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
-      link.href = path + '#' + entry.id;
-      const type = document.createElement('span');
-      type.className = 'result-type';
-      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
-      const title = document.createElement('strong');
-      title.className = 'result-title';
-      title.textContent = entry.title;
-      link.append(type, title);
-      if (entry.text) {
-        const snippet = document.createElement('span');
-        snippet.className = 'result-snippet';
-        snippet.textContent = excerpt(entry.text, query);
-        link.append(snippet);
+  // Keep the original display positions while matching with the same folding
+  // as the index so diacritics and punctuation don't shift highlighted text.
+  function mappedText(text) {
+    let key = '';
+    let offset = 0;
+    const intervals = [];
+    for (const char of text) {
+      const folded = normalize(char);
+      if (folded) {
+        key += folded;
+        for (let i = 0; i < folded.length; i++) intervals.push([offset, offset + char.length]);
+      } else if (/\p{M}/u.test(char) && intervals.length) {
+        intervals.at(-1)[1] = offset + char.length;
+      } else if (key && !key.endsWith(' ')) {
+        key += ' ';
+        intervals.push([offset, offset + char.length]);
       }
-      row.append(link);
-      fragment.append(row);
+      offset += char.length;
     }
-    searchResults.append(fragment);
-    drawn = end;
-    showMore.hidden = drawn === hits.length;
-    searchStatus.textContent = hits.length
-      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
-      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+    return { key, intervals };
   }
 
-  function renderSearch() {
-    const query = normalize(searchInput.value);
-    if (lastQuery === query) return;
-    searchResults.replaceChildren();
-    showMore.hidden = true;
+  function highlight(element, text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const needles = key.includes(query) ? [query, ...words.filter(word => word !== query)] : words;
+    const ranges = [];
+    for (const needle of needles) {
+      let hit = key.indexOf(needle);
+      while (hit !== -1) {
+        ranges.push([intervals[hit][0], intervals[hit + needle.length - 1][1]]);
+        hit = key.indexOf(needle, hit + needle.length);
+      }
+    }
+    ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+    const combined = [];
+    for (const range of ranges) {
+      const last = combined.at(-1);
+      if (last && last[1] >= range[0]) last[1] = Math.max(last[1], range[1]);
+      else combined.push(range);
+    }
+    let cursor = 0;
+    for (const [start, end] of combined) {
+      element.append(text.slice(cursor, start));
+      const mark = document.createElement('mark');
+      mark.textContent = text.slice(start, end);
+      element.append(mark);
+      cursor = end;
+    }
+    element.append(text.slice(cursor));
+  }
+
+  function cutSnippet(text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const exact = key.indexOf(query);
+    const partial = words.map(word => key.indexOf(word)).filter(index => index >= 0);
+    const position = exact >= 0 ? exact : partial.length ? Math.min(...partial) : 0;
+    const limit = 156;
+    if (text.length <= limit) return text;
+    const startHint = Math.max(0, intervals[position][0] - 42);
+    const nextGap = text.indexOf(' ', startHint);
+    const start = startHint && nextGap >= 0 && nextGap < intervals[position][0] ? nextGap + 1 : startHint;
+    const endHint = start + limit;
+    const previousGap = text.lastIndexOf(' ', endHint);
+    const end = endHint < text.length && previousGap > endHint - 24 ? previousGap : endHint;
+    return (start ? '…' : '') + text.slice(start, end).trim() + (end < text.length ? '…' : '');
+  }
+
+  function chooseExcerpt(entry, query, words) {
+    const title = normalize(entry.title);
+    if (hasWord(title, query)) {
+      const context = entry.parts.find(part => part.length >= 45 && normalize(part) !== title) || entry.context;
+      if (context) return cutSnippet(context, query, words);
+    }
+    let selected = '';
+    let bestScore = -1;
+    for (let index = 0; index < entry.parts.length; index++) {
+      const candidate = entry.parts[index];
+      const key = entry.partKeys[index];
+      if (!key || key === title) continue;
+      const matches = words.filter(word => key.includes(word)).length;
+      const whole = words.filter(word => hasWord(key, word)).length;
+      const phrase = key.includes(query) ? 18 : 0;
+      const context = Math.min(candidate.length, 100) / 25;
+      const rating = matches * 8 + whole * 2 + phrase + context;
+      if (rating > bestScore) {
+        selected = candidate;
+        bestScore = rating;
+      }
+    }
+    const excerpt = selected.length >= 45 ? selected : entry.context || selected;
+    return excerpt ? cutSnippet(excerpt, query, words) : '';
+  }
+
+  function displayTrail(entry) {
+    const title = normalize(entry.title);
+    const yearLabel = entry.chapter.year ? `${entry.chapter.year}. ročník` : 'Podklady a literatúra';
+    const parts = [entry.chapter.title, entry.lesson];
+    const trail = [yearLabel];
+    const included = new Set([title, normalize(yearLabel)]);
+    for (const label of parts) {
+      const key = normalize(label);
+      if (key && !included.has(key)) {
+        included.add(key);
+        trail.push(label);
+      }
+    }
+    return trail.join(' / ');
+  }
+
+  function resultRow(entry, query, words) {
+    const row = document.createElement('li');
+    const link = document.createElement('a');
+    const page = entry.type === 'term' ? 'index.html' : entry.chapter.page;
+    link.href = (page === doc.dataset.page ? '' : doc.dataset.root + page) + '#' + entry.id;
+
+    const meta = document.createElement('span');
+    meta.className = 'search-result-meta';
+    const type = document.createElement('span');
+    type.className = 'result-type';
+    type.textContent = types[entry.type];
+    const trail = document.createElement('span');
+    trail.textContent = displayTrail(entry);
+    meta.append(type, trail);
+
+    const title = document.createElement('strong');
+    title.className = 'result-title';
+    highlight(title, entry.title, query, words);
+    link.append(meta, title);
+    const aliasIndex = entry.aliasKeys.findIndex(key => key.includes(query));
+    const matchingAlias = aliasIndex >= 0 && !normalize(entry.title).includes(query);
+    const excerpt = chooseExcerpt(entry, query, words);
+    if (matchingAlias || excerpt) {
+      const snippet = document.createElement('span');
+      snippet.className = 'result-snippet';
+      if (matchingAlias) {
+        snippet.append('Súvisiaci výraz: ');
+        highlight(snippet, entry.aliases[aliasIndex], query, words);
+        if (excerpt) snippet.append(' · ');
+      }
+      if (excerpt) highlight(snippet, excerpt, query, words);
+      link.append(snippet);
+    }
+    row.append(link);
+    return row;
+  }
+
+  function drawPage(query, words) {
+    const end = Math.min(drawn + pageSize, matches.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of matches.slice(drawn, end)) fragment.append(resultRow(entry, query, words));
+    results.append(fragment);
+    drawn = end;
+    moreButton.hidden = drawn === matches.length;
+    status.textContent = matches.length
+      ? `Počet výsledkov: ${matches.length}${drawn < matches.length ? ` · zobrazených ${drawn}` : ''}`
+      : 'Žiadne výsledky. Skús iný tvar slova alebo uprav filtre.';
+  }
+
+  function render() {
+    if (pendingFrame) cancelAnimationFrame(pendingFrame);
+    pendingFrame = 0;
     drawn = 0;
+    matches = [];
+    results.replaceChildren();
+    moreButton.hidden = true;
+    retryButton.hidden = loadState !== 'error';
+    if (loadState === 'error') {
+      status.textContent = 'Vyhľadávanie sa nenačítalo.';
+      return;
+    }
+    const query = normalize(queryField.value);
     if (query.length < 2) {
-      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      status.textContent = 'Zadaj aspoň dva znaky.';
       return;
     }
     if (!entries) {
-      searchStatus.textContent = searchError
-        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
-        : 'Načítavam vyhľadávanie…';
+      status.textContent = 'Načítavam vyhľadávanie…';
       return;
     }
-    lastQuery = query;
     const words = query.split(' ');
-    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
-      .filter(hit => hit.rank >= 0)
-      .sort((a, b) => b.rank - a.rank);
-    drawNextPage(query);
-  }
-
-  function updateSearchViewport() {
-    const viewport = window.visualViewport;
-    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
-  }
-
-  searchButton.hidden = false;
-  searchButton.addEventListener('click', () => {
-    mobileContents.open = false;
-    updateSearchViewport();
-    dialog.showModal();
-    searchInput.focus();
-    searchInput.select();
-    loadSearch();
-    renderSearch();
-  });
-  window.visualViewport?.addEventListener('resize', updateSearchViewport);
-  searchInput.addEventListener('input', () => {
-    lastQuery = undefined;
-    renderSearch();
-  });
-  searchInput.addEventListener('keydown', event => {
-    if (event.key === 'Enter' && !event.isComposing) {
-      event.preventDefault();
-      searchResults.querySelector('a')?.click();
+    const year = yearField.value;
+    const chapter = chapterField.value;
+    const type = typeField.value;
+    for (const entry of entries) {
+      if (chapter && entry.chapter.id !== chapter) continue;
+      if (year && entry.chapter.year !== Number(year)) continue;
+      const group = entry.type === 'chapter' || entry.type === 'lesson' ? 'heading' : entry.type;
+      if (type && group !== type) continue;
+      const rank = score(entry, query, words);
+      if (rank >= 0) matches.push({ entry, rank });
     }
+    matches.sort((a, b) => b.rank - a.rank);
+    drawPage(query, words);
+  }
+
+  function scheduleRender() {
+    if (!pendingFrame) pendingFrame = requestAnimationFrame(render);
+  }
+
+  function fitViewport() {
+    if (window.visualViewport) {
+      dialog.style.setProperty('--visual-height', `${window.visualViewport.height}px`);
+    }
+  }
+
+  trigger.hidden = false;
+  trigger.addEventListener('click', () => {
+    const mobileContents = document.querySelector('#mobile-contents');
+    if (mobileContents?.open) mobileContents.open = false;
+    fitViewport();
+    trigger.focus({ preventScroll: true });
+    dialog.showModal();
+    queryField.focus();
+    queryField.select();
+    loadIndex();
+    render();
   });
-  showMore.addEventListener('click', () => {
-    const previouslyDrawn = drawn;
-    drawNextPage(lastQuery);
-    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
-  });
+  window.visualViewport?.addEventListener('resize', fitViewport);
   dialog.addEventListener('click', event => {
     if (event.target === dialog) dialog.close();
   });
   dialog.addEventListener('keydown', event => {
-    if (event.key === 'Escape') {
+    if (event.key === 'Escape' && !event.isComposing) {
       event.preventDefault();
       dialog.close();
     }
+  });
+  retryButton.addEventListener('click', () => {
+    loadIndex();
+    queryField.focus();
+    render();
+  });
+  yearField.addEventListener('change', () => {
+    updateChapterOptions();
+    render();
+  });
+  chapterField.addEventListener('change', render);
+  typeField.addEventListener('change', render);
+  queryField.addEventListener('input', event => {
+    if (!event.isComposing) scheduleRender();
+  });
+  queryField.addEventListener('compositionend', scheduleRender);
+  queryField.addEventListener('keydown', event => {
+    if (event.isComposing || (event.key !== 'Enter' && event.key !== 'ArrowDown')) return;
+    if (pendingFrame) render();
+    const first = results.querySelector('a');
+    if (!first) return;
+    event.preventDefault();
+    if (event.key === 'Enter') first.click();
+    else first.focus();
+  });
+  results.addEventListener('keydown', event => {
+    const link = event.target.closest('a');
+    if (!link || (event.key !== 'ArrowDown' && event.key !== 'ArrowUp')) return;
+    const row = link.closest('li');
+    const next = event.key === 'ArrowDown'
+      ? row.nextElementSibling?.querySelector('a')
+      : row.previousElementSibling?.querySelector('a') || queryField;
+    if (next) {
+      event.preventDefault();
+      next.focus();
+    }
+  });
+  moreButton.addEventListener('click', () => {
+    if (pendingFrame) render();
+    const firstNew = drawn;
+    const query = normalize(queryField.value);
+    drawPage(query, query.split(' '));
+    results.children[firstNew]?.querySelector('a')?.focus();
   });
 })();
   </script>

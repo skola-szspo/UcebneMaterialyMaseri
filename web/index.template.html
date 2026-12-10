@@ -18,7 +18,7 @@
       <div class="topbar-tools">
         <details id="mobile-contents" class="mobile-contents">
           <summary class="tool-button">Obsah</summary>
-          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah učebnice">
 @@NAV@@
           </nav>
         </details>
@@ -31,8 +31,7 @@
 
   <div class="layout">
     <aside class="sidebar">
-      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
-        <h2 id="desktop-nav-title">Obsah</h2>
+      <nav class="chapter-nav desktop-nav" aria-label="Obsah učebnice">
 @@NAV@@
       </nav>
     </aside>
@@ -45,21 +44,7 @@
     </main>
   </div>
 
-  <dialog id="search-dialog" aria-labelledby="search-title">
-    <div class="search-panel">
-      <div class="search-heading">
-        <h2 id="search-title">Hľadať v učebnici</h2>
-        <form method="dialog">
-          <button type="submit" class="tool-button close-search">Zavrieť</button>
-        </form>
-      </div>
-      <label class="sr-only" for="search">Hľadaný výraz</label>
-      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
-      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
-      <ol class="search-results" id="search-results"></ol>
-      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
-    </div>
-  </dialog>
+@@SEARCH_DIALOG@@
   <script>
 @@SCRIPT@@
   </script>

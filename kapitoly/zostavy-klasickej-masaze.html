@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sk" data-root="../" data-page="kapitoly/zostavy-klasickej-masaze.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<html lang="sk" data-root="../" data-page="kapitoly/zostavy-klasickej-masaze.html" data-search-src="../vyhladavanie.js?v=996734ac28">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -150,8 +150,8 @@ img { max-width: 100%; }
   overflow: auto;
   padding: .25rem .25rem 1rem;
 }
-.chapter-nav h2 {
-  margin: .55rem 0 .65rem .65rem;
+.nav-label {
+  margin: .55rem 0 .3rem .65rem;
   color: var(--subtle);
   font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
 }
@@ -170,21 +170,23 @@ img { max-width: 100%; }
   line-height: 1.35;
   text-decoration: none;
 }
-.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+.chapter-nav a:hover, .chapter-nav a[aria-current] {
   border-color: #b7d1cb;
   background: #e3f0ed;
 }
 .nav-index {
-  flex: 0 0 1.7rem;
+  flex: 0 0 2.45rem;
   color: var(--teal);
   font-size: .84rem;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
-.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.chapter-nav a.glossary-link { font-weight: 650; }
 .mobile-contents { display: none; }
 .mobile-contents summary { list-style: none; }
 .mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-contents:not([open]) .mobile-nav { display: none; }
 .mobile-nav {
   position: absolute;
   top: calc(100% + .35rem);
@@ -194,7 +196,9 @@ img { max-width: 100%; }
   max-height: calc(100vh - var(--header-height) - 1rem);
   max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
   margin-left: auto;
-  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
   padding: .55rem;
   border: 1px solid #adbfbd;
   border-radius: .5rem;
@@ -228,7 +232,8 @@ main { min-width: 0; width: min(100%, 61rem); }
   padding-top: 1.1rem;
   border-top: 1px solid #9db8b3;
 }
-.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-heading { margin: 0 0 1.25rem; }
+.lesson-heading > h2, .lesson-heading > h3, .glossary > h2 { margin: 0 0 .55rem; }
 .lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
 .block { max-width: var(--text-width); margin-block: 0 1.45rem; }
 .block h3 { margin: 0 0 .62rem; }
@@ -250,7 +255,6 @@ main { min-width: 0; width: min(100%, 61rem); }
 .kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
 .block > :last-child { margin-bottom: 0; }
 
-.table-wrap { margin-top: 1rem; overflow-x: auto; }
 table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
 th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
@@ -334,43 +338,6 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
   font-size: .9rem;
 }
 
-#search-dialog {
-  max-width: 100%;
-  width: min(39rem, calc(100% - 1.5rem));
-  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
-  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
-  padding: 0;
-  overflow: auto;
-  border: 1px solid #afc5c1;
-  border-radius: .62rem;
-  background: var(--white);
-  color: var(--ink);
-}
-#search-dialog:not([open]) { display: none; }
-#search-dialog::backdrop { background: #102b39aa; }
-body:has(#search-dialog[open]) { overflow: hidden; }
-.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
-.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
-.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
-#search {
-  width: 100%;
-  min-height: 2.9rem;
-  margin-top: 1rem;
-  padding: .58rem .75rem;
-  border: 1px solid #809c98;
-  border-radius: .38rem;
-  background: var(--white);
-  color: var(--ink);
-  font-size: 1rem;
-}
-.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
-.search-results { padding: 0; margin: 0; list-style: none; }
-.search-results li { border-top: 1px solid var(--line); }
-.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
-.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
-.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
-.result-title { display: block; color: var(--navy); font-weight: 750; }
-.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
 [data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
 
 @media (max-width: 55rem) {
@@ -378,7 +345,6 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   .sidebar { display: none; }
   .mobile-contents { display: block; }
   main { margin: auto; }
-  #search-dialog { --search-top: 0px; }
 }
 @media (max-width: 38rem) {
   .glossary dl { grid-template-columns: 1fr; }
@@ -401,9 +367,24 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   .glossary dl { display: block; }
 }
 
-.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.nav-book { flex: 0 0 auto; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
+.nav-home { font-weight: 750; }
+.chapter-nav .nav-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
+.chapter-nav .nav-years li { margin: 0; }
+.chapter-nav .nav-years a { justify-content: center; padding-inline: .35rem; white-space: nowrap; }
+.nav-local { display: flex; flex-direction: column; min-height: 0; }
+.nav-local .nav-review { flex: 0 0 auto; color: var(--teal); font-weight: 750; }
+.mobile-nav .nav-scroll { overflow: auto; overscroll-behavior: contain; scroll-padding-block: .35rem; }
+.mobile-nav > .nav-book:last-child { padding-bottom: 0; border-bottom: 0; }
+.mobile-nav .nav-book-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
+.mobile-nav .nav-years { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mobile-nav .nav-years a { padding-inline: .14rem; font-size: .82rem; }
 .chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
 .chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+@media (max-width: 55rem) and (max-height: 28rem) {
+  .mobile-nav { display: block; overflow: auto; overscroll-behavior: contain; }
+  .mobile-nav .nav-scroll { overflow: visible; }
+}
 
 .catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
 .catalog h2 { margin: 0 0 .85rem; }
@@ -418,7 +399,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   background: #e5f1ee;
   font-weight: 700;
 }
+.year-nav a[aria-current="true"] { border-color: var(--navy); background: var(--navy); color: var(--white); }
 .year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-grid:has(> [hidden]) { grid-template-columns: minmax(0, var(--text-width)); }
 .year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
 .year-section h3 { margin: 0 0 .45rem; }
 .catalog-links { margin: 0; padding: 0; list-style: none; }
@@ -447,21 +430,50 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 .intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
 .intro-chapter h2 { margin: 0; }
 .chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.chapter-intro { padding: .2rem 0 1rem; border-bottom: 1px solid #9db8b3; }
+.chapter-intro .chapter-kicker { margin-bottom: .45rem; }
+.chapter-intro h1 { margin: 0; max-width: 29ch; font-size: clamp(1.95rem, 5vw, 3.25rem); }
+.chapter-intro + .lesson { margin-top: 0; border-top: 0; }
+.chapter-intro .review-jump { margin-top: .55rem; }
+.review-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.8rem;
+  padding: .35rem .7rem;
+  border: 1px solid #a9c5be;
+  border-radius: .4rem;
+  background: #e8f1ef;
+  font-size: .9rem;
+  font-weight: 750;
+}
+.review-count {
+  min-width: 1.4rem;
+  border-radius: .75rem;
+  padding: 0 .3rem;
+  background: var(--white);
+  text-align: center;
+}
 .sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
-.sublesson > h3 { font-size: 1.34rem; }
+.sublesson > .lesson-heading > h3 { font-size: 1.34rem; }
 .block-caption > p { color: var(--subtle); font-size: .93rem; }
 .block figure { margin-top: .4rem; }
 .word-list { list-style: none; }
 .list-label { color: var(--teal); font-weight: 700; }
 .list-level-1 { margin-left: .65rem; }
 .list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
-.wide-table { min-width: 35rem; table-layout: auto; }
-.wide-table th { width: auto; }
-.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
 .chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
 .chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
 .chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
-#show-more { margin-top: .75rem; }
+.chapter-pager--compact { margin: .5rem 0 0; }
+.chapter-pager--compact a {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
+  min-height: 2.8rem;
+  padding: .3rem .55rem;
+  font-size: .9rem;
+}
 .block:target, .question:target, .term:target, .timeline li:target {
   outline: 2px solid #a76b16;
   outline-offset: .26rem;
@@ -469,11 +481,220 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 40rem) {
   .year-grid { grid-template-columns: 1fr; }
-  .table-hint { display: block; }
 }
 @media print {
-  .catalog, .chapter-pager, .table-hint { display: none; }
-  .wide-table { min-width: 0; }
+  .catalog, .chapter-pager { display: none; }
+}
+.book-table-wrap { margin-block-start: 1rem; }
+.book-table { table-layout: fixed; overflow-wrap: break-word; }
+.book-table th { inline-size: auto; }
+.book-table-label { display: none; }
+.book-table[data-columns="2"] col:first-child { inline-size: 34%; }
+.book-table--study-plan col:nth-child(1) { inline-size: 21%; }
+.book-table--study-plan col:nth-child(2) { inline-size: 13%; }
+.book-table--study-plan col:nth-child(3) { inline-size: 31%; }
+.book-table--numbered col:first-child { inline-size: 10%; }
+.book-table--numbered col:nth-child(2) { inline-size: 50%; }
+.book-table--sources col:first-child { inline-size: 18%; }
+.book-table--sources col:nth-child(2) { inline-size: 32%; }
+
+@media screen and (max-width: 46rem) {
+  .book-table,
+  .book-table thead,
+  .book-table tr,
+  .book-table th,
+  .book-table td { display: block; }
+  .book-table { background: transparent; }
+  .book-table colgroup { display: none; }
+  .book-table tbody { display: grid; gap: .75rem; }
+
+  /* Keep the native header associations available to assistive technology. */
+  .book-table thead:not(.book-table-group-title),
+  .book-table tbody .book-table-empty {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .book-table-group-title { margin-block-end: .75rem; border-radius: .4rem; }
+  .book-table-group-title th { border-radius: inherit; }
+  .book-table tbody tr {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table tbody :is(th, td):not(.book-table-empty) {
+    padding: .65rem .85rem;
+    border: 0;
+  }
+  .book-table tbody th:first-child {
+    border-radius: .42rem .42rem 0 0;
+    background: #e5f1ee;
+    font-size: 1rem;
+  }
+  .book-table tbody th:only-child { border-radius: .42rem; }
+  .book-table tbody :is(th, td):not(.book-table-empty) ~ :is(th, td):not(.book-table-empty) {
+    border-block-start: 1px solid var(--line);
+  }
+  .book-table-label {
+    display: block;
+    margin-block-end: .16rem;
+    color: var(--subtle);
+    font-size: .86rem;
+    font-weight: 750;
+  }
+  .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
+  .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+}
+.block .lesson-label {
+  margin: 1.05rem 0 .4rem;
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 1.12rem;
+  font-weight: 750;
+  line-height: 1.4;
+}
+.block .lesson-label:first-child { margin-top: 0; }
+.block:has(> .lesson-label:last-child) { margin-bottom: .45rem; }
+.block .lesson-label > strong { font-weight: inherit; }
+
+.clinical-heading, .clinical-note, .list-note-clinical {
+  --note-ink: #75321e;
+  --note-fill: #fff3ea;
+  --note-line: #b66953;
+}
+.safety-heading, .safety-note, .list-note-safety {
+  --note-ink: #634307;
+  --note-fill: #fff6db;
+  --note-line: #a47d2c;
+}
+.block .clinical-heading, .block .safety-heading { color: var(--note-ink); }
+.block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+  padding: .62rem .82rem;
+  border-inline-start: .22rem solid var(--note-line);
+  border-radius: .2rem .38rem .38rem .2rem;
+  background-color: var(--note-fill);
+  color: var(--note-ink);
+}
+.block :is(ul, ol):is(.list-note-clinical, .list-note-safety) { padding-inline-start: 1.8rem; }
+.block :is(.word-list):is(.list-note-clinical, .list-note-safety) { padding-inline-start: .82rem; }
+.block-alert .clinical-note,
+.block-alert .list-note-clinical,
+.block-rule .safety-note,
+.block-rule .list-note-safety {
+  padding-block: 0;
+  border-inline-start: 0;
+  background: transparent;
+}
+
+.anchor-alias { display: block; height: 0; }
+.block-figure:has(img[aria-describedby]) { margin-bottom: .5rem; }
+.block-figure figcaption[id] { font-weight: 650; }
+.block-figure figcaption[id] .figure-credit { font-weight: 400; }
+.block-figure figcaption[id] .figure-open { margin-inline-start: .3rem; }
+
+@media print {
+  .block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+    color: #000;
+    background: transparent;
+  }
+  .block .lesson-label { break-after: avoid-page; }
+}
+#search-dialog {
+  --search-inset: max(.75rem, env(safe-area-inset-top), var(--search-top, 7vh));
+  width: min(45rem, calc(100% - 1.5rem));
+  max-width: 100%;
+  max-height: min(44rem, calc(var(--visual-height, 100dvh) - var(--search-inset) - max(.75rem, env(safe-area-inset-bottom))));
+  margin: var(--search-inset) auto 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search, .search-filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+#search { margin-top: .9rem; }
+.search-filters {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.65fr) minmax(0, 1.2fr);
+  gap: .55rem;
+  min-width: 0;
+  margin: .75rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.search-filters label {
+  display: grid;
+  gap: .2rem;
+  min-width: 0;
+  color: var(--navy);
+  font-size: .83rem;
+  font-weight: 700;
+}
+.search-filters select { font-weight: 500; text-overflow: ellipsis; }
+.search-filters select:disabled { background: var(--paper); color: var(--subtle); }
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a {
+  display: block;
+  padding: .67rem .3rem;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.search-result-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .5rem;
+  color: var(--subtle);
+  font-size: .78rem;
+  line-height: 1.4;
+}
+.search-result-meta .result-type { color: var(--teal); font-weight: 750; }
+.result-title { display: block; margin-top: .16rem; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .92rem; line-height: 1.45; }
+.search-results mark {
+  padding-inline: .04em;
+  border-radius: .16em;
+  background: #ffe4a0;
+  color: #242119;
+}
+#show-more, #retry-search { margin-top: .7rem; }
+@media (max-width: 55rem) {
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .search-filters { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .search-filter-type { grid-column: span 2; }
 }
   </style>
 </head>
@@ -485,8 +706,35 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       <div class="topbar-tools">
         <details id="mobile-contents" class="mobile-contents">
           <summary class="tool-button">Obsah</summary>
-          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
-<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p937"><span class="nav-index">6.1</span><span>Masážna zostava – dolná končatina predná strana</span></a></li><li><a href="#p1067"><span class="nav-index">6.2</span><span>Masážna zostava – dolná končatina zadná strana</span></a></li><li><a href="#p1189"><span class="nav-index">6.3</span><span>Masážna zostava – koleno</span></a></li><li><a href="#p1207"><span class="nav-index">6.4</span><span>Masážna zostava – chrbát</span></a></li><li><a href="#p1323"><span class="nav-index">6.5</span><span>Masážna zostava – krížová oblasť</span></a></li><li><a href="#p1348"><span class="nav-index">6.6</span><span>Masážna zostava – brucho</span></a></li><li><a href="#p1441"><span class="nav-index">6.7</span><span>Masážna zostava – horná končatina</span></a></li><li><a href="#p1552"><span class="nav-index">6.8</span><span>Masážna zostava – šija a plecia</span></a></li><li><a href="#p1623"><span class="nav-index">6.9</span><span>Masážna zostava – hrudník</span></a></li><li><a href="#p1680"><span class="nav-index">6.10</span><span>Masážna zostava – tvár</span></a></li><li><a href="#p1725"><span class="nav-index">6.11</span><span>Masážna zostava – hlava</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah učebnice">
+<div class="nav-book">
+<p class="nav-label">Celá učebnica</p>
+<div class="nav-book-links">
+<a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a>
+<a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a>
+</div>
+<ul class="nav-years">
+<li><a href="../index.html#rocnik-1">1. ročník</a></li>
+<li><a href="../index.html#rocnik-2" aria-current="true">2. ročník</a></li>
+<li><a href="../index.html#rocnik-3">3. ročník</a></li>
+<li><a href="../index.html#rocnik-4">4. ročník</a></li>
+</ul>
+</div>
+<div class="nav-local"><p class="nav-label">V tejto kapitole</p>
+<a class="nav-review" href="#p937-review" data-current-review>Otázky v aktuálnom celku</a>
+<div class="nav-scroll"><ul>
+<li><a href="#p937"><span class="nav-index">6.1</span><span>Masážna zostava – dolná končatina predná strana</span></a></li>
+<li><a href="#p1067"><span class="nav-index">6.2</span><span>Masážna zostava – dolná končatina zadná strana</span></a></li>
+<li><a href="#p1189"><span class="nav-index">6.3</span><span>Masážna zostava – koleno</span></a></li>
+<li><a href="#p1207"><span class="nav-index">6.4</span><span>Masážna zostava – chrbát</span></a></li>
+<li><a href="#p1323"><span class="nav-index">6.5</span><span>Masážna zostava – krížová oblasť</span></a></li>
+<li><a href="#p1348"><span class="nav-index">6.6</span><span>Masážna zostava – brucho</span></a></li>
+<li><a href="#p1441"><span class="nav-index">6.7</span><span>Masážna zostava – horná končatina</span></a></li>
+<li><a href="#p1552"><span class="nav-index">6.8</span><span>Masážna zostava – šija a plecia</span></a></li>
+<li><a href="#p1623"><span class="nav-index">6.9</span><span>Masážna zostava – hrudník</span></a></li>
+<li><a href="#p1680"><span class="nav-index">6.10</span><span>Masážna zostava – tvár</span></a></li>
+<li><a href="#p1725"><span class="nav-index">6.11</span><span>Masážna zostava – hlava</span></a></li>
+</ul></div></div>
           </nav>
         </details>
         <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
@@ -498,81 +746,105 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 
   <div class="layout">
     <aside class="sidebar">
-      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
-        <h2 id="desktop-nav-title">Obsah</h2>
-<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p937"><span class="nav-index">6.1</span><span>Masážna zostava – dolná končatina predná strana</span></a></li><li><a href="#p1067"><span class="nav-index">6.2</span><span>Masážna zostava – dolná končatina zadná strana</span></a></li><li><a href="#p1189"><span class="nav-index">6.3</span><span>Masážna zostava – koleno</span></a></li><li><a href="#p1207"><span class="nav-index">6.4</span><span>Masážna zostava – chrbát</span></a></li><li><a href="#p1323"><span class="nav-index">6.5</span><span>Masážna zostava – krížová oblasť</span></a></li><li><a href="#p1348"><span class="nav-index">6.6</span><span>Masážna zostava – brucho</span></a></li><li><a href="#p1441"><span class="nav-index">6.7</span><span>Masážna zostava – horná končatina</span></a></li><li><a href="#p1552"><span class="nav-index">6.8</span><span>Masážna zostava – šija a plecia</span></a></li><li><a href="#p1623"><span class="nav-index">6.9</span><span>Masážna zostava – hrudník</span></a></li><li><a href="#p1680"><span class="nav-index">6.10</span><span>Masážna zostava – tvár</span></a></li><li><a href="#p1725"><span class="nav-index">6.11</span><span>Masážna zostava – hlava</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      <nav class="chapter-nav desktop-nav" aria-label="Obsah učebnice">
+<div class="nav-book">
+<p class="nav-label">Celá učebnica</p>
+<div class="nav-book-links">
+<a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a>
+<a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a>
+</div>
+<ul class="nav-years">
+<li><a href="../index.html#rocnik-1">1. ročník</a></li>
+<li><a href="../index.html#rocnik-2" aria-current="true">2. ročník</a></li>
+<li><a href="../index.html#rocnik-3">3. ročník</a></li>
+<li><a href="../index.html#rocnik-4">4. ročník</a></li>
+</ul>
+</div>
+<div class="nav-local"><p class="nav-label">V tejto kapitole</p>
+<a class="nav-review" href="#p937-review" data-current-review>Otázky v aktuálnom celku</a>
+<div class="nav-scroll"><ul>
+<li><a href="#p937"><span class="nav-index">6.1</span><span>Masážna zostava – dolná končatina predná strana</span></a></li>
+<li><a href="#p1067"><span class="nav-index">6.2</span><span>Masážna zostava – dolná končatina zadná strana</span></a></li>
+<li><a href="#p1189"><span class="nav-index">6.3</span><span>Masážna zostava – koleno</span></a></li>
+<li><a href="#p1207"><span class="nav-index">6.4</span><span>Masážna zostava – chrbát</span></a></li>
+<li><a href="#p1323"><span class="nav-index">6.5</span><span>Masážna zostava – krížová oblasť</span></a></li>
+<li><a href="#p1348"><span class="nav-index">6.6</span><span>Masážna zostava – brucho</span></a></li>
+<li><a href="#p1441"><span class="nav-index">6.7</span><span>Masážna zostava – horná končatina</span></a></li>
+<li><a href="#p1552"><span class="nav-index">6.8</span><span>Masážna zostava – šija a plecia</span></a></li>
+<li><a href="#p1623"><span class="nav-index">6.9</span><span>Masážna zostava – hrudník</span></a></li>
+<li><a href="#p1680"><span class="nav-index">6.10</span><span>Masážna zostava – tvár</span></a></li>
+<li><a href="#p1725"><span class="nav-index">6.11</span><span>Masážna zostava – hlava</span></a></li>
+</ul></div></div>
       </nav>
     </aside>
     <main id="obsah" tabindex="-1">
-<header class="cover"><p class="cover-kicker">2. ročník / Kapitola 6</p><h1>Aplikačné techniky jednotlivých zostáv klasickej masáže</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
-<section class="lesson" id="p937" aria-labelledby="p937-heading">
-<h2 id="p937-heading" tabindex="-1"><span class="lesson-index">6.1</span> Masážna zostava – dolná končatina predná strana</h2>
+<header class="chapter-intro"><p class="chapter-kicker"><a href="../index.html#rocnik-2">2. ročník</a> <span aria-hidden="true">/</span> Kapitola 6</p><h1 id="page-heading">Aplikačné techniky jednotlivých zostáv klasickej masáže</h1><nav class="chapter-pager chapter-pager--compact" aria-label="Rýchly prechod medzi kapitolami"><a href="../kapitoly/sportova-masaz.html" aria-label="Predchádzajúca kapitola: Športová masáž, automasáž">Predchádzajúca</a><a href="../kapitoly/lavove-kamene.html" aria-label="Nasledujúca kapitola: Lávové kamene">Nasledujúca</a></nav></header>
+<section class="lesson" id="p937" aria-labelledby="p937-heading" data-review="#p937-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p937-heading" tabindex="-1"><span class="lesson-index">6.1</span> Masážna zostava – dolná končatina predná strana</h2><a class="review-jump" href="#p937-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p937-p938" tabindex="-1">
 <p>Masážna zostava <strong>dolná končatina</strong> – predná strana – ventrálna.</p>
 <p><strong>Poloha pacienta </strong>–<strong> </strong>v ľahu na chrbte, obnažená je iba masírovaná končatina, masírovaná končatina môže byť mierne pokrčená a podložená valcom/polvalcom.</p>
 <p><strong>Poloha maséra </strong>– stojí pri masírovanej končatine, v úrovni dolnej tretiny predkolenia. <strong>Dĺžka zostavy</strong> – 15 – 20 minút.</p>
 <p><strong>Indikácie zostavy</strong> – paréza/ plégia dolnej končatiny, svalová atrofia svalov DK, svalová únava dolných končatín, stavy po DMO, VAS – LIS, reumatoidné ochorenia. </p>
-<p><strong>Kontraindikácie</strong> – varixy – kŕčové žily, kožné ochorenia, arterioskleróza, celková vychudnutosť – kachexia.</p>
-<p><em><strong>Trenie </strong></em></p>
+<p class="clinical-note"><strong>Kontraindikácie</strong> – varixy – kŕčové žily, kožné ochorenia, arterioskleróza, celková vychudnutosť – kachexia.</p>
+<h3 class="lesson-label"><em><strong>Trenie </strong></em></h3>
 </div>
 <div class="block block-text" id="p937-p944" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> obidvoma rukami,</li></ul>
-</div>
-<div class="block block-figure" id="p937-p944-obr1" tabindex="-1">
-<figure><img src="../assets/source/image17.png" alt="Obrázok z časti Masážna zostava – dolná končatina predná strana" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image17.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p937-p945" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> jednou rukou,</li><li><span class="list-label">•</span> striedavo obidvoma rukami,</li></ul>
 </div>
 <div class="block block-text" id="p937-p947" tabindex="-1">
-<p><em><strong>Vytieranie, roztieranie   </strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie   </strong></em></h3>
 <p><strong>Prsty </strong>– palcami (súčasne a striedavo).</p>
-<p><strong>Priehlavok</strong> </p>
+<h3 class="lesson-label"><strong>Priehlavok</strong> </h3>
 </div>
 <div class="block block-text" id="p937-p950" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> palcami (striedavo a súčasne),</li><li><span class="list-label">•</span> svalmi tenaru,</li><li><span class="list-label">•</span> jazdcovým hmatom.</li></ul>
 </div>
 <div class="block block-text" id="p937-p953" tabindex="-1">
 <p><strong>Stupaj </strong>– hánkami prstov, pätkou dlane.</p>
-<p><strong>Členkový kĺb</strong></p>
+<h3 class="lesson-label"><strong>Členkový kĺb</strong></h3>
 </div>
 <div class="block block-text" id="p937-p955" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> dlaňami (súčasne a striedavo),</li><li><span class="list-label">•</span> osmičkový hmat,</li><li><span class="list-label">•</span> dvojitý krúživý hmat.</li></ul>
 </div>
-<div class="block block-caption" id="p937-p958" tabindex="-1">
-<p><strong>Obrázok 9 Svaly dolnej končatiny</strong></p>
+<div class="block block-figure" id="p937-p944-obr1" tabindex="-1">
+<span class="anchor-alias" id="p937-p958" tabindex="-1"></span>
+<figure><img src="../assets/source/image17.png" alt="Svaly dolnej končatiny" loading="lazy" decoding="async"><figcaption id="obrazok-9-popis">Obrázok 9 Svaly dolnej končatiny <a class="figure-open" href="../assets/source/image17.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 9 Svaly dolnej končatiny">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p937-p959" tabindex="-1">
 <p><strong>Predkolenie </strong>– jazdcový hmat.</p>
 <p><strong>Stehno </strong>– jazdcový hmat.</p>
 <p><strong>Predkolenie a stehno súčasne</strong> – jazdcový hmat.</p>
-<p><strong>Koleno</strong></p>
+<h3 class="lesson-label"><strong>Koleno</strong></h3>
 </div>
 <div class="block block-text" id="p937-p963" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> dlaňami (súčasne a striedavo),</li><li><span class="list-label">•</span> palcami (sučasne a striedavo) tzv. krížovým hmatom,</li><li><span class="list-label">•</span> špirálové vytretie jabĺčka,</li><li><span class="list-label">•</span> krúživé vytretie.</li></ul>
 </div>
 <div class="block block-text" id="p937-p967" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p937-p968" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> váľanie prstov,</li><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> krúživé hnetenie,</li><li><span class="list-label">•</span> prerušovaný stisk,</li><li><span class="list-label">•</span> váľanie predkolenia a stehna.</li></ul>
 </div>
 <div class="block block-text" id="p937-p973" tabindex="-1">
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 </div>
 <div class="block block-text" id="p937-p974" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vejárovité,</li><li><span class="list-label">•</span> hrsťami,</li><li><span class="list-label">•</span> dlaňami,</li><li><span class="list-label">•</span> päsťami,</li><li><span class="list-label">•</span> šklbanie,</li><li><span class="list-label">•</span> zmetanie.</li></ul>
 </div>
 <div class="block block-text" id="p937-p980" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p937-p981" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> chvenie jabĺčka dlaňami,</li><li><span class="list-label">•</span> štipkou,</li><li><span class="list-label">•</span> jazdcovým hmatom,</li><li><span class="list-label">•</span> otriasanie a natriasanie + pasívne pohyby.</li></ul>
 </div>
 <div class="block block-text" id="p937-p985" tabindex="-1">
-<p><strong>POSTUP</strong></p>
+<h3 class="lesson-label"><strong>POSTUP</strong></h3>
 <p><em><strong>Trenie </strong></em>–<em><strong> </strong></em>od prstov nohy plynulým pohybom k slabinám (v proximálnom smere), spätný pohyb bez tlaku. <em>Obidvoma rukami – </em>celými plochami rúk (palce presahujú cez stredovú čiaru/sú vodorovne vedľa seba). <em>Jednou rukou </em>–<em> </em>palec presahuje stredovú čiaru a prsty smerujú šikmo na stranu, druhou rukou fixujeme zospodu za členok, ruky môžeme striedať. <em>Striedavo obidvoma rukami</em><em><strong> </strong></em>– celé plochy rúk s abdukovanými palcami.</p>
-<p><em><strong>Vytieranie a roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie a roztieranie</strong></em></h3>
 <p><strong>1. PRSTY</strong></p>
 </div>
 <div class="block block-text" id="p937-p990" tabindex="-1">
@@ -602,7 +874,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p937-p1005" tabindex="-1">
 <p><em><strong>Vytieranie </strong></em><em>stupaje pätkou dlane </em>– podobné ako pri vytieraní hánkami.</p>
 <p><strong>4. Členkový kĺb</strong></p>
-<p><em><strong>Vytieranie </strong></em><strong>členkového kĺbu dlaňami súčasne a striedavo</strong></p>
+<h3 class="lesson-label"><em><strong>Vytieranie </strong></em><strong>členkového kĺbu dlaňami súčasne a striedavo</strong></h3>
 </div>
 <div class="block block-text" id="p937-p1008" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> členky sú ukryté pod dlaňami a prsty smerujú šikmo dole, vytierame krúživým pohybom.</li></ul>
@@ -661,7 +933,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </div>
 <div class="block block-text" id="p937-p1032" tabindex="-1">
 <p><em><strong>Krúživé vytretie </strong></em>– protichodný pohyb rúk s abdukovanými palcami, jedna ruka nad a druhá pod kolenom (hmat opakujeme 8 – 10 krát).</p>
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 <p><strong>1. Váľanie prstov </strong>– prsty nohy sú medzi dlaňami, váľame protichodným pohybom rúk kolmo na prsty.</p>
 <p><strong>2. Vlnovité hnetenie</strong></p>
 </div>
@@ -691,7 +963,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p><em><strong>Vejárovité tepanie </strong></em>– ruky sú dlaňami postavené oproti sebe, prsty sú mierne abdukované a flektované, hmat robíme maličkovými hranami ruky, ktoré striedavo rytmicky dopadajú na masírovanú oblasť.</p>
 <p><em><strong>Tepanie hrsťami </strong></em>– ruky sú zovreté do hrsťe, striedavo dopadajú a sú tlmené vzduchom v hrsti.</p>
 <p><em><strong>Tepanie dlaňami </strong></em>– robíme dopadom otvorenej dlane.</p>
-<p><em><strong>Tepanie päsťami natvrdo a namäkko</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie päsťami natvrdo a namäkko</strong></em></h3>
 </div>
 <div class="block block-text" id="p937-p1053" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> natvrdo: ruky zovreté do päste a otočené hánkami prstov k povrchu striedavo rytmicky dopadajú,</li><li><span class="list-label">•</span> namäkko: ruky dopadajú na masírovanú časť mäkkou malíčkovou hranou.</li></ul>
@@ -704,8 +976,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> 2 - dobé: obidve ruky dopadajú súčasne (jedna chrbtovou stranou, druhá dlaňovou a potom sa vymenia),</li><li><span class="list-label">•</span> 4 - dobé: strieda sa chrbtová a dlaňová strana každej ruky osobitne (zmetať začína nižšie položená ruka).</li></ul>
 </div>
 <div class="block block-text" id="p937-p1059" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
-<p><strong>1. Chvenie jabĺčka </strong></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
+<h3 class="lesson-label"><strong>1. Chvenie jabĺčka </strong></h3>
 <p><em><strong>Chvenie </strong></em><em>jabĺčka dlaňou – </em>jabĺčko spočíva v dlani, pohyby do strán, nadol a nahor (pozícia ruky sa mení podľa smeru).</p>
 <p><em><strong>Chvenie </strong></em><em>jabĺčka štipkou – </em>jabĺčko uchopíme do štipky (prsty sú uložené na okraji jabĺčka), pohyby do strán, nadol a nahor.</p>
 <p><strong>2. Chvenie jazdcovým hmatom</strong> – ruky sú celými plochami položené nad a pod kolenom (palce sú abdukované), krčíme a naťahujeme quadriceps: ruky 2x krátkym pohybom priblížime k sebe a 1x oddialime (opakujeme 3 – 4 krát).</p>
@@ -714,19 +986,19 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p937-p1065" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> nohy uchopíme v oblasti metatarzu a vykonávame opakovaný kmitavý pohyb do strán (akoby sa prehadzovala noha medzi palcom a prstami), druhou rukou fixujeme spodnú časť členka,</li><li><span class="list-label">•</span> svalstvo musí byť dostatočne uvoľnené, ukončenie celej zostavy.</li></ul>
 </div>
-<section class="review" aria-labelledby="p937-review">
-<h3 id="p937-review">Otázky na zopakovanie</h3>
+<section class="review" id="p937-review" aria-labelledby="p937-review-heading">
+<h3 id="p937-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p937-otazka-1"><summary data-search-title>V akej polohe je pacient pri zostave prednej strany dolnej končatiny?</summary><div class="answer"><p>Leží na chrbte. Obnažená je iba masírovaná končatina, ktorá môže byť mierne pokrčená a podložená valcom alebo polvalcom.</p></div></details>
 <details class="question" id="p937-otazka-2"><summary data-search-title>Ktoré štyri kontraindikácie uvádza táto zostava?</summary><div class="answer"><p>Varixy, kožné ochorenia, artériosklerózu a celkovú vychudnutosť (kachexiu).</p></div></details>
 <details class="question" id="p937-otazka-3"><summary data-search-title>Kde stojí masér pri zostave prednej strany dolnej končatiny?</summary><div class="answer"><p>Pri masírovanej končatine v úrovni dolnej tretiny predkolenia.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1067" aria-labelledby="p1067-heading">
-<h2 id="p1067-heading" tabindex="-1"><span class="lesson-index">6.2</span> Masážna zostava – dolná končatina zadná strana</h2>
+<section class="lesson" id="p1067" aria-labelledby="p1067-heading" data-review="#p1067-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1067-heading" tabindex="-1"><span class="lesson-index">6.2</span> Masážna zostava – dolná končatina zadná strana</h2><a class="review-jump" href="#p1067-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
 <div class="block block-text" id="p1067-p1068" tabindex="-1">
 <p>Masážna zostava <strong>dolná končatina</strong> – zadná strana – dorzálna.</p>
-<p><strong>Poloha pacienta</strong></p>
+<h3 class="lesson-label"><strong>Poloha pacienta</strong></h3>
 </div>
 <div class="block block-text" id="p1067-p1070" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> v ľahu na bruchu,</li><li><span class="list-label">•</span> horné končatiny sú pozdĺž tela,</li><li><span class="list-label">•</span> nohy prevísajú cez okraj masážneho stola,</li><li><span class="list-label">•</span> obnažená je iba masírovaná končatina.</li></ul>
@@ -734,31 +1006,28 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p1067-p1074" tabindex="-1">
 <p><strong>Poloha maséra </strong>– stojí na strane masírovanej končatiny. <strong>Trvanie masáže</strong> – 15 – 20 minút.</p>
 <p><strong>Indikácie zostavy</strong> – paréza/ plégia DK, svalová atrofia svalov DK, svalová únava DKK, stavy po DMO, VAS – LIS, reumatoidné ochorenia.</p>
-<p><strong>Kontraindikácie</strong> – varixy – kŕčové žily, arterioskleróza, kožné ochorenia, celková vychudnutosť – kachexia.</p>
-<p><strong>Špecifické kontraindikácie</strong> – zápaly žíl (varikózne uzly/menšie oblasti po prekonanom zápale žíl (po uplynutí 3 – 6 mesiacov) sa pri masáži vynechávajú, výrazné poruchy trofiky kože pri poruchách prekrvenia/po rádioterapii.</p>
-<p><em><strong>Trenie</strong></em></p>
+<p class="clinical-note"><strong>Kontraindikácie</strong> – varixy – kŕčové žily, arterioskleróza, kožné ochorenia, celková vychudnutosť – kachexia.</p>
+<p class="clinical-note"><strong>Špecifické kontraindikácie</strong> – zápaly žíl (varikózne uzly/menšie oblasti po prekonanom zápale žíl (po uplynutí 3 – 6 mesiacov) sa pri masáži vynechávajú, výrazné poruchy trofiky kože pri poruchách prekrvenia/po rádioterapii.</p>
+<h3 class="lesson-label"><em><strong>Trenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1067-p1080" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> obidvoma rukami,</li><li><span class="list-label">•</span> jednou rukou,</li><li><span class="list-label">•</span> striedavo obidvoma rukami.</li></ul>
 </div>
-<div class="block block-figure" id="p1067-p1082-obr1" tabindex="-1">
-<figure><img src="../assets/source/image18.png" alt="Obrázok z časti Masážna zostava – dolná končatina zadná strana" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image18.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
-</div>
 <div class="block block-text" id="p1067-p1083" tabindex="-1">
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
-<p><strong>Stupaj</strong></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
+<h3 class="lesson-label"><strong>Stupaj</strong></h3>
 </div>
 <div class="block block-text" id="p1067-p1085" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> palcami a svalmi tenaru (striedavo a súčasne),</li><li><span class="list-label">•</span> pätkou dlane,</li><li><span class="list-label">•</span> hánkami prstov.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1088" tabindex="-1">
-<p><strong>Päta</strong></p>
+<h3 class="lesson-label"><strong>Päta</strong></h3>
 </div>
 <div class="block block-text" id="p1067-p1089" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vytretím okrajov päty,</li><li><span class="list-label">•</span> preváľaním päty,</li><li><span class="list-label">•</span> prevŕtaním päty.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1092" tabindex="-1">
-<p><strong>Členkový kĺb</strong></p>
+<h3 class="lesson-label"><strong>Členkový kĺb</strong></h3>
 </div>
 <div class="block block-text" id="p1067-p1093" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> dvojitým krúživým hmatom,</li><li><span class="list-label">•</span> dlaňami (striedavo a súčasne).</li></ul>
@@ -767,19 +1036,22 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p><strong>Pätová šlacha (Achillova)</strong></p>
 </div>
 <div class="block block-text" id="p1067-p1096" tabindex="-1">
-<ul class="word-list"><li><span class="list-label">•</span> palcami (súčasne a striedavo), Obrázok 10 Svaly dolnej končatiny – zadná strana</li></ul>
+<ul class="word-list"><li><span class="list-label">•</span> palcami (súčasne a striedavo),</li></ul>
+</div>
+<div class="block block-figure" id="p1067-p1082-obr1" tabindex="-1">
+<figure><img src="../assets/source/image18.png" alt="Svaly dolnej končatiny – zadná strana" loading="lazy" decoding="async"><figcaption id="obrazok-10-popis">Obrázok 10 Svaly dolnej končatiny – zadná strana <a class="figure-open" href="../assets/source/image18.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 10 Svaly dolnej končatiny – zadná strana">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1067-p1097" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> prstami,</li><li><span class="list-label">•</span> jazdcovým hmatom.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1099" tabindex="-1">
-<p><strong>Lýtko</strong></p>
+<h3 class="lesson-label"><strong>Lýtko</strong></h3>
 </div>
 <div class="block block-text" id="p1067-p1100" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> jazdcovým hmatom,</li><li><span class="list-label">•</span> prstami,</li><li><span class="list-label">•</span> palcami (súčasne a striedavo),</li><li><span class="list-label">•</span> tzv. fínskym hmatom,</li><li><span class="list-label">•</span> špirálkami.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1105" tabindex="-1">
-<p><strong>Stehno </strong></p>
+<h3 class="lesson-label"><strong>Stehno </strong></h3>
 </div>
 <div class="block block-text" id="p1067-p1106" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> jazdcovým hmatom,</li><li><span class="list-label">•</span> prstami,</li><li><span class="list-label">•</span> palcami (ako na lýtku).</li></ul>
@@ -797,27 +1069,27 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> dlaňami (súčasne a striedavo),</li><li><span class="list-label">•</span> dvojitým krúživým hmatom,</li><li><span class="list-label">•</span> palcami (sučasne a striedavo) tzv. krížovým hmatom,</li><li><span class="list-label">•</span> pätkou dlane,</li><li><span class="list-label">•</span> krúživým vytretím.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1117" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1067-p1118" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> krúživé hnetenie,</li><li><span class="list-label">•</span> prerušovaný stisk,</li><li><span class="list-label">•</span> váľanie.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1122" tabindex="-1">
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1067-p1123" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vejárovité,</li><li><span class="list-label">•</span> hrsťami,</li><li><span class="list-label">•</span> dlaňami,</li><li><span class="list-label">•</span> päsťami (namäkko a natvrdo),</li><li><span class="list-label">•</span> naklepávanie,</li><li><span class="list-label">•</span> šklbanie,</li><li><span class="list-label">•</span> zmetanie.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1130" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1067-p1131" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> chvenie stehna,</li><li><span class="list-label">•</span> otriasanie dolnej končatiny + pasívne pohyby.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1134" tabindex="-1">
-<p><strong>POSTUP</strong></p>
+<h3 class="lesson-label"><strong>POSTUP</strong></h3>
 <p><em><strong>Trenie </strong></em><em>–</em><em><strong> </strong></em>od päty po sedaciu časť (v proximálnom smere), spätný pohyb bez tlaku. <em>Obidvoma rukami – </em>celými plochami rúk (palce presahujú cez stredovú čiaru/sú vodorovne vedľa seba). <em>Jednou rukou </em>– palec presahuje stredovú čiaru a prsty smerujú šikmo na stranu, druhou rukou fixujeme za členok, ruky môžeme striedať. <em>Striedavo obidvoma rukami –</em><strong> </strong>celé plochy rúk s abdukovanými palcami.</p>
-<p><em><strong>Vytieranie a roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie a roztieranie</strong></em></h3>
 <p><strong>1. STUPAJ</strong></p>
 </div>
 <div class="block block-text" id="p1067-p1138" tabindex="-1">
@@ -861,7 +1133,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> vytieranie dlaňami (súčasne a striedavo),</li><li><span class="list-label">•</span> vytieranie dvojitým krúživým hmatom,</li><li><span class="list-label">•</span> vytieranie zákolennej plochy palcami (sučasne a striedavo) tzv. krížovým hmatom,</li><li><span class="list-label">•</span> vytieranie pätkou dlane, vytieranie krúživým vytretím.</li></ul>
 </div>
 <div class="block block-text" id="p1067-p1161" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 <p><strong>1. Vlnovité hnetenie </strong></p>
 </div>
 <div class="block block-text" id="p1067-p1163" tabindex="-1">
@@ -885,7 +1157,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p><em><strong>Vejárovité tepanie</strong></em> – ruky sú dlaňami postavené oproti sebe, prsty sú mierne abdukované a flektované, hmat robíme maličkovými hranami ruky, ktoré striedavo rytmicky dopadajú na masírovanú oblasť.</p>
 <p><em><strong>Tepanie hrsťami </strong></em>– ruky sú zovreté do hrsťe, striedavo dopadajú a sú tlmené vzduchom v hrsti.</p>
 <p><em><strong>Tepanie dlaňami </strong></em>– robíme dopadom otvorenej dlane.</p>
-<p><em><strong>Tepanie päsťami natvrdo a namäkko</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie päsťami natvrdo a namäkko</strong></em></h3>
 </div>
 <div class="block block-text" id="p1067-p1180" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> natvrdo: ruky zovreté do päste a otočené hánkami prstov k povrchu striedavo rytmicky dopadajú,</li><li><span class="list-label">•</span> namäkko: ruky dopadajú na masírovanú časť mäkkou malíčkovou hranou.</li></ul>
@@ -902,50 +1174,47 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p><em><strong>Chvenie </strong></em><em>stehna celou plochou ruky</em></p>
 <p><em><strong>Otriasanie</strong></em><strong> </strong><em>DK </em>– nohy uchopíme v oblasti metatarzu a vykonávame opakovaný kmitavý pohyb do strán (akoby sa prehadzovala noha medzi palcom a prstami), druhou rukou fixujeme spodnú časť členka, svalstvo musí byť dostatočne uvoľnené, ukončenie celej zostavy.</p>
 </div>
-<section class="review" aria-labelledby="p1067-review">
-<h3 id="p1067-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1067-review" aria-labelledby="p1067-review-heading">
+<h3 id="p1067-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1067-otazka-1"><summary data-search-title>Ako je uložený pacient pri zostave zadnej strany dolnej končatiny?</summary><div class="answer"><p>Leží na bruchu, horné končatiny má pozdĺž tela a nohy prevísajú cez okraj stola. Obnažená je iba masírovaná končatina.</p></div></details>
 <details class="question" id="p1067-otazka-2"><summary data-search-title>Ktoré poruchy trofiky kože uvádza učivo medzi špecifickými kontraindikáciami?</summary><div class="answer"><p>Výrazné poruchy trofiky kože pri poruchách prekrvenia alebo po rádioterapii.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1189" aria-labelledby="p1189-heading">
-<h2 id="p1189-heading" tabindex="-1"><span class="lesson-index">6.3</span> Masážna zostava – koleno</h2>
+<section class="lesson" id="p1189" aria-labelledby="p1189-heading" data-review="#p1189-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1189-heading" tabindex="-1"><span class="lesson-index">6.3</span> Masážna zostava – koleno</h2><a class="review-jump" href="#p1189-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p1189-p1190" tabindex="-1">
 <p>Masážna zostava <strong>dolná končatina</strong> – koleno</p>
 <p><strong>Poloha pacienta </strong><em>– </em>v ľahu na chrbte, obnažená je iba masírovaná končatina, masírovaná končatina môže byť mierne pokrčená a podložená valcom / polvalcom.</p>
 <p><strong>Poloha maséra </strong>– masér stojí pri masírovanej končatine v úrovni masírovaného kĺbu.</p>
 <p><strong>Indikácie</strong> – regenerácia – rekonvalescencia, svalová únava, stavy po úrazoch a operáciách v oblasti kolena, športovci.</p>
-<p><strong>Kontraindikácie</strong> – výrazné opuchy – lymfedém, flebedém, varixy, akútne pooperačné stavy (TEP – kolenného kĺbu).</p>
+<p class="clinical-note"><strong>Kontraindikácie</strong> – výrazné opuchy – lymfedém, flebedém, varixy, akútne pooperačné stavy (TEP – kolenného kĺbu).</p>
 <p><strong>Pri čiastočnej masáži kolena pridávame na úvod hmaty</strong></p>
 <p><em><strong>Trenie </strong></em><em>obojručne súčasne / striedavo</em><strong> </strong>– od polovice predkolenia do polovice stehna.</p>
 <p><em><strong>Intenzívne vytretie </strong></em><em>oblasti nad kolenom </em>– uvoľnenie krvných a lymfatických ciest = zlepšenie odtoku krvi a lymfy.</p>
 </div>
 <div class="block block-text" id="p1189-p1198" tabindex="-1">
-<p><em><strong>Ostatné hmaty</strong></em></p>
+<h3 class="lesson-label"><em><strong>Ostatné hmaty</strong></em></h3>
 </div>
 <div class="block block-text" id="p1189-p1199" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vytieranie dlaňami súčasne a striedavo,</li><li><span class="list-label">•</span> dvojitý krúživý hmat,</li><li><span class="list-label">•</span> vytretie zákolennej plochy prstami obidvoch rúk,</li><li><span class="list-label">•</span> vytieranie jabĺčka palcami súčasne,</li><li><span class="list-label">•</span> vytieranie palcami striedavo krížovým hmatom,</li><li><span class="list-label">•</span> špirálové vytieranie jabĺčka,</li><li><span class="list-label">•</span> krúživé vytretie,</li><li><span class="list-label">•</span> chvenie jabĺčka dlaňou, štipkou a jazdcovým hmatom.</li></ul>
 </div>
-<section class="review" aria-labelledby="p1189-review">
-<h3 id="p1189-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1189-review" aria-labelledby="p1189-review-heading">
+<h3 id="p1189-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1189-otazka-1"><summary data-search-title>Kde stojí masér pri zostave kolena?</summary><div class="answer"><p>Pri masírovanej končatine v úrovni masírovaného kĺbu.</p></div></details>
 <details class="question" id="p1189-otazka-2"><summary data-search-title>Aký účel má podľa učiva úvodné vytretie oblasti nad kolenom?</summary><div class="answer"><p>Uvoľniť krvné a lymfatické cesty a zlepšiť odtok krvi a lymfy.</p></div></details>
 <details class="question" id="p1189-otazka-3"><summary data-search-title>Ktoré opuchy a pooperačné stavy sú v zozname kontraindikácií?</summary><div class="answer"><p>Výrazné opuchy (lymfedém a flebedém) a akútne pooperačné stavy, napríklad pri totálnej endoprotéze kolenného kĺbu.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1207" aria-labelledby="p1207-heading">
-<h2 id="p1207-heading" tabindex="-1"><span class="lesson-index">6.4</span> Masážna zostava – chrbát</h2>
+<section class="lesson" id="p1207" aria-labelledby="p1207-heading" data-review="#p1207-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1207-heading" tabindex="-1"><span class="lesson-index">6.4</span> Masážna zostava – chrbát</h2><a class="review-jump" href="#p1207-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p1207-p1208" tabindex="-1">
 <p><strong>Poloha pacienta</strong> – v ľahu na bruchu, obnažená je iba horná časť tela, nohy prevísajú cez okraj masážnej lavice, horné končatiny sú pozdĺž tela.</p>
 <p><strong>Poloha maséra </strong>– stoj po ľavej strane pacienta, podľa potreby prechádza na druhú stranu alebo stojí pri hlave. </p>
 <p><strong>Trvanie masáže </strong>–<strong> </strong>15 – 20 minút.</p>
 <p><strong>Kostra chrbta </strong>– <em>hrudné stavce</em><strong> </strong>– Th 12, <em>driekové stavce</em><strong> </strong>– L 5, <em>costae</em><strong> </strong>– rebrá – 12 párov.</p>
 <p><strong>Scapula</strong> (lopatka) sa skladá sa z</p>
-</div>
-<div class="block block-figure" id="p1207-p1212-obr1" tabindex="-1">
-<figure><img src="../assets/source/image19-crop-0-5837-0--948.jpg" alt="Výsledok vyhľadávania obrázkov pre dopyt anatómia kolena" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image19-crop-0-5837-0--948.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1207-p1213" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> okraje lopatky</li></ul>
@@ -965,13 +1234,14 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p1207-p1224" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> jama pod spinou scapulae – Fossa infraspinata</li><li><span class="list-label">•</span> jama nad spinou scapulae – Fossa supraspinata</li></ul>
 </div>
-<div class="block block-caption" id="p1207-p1226" tabindex="-1">
-<p><strong>Obrázok 11 Anatómia kolena</strong></p>
+<div class="block block-figure" id="p1207-p1212-obr1" tabindex="-1">
+<span class="anchor-alias" id="p1207-p1226" tabindex="-1"></span>
+<figure><img src="../assets/source/image19-crop-0-5837-0--948.jpg" alt="Anatómia kolena" loading="lazy" decoding="async"><figcaption id="obrazok-11-popis">Obrázok 11 Anatómia kolena <a class="figure-open" href="../assets/source/image19-crop-0-5837-0--948.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 11 Anatómia kolena">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1207-p1227" tabindex="-1">
 <p><strong>Indikácie zostavy </strong>– ľavo/pravo – straná paréza/plégia, skolióza, vertebrogénne syndrómy, zlé držanie tela.</p>
-<p><strong>Kontraindikácie</strong> – lézia medzistavcovej platničky, kožné ochorenia, arterioskleróza, celková vychudnutosť. </p>
-<p><strong>Ďalšie kontraindikácie</strong> – popáleniny, preležaniny – dekubity, infekčné ochorenia, zlomeniny (rebrá, stavce),</p>
+<p class="clinical-note"><strong>Kontraindikácie</strong> – lézia medzistavcovej platničky, kožné ochorenia, arterioskleróza, celková vychudnutosť. </p>
+<p class="clinical-note"><strong>Ďalšie kontraindikácie</strong> – popáleniny, preležaniny – dekubity, infekčné ochorenia, zlomeniny (rebrá, stavce),</p>
 </div>
 <div class="block block-text" id="p1207-p1230" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> pri masáži vynechávame – výrazné materské znamienka, vyrážky, porušenie kožného krytu – jazvy,</li><li><span class="list-label">•</span> všetky kontraindikácie z celkového stavu – horúčky, slabosť...</li></ul>
@@ -985,22 +1255,22 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </div>
 <div class="block block-text" id="p1207-p1236" tabindex="-1">
 <p><em><strong>Trenie</strong></em> – celými plochami rúk, obidvoma rukami (obťahovacím spôsobom).</p>
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1207-p1238" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vytieranie tenarom,</li><li><span class="list-label">•</span> špirálky v oblasti lopatiek,</li><li><span class="list-label">•</span> vytieranie bočnej strany trupu,</li><li><span class="list-label">•</span> vytieranie medzistavcových priestorov (palcami a hánkami prstov),</li><li><span class="list-label">•</span> vytieranie medzirebrových priestorov (palcami a hánkami prstov),</li><li><span class="list-label">•</span> hobľovanie,</li><li><span class="list-label">•</span> pozdĺžny hrebeňový hmat.</li></ul>
 </div>
 <div class="block block-text" id="p1207-p1245" tabindex="-1">
 <p><em><strong>Hnetenie </strong></em>– vlnovité hnetenie, pretláčanie.</p>
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1207-p1247" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vejárovité tepanie,</li><li><span class="list-label">•</span> hrsťami,</li><li><span class="list-label">•</span> dlaňami,</li><li><span class="list-label">•</span> päsťami,</li><li><span class="list-label">•</span> hrubé naklepávanie chrbtice,</li><li><span class="list-label">•</span> sekanie.</li></ul>
 </div>
 <div class="block block-text" id="p1207-p1253" tabindex="-1">
 <p><em><strong>Chvenie</strong></em> – chvenie dlaňou, dlaňami, vidličkou.</p>
-<p><strong>POSTUP</strong></p>
-<p><em><strong>Trenie </strong></em></p>
+<h3 class="lesson-label"><strong>POSTUP</strong></h3>
+<h3 class="lesson-label"><em><strong>Trenie </strong></em></h3>
 <p><em>1. celými plochami rúk</em></p>
 </div>
 <div class="block block-text" id="p1207-p1257" tabindex="-1">
@@ -1013,7 +1283,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> súčasne obidvoma rukami (mierne abdukované prsty), od hornej časti chrbta po sedaciu časť (vlnovite),</li><li><span class="list-label">•</span> pri pohybe späť sa ruky dotýkajú chrbta dorzálnou stranou,</li><li><span class="list-label">•</span> v lumbálnej oblasti robíme tento hmat aj priečne (po ťahu zhora nadol urobíme ťah od chrbtice laterálne chrbtovou stranou; pri pohybe spät k chrbtici sú ruky otočené dlaňovou stranou).</li></ul>
 </div>
 <div class="block block-text" id="p1207-p1264" tabindex="-1">
-<p><em><strong>Vytieranie a roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie a roztieranie</strong></em></h3>
 <p><em>1. vytieranie tenarom – </em>vytierame celú hornú časť chrbta; končíme v úrovni dolných uhlov lopatiek,</p>
 </div>
 <div class="block block-text" id="p1207-p1266" tabindex="-1">
@@ -1063,7 +1333,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> robí sa v troch smeroch od hornej časti chrbta po sedaciu časť,</li><li><span class="list-label">•</span> pozdĺž chrbtice nadol pôsobíme tlakom hánok, pri pohybe smerom nahor pôsobíme tlakom pätky dlane,</li><li><span class="list-label">•</span> tlak prispôsobujeme telesnej stavbe.</li></ul>
 </div>
 <div class="block block-text" id="p1207-p1298" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 <p><em>1. vlnovité hnetenie – </em>robí sa na obidvoch stranách chrbtice v troch dráhach,</p>
 </div>
 <div class="block block-text" id="p1207-p1300" tabindex="-1">
@@ -1099,35 +1369,35 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> niekoľko úderov jednej ruky pod dolným okrajom ľavej lopatky,</li><li><span class="list-label">•</span> ruka udiera malíčkovou stranou dlane.</li></ul>
 </div>
 <div class="block block-text" id="p1207-p1319" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 <p><em>1. chvenie dlaňou</em> – celou plochou ruky od pleca po sedaciu časť po jednej strane chrbta, naspät sa ruka vracia po druhej strane bez pôsobenia tlaku, hmat opakujeme 3 – 4 krát.</p>
 <p><em>2. chvenie dlaňami</em> – súčasne obidvoma rukami od pliec po sedaciu časť v troch dráhach – spätný pohyb bez tlaku.</p>
 <p><em>3. chvenie vidličkou</em> – robíme 2. a 3. prstom od šije po krížovú kosť, špičky prstov priložíme na PVS po obidvoch stranách chrbtice a prechvievame posunom zhora dole.</p>
 </div>
-<section class="review" aria-labelledby="p1207-review">
-<h3 id="p1207-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1207-review" aria-labelledby="p1207-review-heading">
+<h3 id="p1207-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1207-otazka-1"><summary data-search-title>Ako sú pri zostave chrbta uložené horné končatiny a nohy pacienta?</summary><div class="answer"><p>Pacient leží na bruchu, horné končatiny má pozdĺž tela a nohy prevísajú cez okraj masážnej lavice.</p></div></details>
 <details class="question" id="p1207-otazka-2"><summary data-search-title>Ako sa líši pozdĺžny a priečny smer hmatov na chrbte?</summary><div class="answer"><p>Pozdĺžny smer vedie popri chrbtici pozdĺž svalov. Priečny vedie naprieč chrbticou v smere rebier.</p></div></details>
 <details class="question" id="p1207-otazka-3"><summary data-search-title>Ktoré zlomeniny uvádza učivo ako kontraindikácie zostavy chrbta?</summary><div class="answer"><p>Zlomeniny rebier alebo stavcov.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1323" aria-labelledby="p1323-heading">
-<h2 id="p1323-heading" tabindex="-1"><span class="lesson-index">6.5</span> Masážna zostava – krížová oblasť</h2>
+<section class="lesson" id="p1323" aria-labelledby="p1323-heading" data-review="#p1323-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1323-heading" tabindex="-1"><span class="lesson-index">6.5</span> Masážna zostava – krížová oblasť</h2><a class="review-jump" href="#p1323-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p1323-p1324" tabindex="-1">
 <p><strong>Poloha pacienta</strong> – v ľahu na bruchu, obnažená je iba horná časť tela, nohy prevísajú cez okraj masážnej lavice, horné končatiny sú pozdĺž tela. </p>
 <p><strong>Poloha maséra </strong>– stoj po ľavej strane pacienta, podľa potreby prechádza na druhú stranu. <strong>Trvanie </strong>– 15 – 20 minút.</p>
 <p><strong>Indikácie zostavy </strong>–<strong> </strong>vertebrogénne syndrómy: LIS (Lumbo – ischiadický syndróm).</p>
-<p><strong>Kontraindikácie </strong>– horúčky, infekčné ochorenia akútne zápalové ochorenia, lézia medzistavcovej platničky (akútne štádium), kožné ochorenia, arterioskleróza, kachexia, pri masáži vynechávame <em>výrazné</em> materské znamienka, porušenie kožného krytu – čerstvé jazvy, vyrážky.</p>
+<p class="clinical-note"><strong>Kontraindikácie </strong>– horúčky, infekčné ochorenia akútne zápalové ochorenia, lézia medzistavcovej platničky (akútne štádium), kožné ochorenia, arterioskleróza, kachexia, pri masáži vynechávame <em>výrazné</em> materské znamienka, porušenie kožného krytu – čerstvé jazvy, vyrážky.</p>
 <p><strong>Masáž s liečebným účinkom sa vykonáva </strong>v oblasti od 7 hrudného stavca Th<sub>7</sub> po veľké trochantery – Trochanter major.</p>
 <p><em><strong>Trenie</strong></em> – dorzálnymi stranami rúk smerom nahor, späť celými plochami rúk z dlaňovej strany.</p>
-<p><em><strong>Vytieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1323-p1331" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> 1. celými plochami rúk, palce sú pri chrbtici a prsty smerujú do strán,</li><li><span class="list-label">•</span> 2. pätkou dlane smerom nahor, spätne hánkami rúk,</li><li><span class="list-label">•</span> 3. bočný výter, palce addukované,</li><li><span class="list-label">•</span> 4. krížovú kosť premasírujeme bruškami prstov špirálovými hmatmi.</li></ul>
 </div>
 <div class="block block-text" id="p1323-p1336" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1323-p1337" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> 1. vlnovité od Th7 cez gluteálne svaly,</li><li><span class="list-label">•</span> 2. krúživé od Th7 cez sedacie svaly.</li></ul>
@@ -1139,21 +1409,21 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> vejár,</li><li><span class="list-label">•</span> hrsť,</li><li><span class="list-label">•</span> dlaň,</li><li><span class="list-label">•</span> päsť,</li><li><span class="list-label">•</span> naklepávanie gluteov.</li></ul>
 </div>
 <div class="block block-text" id="p1323-p1345" tabindex="-1">
-<p><em><strong>Chvenie </strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie </strong></em></h3>
 </div>
 <div class="block block-text" id="p1323-p1346" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> celými plochami rúk zhora nadol,</li><li><span class="list-label">•</span> vidličkou pri chrbtici.</li></ul>
 </div>
-<section class="review" aria-labelledby="p1323-review">
-<h3 id="p1323-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1323-review" aria-labelledby="p1323-review-heading">
+<h3 id="p1323-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1323-otazka-1"><summary data-search-title>Aký anatomický rozsah uvádza učivo pri zostave krížovej oblasti?</summary><div class="answer"><p>Od siedmeho hrudného stavca (Th7) po veľké trochantery.</p></div></details>
 <details class="question" id="p1323-otazka-2"><summary data-search-title>Ktorý vertebrogénny syndróm sa uvádza v indikáciách tejto zostavy?</summary><div class="answer"><p>Lumboischiadický syndróm (LIS).</p></div></details>
 <details class="question" id="p1323-otazka-3"><summary data-search-title>Ktoré kožné miesta učivo prikazuje vynechať?</summary><div class="answer"><p>Výrazné materské znamienka a miesta s porušením kožného krytu, napríklad čerstvé jazvy a vyrážky.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1348" aria-labelledby="p1348-heading">
-<h2 id="p1348-heading" tabindex="-1"><span class="lesson-index">6.6</span> Masážna zostava – brucho</h2>
+<section class="lesson" id="p1348" aria-labelledby="p1348-heading" data-review="#p1348-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1348-heading" tabindex="-1"><span class="lesson-index">6.6</span> Masážna zostava – brucho</h2><a class="review-jump" href="#p1348-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p1348-p1349" tabindex="-1">
 <p><strong>Poloha pacienta </strong>– ľah na chrbte, DKK pokrčené v kolenách (môžu byť podložené valcom / iným predmetom = relaxácia svalov brušnej steny), HKK voľne pozdĺž tela (nedávajú sa pod hlavu).</p>
 <p><strong>Poloha maséra</strong> – stoj po pravej strane masírovaného v úrovni panvy.</p>
@@ -1167,7 +1437,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p1348-p1357" tabindex="-1">
 <p>Pri menších <strong>prietržiach</strong> (ak to indikuje lekár) sa brucho môže masírovať = hmaty sú mierne a nerobí sa pretláčanie</p>
 <p>masér môže pridržiavať prietrž rukou, najmä pri vytieracích hmatoch.</p>
-<p><strong>Indikácie – ochorenia tráviaceho systému</strong></p>
+<h3 class="lesson-label"><strong>Indikácie – ochorenia tráviaceho systému</strong></h3>
 </div>
 <div class="block block-text" id="p1348-p1360" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> zápcha (obstipácia) – atonická zápcha – silná KM brucha, na podporu peristaltiky hrubého čreva, zápcha spastického typu – slabá masáž brucha, poklesnutie a ochabnutie žalúdka a čriev,</li></ul>
@@ -1176,48 +1446,46 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> poruchy metabolizmu – doplnok medikamentóznej liečby, pokles žalúdka a čriev, obezita.</li></ul>
 </div>
 <div class="block block-text" id="p1348-p1362" tabindex="-1">
-<p><strong>Kontraindikácie</strong> – akútne a chronické zápaly (žlčník, žlčové a močové kamene, hnačka...), krvácavé stavy v brušnej dutine, zväčšenie orgánov (najmä pečene a sleziny), zväčšenie HČ pri zápche, nádorové ochorenia, krvácavé gynekologické ochorenia, menštruácia, zápaly vnútorných a vonkajších orgánov.</p>
+<p class="clinical-note"><strong>Kontraindikácie</strong> – akútne a chronické zápaly (žlčník, žlčové a močové kamene, hnačka...), krvácavé stavy v brušnej dutine, zväčšenie orgánov (najmä pečene a sleziny), zväčšenie HČ pri zápche, nádorové ochorenia, krvácavé gynekologické ochorenia, menštruácia, zápaly vnútorných a vonkajších orgánov.</p>
 <p><strong>Masážna zostava </strong></p>
 <p><em><strong>Trenie</strong></em> – kruhové trenie.</p>
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1348-p1366" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> krúživé vytieranie,</li><li><span class="list-label">•</span> krájanie,</li><li><span class="list-label">•</span> esovité vytretie žalúdka.</li></ul>
 </div>
-<div class="block block-figure" id="p1348-p1368-obr1" tabindex="-1">
-<figure><img src="../assets/source/image20.png" alt="Obrázok z časti Masážna zostava – brucho" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image20.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
-</div>
 <div class="block block-text" id="p1348-p1369" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em><strong> </strong></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em><strong> </strong></h3>
 </div>
 <div class="block block-text" id="p1348-p1370" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> prehŕňanie brušnej steny,</li><li><span class="list-label">•</span> pretláčanie – päsťami, dlaňami, štipkou,</li><li><span class="list-label">•</span> pozdĺžne a priečne pretláčanie.</li></ul>
 </div>
 <div class="block block-text" id="p1348-p1374" tabindex="-1">
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1348-p1375" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vejárovité tepanie,</li><li><span class="list-label">•</span> šklbanie,</li><li><span class="list-label">•</span> zmetanie,</li><li><span class="list-label">•</span> prehadzovanie brušnej steny.</li></ul>
 </div>
 <div class="block block-text" id="p1348-p1379" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1348-p1380" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> plnou plochou ruky,</li><li><span class="list-label">•</span> chvenie štipkou.</li></ul>
 </div>
-<div class="block block-caption" id="p1348-p1382" tabindex="-1">
-<p><strong>Obrázok 12 Svaly brucha</strong></p>
+<div class="block block-figure" id="p1348-p1368-obr1" tabindex="-1">
+<span class="anchor-alias" id="p1348-p1382" tabindex="-1"></span>
+<figure><img src="../assets/source/image20.png" alt="Svaly brucha" loading="lazy" decoding="async"><figcaption id="obrazok-12-popis">Obrázok 12 Svaly brucha <a class="figure-open" href="../assets/source/image20.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 12 Svaly brucha">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1348-p1384" tabindex="-1">
-<p><strong>POSTUP</strong></p>
-<p><strong>Hmaty KM brucha sa robia v smere peristaltiky hrubého čreva</strong></p>
+<h3 class="lesson-label"><strong>POSTUP</strong></h3>
+<h3 class="lesson-label"><strong>Hmaty KM brucha sa robia v smere peristaltiky hrubého čreva</strong></h3>
 <p><em><strong>Trenie</strong></em><em> – kruhové trenie</em></p>
 </div>
 <div class="block block-text" id="p1348-p1387" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> používame celé plochy obidvoch rúk – ľavá ruka robí kruhový pohyb od pravej slabiny popod rebrové oblúky k ľavej slabine – vracia sa ponad močový mechúr do pravej slabiny,</li><li><span class="list-label">•</span> ľavá ruka je pri kruhovom pohybe vždy priečne cez brucho (prsty smerujú k ľavému boku pacienta),</li><li><span class="list-label">•</span> kontakt ruky s bruchom neprerušujeme,</li><li><span class="list-label">•</span> keď je ľavá ruka v ľavej slabine, trenie začne robiť pravá ruka – tá sa pohybuje od pravej slabiny popod rebrové oblúky po ľavú slabinu,</li><li><span class="list-label">•</span> potom pravú ruku oddialime a opäť priložíme ponad ľavú ruku na pravú slabinu,</li><li><span class="list-label">•</span> pravá ruka trie brucho dlaňou – prsty sa pohybujú po rebrovom oblúku (vpravo smerujú laterálne, v strede smerujú k hlave a vľavo sú vytočené laterálne).</li></ul>
 </div>
 <div class="block block-text" id="p1348-p1393" tabindex="-1">
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 <p><em>1. krúživé vytieranie</em></p>
 </div>
 <div class="block block-text" id="p1348-p1395" tabindex="-1">
@@ -1236,7 +1504,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> pravú ruku položíme celou plochou pod ľavý rebrový oblúk,</li><li><span class="list-label">•</span> riasu svalov hrnieme pred dlaňou – prsty idú popod rebrá a vytrú oblasť žalúdka,</li><li><span class="list-label">•</span> nakoniec mierne zatlačíme pod mečovitý výbežok a pružne oddialime ruku, opakujeme 3 – 4 krát.</li></ul>
 </div>
 <div class="block block-text" id="p1348-p1406" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 <p><em>1. vlnovité hnetenie – </em>začíname na pravej strane bližšie k stredu brucha (zdola nahor),</p>
 </div>
 <div class="block block-text" id="p1348-p1408" tabindex="-1">
@@ -1264,7 +1532,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> pozdĺžne: pravú ruku položíme na pravú polovicu brucha (prsty smerujú k hlave) a ľavú ruku na ľavú polovicu brucha (prsty smerujú k nohám),</li><li><span class="list-label">•</span> zatlačíme na brucho pravou dlaňou a dotlačíme prsty, potom zatlačíme ľavú dlaň a následne dotlačíme prsty (v smere peristaltiky).</li><li><span class="list-label">•</span> priečne: ruky položíme priečne cez brucho, pravá ruka je pod pupkom a ľavá ruka nad pupkom,</li><li><span class="list-label">•</span> pretláčame striedavým tlakom rúk 3 – 4 krát.</li></ul>
 </div>
 <div class="block block-text" id="p1348-p1423" tabindex="-1">
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 <p><em>1. vejárovité tepanie – </em>v smere peristaltiky (na pravej strane zdola nahor a ľavej strane zhora nadol)</p>
 </div>
 <div class="block block-text" id="p1348-p1425" tabindex="-1">
@@ -1279,7 +1547,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> 1. spôsob: podobný ako pri zmetaní, ruky sa však prikladajú bez nárazu,</li><li><span class="list-label">•</span> ruky položíme na boky a ich protismerným pohybom brucho stlačíme medzi nimi (potom ruky vymeníme),</li><li><span class="list-label">•</span> 2. spôsob: ruky s vystretými prstami a odtiahnutými palcami sú položené vedľa seba,</li><li><span class="list-label">•</span> brušnú stenu prehadzujeme medzi palcami a prstami (postupujeme na ľavú stranu brucha – na pravú stranu brucha sa ruky preložia).</li></ul>
 </div>
 <div class="block block-text" id="p1348-p1433" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 <p><em>1. plnou plochou ruky v salvách – na mieste</em></p>
 </div>
 <div class="block block-text" id="p1348-p1435" tabindex="-1">
@@ -1292,39 +1560,37 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p1348-p1439" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> zaboríme štipku na miesto v strede medzi lonovou sponou a pupkom – rozkmitáme ju a pružne oddialime,</li><li><span class="list-label">•</span> opakujeme 3 – 4 krát (tlak mierne zvyšujeme).</li></ul>
 </div>
-<section class="review" aria-labelledby="p1348-review">
-<h3 id="p1348-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1348-review" aria-labelledby="p1348-review-heading">
+<h3 id="p1348-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1348-otazka-1"><summary data-search-title>Ako sú pri zostave brucha uložené končatiny a aký účel má podloženie dolných končatín?</summary><div class="answer"><p>Dolné končatiny sú pokrčené v kolenách a môžu byť podložené, aby sa uvoľnili svaly brušnej steny. Horné končatiny sú voľne pozdĺž tela.</p></div></details>
 <details class="question" id="p1348-otazka-2"><summary data-search-title>Ako má podľa učiva masér reagovať, ak pacient počas masáže brucha pociťuje ťažkosti?</summary><div class="answer"><p>Sleduje pocity pacienta a pri ťažkostiach masáž preruší.</p></div></details>
 <details class="question" id="p1348-otazka-3"><summary data-search-title>Ktoré orgány text uvádza ako príklady zväčšených orgánov medzi kontraindikáciami?</summary><div class="answer"><p>Najmä pečeň a slezinu.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1441" aria-labelledby="p1441-heading">
-<h2 id="p1441-heading" tabindex="-1"><span class="lesson-index">6.7</span> Masážna zostava – horná končatina</h2>
+<section class="lesson" id="p1441" aria-labelledby="p1441-heading" data-review="#p1441-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1441-heading" tabindex="-1"><span class="lesson-index">6.7</span> Masážna zostava – horná končatina</h2><a class="review-jump" href="#p1441-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p1441-p1442" tabindex="-1">
 <p><strong>Hornú končatinu (HK) môžeme masírovať </strong>v ľahu na chrbte alebo v sede.</p>
-<p><strong>Masáž HK v ľahu na chrbte</strong></p>
+<h3 class="lesson-label"><strong>Masáž HK v ľahu na chrbte</strong></h3>
 <p><strong>Poloha pacienta</strong> – HK položená na podložke vedľa tela, je mierne odtiahnutá v ramennom kĺbe, svalstvo je uvoľnené.</p>
 <p><strong>Poloha maséra </strong>– stoj na strane masírovanej končatiny. <strong>Trvanie masáže </strong>– 15 – 20 minút.</p>
-<p><strong>Masáž HK v sede</strong></p>
-</div>
-<div class="block block-figure" id="p1441-p1446-obr1" tabindex="-1">
-<figure><img src="../assets/source/image21.png" alt="Obrázok z časti Masážna zostava – horná končatina" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image21.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+<h3 class="lesson-label"><strong>Masáž HK v sede</strong></h3>
 </div>
 <div class="block block-text" id="p1441-p1447" tabindex="-1">
 <p><strong>Poloha pacienta</strong> – končatina položená na masážnej lavici, končatina sa môže oprieť o stehno pacienta.</p>
 <p><strong>Poloha maséra </strong>– sed po boku pacienta. </p>
 <p><strong>Trvanie </strong>– 15 – 20 minút.</p>
 <p><strong>Indikácie </strong>–<strong> </strong>stavy po zlomeninách, úrazoch a luxaciách HK <em><strong>(nie čerstvé!), </strong></em>syndróm karpálneho tunela, CBS, tenisový / golfový lakeť, únava svalov hornej končatiny.</p>
-<p><strong>Kontraindikácie </strong>– otvorené rany, akútne stavy, kachexia, osteoporóza, edém HK.</p>
+<p class="clinical-note"><strong>Kontraindikácie </strong>– otvorené rany, akútne stavy, kachexia, osteoporóza, edém HK.</p>
 </div>
-<div class="block block-caption" id="p1441-p1452" tabindex="-1">
-<p><strong>Obrázok 13 Svaly hornej končatiny</strong></p>
+<div class="block block-figure" id="p1441-p1446-obr1" tabindex="-1">
+<span class="anchor-alias" id="p1441-p1452" tabindex="-1"></span>
+<figure><img src="../assets/source/image21.png" alt="Svaly hornej končatiny" loading="lazy" decoding="async"><figcaption id="obrazok-13-popis">Obrázok 13 Svaly hornej končatiny <a class="figure-open" href="../assets/source/image21.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 13 Svaly hornej končatiny">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1441-p1453" tabindex="-1">
 <p><em><strong>Trenie </strong></em>– jednou rukou.</p>
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 <p><strong>1. prsty</strong></p>
 </div>
 <div class="block block-text" id="p1441-p1456" tabindex="-1">
@@ -1373,32 +1639,32 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> celými plochami rúk (striedavo/súčasne).</li></ul>
 </div>
 <div class="block block-text" id="p1441-p1485" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1441-p1486" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> váľanie prstov (spolu/osobitne),</li><li><span class="list-label">•</span> krájanie,</li><li><span class="list-label">•</span> krúživé hnetenie,</li><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> prerušovaný stisk,</li><li><span class="list-label">•</span> váľanie (predlaktia a ramena).</li></ul>
 </div>
 <div class="block block-text" id="p1441-p1492" tabindex="-1">
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1441-p1493" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> naklepávanie ruky - chrbát ruky aj dlaň (namäkko, natvrdo),</li><li><span class="list-label">•</span> vejárovité,</li><li><span class="list-label">•</span> hrsťou,</li><li><span class="list-label">•</span> dlaňou,</li><li><span class="list-label">•</span> päsťou (namäkko, natvrdo),</li><li><span class="list-label">•</span> šklbanie,</li><li><span class="list-label">•</span> zmetanie (2-dobé, 4-dobé).</li></ul>
 </div>
 <div class="block block-text" id="p1441-p1500" tabindex="-1">
-<p><strong>Chvenie</strong></p>
+<h3 class="lesson-label"><strong>Chvenie</strong></h3>
 </div>
 <div class="block block-text" id="p1441-p1501" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> celou plochou ruky,</li><li><span class="list-label">•</span> natriasanie celej HK + pasívne pohyby v RK, LK a ZK.</li></ul>
 </div>
 <div class="block block-text" id="p1441-p1503" tabindex="-1">
-<p><strong>POSTUP </strong></p>
-<p><em><strong>Trenie</strong></em></p>
+<h3 class="lesson-label"><strong>POSTUP </strong></h3>
+<h3 class="lesson-label"><em><strong>Trenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1441-p1505" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> jednou rukou – uchopíme masírovanú ruku zospodu za dlaň a druhou rukou nanesieme masážny prostriedok od ruky až po plece,</li><li><span class="list-label">•</span> trenie robíme dlhými ťahmi, hmat končíme na pleci, spätný pohyb ruky k zápästiu je vlnovitý,</li><li><span class="list-label">•</span> ruky maséra sa pri trení a fixovaní striedajú.</li></ul>
 </div>
 <div class="block block-text" id="p1441-p1508" tabindex="-1">
-<p><em><strong>Vytieranie, roztieranie </strong></em><strong>1. prst</strong></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie </strong></em><strong>1. prst</strong></h3>
 </div>
 <div class="block block-text" id="p1441-p1509" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vytieranie prstov vidličkou, t. j. 2. a 3. prstom ere od nechta po koreň prsta. Vidličkou vydierame prst najprv z dlaňovej a chrbtovej strany, potom vytierame bočné strany každého prsta osobitne. Druhou rukou fixujeme masírovaný prst za posledný článok,</li><li><span class="list-label">•</span> bruškami palca a ukazováka,</li><li><span class="list-label">•</span> robíme podobne ako predchádzajúci hmat. Jednou rukou fixujeme masírovaný prst za posledný článok, druhou rukou vytierame prsty postupne oproti sebe postavenými bruškami palca a ukazováka,</li><li><span class="list-label">•</span> štipkou na podložke,</li><li><span class="list-label">•</span> vytieranie prstov štipkou na podložke robíme buď bruškami palca a ukazováka, alebo bruškami palca, ukazováka a prostredníka. Prsty masírovanej ruky vytierame najprv z chrbtovej strany v smere od nechta po koreň prsta, potom z dlaňovej strany, pričom druhou rukou fixujeme proximálnu časť ruky najprv z chrbtovej a potom z dlaňovej strany masírovanej ruky.</li></ul>
@@ -1446,7 +1712,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> celými plochami rúk (striedavo/súčasne) – masírovaná ruka je opretá o plece maséra. Rameno a plece vytierame celými plochami rúk krúživými ťahmi. Krúživé vytieranie robíme striedavo a súčasne obidvoma rukami.</li></ul>
 </div>
 <div class="block block-text" id="p1441-p1536" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1441-p1537" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> váľanie prstov (spolu/osobitne) prsty uchopíme medzi dlane a protismerným pohybom rúk váľame najprv všetky prsty naraz a potom každý osobitne,</li></ul>
@@ -1467,7 +1733,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> váľanie (predlaktia a ramena) – masírovaná ruka je opretá o plece maséra, váľanie robíme celými plochami rúk v smere od zápästia po ramenný kĺb, pohyby rúk sú protismerné,</li><li><span class="list-label">•</span> preváľanie môžeme robiť aj tak, že predlaktie je položené na podložke a preváľame ho celými plochami rúk, ktoré sú položené vedľa seba. Rukami pohybujeme súčasne ako pri váľaní cesta.</li></ul>
 </div>
 <div class="block block-text" id="p1441-p1544" tabindex="-1">
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1441-p1545" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> naklepávanie ruky – chrbát ruky aj dlaň (namäkko, natvrdo) – masírovaná ruka je položená dlaňou na podložke, pričom ju masér jednou rukou pridržiava zhora za prsty alebo nad zápästím a druhou rukou zovretou do päste naklepáva chrbát ruky. Po otočení ruky dlaňou nahor rytmicky naklepávame aj dlaň. Naklepávanie robíme namäkko aj natvrdo. Naklepávanie natvrdo má byť na chrbte ruky jemnejšie ako na dlaňovej strane,</li></ul>
@@ -1482,7 +1748,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> šklbanie a dvojdobé a štvordobé zmetanie robíme po tepaní v smere od zápästia po ramenný kĺb.</li></ul>
 </div>
 <div class="block block-text" id="p1441-p1549" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1441-p1550" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> celou plochou ruky robíme od pleca k zápästiu. Masírovanú končatinu pridržiava masér druhou rukou tak, že ju uchopí za ruku. Striedaním rúk premasírujeme vonkajšiu aj vnútornú stranu hornej končatiny,</li></ul>
@@ -1490,74 +1756,72 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p1441-p1551" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> natriasanie celej HK robíme na záver zostavy. Obidvoma rukami uchopiť masírovanú končatinu v oblasti palcovej a malíčkovej časti dlane, krátkym energickým ju pohybom smerom hore a dolu 4 – 5 krát potriasť.</li></ul>
 </div>
-<section class="review" aria-labelledby="p1441-review">
-<h3 id="p1441-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1441-review" aria-labelledby="p1441-review-heading">
+<h3 id="p1441-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1441-otazka-1"><summary data-search-title>Ktoré dve polohy pacienta uvádza zostava hornej končatiny?</summary><div class="answer"><p>Ľah na chrbte a sed.</p></div></details>
 <details class="question" id="p1441-otazka-2"><summary data-search-title>Ako sa mení poloha maséra medzi zostavou v ľahu a v sede?</summary><div class="answer"><p>Pri ľahu stojí na strane masírovanej končatiny. Pri sede sedí po boku pacienta.</p></div></details>
 <details class="question" id="p1441-otazka-3"><summary data-search-title>Ktoré kontraindikácie zostavy hornej končatiny uvádza učivo?</summary><div class="answer"><p>Otvorené rany, akútne stavy, kachexiu, osteoporózu a edém hornej končatiny.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1552" aria-labelledby="p1552-heading">
-<h2 id="p1552-heading" tabindex="-1"><span class="lesson-index">6.8</span> Masážna zostava – šija a plecia</h2>
+<section class="lesson" id="p1552" aria-labelledby="p1552-heading" data-review="#p1552-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1552-heading" tabindex="-1"><span class="lesson-index">6.8</span> Masážna zostava – šija a plecia</h2><a class="review-jump" href="#p1552-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
 <div class="block block-text" id="p1552-p1553" tabindex="-1">
 <p><strong>Poloha pacienta </strong>– sed na stoličke / masážnej lavici, hlava je mierne predklonená, HKK uvoľnené, ruky sú položené na stehnách.</p>
 <p><strong>Poloha maséra </strong>– stoj za masírovaným, hmaty začína od okraja vlasatej časti hlavy pod obidvoma ušnicami.</p>
 <p><strong>Trvanie masáže </strong>– 20 minút.</p>
 </div>
 <div class="block block-figure" id="p1552-p1557-obr1" tabindex="-1">
-<figure><img src="../assets/source/image22.png" alt="Obrázok z časti Masážna zostava – šija a plecia" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image22.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+<span class="anchor-alias" id="p1552-p1558" tabindex="-1"></span>
+<figure><img src="../assets/source/image22.png" alt="Svaly šije (pohľad zozadu)" loading="lazy" decoding="async"><figcaption id="obrazok-14-popis">Obrázok 14 Svaly šije (pohľad zozadu) <a class="figure-open" href="../assets/source/image22.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 14 Svaly šije (pohľad zozadu)">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-figure" id="p1552-p1557-obr2" tabindex="-1">
-<figure><img src="../assets/source/image23.png" alt="Obrázok 14 Svaly šije (pohľad zozadu) Obrázok 15 Svaly šije (pohľad zboku)" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image23.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
-</div>
-<div class="block block-caption" id="p1552-p1558" tabindex="-1">
-<p>Obrázok 14 Svaly šije (pohľad zozadu) Obrázok 15 Svaly šije (pohľad zboku)</p>
+<figure><img src="../assets/source/image23.png" alt="Svaly šije (pohľad zboku)" loading="lazy" decoding="async"><figcaption id="obrazok-15-popis">Obrázok 15 Svaly šije (pohľad zboku) <a class="figure-open" href="../assets/source/image23.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 15 Svaly šije (pohľad zboku)">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1552-p1559" tabindex="-1">
 <p><em><strong>Trenie</strong></em> – celými plochami rúk</p>
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1552-p1561" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vidličkou,</li><li><span class="list-label">•</span> krúživé vytieranie,</li><li><span class="list-label">•</span> roztieranie malíčkovou stranou dlane,</li><li><span class="list-label">•</span> palcami – medzistavcové priestory,</li><li><span class="list-label">•</span> špirálkami – nadhrebeňové svaly (bruškami 2. – 5. prsta).</li></ul>
 </div>
 <div class="block block-text" id="p1552-p1566" tabindex="-1">
 <p><em><strong>Hnetenie</strong></em> – vlnovité, krúživé.</p>
-<p><em><strong>Tepanie</strong></em> </p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em> </h3>
 </div>
 <div class="block block-text" id="p1552-p1568" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vejárovité,</li><li><span class="list-label">•</span> hrsťami,</li></ul>
-</div>
-<div class="block block-figure" id="p1552-p1569-obr1" tabindex="-1">
-<figure><img src="../assets/source/image24.jpg" alt="Obrázok z časti Masážna zostava – šija a plecia" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image24.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1552-p1570" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> dlaňami,</li><li><span class="list-label">•</span> päsťami (namäkko, natvrdo),</li><li><span class="list-label">•</span> šklbanie,</li><li><span class="list-label">•</span> zmetanie.</li></ul>
 </div>
 <div class="block block-text" id="p1552-p1574" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1552-p1575" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> celou plochou ruky,</li><li><span class="list-label">•</span> vidličkou + pasívne pohyby,</li></ul>
 </div>
 <div class="block block-text" id="p1552-p1577" tabindex="-1">
-<ul class="word-list"><li><span class="list-label">•</span> predklon,</li><li><span class="list-label">•</span> záklon, Obrázok 16 Svaly šije (pohľad spredu)</li><li><span class="list-label">•</span> úklon,</li><li><span class="list-label">•</span> rotácia.</li></ul>
+<ul class="word-list"><li><span class="list-label">•</span> predklon,</li><li><span class="list-label">•</span> záklon,</li><li><span class="list-label">•</span> úklon,</li><li><span class="list-label">•</span> rotácia.</li></ul>
+</div>
+<div class="block block-figure" id="p1552-p1569-obr1" tabindex="-1">
+<figure><img src="../assets/source/image24.jpg" alt="Svaly šije (pohľad spredu)" loading="lazy" decoding="async"><figcaption id="obrazok-16-popis">Obrázok 16 Svaly šije (pohľad spredu) <a class="figure-open" href="../assets/source/image24.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 16 Svaly šije (pohľad spredu)">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1552-p1581" tabindex="-1">
-<p><strong>POSTUP</strong></p>
+<h3 class="lesson-label"><strong>POSTUP</strong></h3>
 <p><em><strong>Trenie celými plochami rúk </strong></em>– robí sa obidvoma rukami v smere od šije k pleciam,</p>
 </div>
 <div class="block block-text" id="p1552-p1583" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> dlane sú položené na šiji a prsty smerujú pod ušnice,</li><li><span class="list-label">•</span> hmat začíname pod hornou šijovou čiarou (spojnica stredných častí obidvoch ušníc) a smeruje na plecia, kde ruky urobia kruhový pohyb – spätný pohyb k okrajom vlasatej časti hlavy je bez tlaku,</li><li><span class="list-label">•</span> opakovaním hmatu pretrieme celú oblasť šije a oblasť nad hrebeňmi lopatiek.</li></ul>
 </div>
 <div class="block block-text" id="p1552-p1586" tabindex="-1">
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1552-p1587" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vytieranie vidličkou,</li><li><span class="list-label">•</span> jednou rukou fixujeme hlavu na temene, druhou rukou utvoríme vidličku, t.j. uchopíme riasu medzi palec ukazovák a 3. prst pod dolným okrajom záhlavnej kosti,</li><li><span class="list-label">•</span> od záhlavia robíme špirálový pohyb smerom nadol pozdĺž svalov dovtedy, kým sa dá uchopiť svalová riasa, postupne vytrieme celú oblasť šije a oblasť nad hrebeňmi lopatiek,</li><li><span class="list-label">•</span> na ľavej strane šije pracujeme ľavou rukou, na pravej strane pravou rukou,</li><li><span class="list-label">•</span> fixujúca ruka pridržiava temeno hlavy bruškami palca a prstov, ktoré sú maximálne odtiahnuté, dlaň sa hlavy nedotýka.</li></ul>
 </div>
 <div class="block block-text" id="p1552-p1592" tabindex="-1">
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1552-p1593" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> krúživé vytieranie robíme protismerným pohybom obidvoch rúk s pritiahnutými (addukovanými) palcami, ktoré sú položené vedľa seba, hmat smeruje od záhlavia k plecu a robí sa osobitne na pravej a ľavej strane.</li></ul>
@@ -1581,13 +1845,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> robíme v smere od chrbtice po nadplecok (acromion) na pravej strane pravou rukou, na ľavej ľavou rukou, brušká prstov robia špirálový pohyb,</li><li><span class="list-label">•</span> uchopením zápästia druhou rukou môžeme tlak masírujúcej ruky zvýšiť. Hmat prispôsobujeme hrúbke svalov. U chudých ľudí robíme hmat dlaňou, aby bol jemný. Pri zatvrdlinách vo svaloch (myogelózy) musíme zvýšiť tlak,</li><li><span class="list-label">•</span> druhý spôsobom: vytieranie robíme bruškami prstov jednej ruky, pričom druhá ruka pridržiava plece predu a predlaktie je pred krkom masírovaného, ale nedotýka sa ho. Vytierame vo viacerých dráhach. Prvý smer hmatu je v hornej časti nadhrebeňových svalov, ďalšie hmaty smerujú vždy nižšie.</li></ul>
 </div>
 <div class="block block-text" id="p1552-p1605" tabindex="-1">
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1552-p1606" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vlnovité – robíme od záhlavia k ramenám v 2 dráhach, každú stranu šije masírujeme osobitne,</li><li><span class="list-label">•</span> krúživé – podobá sa krúživému vytieraniu, palce sú však odtiahnuté.</li></ul>
 </div>
 <div class="block block-text" id="p1552-p1608" tabindex="-1">
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1552-p1609" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vejárovité,</li><li><span class="list-label">•</span> hrsťami,</li><li><span class="list-label">•</span> dlaňami,</li><li><span class="list-label">•</span> päsťami (namäkko, natvrdo),</li><li><span class="list-label">•</span> robíme v smere od stredovej časti šije k ramenu obidvoma rukami na jednej aj na druhej strane šije,</li><li><span class="list-label">•</span> po získaní zručnosti tepeme súmerne pravou rukou na pravej strane a ľavou rukou na ľavej strane,</li><li><span class="list-label">•</span> tepať môžeme aj naprieč od ľavého pleca k pravému plecu a späť,</li><li><span class="list-label">•</span> tepanie päsťou namäkko robíme v oblasti šije, potom plynulé prechádzame do tepania natvrdo v oblasti pliec,</li></ul>
@@ -1596,7 +1860,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> tepeme najprv obidvoma rukami na jednej strane a po získaní zručnosti každou rukou osobitne na príslušnej strane,</li><li><span class="list-label">•</span> šklbanie a zmetanie robíme na záver tepania v rovnakých smeroch ako tepanie.</li></ul>
 </div>
 <div class="block block-text" id="p1552-p1619" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1552-p1620" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> celou plochou ruky – robíme v smere od hornej šijovej čiary k ramenám,</li></ul>
@@ -1604,47 +1868,45 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p1552-p1621" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> vidličkou – robíme 2. a 3. prstom ponad chrbticu od horných krčných stavcov po stavce hrudníka,</li><li><span class="list-label">•</span> na záver sa odporúča urobiť pasívne pohyby hlavy všetkými smermi, t.j. predklon, záklon, úklony a rotačné pohyby.</li></ul>
 </div>
-<section class="review" aria-labelledby="p1552-review">
-<h3 id="p1552-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1552-review" aria-labelledby="p1552-review-heading">
+<h3 id="p1552-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1552-otazka-1"><summary data-search-title>Ako má pacient sedieť pri zostave šije a pliec?</summary><div class="answer"><p>Sedí na stoličke alebo masážnej lavici, hlavu má mierne predklonenú, horné končatiny uvoľnené a ruky položené na stehnách.</p></div></details>
 <details class="question" id="p1552-otazka-2"><summary data-search-title>Kde stojí masér a kde začína hmaty pri zostave šije a pliec?</summary><div class="answer"><p>Stojí za masírovaným a hmaty začína od okraja vlasatej časti hlavy pod obidvoma ušnicami.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1623" aria-labelledby="p1623-heading">
-<h2 id="p1623-heading" tabindex="-1"><span class="lesson-index">6.9</span> Masážna zostava – hrudník</h2>
-<div class="block block-figure" id="p1623-p1623-obr1" tabindex="-1">
-<figure><img src="../assets/source/image25-crop-563-1691-664-2488.png" alt="Obrázok z časti Masážna zostava – hrudník" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image25-crop-563-1691-664-2488.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
-</div>
+<section class="lesson" id="p1623" aria-labelledby="p1623-heading" data-review="#p1623-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1623-heading" tabindex="-1"><span class="lesson-index">6.9</span> Masážna zostava – hrudník</h2><a class="review-jump" href="#p1623-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p1623-p1624" tabindex="-1">
 <p>Masáž hrudníka robíme v rámci celkovej masáže – ak je to uvedené v predpise. Treba zohľadňovať zdravotný stav, vek, stavbu tela, pohlavie. Poďľa toho zvolíme vhodné druhy hmatov, ich rozsah a silu –</p>
 </div>
 <div class="block block-text" id="p1623-p1625" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> u žien nemasírujeme oblasť prsníkov,</li><li><span class="list-label">•</span> u mužov nemasírujeme bradavky,</li><li><span class="list-label">•</span> u detí musia byť hmaty jemnejšie,</li><li><span class="list-label">•</span> z tepania robíme iba bubnovanie prstami,</li><li><span class="list-label">•</span> hrudník masírujeme bez masážneho prostriedku = trenie sa ako samostatný hmat nevykonáva.</li></ul>
 </div>
-<div class="block block-caption" id="p1623-p1630" tabindex="-1">
-<p>Obrázok 17 Svaly hrudníka</p>
+<div class="block block-figure" id="p1623-p1623-obr1" tabindex="-1">
+<span class="anchor-alias" id="p1623-p1630" tabindex="-1"></span>
+<figure><img src="../assets/source/image25-crop-563-1691-664-2488.png" alt="Svaly hrudníka" loading="lazy" decoding="async"><figcaption id="obrazok-17-popis">Obrázok 17 Svaly hrudníka <a class="figure-open" href="../assets/source/image25-crop-563-1691-664-2488.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 17 Svaly hrudníka">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1623-p1631" tabindex="-1">
 <p><strong>Poloha pacienta </strong>– ľah na chrbte, HKK sú položené pozdĺž tela a mierne odtiahnuté, !nie pod hlavou.</p>
 <p><strong>Poloha maséra </strong>– stoj po pravej strane pacienta. <strong>Trvanie masáže </strong>– 10 minút.</p>
 <p><strong>Indikácie </strong>– ochorenia dýchacích ciest, stavy po zápale pľúc, pohrudnice, po operáciách pľúc, emfyzém, chronický zápal priedušiek, sťažené vykašliavanie, bronchiálna astma, podpora vstrebávania zápalového výpotku, uvoľnenie medzirebrových svalov.</p>
-<p><strong>Kontraindikácie </strong>– platia všetky ostatné všeobecné kontraindikácie.</p>
+<p class="clinical-note"><strong>Kontraindikácie </strong>– platia všetky ostatné všeobecné kontraindikácie.</p>
 <p><strong>Emfyzém pľúc (rozdutie pľúc)</strong> je nevratná deštrukcia a úbytok pľúcneho tkaniva. Pľúcne komôrky, ktoré tvoria pľúca, sú poškodené a navzájom sa spájajú (tým ubúda plocha, na ktorej dochádza k výmene plynov, čo vedie k dýchavičnosti). Ochorenie je veľmi často súčasťou tzv. chronickej obštrukčnej choroby pľúc, kde sa prejavuje spolu s chronickým zápalom priedušiek.</p>
 <p><em><strong>Trenie</strong></em><strong> – nevykonávame!</strong></p>
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1623-p1639" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> 1. vytieranie hrudníka a pliec,</li><li><span class="list-label">•</span> 2. bočné vytieranie hrudník,</li><li><span class="list-label">•</span> 3. krúživé vytieranie bočných strán hrudníka,</li><li><span class="list-label">•</span> 4. vytieranie medzirebrových priestorov bruškami obidvoch palcov.</li></ul>
 </div>
 <div class="block block-text" id="p1623-p1643" tabindex="-1">
-<p><em><strong>Tepanie</strong></em><em> </em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em><em> </em></h3>
 </div>
 <div class="block block-text" id="p1623-p1644" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> 1. vejárovité tepanie,</li><li><span class="list-label">•</span> 2. zmetanie,</li><li><span class="list-label">•</span> 3. bruškami prstov,</li><li><span class="list-label">•</span> 4. tepanie štipkou.</li></ul>
 </div>
 <div class="block block-text" id="p1623-p1648" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1623-p1649" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> v oblasti srdca celou plochou ruky,</li></ul>
@@ -1653,8 +1915,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> u žien vždy vynechávame oblasť prsníkov,</li><li><span class="list-label">•</span> u mužov vynechávame oblasť bradaviek.</li></ul>
 </div>
 <div class="block block-text" id="p1623-p1652" tabindex="-1">
-<p><strong>POSTUP</strong></p>
-<p><em><strong>Vytieranie, roztieranie</strong></em></p>
+<h3 class="lesson-label"><strong>POSTUP</strong></h3>
+<h3 class="lesson-label"><em><strong>Vytieranie, roztieranie</strong></em></h3>
 <p><em>1. vytieranie hrudníka a pliec</em></p>
 </div>
 <div class="block block-text" id="p1623-p1655" tabindex="-1">
@@ -1677,7 +1939,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> v smere od hrudnej kosti do strán,</li><li><span class="list-label">•</span> začíname pod kľúčnymi kosťami od úponov rebier a pokračujeme laterálne až po posledný medzirebrový priestor.</li></ul>
 </div>
 <div class="block block-text" id="p1623-p1669" tabindex="-1">
-<p><em><strong>Tepanie</strong></em><em> </em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em><em> </em></h3>
 <p><em>1. vejárovité tepanie </em>robíme v hornej a dolnej časti hrudníka z jednej strany na druhú,</p>
 <p><em>2. zmetanie,</em></p>
 <p><em>3. bruškami prstov – </em>vhodné pre deti a citlivých pacientov – rovnaký smer ako pri tepaní vejárom, </p>
@@ -1692,35 +1954,32 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> smer tepania je rovnaký ako pri predchádzajúcich hmatoch.</li></ul>
 </div>
 <div class="block block-text" id="p1623-p1676" tabindex="-1">
-<p><em><strong>Chvenie</strong></em><strong> v oblasti srdca celou plochou ruky</strong></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em><strong> v oblasti srdca celou plochou ruky</strong></h3>
 </div>
 <div class="block block-text" id="p1623-p1677" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> ruku položíme na ľavú bočnú stranu hrudníka,</li><li><span class="list-label">•</span> pri intenzívnom chvení ju posúvame do stredu hrudníka,</li><li><span class="list-label">•</span> hmat ukončíme pružným odtiahnutím ruky od povrchu tela.</li></ul>
 </div>
-<section class="review" aria-labelledby="p1623-review">
-<h3 id="p1623-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1623-review" aria-labelledby="p1623-review-heading">
+<h3 id="p1623-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1623-otazka-1"><summary data-search-title>Kedy sa do celkovej masáže zaraďuje hrudník?</summary><div class="answer"><p>Keď je masáž hrudníka uvedená v predpise.</p></div></details>
 <details class="question" id="p1623-otazka-2"><summary data-search-title>Aké osobitné obmedzenia uvádza zostava hrudníka pre deti a pre tepanie?</summary><div class="answer"><p>U detí majú byť hmaty jemnejšie. Z tepania sa uvádza iba bubnovanie prstami.</p></div></details>
 <details class="question" id="p1623-otazka-3"><summary data-search-title>Ako učivo vysvetľuje súvis medzi emfyzémom a dýchavičnosťou?</summary><div class="answer"><p>Poškodené pľúcne komôrky sa spájajú, zmenšuje sa plocha na výmenu plynov a výsledkom je dýchavičnosť.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1680" aria-labelledby="p1680-heading">
-<h2 id="p1680-heading" tabindex="-1"><span class="lesson-index">6.10</span> Masážna zostava – tvár</h2>
+<section class="lesson" id="p1680" aria-labelledby="p1680-heading" data-review="#p1680-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1680-heading" tabindex="-1"><span class="lesson-index">6.10</span> Masážna zostava – tvár</h2><a class="review-jump" href="#p1680-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p1680-p1681" tabindex="-1">
 <p><strong>Poloha pacienta</strong> – v ľahu na chrbte, aj v sede, je dôležité zabezpečiť uvoľnenie svalstva tváre. Pacient si pred začiatkom masáže dá dole náušnice, piercingy, make-up, kontaktné šošovky, okuliare a pod. používame nedráždivé krémy bez výživných účinkov (príp. bez krému).</p>
 <p><strong>Poloha maséra </strong>– sed za hlavou pacienta.</p>
 <p><strong>Trvanie masáže </strong>– 15 – 20 minút.</p>
 <p><strong>Hmaty smerujú</strong> od stredu tváre do strán, na sánky, k ušniciam. Súčasne s tvárou sa masírujú aj svaly krku.</p>
 <p><strong>Indikácie </strong>–<strong> </strong>stavy po parézach n.facialis (n.VII) – tvárový nerv, v rámci kozmetického úkonu, vyhladzovanie vrások a jaziev na tvári, únava svalstva tváre: zníženie svalovej únavy, zhoršená kvalita pleti tváre: rýchlejšie vyplavovanie nečistôt z tváre (pleť sa omladzuje), zrýchlenie metabolizmu – znižovanie tuku na tvári.</p>
-<p><strong>Kontraindikácie</strong> – výrazné akné, ekzémy, pri zápalovom procese, pri lupienke.</p>
+<p class="clinical-note"><strong>Kontraindikácie</strong> – výrazné akné, ekzémy, pri zápalovom procese, pri lupienke.</p>
 <p><em><strong>Trenie </strong></em><strong>nerobíme!</strong></p>
 </div>
-<div class="block block-figure" id="p1680-p1688-obr1" tabindex="-1">
-<figure><img src="../assets/source/image26.png" alt="Obrázok z časti Masážna zostava – tvár" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image26.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
-</div>
 <div class="block block-text" id="p1680-p1689" tabindex="-1">
-<p><em><strong>Vytieranie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Vytieranie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1680-p1690" tabindex="-1">
 <ol class="word-list"><li><span class="list-label">1.</span> čela bruškami prstov obidvoch rúk,</li><li><span class="list-label">2.</span> kruhových svalov očí,</li><li><span class="list-label">3.</span> od okraja nosa (vytretie chrbta nosa a podočnicových oblúkov),</li><li><span class="list-label">4.</span> líc bruškami prstov,</li><li><span class="list-label">5.</span> hornej a dolnej pery,</li><li><span class="list-label">6.</span> brady,</li><li><span class="list-label">7.</span> krku.</li></ol>
@@ -1730,12 +1989,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p><em><strong>Tepanie</strong></em> – bruškami prstov (bubnovanie).</p>
 <p><em><strong>Chvenie</strong></em> – vidličkou,<strong> </strong>štipkou.</p>
 </div>
-<div class="block block-caption" id="p1680-p1700" tabindex="-1">
-<p><strong>Obrázok 18 Svaly tváre</strong></p>
+<div class="block block-figure" id="p1680-p1688-obr1" tabindex="-1">
+<span class="anchor-alias" id="p1680-p1700" tabindex="-1"></span>
+<figure><img src="../assets/source/image26.png" alt="Svaly tváre" loading="lazy" decoding="async"><figcaption id="obrazok-18-popis">Obrázok 18 Svaly tváre <a class="figure-open" href="../assets/source/image26.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 18 Svaly tváre">Zväčšiť obrázok</a></figcaption></figure>
 </div>
 <div class="block block-text" id="p1680-p1701" tabindex="-1">
-<p><strong>POSTUP</strong></p>
-<p><em><strong>Vytieranie</strong></em></p>
+<h3 class="lesson-label"><strong>POSTUP</strong></h3>
+<h3 class="lesson-label"><em><strong>Vytieranie</strong></em></h3>
 <p><strong>1. čela bruškami prstov obidvoch rúk </strong>robíme v smere od stredu čela k spánkom, tu niekoľkokrát zakrúžime, hmat opakujeme asi 4 – 5 krát.</p>
 <p><strong>2. kruhových svalov očí </strong>robíme bruškami dvoch/troch prstov</p>
 </div>
@@ -1756,7 +2016,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p><strong>5. hornej a dolnej pery </strong>robíme ukazovákmi a prostredníkmi v smere od stredu pier k ušniciam, vytierame osobitne/súčasne.</p>
 <p><strong>6. brady </strong>robíme bruškami štyroch prstov obidvoch rúk, pohyb smeruje od stredu k ušniciam.</p>
 <p><strong>7. krku </strong>robíme prstami obidvoch rúk/dlaňami striedavo v smere od kľúčnych kostí po bradu.</p>
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 <p><em>1. vlnovité hnetenie </em>robíme na čele, nadočnicových oblúkoch, na lícach, na hornej/dolnej pere a na brade – masírujeme každú polovicu osobitne, kožnú riasu držíme len pomocou palcov a ukazovákov, opakujeme 3 – 4 krát.</p>
 <p><em>2. krížový hmat </em>robíme na čele bruškami 2. a 3. prsta obidvoch rúk – vytvoríme riasu v tvare kríža a masírujeme protismernými krúžkami (vodorovná a zvislá riasa), smer posunu hmatu je od stredu čela k spánkom v dvoch dráhach – dolnej a hornej časti čela.</p>
 <p><em>3. pretláčanie </em>robíme prstami obidvoch rúk súčasne na čele, lícnych kostiach a na sánke v smere od stredu laterálne.</p>
@@ -1768,28 +2028,28 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <ul class="word-list"><li><span class="list-label">•</span> rytmické a jemné pohyby vyrovnaných/mierne ohnutých prstov obidvoch rúk,</li><li><span class="list-label">•</span> v niekoľkých dráhach v smere od stredu do strán (z čela až na bradu).</li></ul>
 </div>
 <div class="block block-text" id="p1680-p1722" tabindex="-1">
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 <p><em>1. vidličkou </em>robíme na čele nad očnicami a pod očnicami, v oblasti líc, na hornej a dolnej pere a na brade, postupujeme od stredu tváre do strán.</p>
 <p><em>2. štipkou </em>robíme na lícach na každej polovici tváre osobitne/súčasne.</p>
 </div>
-<section class="review" aria-labelledby="p1680-review">
-<h3 id="p1680-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1680-review" aria-labelledby="p1680-review-heading">
+<h3 id="p1680-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1680-otazka-1"><summary data-search-title>Ako sa pacient pripraví na masáž tváre?</summary><div class="answer"><p>Má sa uvoľniť svalstvo tváre. Pred masážou si pacient odstráni náušnice, piercingy, make-up, kontaktné šošovky a okuliare.</p></div></details>
 <details class="question" id="p1680-otazka-2"><summary data-search-title>Ktorým základným smerom vedú hmaty masáže tváre?</summary><div class="answer"><p>Od stredu tváre do strán, na sánky a k ušniciam.</p></div></details>
 <details class="question" id="p1680-otazka-3"><summary data-search-title>Ktoré kontraindikácie zostavy tváre uvádza učivo?</summary><div class="answer"><p>Výrazné akné, ekzémy, zápalový proces a lupienku.</p></div></details>
 </section>
 </section>
-<section class="lesson" id="p1725" aria-labelledby="p1725-heading">
-<h2 id="p1725-heading" tabindex="-1"><span class="lesson-index">6.11</span> Masážna zostava – hlava</h2>
+<section class="lesson" id="p1725" aria-labelledby="p1725-heading" data-review="#p1725-review" tabindex="-1">
+<header class="lesson-heading"><h2 id="p1725-heading" tabindex="-1"><span class="lesson-index">6.11</span> Masážna zostava – hlava</h2><a class="review-jump" href="#p1725-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
 <div class="block block-text" id="p1725-p1726" tabindex="-1">
 <p><strong>Poloha pacienta</strong> – sed na stoličke.</p>
 <p><strong>Poloha maséra </strong>– stoj za pacientom a podľa potreby sa pohybuje doľava a doprava.</p>
 <p><strong>Trvanie masáže </strong>– 5 minút.</p>
 <p>Masáž sa robí v rámci celkovej masáže (len na predpis). Jej spôsob sa mení podľa vlasov a druhu podkožia. Vlasatá časť hlavy je prikrytá tenkým uterákom (pacient si ho drží pod bradou).</p>
 <p><strong>Indikácie </strong>– napätie v oblasti hlavy, uvoľnenie vlasovej časti, poruchy rastu vlasov a kvality vlasov, poruchy koncentrácie.</p>
-<p><strong>Kontraindikácie</strong> – infekcia, zápal, horúčka, vysoký alebo nízky krvný tlak, čerstvý pooperačný stav a úraz, epilepsia, lupienka, ochorenia ciev.</p>
-<p><strong>Masáž hlavy</strong></p>
+<p class="clinical-note"><strong>Kontraindikácie</strong> – infekcia, zápal, horúčka, vysoký alebo nízky krvný tlak, čerstvý pooperačný stav a úraz, epilepsia, lupienka, ochorenia ciev.</p>
+<h3 class="lesson-label"><strong>Masáž hlavy</strong></h3>
 </div>
 <div class="block block-text" id="p1725-p1733" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> upokojuje, zlepšuje koncentráciu, pomáha pri nespavosti a poruchách spánku,</li><li><span class="list-label">•</span> zvyšuje prívod kyslíka do tkanív, stimuluje krvný a lymfatický systém,</li><li><span class="list-label">•</span> podporuje činnosť nervového systému, uvoľňuje kožu na hlave.</li></ul>
@@ -1799,16 +2059,16 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <p><em><strong>Vytieranie a roztieranie</strong></em><em> </em><strong>nerobíme!</strong></p>
 <p><em><strong>Hnetenie </strong></em>–<em><strong> </strong></em>krúživé hnetenie, masáž klenby lebky.</p>
 <p><em><strong>Tepanie </strong></em>–<em><strong> </strong></em>bubnovanie končekmi prstov.</p>
-<p><em><strong>Chvenie</strong></em></p>
-<p><strong>POSTUP</strong></p>
-<p><em><strong>Hnetenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
+<h3 class="lesson-label"><strong>POSTUP</strong></h3>
+<h3 class="lesson-label"><em><strong>Hnetenie</strong></em></h3>
 <p><em>1. Krúživé hnetenie </em>začíname robiť na začiatku vlasatej časti hlavy radiálnymi okrajmi rúk s abdukovanými palcami. Hmat smeruje od čela k záhlaviu až na plece. Masér stojí vždy na opačnej strane masírovanej časti hlavy. Hnetenie smeruje od čela cez temeno a záhlavie raz na jedno, potom na druhé plece.</p>
 </div>
 <div class="block block-text" id="p1725-p1745" tabindex="-1">
 <p><em>2. Masáž klenby lebky</em> robíme bruškami 2. – 5. prsta obidvoch rúk, ktoré sú položené proti sebe vo vzdialenosti 1 – 2 cm. Prsty sú mierne pritiahnuté a ohnuté (vo všetkých medzičlánkových kĺboch). Prstami robíme protismerný krúživý pohyb, ktorým postupuje od čela k záhlaviu. Hmat saa robí na každej strane vlasatej časti lebky v dvoch smeroch, pričom posledný smer robíme v strede lebky. Ruky premiestňujeme tak, že ruku, ktorá je bližšie k čelu, prikladáme k prstom druhej ruky a tú posunieme smerom k záhlaviu o 1 – 2 cm. Potom sa prsty obidvoch rúk priblížia k sebe, a tým utvoria riasu, ktorú protismerným pohybom brušiek prstov premasírujeme. Masér stojí na opačnej strane masírovanej časti lebky. Miernym úklonom umožňuje masírovanému, aby si oprel hlavu o jeho hrudník. Masér dbá, aby poloha hlavy masírovaného nevyvolávala bolesť a bola pohodlná.</p>
-<p><em><strong>Tepanie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Tepanie</strong></em></h3>
 <p><em>Bubnovanie končekmi prstov</em> robíme vystretými alebo mierne ohnutými prstami (vo všetkých kĺboch) v smere od čela k záhlaviu. Bubnovanie robíme najprv obidvoma rukami súčasne nad ušami, potom o niečo vyššie a napokon premasírujeme stred lebky. Hmat trvá asi 30 sekúnd.</p>
-<p><em><strong>Chvenie</strong></em></p>
+<h3 class="lesson-label"><em><strong>Chvenie</strong></em></h3>
 </div>
 <div class="block block-text" id="p1725-p1749" tabindex="-1">
 <ol class="word-list"><li><span class="list-label">1.</span> pozdĺžne krčenie a naťahovanie kože</li><li><span class="list-label">2.</span> priečne krčenie a naťahovanie kože</li></ol>
@@ -1816,8 +2076,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-text" id="p1725-p1751" tabindex="-1">
 <ul class="word-list"><li><span class="list-label">•</span> robíme obidvoma rukami s odtiahnutými palcami priloženými na hlavu. Ruky sú od seba vzdialené a šírku necelej dlane. Kožnú riasu krčíme a naťahujeme radiálnymi okrajmi rúk tak, že trhnutím rukami 2-krát k sebe pokrčíme a raz natiahneme kožu na hlave. Postupujeme od čela k záhlaviu a potom od jedného ucha k druhému cez temeno hlavy. Pri pozdĺžnom smere hmatu masér stojí pri boku maskovaného, pri priečnom smere hmatu stojí za maskovaným.</li></ul>
 </div>
-<section class="review" aria-labelledby="p1725-review">
-<h3 id="p1725-review">Otázky na zopakovanie</h3>
+<section class="review" id="p1725-review" aria-labelledby="p1725-review-heading">
+<h3 id="p1725-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h3>
 <p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <details class="question" id="p1725-otazka-1"><summary data-search-title>Kedy sa zostava hlavy vykonáva v rámci celkovej masáže a v akej polohe je pacient?</summary><div class="answer"><p>Zostava sa vykonáva len na predpis. Pacient sedí na stoličke.</p></div></details>
 <details class="question" id="p1725-otazka-2"><summary data-search-title>Ktoré skupiny hmatov text pri zostave hlavy vynecháva?</summary><div class="answer"><p>Trenie, vytieranie a roztieranie.</p></div></details>
@@ -1832,47 +2092,74 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     </main>
   </div>
 
-  <dialog id="search-dialog" aria-labelledby="search-title">
-    <div class="search-panel">
-      <div class="search-heading">
-        <h2 id="search-title">Hľadať v učebnici</h2>
-        <form method="dialog">
-          <button type="submit" class="tool-button close-search">Zavrieť</button>
-        </form>
-      </div>
-      <label class="sr-only" for="search">Hľadaný výraz</label>
-      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
-      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
-      <ol class="search-results" id="search-results"></ol>
-      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+<dialog id="search-dialog" aria-labelledby="search-title">
+  <div class="search-panel">
+    <div class="search-heading">
+      <h2 id="search-title">Hľadať v učebnici</h2>
+      <form method="dialog">
+        <button type="submit" class="tool-button close-search">Zavrieť</button>
+      </form>
     </div>
-  </dialog>
+    <label class="sr-only" for="search">Hľadaný výraz</label>
+    <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+    <fieldset class="search-filters">
+      <legend class="sr-only">Filtre vyhľadávania</legend>
+      <label class="search-filter-year">Ročník
+        <select id="search-year">
+          <option value="">Všetky ročníky</option>
+          <option value="1">1. ročník</option>
+          <option value="2">2. ročník</option>
+          <option value="3">3. ročník</option>
+          <option value="4">4. ročník</option>
+          <option value="0">Podklady a literatúra</option>
+        </select>
+      </label>
+      <label class="search-filter-chapter">Kapitola
+        <select id="search-chapter" disabled>
+          <option value="">Všetky kapitoly</option>
+        </select>
+      </label>
+      <label class="search-filter-type">Typ výsledku
+        <select id="search-type">
+          <option value="">Všetky typy</option>
+          <option value="text">Text učiva</option>
+          <option value="question">Otázky na zopakovanie</option>
+          <option value="term">Slovník pojmov</option>
+          <option value="table">Tabuľky</option>
+          <option value="figure">Obrázky</option>
+          <option value="heading">Názvy kapitol a častí</option>
+        </select>
+      </label>
+    </fieldset>
+    <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+    <ol class="search-results" id="search-results" aria-label="Výsledky vyhľadávania"></ol>
+    <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    <button type="button" id="retry-search" class="tool-button" hidden>Znova načítať vyhľadávanie</button>
+  </div>
+</dialog>
   <script>
 (() => {
-  const doc = document.documentElement;
   const dialog = document.querySelector('#search-dialog');
-  const searchButton = document.querySelector('[data-open-search]');
-  const searchInput = document.querySelector('#search');
-  const searchStatus = document.querySelector('#search-status');
-  const searchResults = document.querySelector('#search-results');
-  const showMore = document.querySelector('#show-more');
   const topbar = document.querySelector('.topbar');
   const mobileContents = document.querySelector('#mobile-contents');
   const mobileSummary = mobileContents.querySelector('summary');
-  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const chapterLinks = [...document.querySelectorAll('.nav-scroll a[href^="#"]')];
   const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
-  const normalize = value => value.normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLocaleLowerCase('sk')
-    .replace(/\s+/g, ' ')
-    .trim();
-
+  const intro = document.querySelector('#kapitola-1');
+  const glossary = document.querySelector('#glossary');
+  const introMenus = [...document.querySelectorAll('[data-intro-nav]')];
+  const reviewLinks = [...document.querySelectorAll('[data-current-review]')];
+  const defaultReview = reviewLinks[0]?.getAttribute('href');
+  const years = [...document.querySelectorAll('.year-section')];
+  const yearLinks = [...document.querySelectorAll('.year-nav a, .nav-book .nav-years a[href^="#"]')];
   function targetFrom(hash) {
     return document.getElementById(hash.slice(1));
   }
 
   function focusTarget(target) {
-    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    const anchor = target.querySelector(
+      ':scope > [data-search-title], :scope > h2, :scope > .lesson-heading > h2, :scope > .lesson-heading > h3'
+    ) || target;
     anchor.focus({ preventScroll: true });
     return anchor;
   }
@@ -1893,6 +2180,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     const fromSearch = !!link.closest('#search-dialog');
     if (fromSearch) dialog.close();
     if (mobileContents.open) mobileContents.open = false;
+    selectYear(link.hash);
     if (location.hash !== link.hash) history.pushState(null, '', link.hash);
     document.querySelector('[data-found]')?.removeAttribute('data-found');
     goTo(target, fromSearch);
@@ -1917,10 +2205,28 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     target.scrollIntoView({ block: 'start' });
   }
 
-  window.addEventListener('hashchange', openLinkedQuestion);
-  openLinkedQuestion();
-  const initialTarget = targetFrom(location.hash);
-  if (initialTarget) focusTarget(initialTarget);
+  function selectYear(hash) {
+    if (!years.length) return;
+    const year = years.find(section => '#' + section.id === hash);
+    if (!year && hash !== '#kapitoly' && hash !== '') return;
+    for (const section of years) section.hidden = !!year && section !== year;
+    for (const link of yearLinks) {
+      if (link.hash === (year ? hash : '#kapitoly')) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    return year;
+  }
+
+  function syncFragment() {
+    const year = selectYear(location.hash);
+    if (year) year.scrollIntoView({ block: 'start' });
+    openLinkedQuestion();
+    const target = targetFrom(location.hash);
+    if (target) focusTarget(target);
+  }
+
+  window.addEventListener('hashchange', syncFragment);
+  syncFragment();
 
   let navigationFrame = null;
   let activeSection = null;
@@ -1930,14 +2236,24 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     const line = topbar.getBoundingClientRect().bottom + 56;
     let active = null;
     for (const section of sections) {
-      if (section.getBoundingClientRect().top > line) break;
-      active = section;
+      const bounds = section.getBoundingClientRect();
+      if (bounds.top > line) break;
+      if (bounds.bottom >= line) active = section;
+    }
+    if (intro) {
+      const introStarted = intro.getBoundingClientRect().top <= line;
+      const readingIntro = introStarted && glossary.getBoundingClientRect().top > line;
+      for (const menu of introMenus) menu.hidden = !readingIntro;
     }
     if (activeSection === active) return;
     activeSection = active;
     for (const link of chapterLinks) {
       if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
+    }
+    const href = active?.dataset.review || defaultReview;
+    for (const link of reviewLinks) {
+      if (href) link.setAttribute('href', href);
     }
   }
 
@@ -1947,166 +2263,396 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 
   window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
   window.addEventListener('resize', scheduleCurrentSection);
+  mobileContents.addEventListener('toggle', () => {
+    if (!mobileContents.open) return;
+    markCurrentSection();
+    const pane = mobileContents.querySelector('.nav-scroll');
+    const current = pane.querySelector('[aria-current="location"]');
+    if (!current) return;
+    const scrollArea = pane.scrollHeight > pane.clientHeight ? pane : pane.closest('.mobile-nav');
+    const paneBounds = scrollArea.getBoundingClientRect();
+    const linkBounds = current.getBoundingClientRect();
+    if (linkBounds.top < paneBounds.top || linkBounds.bottom > paneBounds.bottom) {
+      scrollArea.scrollTop += linkBounds.top - paneBounds.top - (scrollArea.clientHeight - linkBounds.height) / 2;
+    }
+  });
   scheduleCurrentSection();
 
-  if (typeof dialog.showModal !== 'function') return;
+})();
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const trigger = document.querySelector('[data-open-search]');
+  if (!trigger || typeof dialog?.showModal !== 'function') return;
 
-  const pageSize = 24;
+  const queryField = dialog.querySelector('#search');
+  const yearField = dialog.querySelector('#search-year');
+  const chapterField = dialog.querySelector('#search-chapter');
+  const typeField = dialog.querySelector('#search-type');
+  const status = dialog.querySelector('#search-status');
+  const results = dialog.querySelector('#search-results');
+  const moreButton = dialog.querySelector('#show-more');
+  const retryButton = dialog.querySelector('#retry-search');
+  const pageSize = 20;
+  const types = {
+    chapter: 'Kapitola', lesson: 'Časť kapitoly', term: 'Pojem', text: 'Učivo',
+    question: 'Otázka na zopakovanie', table: 'Tabuľka', figure: 'Obrázok',
+  };
+  const relevance = { chapter: -5, lesson: -8, term: 11, text: 10, question: 3, table: 5, figure: 1 };
+  const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '')
+    .toLocaleLowerCase('sk').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const hasWord = (text, word) => ` ${text} `.includes(` ${word} `);
+  let chapters = [];
   let entries;
-  let loading = false;
-  let searchError = false;
-  let lastQuery = undefined;
-  let hits = [];
+  let loadState = 'idle';
+  let matches = [];
   let drawn = 0;
+  let pendingFrame = 0;
 
-  function loadSearch() {
-    if (entries || loading) return;
-    loading = true;
-    searchError = false;
-    const indexScript = document.createElement('script');
-    function fail() {
-      loading = false;
-      searchError = true;
-      indexScript.remove();
-      renderSearch();
+  function updateChapterOptions() {
+    const selected = chapterField.value;
+    const year = yearField.value;
+    const options = [new Option('Všetky kapitoly', '')];
+    for (const chapter of chapters) {
+      if (!year || Number(year) === chapter.year) {
+        options.push(new Option(chapter.title, chapter.id));
+      }
     }
-    indexScript.src = doc.dataset.searchSrc;
-    indexScript.onerror = fail;
-    indexScript.onload = () => {
-      if (!Array.isArray(window.fytSearchIndex)) {
+    chapterField.replaceChildren(...options);
+    if (options.some(option => option.value === selected)) chapterField.value = selected;
+    chapterField.disabled = !chapters.length;
+  }
+
+  function loadIndex() {
+    if (entries || loadState === 'loading') return;
+    loadState = 'loading';
+    retryButton.hidden = true;
+    const script = document.createElement('script');
+    function fail() {
+      script.remove();
+      loadState = 'error';
+      render();
+    }
+    script.src = doc.dataset.searchSrc;
+    script.onerror = fail;
+    script.onload = () => {
+      const index = window.fytSearchIndex;
+      if (!Array.isArray(index?.chapters) || !Array.isArray(index?.entries)) {
         fail();
         return;
       }
-      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
-        page, id, title, text, kind, context,
-        titleKey: normalize(title),
-        textKey: normalize(title + ' ' + text + ' ' + aliases),
-      }));
+      chapters = index.chapters;
+      const byId = new Map(chapters.map(chapter => [chapter.id, chapter]));
+      entries = index.entries.map(([chapterId, id, type, title, parts, lesson, aliases, context = '']) => {
+        const titleKey = normalize(title);
+        const partKeys = parts.map(normalize);
+        const aliasKeys = aliases.map(normalize);
+        const contextTitle = title || lesson || byId.get(chapterId).title;
+        return {
+          id, type, title: contextTitle, lesson, parts, aliases, titleKey, partKeys, aliasKeys, context,
+          chapter: byId.get(chapterId),
+          key: [titleKey, ...partKeys, ...aliasKeys].join(' '),
+        };
+      });
       delete window.fytSearchIndex;
-      loading = false;
-      renderSearch();
+      script.remove();
+      loadState = 'ready';
+      updateChapterOptions();
+      render();
     };
-    document.head.append(indexScript);
+    document.head.append(script);
   }
 
-  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+  function score(entry, query, words) {
+    if (!words.every(word => entry.key.includes(word))) return -1;
+    const heading = entry.type === 'chapter' || entry.type === 'lesson';
+    const weight = relevance[entry.type];
+    const exactAlias = entry.aliasKeys.includes(query);
+    const titlePhrase = hasWord(entry.titleKey, query);
+    if (entry.titleKey === query) return (heading ? 105 : 130) + weight;
+    if (exactAlias) return 124 + weight;
 
-  function rank(entry, query, words) {
-    if (!words.every(word => entry.textKey.includes(word))) return -1;
-    const weight = kindWeights[entry.kind];
-    if (entry.kind !== 'passage') {
-      if (entry.titleKey === query) return 40 + weight;
-      if (entry.titleKey.startsWith(query)) return 30 + weight;
-      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
-    }
-    if (entry.textKey.includes(query)) return 10 + weight;
-    return weight;
+    const fullPassage = entry.partKeys.some(key => hasWord(key, query));
+    const partialPassage = entry.partKeys.some(key => key.includes(query));
+    if (fullPassage) return (titlePhrase ? 108 : 91) + weight;
+    if (titlePhrase) return (heading ? 83 : 102) + weight;
+    if (partialPassage) return 75 + weight;
+    if (entry.titleKey.includes(query)) return (heading ? 61 : 75) + weight;
+    const bestPart = entry.partKeys.some(key => words.every(word => key.includes(word)));
+    const allTitle = words.every(word => entry.titleKey.includes(word));
+    if (bestPart || allTitle) return 58 + weight;
+    return 40 + weight;
   }
 
-  function excerpt(text, query) {
-    const key = normalize(text);
-    const exact = key.indexOf(query);
-    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
-    const start = Math.max(0, hit - 34);
-    const end = Math.min(text.length, start + 140);
-    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
-  }
-
-  function drawNextPage(query) {
-    const end = Math.min(drawn + pageSize, hits.length);
-    const fragment = document.createDocumentFragment();
-    for (const { entry } of hits.slice(drawn, end)) {
-      const row = document.createElement('li');
-      const link = document.createElement('a');
-      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
-      link.href = path + '#' + entry.id;
-      const type = document.createElement('span');
-      type.className = 'result-type';
-      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
-      const title = document.createElement('strong');
-      title.className = 'result-title';
-      title.textContent = entry.title;
-      link.append(type, title);
-      if (entry.text) {
-        const snippet = document.createElement('span');
-        snippet.className = 'result-snippet';
-        snippet.textContent = excerpt(entry.text, query);
-        link.append(snippet);
+  // Keep the original display positions while matching with the same folding
+  // as the index so diacritics and punctuation don't shift highlighted text.
+  function mappedText(text) {
+    let key = '';
+    let offset = 0;
+    const intervals = [];
+    for (const char of text) {
+      const folded = normalize(char);
+      if (folded) {
+        key += folded;
+        for (let i = 0; i < folded.length; i++) intervals.push([offset, offset + char.length]);
+      } else if (/\p{M}/u.test(char) && intervals.length) {
+        intervals.at(-1)[1] = offset + char.length;
+      } else if (key && !key.endsWith(' ')) {
+        key += ' ';
+        intervals.push([offset, offset + char.length]);
       }
-      row.append(link);
-      fragment.append(row);
+      offset += char.length;
     }
-    searchResults.append(fragment);
-    drawn = end;
-    showMore.hidden = drawn === hits.length;
-    searchStatus.textContent = hits.length
-      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
-      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+    return { key, intervals };
   }
 
-  function renderSearch() {
-    const query = normalize(searchInput.value);
-    if (lastQuery === query) return;
-    searchResults.replaceChildren();
-    showMore.hidden = true;
+  function highlight(element, text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const needles = key.includes(query) ? [query, ...words.filter(word => word !== query)] : words;
+    const ranges = [];
+    for (const needle of needles) {
+      let hit = key.indexOf(needle);
+      while (hit !== -1) {
+        ranges.push([intervals[hit][0], intervals[hit + needle.length - 1][1]]);
+        hit = key.indexOf(needle, hit + needle.length);
+      }
+    }
+    ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+    const combined = [];
+    for (const range of ranges) {
+      const last = combined.at(-1);
+      if (last && last[1] >= range[0]) last[1] = Math.max(last[1], range[1]);
+      else combined.push(range);
+    }
+    let cursor = 0;
+    for (const [start, end] of combined) {
+      element.append(text.slice(cursor, start));
+      const mark = document.createElement('mark');
+      mark.textContent = text.slice(start, end);
+      element.append(mark);
+      cursor = end;
+    }
+    element.append(text.slice(cursor));
+  }
+
+  function cutSnippet(text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const exact = key.indexOf(query);
+    const partial = words.map(word => key.indexOf(word)).filter(index => index >= 0);
+    const position = exact >= 0 ? exact : partial.length ? Math.min(...partial) : 0;
+    const limit = 156;
+    if (text.length <= limit) return text;
+    const startHint = Math.max(0, intervals[position][0] - 42);
+    const nextGap = text.indexOf(' ', startHint);
+    const start = startHint && nextGap >= 0 && nextGap < intervals[position][0] ? nextGap + 1 : startHint;
+    const endHint = start + limit;
+    const previousGap = text.lastIndexOf(' ', endHint);
+    const end = endHint < text.length && previousGap > endHint - 24 ? previousGap : endHint;
+    return (start ? '…' : '') + text.slice(start, end).trim() + (end < text.length ? '…' : '');
+  }
+
+  function chooseExcerpt(entry, query, words) {
+    const title = normalize(entry.title);
+    if (hasWord(title, query)) {
+      const context = entry.parts.find(part => part.length >= 45 && normalize(part) !== title) || entry.context;
+      if (context) return cutSnippet(context, query, words);
+    }
+    let selected = '';
+    let bestScore = -1;
+    for (let index = 0; index < entry.parts.length; index++) {
+      const candidate = entry.parts[index];
+      const key = entry.partKeys[index];
+      if (!key || key === title) continue;
+      const matches = words.filter(word => key.includes(word)).length;
+      const whole = words.filter(word => hasWord(key, word)).length;
+      const phrase = key.includes(query) ? 18 : 0;
+      const context = Math.min(candidate.length, 100) / 25;
+      const rating = matches * 8 + whole * 2 + phrase + context;
+      if (rating > bestScore) {
+        selected = candidate;
+        bestScore = rating;
+      }
+    }
+    const excerpt = selected.length >= 45 ? selected : entry.context || selected;
+    return excerpt ? cutSnippet(excerpt, query, words) : '';
+  }
+
+  function displayTrail(entry) {
+    const title = normalize(entry.title);
+    const yearLabel = entry.chapter.year ? `${entry.chapter.year}. ročník` : 'Podklady a literatúra';
+    const parts = [entry.chapter.title, entry.lesson];
+    const trail = [yearLabel];
+    const included = new Set([title, normalize(yearLabel)]);
+    for (const label of parts) {
+      const key = normalize(label);
+      if (key && !included.has(key)) {
+        included.add(key);
+        trail.push(label);
+      }
+    }
+    return trail.join(' / ');
+  }
+
+  function resultRow(entry, query, words) {
+    const row = document.createElement('li');
+    const link = document.createElement('a');
+    const page = entry.type === 'term' ? 'index.html' : entry.chapter.page;
+    link.href = (page === doc.dataset.page ? '' : doc.dataset.root + page) + '#' + entry.id;
+
+    const meta = document.createElement('span');
+    meta.className = 'search-result-meta';
+    const type = document.createElement('span');
+    type.className = 'result-type';
+    type.textContent = types[entry.type];
+    const trail = document.createElement('span');
+    trail.textContent = displayTrail(entry);
+    meta.append(type, trail);
+
+    const title = document.createElement('strong');
+    title.className = 'result-title';
+    highlight(title, entry.title, query, words);
+    link.append(meta, title);
+    const aliasIndex = entry.aliasKeys.findIndex(key => key.includes(query));
+    const matchingAlias = aliasIndex >= 0 && !normalize(entry.title).includes(query);
+    const excerpt = chooseExcerpt(entry, query, words);
+    if (matchingAlias || excerpt) {
+      const snippet = document.createElement('span');
+      snippet.className = 'result-snippet';
+      if (matchingAlias) {
+        snippet.append('Súvisiaci výraz: ');
+        highlight(snippet, entry.aliases[aliasIndex], query, words);
+        if (excerpt) snippet.append(' · ');
+      }
+      if (excerpt) highlight(snippet, excerpt, query, words);
+      link.append(snippet);
+    }
+    row.append(link);
+    return row;
+  }
+
+  function drawPage(query, words) {
+    const end = Math.min(drawn + pageSize, matches.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of matches.slice(drawn, end)) fragment.append(resultRow(entry, query, words));
+    results.append(fragment);
+    drawn = end;
+    moreButton.hidden = drawn === matches.length;
+    status.textContent = matches.length
+      ? `Počet výsledkov: ${matches.length}${drawn < matches.length ? ` · zobrazených ${drawn}` : ''}`
+      : 'Žiadne výsledky. Skús iný tvar slova alebo uprav filtre.';
+  }
+
+  function render() {
+    if (pendingFrame) cancelAnimationFrame(pendingFrame);
+    pendingFrame = 0;
     drawn = 0;
+    matches = [];
+    results.replaceChildren();
+    moreButton.hidden = true;
+    retryButton.hidden = loadState !== 'error';
+    if (loadState === 'error') {
+      status.textContent = 'Vyhľadávanie sa nenačítalo.';
+      return;
+    }
+    const query = normalize(queryField.value);
     if (query.length < 2) {
-      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      status.textContent = 'Zadaj aspoň dva znaky.';
       return;
     }
     if (!entries) {
-      searchStatus.textContent = searchError
-        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
-        : 'Načítavam vyhľadávanie…';
+      status.textContent = 'Načítavam vyhľadávanie…';
       return;
     }
-    lastQuery = query;
     const words = query.split(' ');
-    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
-      .filter(hit => hit.rank >= 0)
-      .sort((a, b) => b.rank - a.rank);
-    drawNextPage(query);
-  }
-
-  function updateSearchViewport() {
-    const viewport = window.visualViewport;
-    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
-  }
-
-  searchButton.hidden = false;
-  searchButton.addEventListener('click', () => {
-    mobileContents.open = false;
-    updateSearchViewport();
-    dialog.showModal();
-    searchInput.focus();
-    searchInput.select();
-    loadSearch();
-    renderSearch();
-  });
-  window.visualViewport?.addEventListener('resize', updateSearchViewport);
-  searchInput.addEventListener('input', () => {
-    lastQuery = undefined;
-    renderSearch();
-  });
-  searchInput.addEventListener('keydown', event => {
-    if (event.key === 'Enter' && !event.isComposing) {
-      event.preventDefault();
-      searchResults.querySelector('a')?.click();
+    const year = yearField.value;
+    const chapter = chapterField.value;
+    const type = typeField.value;
+    for (const entry of entries) {
+      if (chapter && entry.chapter.id !== chapter) continue;
+      if (year && entry.chapter.year !== Number(year)) continue;
+      const group = entry.type === 'chapter' || entry.type === 'lesson' ? 'heading' : entry.type;
+      if (type && group !== type) continue;
+      const rank = score(entry, query, words);
+      if (rank >= 0) matches.push({ entry, rank });
     }
+    matches.sort((a, b) => b.rank - a.rank);
+    drawPage(query, words);
+  }
+
+  function scheduleRender() {
+    if (!pendingFrame) pendingFrame = requestAnimationFrame(render);
+  }
+
+  function fitViewport() {
+    if (window.visualViewport) {
+      dialog.style.setProperty('--visual-height', `${window.visualViewport.height}px`);
+    }
+  }
+
+  trigger.hidden = false;
+  trigger.addEventListener('click', () => {
+    const mobileContents = document.querySelector('#mobile-contents');
+    if (mobileContents?.open) mobileContents.open = false;
+    fitViewport();
+    trigger.focus({ preventScroll: true });
+    dialog.showModal();
+    queryField.focus();
+    queryField.select();
+    loadIndex();
+    render();
   });
-  showMore.addEventListener('click', () => {
-    const previouslyDrawn = drawn;
-    drawNextPage(lastQuery);
-    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
-  });
+  window.visualViewport?.addEventListener('resize', fitViewport);
   dialog.addEventListener('click', event => {
     if (event.target === dialog) dialog.close();
   });
   dialog.addEventListener('keydown', event => {
-    if (event.key === 'Escape') {
+    if (event.key === 'Escape' && !event.isComposing) {
       event.preventDefault();
       dialog.close();
     }
+  });
+  retryButton.addEventListener('click', () => {
+    loadIndex();
+    queryField.focus();
+    render();
+  });
+  yearField.addEventListener('change', () => {
+    updateChapterOptions();
+    render();
+  });
+  chapterField.addEventListener('change', render);
+  typeField.addEventListener('change', render);
+  queryField.addEventListener('input', event => {
+    if (!event.isComposing) scheduleRender();
+  });
+  queryField.addEventListener('compositionend', scheduleRender);
+  queryField.addEventListener('keydown', event => {
+    if (event.isComposing || (event.key !== 'Enter' && event.key !== 'ArrowDown')) return;
+    if (pendingFrame) render();
+    const first = results.querySelector('a');
+    if (!first) return;
+    event.preventDefault();
+    if (event.key === 'Enter') first.click();
+    else first.focus();
+  });
+  results.addEventListener('keydown', event => {
+    const link = event.target.closest('a');
+    if (!link || (event.key !== 'ArrowDown' && event.key !== 'ArrowUp')) return;
+    const row = link.closest('li');
+    const next = event.key === 'ArrowDown'
+      ? row.nextElementSibling?.querySelector('a')
+      : row.previousElementSibling?.querySelector('a') || queryField;
+    if (next) {
+      event.preventDefault();
+      next.focus();
+    }
+  });
+  moreButton.addEventListener('click', () => {
+    if (pendingFrame) render();
+    const firstNew = drawn;
+    const query = normalize(queryField.value);
+    drawPage(query, query.split(' '));
+    results.children[firstNew]?.querySelector('a')?.focus();
   });
 })();
   </script>
