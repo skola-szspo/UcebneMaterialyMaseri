@@ -1,0 +1,52 @@
+web/aplikacia/podpora.html
+  s_a400b8f59761cf::t_892fdf25cc49d7 1-13,15
+  s_a400b8f59761cf::t_1fec23978414de 14
+aplikacia/ochrana-sukromia.html
+  s_a400b8f59761cf::t_35c1d4d02045b5 1-1311,1313-1316,1318-2066
+  s_a400b8f59761cf::t_e09d803c74f23e 1312,1317
+web/aplikacia/ochrana-sukromia.html
+  s_a400b8f59761cf::t_892fdf25cc49d7 1-31,33-36,38
+  s_a400b8f59761cf::t_275f0b009e7b49 32,37
+index.html
+  s_a400b8f59761cf::t_35c1d4d02045b5 1215-1261,1290
+aplikacia/podpora.html
+  s_a400b8f59761cf::t_35c1d4d02045b5 1-2043
+scripts/build.py
+  s_a400b8f59761cf::t_94c38bd8da5500 13,374-378,396,399,515-526,553,557
+web/aplikacia/index.html
+  s_a400b8f59761cf::t_1fec23978414de 5,23
+  s_a400b8f59761cf::t_892fdf25cc49d7 1-4,6-22,24
+scripts/library_pages.py
+  s_a400b8f59761cf::t_94c38bd8da5500 6-12,94-101,110
+aplikacia/index.html
+  s_a400b8f59761cf::t_35c1d4d02045b5 1-2052
+ios/package-web.sh
+  s_a400b8f59761cf::t_94c38bd8da5500 20,22,31,37-38
+ios/Ucebnice.xcodeproj/project.pbxproj
+  s_a400b8f59761cf::t_94c38bd8da5500 145
+ios/Ucebnice/TextbookView.swift
+  s_a400b8f59761cf::t_892fdf25cc49d7 141
+README.md
+  s_a400b8f59761cf::t_1fec23978414de 9,25
+web/index.template.html
+  s_a400b8f59761cf::t_94c38bd8da5500 22,36
+web/app-info.css
+  s_a400b8f59761cf::t_892fdf25cc49d7 1-42,44-47
+  s_a400b8f59761cf::t_1fec23978414de 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6cf6f254e3b051a99cb5bab666c02c24f4c2abdc",
+  "prompts": {},
+  "sessions": {
+    "s_a400b8f59761cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a260ac-3e28-7201-8561-693eb489d51a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Michal Kovacik <michal.kovacik@telekom.com>"
+    }
+  }
+}
