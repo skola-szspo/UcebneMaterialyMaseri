@@ -1,0 +1,245 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		700000000000000000000001 /* UcebniceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000011 /* UcebniceApp.swift */; };
+		700000000000000000000002 /* TextbookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000012 /* TextbookView.swift */; };
+		700000000000000000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000013 /* Assets.xcassets */; };
+		700000000000000000000004 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000016 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		700000000000000000000011 /* UcebniceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UcebniceApp.swift; sourceTree = "<group>"; };
+		700000000000000000000012 /* TextbookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextbookView.swift; sourceTree = "<group>"; };
+		700000000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		700000000000000000000014 /* Ucebnice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ucebnice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		700000000000000000000015 /* package-web.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "package-web.sh"; sourceTree = "<group>"; };
+		700000000000000000000016 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		700000000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		700000000000000000000031 = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000032 /* Ucebnice */,
+				700000000000000000000015 /* package-web.sh */,
+				700000000000000000000033 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		700000000000000000000032 /* Ucebnice */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000011 /* UcebniceApp.swift */,
+				700000000000000000000012 /* TextbookView.swift */,
+				700000000000000000000013 /* Assets.xcassets */,
+				700000000000000000000016 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Ucebnice;
+			sourceTree = "<group>";
+		};
+		700000000000000000000033 /* Products */ = {
+			isa = PBXGroup;
+			children = (700000000000000000000014 /* Ucebnice.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		700000000000000000000041 /* Ucebnice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000082 /* Build configuration list for PBXNativeTarget "Ucebnice" */;
+			buildPhases = (
+				700000000000000000000022 /* Sources */,
+				700000000000000000000021 /* Frameworks */,
+				700000000000000000000023 /* Resources */,
+				700000000000000000000024 /* Package the offline textbook */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Ucebnice;
+			productName = Ucebnice;
+			productReference = 700000000000000000000014 /* Ucebnice.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		700000000000000000000051 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					700000000000000000000041 = {CreatedOnToolsVersion = 15.0; };
+				};
+			};
+			buildConfigurationList = 700000000000000000000081 /* Build configuration list for PBXProject "Ucebnice" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = sk;
+			hasScannedForEncodings = 0;
+			knownRegions = (sk, en, Base);
+			mainGroup = 700000000000000000000031;
+			productRefGroup = 700000000000000000000033 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (700000000000000000000041 /* Ucebnice */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		700000000000000000000023 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				700000000000000000000003 /* Assets.xcassets in Resources */,
+				700000000000000000000004 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		700000000000000000000024 /* Package the offline textbook */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = (
+				"$(PROJECT_DIR)/package-web.sh",
+				"$(PROJECT_DIR)/../index.html",
+				"$(PROJECT_DIR)/../vyhladavanie.js",
+				"$(PROJECT_DIR)/../predmety",
+				"$(PROJECT_DIR)/../kapitoly",
+				"$(PROJECT_DIR)/../assets",
+			);
+			name = "Package the offline textbook";
+			outputPaths = ("$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Textbook",);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "exec /bin/bash \"${SCRIPT_INPUT_FILE_0}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		700000000000000000000022 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				700000000000000000000001 /* UcebniceApp.swift in Sources */,
+				700000000000000000000002 /* TextbookView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		700000000000000000000071 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		700000000000000000000072 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		700000000000000000000073 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SZS Maser";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sk.szspo.ucebnice;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		700000000000000000000074 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SZS Maser";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sk.szspo.ucebnice;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700000000000000000000081 /* Build configuration list for PBXProject "Ucebnice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (700000000000000000000071 /* Debug */, 700000000000000000000072 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000082 /* Build configuration list for PBXNativeTarget "Ucebnice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (700000000000000000000073 /* Debug */, 700000000000000000000074 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 700000000000000000000051 /* Project object */;
+}
