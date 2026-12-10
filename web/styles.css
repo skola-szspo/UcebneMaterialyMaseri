@@ -120,8 +120,20 @@ img { max-width: 100%; }
   font-weight: 700;
 }
 .tool-button:hover, .mobile-contents[open] > summary { background: var(--wash); }
-.topbar .tool-button { border-color: transparent; background: transparent; }
+.topbar .tool-button { border-color: var(--line); background: var(--white); }
 .topbar .tool-button:hover, .topbar .mobile-contents[open] > summary { background: var(--wash); }
+.mobile-contents summary:has(.menu-section:not([hidden])) {
+  display: inline-grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0;
+  line-height: 1.15;
+}
+.menu-section {
+  color: var(--accent);
+  font-size: .72rem;
+  font-weight: 650;
+}
 .search-icon {
   position: relative;
   width: .85rem;
@@ -368,7 +380,6 @@ figcaption {
 }
 
 .nav-book { flex: 0 0 auto; }
-[data-view="chapter"] .nav-book { margin-block-start: 1rem; padding-block-start: .65rem; border-block-start: 1px solid var(--line); }
 .nav-home { font-weight: 750; }
 .chapter-nav .nav-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
 .chapter-nav .nav-years li { margin: 0; }

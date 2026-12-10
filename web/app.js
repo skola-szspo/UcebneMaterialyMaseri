@@ -3,6 +3,8 @@
   const topbar = document.querySelector('.topbar');
   const mobileContents = document.querySelector('#mobile-contents');
   const mobileSummary = mobileContents.querySelector('summary');
+  const menuSection = mobileSummary.querySelector('[data-current-section]');
+  const outlines = [...document.querySelectorAll('[data-topic-outline]')];
   const chapterLinks = [...document.querySelectorAll('.nav-scroll a[href^="#"]')];
   const topics = [...document.querySelectorAll('.lesson')];
   const panels = [...document.querySelectorAll('[data-chapter-section]')];
@@ -22,10 +24,13 @@
     if (!panel || panel === activePanel) return;
     activePanel = panel;
     for (const candidate of panels) candidate.hidden = candidate !== panel;
+    for (const outline of outlines) outline.hidden = outline.dataset.topicOutline !== panel.id;
     for (const link of panelLinks) {
       if (link.hash === '#' + panel.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
+    menuSection.textContent = panelNav.querySelector('[aria-current]').textContent;
+    menuSection.hidden = false;
     scheduleCurrentTopic();
   }
 
@@ -97,7 +102,7 @@
     }
     const topicId = active?.dataset.originalLesson || active?.id;
     for (const link of chapterLinks) {
-      if (link.hash === '#' + topicId) link.setAttribute('aria-current', 'location');
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
     const topicReview = active?.dataset.review;

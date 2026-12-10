@@ -1,7 +1,7 @@
 """Organize teaching chapters by purpose, retaining their original source text and links."""
 
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from html import escape
 
 from lesson_presentation import note_kind
@@ -150,11 +150,14 @@ def prepare_section_blocks(lessons):
         lesson["blocks"] = prepared
 
 
-def heading_text(meta, lesson, short=False):
-    title = (lesson.get("shortTitle") or lesson["title"]) if short else lesson["title"]
-    number = f'{meta["number"]}.{lesson["number"]}' if meta.get("number") and lesson.get("number") else ""
+def lesson_number(meta, lesson):
+    return f'{meta["number"]}.{lesson["number"]}' if meta.get("number") and lesson.get("number") else ""
+
+
+def heading_text(meta, lesson):
+    number = lesson_number(meta, lesson)
     label = f'<span class="lesson-index">{escape(number)}</span> ' if number else ""
-    return label + escape(title)
+    return label + escape(lesson["title"])
 
 
 def topic_map(lessons, reviews):
@@ -192,16 +195,30 @@ def contextual_id(topic, category):
     return lesson_id if topic["canonical"] == category else f'{category}-{lesson_id}'
 
 
-def topic_links(meta, topics, category):
+def outline_titles(topics):
+    titles = [topic["lesson"].get("shortTitle") or topic["lesson"]["title"] for topic in topics]
+    parts = [title.partition(" – ") for title in titles]
+    prefixes = Counter(prefix for prefix, separator, suffix in parts if separator and suffix)
+    shortened = [
+        suffix[:1].upper() + suffix[1:] if suffix and prefixes[prefix] >= 3 else title
+        for title, (prefix, _, suffix) in zip(titles, parts)
+    ]
+    occurrences = Counter(title.casefold() for title in shortened)
+    return [label if occurrences[label.casefold()] == 1 else title for title, label in zip(titles, shortened)]
+
+
+def topic_links(meta, topics, category, nested=False):
     rows = []
-    for topic in topics:
+    for topic, title in zip(topics, outline_titles(topics)):
         if category not in topic["available"]:
             continue
-        items = topic_links(meta, topic["children"], category)
+        items = topic_links(meta, topic["children"], category, nested=True)
         link = escape(contextual_id(topic, category))
-        label = heading_text(meta, topic["lesson"], short=True)
-        rows.append(f'<li><a href="#{link}">{label}</a>{items}</li>')
-    return f'<ul>{"".join(rows)}</ul>' if rows else ""
+        number = lesson_number(meta, topic["lesson"])
+        label = f'<span class="nav-index">{escape(number)}</span> ' if number else ""
+        rows.append(f'<li><a href="#{link}">{label}<span>{escape(title)}</span></a>{items}</li>')
+    attrs = ' class="nav-sub"' if nested else ""
+    return f'<ul{attrs}>{"".join(rows)}</ul>' if rows else ""
 
 
 def render_topic(meta, topic, category, prefix, render_block, render_review, depth=0):
@@ -259,13 +276,7 @@ def render_chapter_sections(meta, lessons, reviews, prefix, render_block, render
                 html.append(
                     f'<a class="review-jump section-related" href="{escape(worksheet_href)}">Vytvoriť pracovný list</a>'
                 )
-        if sum(category in topic["available"] for topic in topics) > 1 or any(
-            category in child["available"] for topic in topics for child in topic["children"]
-        ):
-            html.extend([
-                '<details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>',
-                '<nav aria-label="Témy v tejto časti">', topic_links(meta, topics, category), "</nav></details>",
-            ])
         html.extend(render_topic(meta, topic, category, prefix, render_block, render_review) for topic in topics)
         html.append("</section>")
-    return "\n".join(item for item in html if item), available
+    outlines = [(category, label, topic_links(meta, topics, category)) for category, label in available]
+    return "\n".join(item for item in html if item), outlines
