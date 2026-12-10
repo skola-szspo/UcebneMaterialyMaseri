@@ -8,12 +8,14 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from docx import Document
+from docx.table import Table
 
 import import_docx as importer
 
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "rrc"
+STANDARDS_TITLE = "Rozpracované vzdelávacie štandardy zo ŠVP"
 
 
 def slug(value):
@@ -34,8 +36,23 @@ def curriculum(path):
     doc = Document(path)
     lessons = []
     current = None
-    for index, paragraph in enumerate(doc.paragraphs):
-        text = paragraph.text.strip()
+    index = -1
+    table_index = 0
+    for element in doc.iter_inner_content():
+        if isinstance(element, Table):
+            table_index += 1
+            if current is None:
+                raise ValueError(f"Tabuľka {table_index} v {path.name} je pred prvým nadpisom ročníka.")
+            rows = [[importer.compact(cell.text) for cell in row.cells] for row in element.rows]
+            blocks = current["blocks"]
+            block = blocks[-1] if blocks else None
+            if not block or block.get("title") != STANDARDS_TITLE or "table" in block:
+                block = {"id": f"table-{table_index}"}
+                blocks.append(block)
+            block.update(kind="table", table={"headers": rows[0], "rows": rows[1:]})
+            continue
+        index += 1
+        text = importer.compact(element.text)
         if not text:
             continue
         if re.fullmatch(r"[34]\. ročník", text, re.I):
@@ -50,9 +67,9 @@ def curriculum(path):
         if current is None:
             current = {"id": "ciele-rocnikov", "title": "Ciele a vzdelávacie štandardy",
                        "shortTitle": "Ciele a štandardy", "level": 2, "number": 1, "blocks": []}
-        if text.lower() in {"ciele výchovy a vzdelávania", "rozpracované vzdelávacie štandardy zo švp"}:
-            current["blocks"].append({"id": f"p{index}", "kind": "text", "title": text, "paragraphs": []})
-        elif paragraph.style.name == "List Paragraph":
+        if text.casefold() in {"ciele výchovy a vzdelávania", STANDARDS_TITLE.casefold()}:
+            current["blocks"].append({"id": f"p{index}", "kind": "text", "title": text})
+        elif element.style.name == "List Paragraph":
             if not current["blocks"] or "items" not in current["blocks"][-1]:
                 current["blocks"].append({"id": f"p{index}", "kind": "text", "items": [], "ordered": False})
             current["blocks"][-1]["items"].append(text)
@@ -60,12 +77,6 @@ def curriculum(path):
             current["blocks"].append({"id": f"p{index}", "kind": "text", "paragraphs": [text]})
     if current:
         lessons.append(current)
-    for lesson in lessons:
-        for block in lesson["blocks"]:
-            if block.get("items") is not None and not block.get("paragraphs"):
-                pass
-            elif block.get("items") is None:
-                block.pop("items", None)
     return {"id": "ciele-vzdelavania", "title": "Ciele a vzdelávacie štandardy", "lessons": lessons}
 
 
@@ -81,7 +92,7 @@ def main():
     importer.GENERATED_INDEX_START = 1495
     importer.LITERATURE_START = 1487
     with ZipFile(source_path) as archive:
-        source = importer.Source(archive, asset_prefix='rrc-')
+        source = importer.Source(archive, asset_prefix='rrc-', table_headers={1, 2, 3, 4})
         catalog, generated = importer.import_book(source, source_path.name)
 
     catalog["title"] = "Rekondično-relaxačné cvičenia"
@@ -116,8 +127,12 @@ def main():
 
     curriculum_data = curriculum(curriculum_path)
     curriculum_data["source"] = {"file": curriculum_path.name, "note": "Ciele a rozpracované vzdelávacie štandardy pre 3. a 4. ročník."}
-    catalog["source"] = {"file": source_path.name, "relatedFile": curriculum_path.name,
-                         "note": "Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov."}
+    catalog["source"] = {
+        "file": source_path.name,
+        "relatedFile": curriculum_path.name,
+        "note": "Interný metodický materiál pre odbor masér/masérka. Text neprešiel autorizáciou. "
+                "© Stredná zdravotnícka škola, Sládkovičova 36, Prešov 2025.",
+    }
     catalog["chapters"].append({"id": "ciele-vzdelavania", "title": "Ciele a vzdelávacie štandardy", "year": 0,
                                 "file": "ciele-vzdelavania.json", "kind": "appendix"})
     generated["ciele-vzdelavania.json"] = curriculum_data
@@ -127,8 +142,14 @@ def main():
     write(OUT / "catalog.json", catalog)
     library_path = ROOT / "data" / "subjects.json"
     library = json.loads(library_path.read_text(encoding="utf-8"))
-    library["subjects"] = [entry for entry in library["subjects"] if entry["id"] != "rrc"]
-    library["subjects"].append({"id": "rrc", "code": "RRC", "catalog": "rrc/catalog.json"})
+    for entry in library["subjects"]:
+        if entry["id"] == "rrc":
+            break
+    else:
+        entry = {"id": "rrc"}
+        library["subjects"].append(entry)
+    entry.update(code="RRC", catalog="rrc/catalog.json")
+    entry.setdefault("cover", "assets/source/rrc-image5.png")
     write(library_path, library)
     print(json.dumps({"chapters": len(catalog["chapters"]), "lessons": sum(len(v["lessons"]) for k, v in generated.items() if k.endswith(".json")),
                       "images": len(source.written_assets)}, ensure_ascii=False, indent=2))

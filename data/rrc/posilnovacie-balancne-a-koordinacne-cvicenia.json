@@ -1636,12 +1636,11 @@
           "id": "table-3",
           "kind": "table",
           "table": {
-            "headers": [],
+            "headers": [
+              "Bodybuilding",
+              "Body toning"
+            ],
             "rows": [
-              [
-                "Bodybuilding",
-                "Body toning"
-              ],
               [
                 "Cieľ: Zvýšiť svalovú hmotu a silu.",
                 "Cieľ: Zlepšiť svalové napätie a spevniť telo."

@@ -358,8 +358,7 @@ def render_resource(book, meta, data, prefix):
     return "\n".join(body), jump
 
 
-def source_footer(book):
-    source = book["source"]
+def source_footer(source):
     return (
         '<footer class="footer">'
         f'<p><strong>Zdroj učiva:</strong> {escape(source["file"])}.</p>'
@@ -368,8 +367,9 @@ def source_footer(book):
     )
 
 
-def write_page(template, page, title, main, nav, view, book=None, early_script=""):
+def write_page(template, page, title, main, nav, view, book=None, early_script="", *, source=None):
     prefix = root_prefix(page)
+    source = source or (book["source"] if book else None)
     worksheet = view == "worksheets"
     brand = book["code"] if book else "SZŠ"
     brand_text = "Učebnica" if book else "Učebnice"
@@ -392,7 +392,7 @@ def write_page(template, page, title, main, nav, view, book=None, early_script="
         "SCRIPT": template["script"] + ("\n" + template["worksheets_script"] if worksheet else ""),
         "NAV": nav,
         "MAIN": main,
-        "FOOTER": source_footer(book) if book else "",
+        "FOOTER": source_footer(source) if source else "",
     }
     output = re.sub(r"@@([A-Z_]+)@@", lambda marker: replacements[marker[1]], template["html"])
     write_if_changed(ROOT / page, output)
@@ -499,7 +499,8 @@ def write_book(template, book):
         render = render_chapter if is_chapter else render_resource
         main, local_nav = render(book, meta, data, prefix)
         nav = local_nav if is_chapter else render_book_nav(book, prefix, active_year=meta.get("year")) + local_nav
-        write_page(template, page, meta["title"], main, nav, "chapter" if is_chapter else "resource", book)
+        write_page(template, page, meta["title"], main, nav, "chapter" if is_chapter else "resource", book,
+                   source=data.get("source") if not is_chapter else None)
         if book["legacy"] and meta["id"] != "uvod":
             write_if_changed(ROOT / "kapitoly" / f'{meta["id"]}.html',
                              legacy_page(f"../{page}", meta["title"]))

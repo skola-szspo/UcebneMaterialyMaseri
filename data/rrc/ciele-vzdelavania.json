@@ -12,9 +12,7 @@
         {
           "id": "p1",
           "kind": "text",
-          "paragraphs": [
-            "Ciele výchovy a vzdelávania"
-          ]
+          "title": "Ciele výchovy a vzdelávania"
         },
         {
           "id": "p2",
@@ -22,24 +20,91 @@
           "items": [
             "Osvojiť si základné poznatky o pohybových aktivitách, rekondícii, relaxácii a zdravom životnom štýle.",
             "Pochopiť význam pravidelného pohybu pre telesné a duševné zdravie.",
-            "Získať praktické zručnosti vo vybraných pohybových a relaxačných aktivitách a uplatňovať zásady bezpečnosti pri ich realizácii.",
-            "Osvojiť si zásady správnej životosprávy, hygieny a regenerácie.",
+            "Získať praktické zručnosti vo vybraných pohybových a relaxačných aktivitách a uplatňovať zásady bezpečnosti pri ich realizácii.",
+            "Osvojiť si zásady správnej životosprávy, hygieny a regenerácie.",
             "Rozvíjať zodpovedný prístup k vlastnému zdraviu, samostatnosť, spoluprácu a schopnosť využívať získané poznatky v osobnom i profesijnom živote."
           ],
           "ordered": false
         },
         {
           "id": "p7",
-          "kind": "text",
+          "kind": "table",
           "title": "Rozpracované vzdelávacie štandardy zo ŠVP",
-          "paragraphs": []
+          "table": {
+            "headers": [
+              "Tematický celok",
+              "Počet\nhodín",
+              "Obsahový štandard",
+              "Výkonový štandard"
+            ],
+            "rows": [
+              [
+                "Úvod do problematiky rekondično-relaxačných cvičení",
+                "5",
+                "Charakterizovať rekondično-relaxačné cvičenia.\nRelaxácia, relaxačné cvičenia\nRekondícia, rekondičné cvičenia\nRozdiely a spoločné znaky psychickej a fyzickej relaxácie\nHistória a význam kalokaghatie",
+                "Charakterizovať rekondično-relaxačné cvičenia. Charakterizovať relaxáciu. Charakterizovať delenie relaxácie a vysvetliť jej význam. Charakterizovať rekondíciu. Vysvetliť podstatu rekondície, jej význam. Vysvetliť rozdiely a poukázať na spoločné znaky psychickej a fyzickej relaxácie. Oboznámiť sa s históriou a významom kalokaghatie."
+              ],
+              [
+                "Pohybová aktivita",
+                "4",
+                "Pohybové aktivity a ich vývoj z hľadiska histórie\nPohyb, zdravie, prevencia\nAeróbna a anaeróbna pohybová aktivita\nRozdiely a význam pohybových aktivít z hľadiska veku, pohlavia, záujmu, zdravotného stavu, pracovnej činnosti a funkčnej zdatnosti",
+                "Charakterizovať vývoj pohybových aktivít z hľadiska histórie. Charakterizovať pojmy: pohyb, zdravie, prevencia, aeróbna a anaeróbna pohybová aktivita. Poukázať na rozdiely a význam pohybových aktivít z hľadiska veku, pohlavia, záujmu, zdravotného stavu, pracovnej činnosti a funkčnej zdatnosti. Objasniť výber vhodnej pohybovej aktivity vo vzťahu k pracovnej činnosti."
+              ],
+              [
+                "Terminológia telesných cvičení",
+                "3",
+                "Odborný popis cvičebných prvkov\nSpájanie cvičebných prvkov do zostáv\nCvičebné zostavy pri vytváraní krátkych cvičebných jednotiek",
+                "Vysvetliť popis cvičebných prvkov. Osvojiť si terminológiu. Vysvetliť zásady spájania cvičebných prvkov do zostáv. Poznať jednotlivé cvičebné zostavy."
+              ],
+              [
+                "Svalová činnosť",
+                "4",
+                "Typy svalovej činnosti\nDruhy svalových vláken\nEnergetické zdroje svalovej činnosti\nPatofyziologické deje svalovej činnosti",
+                "Definovať typy svalovej činnosti. Charakterizovať druhy svalových vláken. Vymedziť energetické zdroje svalovej činnosti. Charakterizovať patofyziologické deje svalovej činnosti."
+              ],
+              [
+                "Príprava športovca",
+                "4",
+                "Šport ako osobitý fenomén v rámci telesných aktivít\nDruhy športovej prípravy\nNové, moderné prístupy v príprave športovca, tréningové zaťaženie, jeho objem, frekvencia a intenzita\nŠpecifické stavy športovca",
+                "Definovať šport ako osobitý fenomén.\nZdôvodniť šport v rámci telesných aktivít, vysvetliť spoločné a rozdielne znaky. Vymedziť jednotlivé druhy športovej prípravy a ich vzájomnú podmienenosť. Charakterizovať nové, moderné prístupy v príprave športovca. Definovať pojem tréningové zaťaženie, jeho objem, frekvenciu a intenzitu. Uviesť špecifické stavy športovca."
+              ],
+              [
+                "Relaxačné aktivity",
+                "3",
+                "Relaxácia\nPasívny a aktívny odpočinok\nVhodné spôsoby relaxácie",
+                "Vysvetliť význam relaxácie. Vysvetliť rozdiel medzi pasívnym a aktívnym oddychom. Uviesť a zvoliť vhodné formy relaxácie, vybrať adekvátne procedúry."
+              ],
+              [
+                "Regenerácia",
+                "3",
+                "Regenerácia a rozvoj trénovanosti regeneráciou\nZmeny, rôzna doba regenerácie\nProstriedky regenerácie",
+                "Vysvetliť význam regenerácie. Charakterizovať zmeny, ku ktorým dochádza v rozličných systémoch v organizme a poukázať na rôznu dobu regenerácie. Osvojiť si znalosti o prostriedkoch regenerácie, ich spojitosti a vhodnom výbere. Navrhnúť plán regenerácie pre jednotlivé vekové kategórie vzhľadom na ich finančné možnosti a aktuálnu ponuku."
+              ],
+              [
+                "Životospráva",
+                "2",
+                "Správna životospráva, denný režim a správna výživa\nVarovanie pred užívaním drog",
+                "Oboznámiť sa so správnou životosprávou.\nCharakterizovať, čo má obsahovať správny režim dňa. Upozorniť na škodlivosť nezdravých stravovacích a pitných návykov. Charakterizovať nebezpečenstvo užívania drog."
+              ],
+              [
+                "Hygiena",
+                "2",
+                "Pravidlá hygieny v rámci pohybových aktivít\nNásledky nedodržiavania hygienických pravidiel",
+                "Oboznámiť sa s pravidlami hygieny v rámci pohybových aktivít. Osvojiť si nežiaduce následky, ktoré môžu vzniknúť pri nedodržiavaní základných hygienických pravidiel."
+              ],
+              [
+                "Spolu",
+                "30",
+                "",
+                ""
+              ]
+            ]
+          }
         },
         {
           "id": "p10",
           "kind": "text",
-          "paragraphs": [
-            "Ciele výchovy a vzdelávania"
-          ]
+          "title": "Ciele výchovy a vzdelávania"
         },
         {
           "id": "p11",
@@ -49,7 +114,7 @@
             "Zvládnuť základné rekondičné, relaxačné a pohybové cvičenia.",
             "Rozvíjať pohybové schopnosti, telesnú zdatnosť a správne pohybové návyky.",
             "Osvojovať si správnu terminológiu telesných cvičení a prakticky ju využívať.",
-            "Pochopiť význam športovej prípravy, regenerácie a relaxácie pre zdravie a výkonnosť.",
+            "Pochopiť význam športovej prípravy, regenerácie a relaxácie pre zdravie a výkonnosť.",
             "Uplatňovať zásady zdravej životosprávy, hygieny a prevencie rizikového správania.",
             "Rozvíjať zodpovedný prístup k vlastnému zdraviu a bezpečnému vykonávaniu pohybových aktivít."
           ],
@@ -57,9 +122,84 @@
         },
         {
           "id": "p18",
-          "kind": "text",
+          "kind": "table",
           "title": "Rozpracované vzdelávacie štandardy zo ŠVP",
-          "paragraphs": []
+          "table": {
+            "headers": [
+              "Tematický celok",
+              "Počet\nhodín",
+              "Obsahový štandard",
+              "Výkonový štandard"
+            ],
+            "rows": [
+              [
+                "Úvod, BOZP",
+                "1",
+                "BOZP a všeobecná teória pri realizovaní jednotlivých pohybových činností a exkurzií",
+                "Ovládať zásady BOZP pri pohybovej činnosti. Oboznámiť sa so všeobecnou teóriou a pokynmi pri realizovaní jednotlivých pohybových činností a exkurzií."
+              ],
+              [
+                "Úvod do problematiky rekondično-relaxačných cvičení",
+                "3",
+                "Relaxácia, relaxačné cvičenia\nRekondícia, rekondičné cvičenia\nRozdiely a spoločné znaky psychickej a fyzickej relaxácie",
+                "Prakticky zvládnuť základné druhy relaxačných cvičení – príklady jednoduchých relaxačných cvičení. Prakticky zvládnuť a demonštrovať základné typy rekondičných cvičení a techník s expandermi, činkami, loptami a inými pomôckami. Nadobudnúť praktické skúsenosti a zručnosti pri rozdieloch medzi psychickou a fyzickou relaxáciou."
+              ],
+              [
+                "Pohybová aktivita",
+                "6",
+                "Pohybová aktivita a jej rozdiely pre deti, ženy a mužov\nAeróbna pohybová aktivita\nAnaeróbna pohybová aktivita\nJednotlivé druhy aérobnych pohybových aktivít\nRozdiely a význam pohybových aktivít z hľadiska veku, pohlavia, záujmu, zdravotného stavu, pracovnej činnosti a funkčnej zdatnosti\nExkurzia vo fitness centre",
+                "Prakticky demonštrovať a predviesť rôzne pohybové aktivity pre deti, ženy a mužov. Získať praktickú zručnosť pri prevedení aeróbnych a anaeróbnych pohybových aktivít. harakterizovať aeróbnu a anaeróbnu pohybovú aktivitu\nPrakticky poukázať na rozdiely a význam pohybových aktivít z hľadiska veku, pohlavia, záujmu, zdravotného stavu, pracovnej činnosti a funkčnej zdatnosti. Absolvovať exkurziu vo fitness centre."
+              ],
+              [
+                "Terminológia telesných cvičení",
+                "3",
+                "Spájanie cvičebných prvkov do zostáv\nCvičebné zostavy pri vytváraní krátkych cvičebných jednotiek\nCvičebne zostavy s ohľadom na vek, pohlavie a zdravotný stav",
+                "Priradiť cvičebné prvky do zostáv (postoje, kľaky, sedy, ľahy, obraty, chôdze a skoky). Prakticky zvládnuť jednotlivé cvičebné zostavy pri vytváraní krátkych cvičebných jednotiek. Predviesť správny odborný popis cvičebných zostáv."
+              ],
+              [
+                "Svalová činnosť",
+                "2",
+                "Typy svalovej činnosti\nDruhy svalových vláken",
+                "Prakticky poznať typy svalovej činnosti.\nOvládať druhy svalových vláken a názorne ich opísať na plagáte svalov ľudského tela."
+              ],
+              [
+                "Príprava športovca",
+                "5",
+                "Druhy športovej prípravy\nNové, moderné prístupy v príprave športovca\nTréningové zaťaženie, jeho objem, frekvencia a intenzita\nPríprava športovca z hľadiska športového zaťaženia\nPlán športovej prípravy pre jednotlivca a skupiny",
+                "Prakticky navrhnúť a naplánovať druhy športovej prípravy a ich vzájomnú podmienenosť.\nPrakticky predviesť nové, moderné prístupy v príprave športovca (technická, taktická, kondičná, morálna a psychická príprava). Prakticky zvládnuť tréningové zaťaženie, jeho objem, frekvenciu a intenzitu. Ovládať možnosti prípravy športovca z hľadiska jeho športového zaťaženia. Ovládať možnosti prípravy plánu športovej prípravy pre jednotlivca a skupiny."
+              ],
+              [
+                "Relaxačné aktivity",
+                "4",
+                "Pasívny a aktívny oddych\nModerné možnosti relaxačných aktivít\nVhodné formy relaxácie\nExkurzia wellness",
+                "Prakticky zvládnuť pasívny a aktívny oddych (aromaterapia, muzikoterapia a iné). Prakticky uviesť a opísať vhodné formy relaxácie (sauna, masáže, wellness). Získať poznatky a moderných formách relaxačných aktivít.\nOboznámiť sa s relaxačnými aktivitami ponúkanými wellness centrom."
+              ],
+              [
+                "Regenerácia",
+                "1",
+                "Prostriedky regenerácie",
+                "Ovládať jednotlivé prostriedky regenerácie.\nDemonštrovať prostriedky regenerácie – pedagogické, psychologické, lekársko – biologické, fyzioterapeutické."
+              ],
+              [
+                "Životospráva",
+                "4",
+                "Správna životospráva\nSprávne stravovacie návyky\nSprávny režim dňa\nVarovanie pred užívaním drog",
+                "Nadobudnúť praktickú skúsenosť so správnou životosprávou (stravovanie, otužovanie, prechádzky v prírode, športovanie, turistika, plávanie, športové hry, pohyb na čerstvom vzduchu, zdravý spánok). Nadobudnúť praktickú skúsenosť so správnym režimom dňa. Ovládať poznatky o zložení plnohodnotného stravovania. Pripraviť plán správneho režimu dňa. Poukázať na riziko nebezpečenstva pri užívaní drog."
+              ],
+              [
+                "Hygiena",
+                "1",
+                "Pravidlá hygieny v rámci pohybových aktivít a športov",
+                "Prakticky predviesť pravidlá hygieny v rámci pohybových aktivít a športov."
+              ],
+              [
+                "Spolu",
+                "30",
+                "",
+                ""
+              ]
+            ]
+          }
         }
       ]
     },
@@ -73,9 +213,7 @@
         {
           "id": "p21",
           "kind": "text",
-          "paragraphs": [
-            "Ciele výchovy a vzdelávania"
-          ]
+          "title": "Ciele výchovy a vzdelávania"
         },
         {
           "id": "p22",
@@ -92,9 +230,54 @@
         },
         {
           "id": "p28",
-          "kind": "text",
+          "kind": "table",
           "title": "Rozpracované vzdelávacie štandardy zo ŠVP",
-          "paragraphs": []
+          "table": {
+            "headers": [
+              "Tematický celok",
+              "Počet\nhodín",
+              "Obsahový štandard",
+              "Výkonový štandard"
+            ],
+            "rows": [
+              [
+                "Úvod, BOZP",
+                "1",
+                "BOZP pri pohybovej činnosti\nVšeobecná teória a pokyny pri realizovaní jednotlivých pohybových činností a exkurzií",
+                "Ovládať zásady BOZP pri pohybovej činnosti.\nOboznámiť sa so všeobecnou teóriou a pokynmi pri realizovaní jednotlivých pohybových činností a exkurzií."
+              ],
+              [
+                "Problematika svalových dysbalancií",
+                "7",
+                "Charakteristika, príčiny a rozsah svalových dysbalancií\nOslabené a skrátené svaly\nPohybové aktivity zvyšujúce svalovú silu oslabených svalov\nMetódy na odstránenie svalových dysbalancií\nSprávne držanie tela\nMetódy na správne držanie tela\nNesprávne pohybové návyky",
+                "Charakterizovať svalovú dysbalanciu a jej príčiny vzniku. Osvojiť si prakticky rozdiel medzi oslabenými a skrátenými svalmi. Osvojiť si praktické zručnosti vybraných foriem pohybových aktivít zvyšujúcich svalovú silu oslabených svalov. Prakticky zvládnuť metódy zamerané na odstránenie svalových dysbalancií. Orientačne zhodnotiť držania tela a určiť odchýlky od správneho držania tela. Prakticky zvládnuť metódy zamerané na správne držanie tela. Vysvetliť dôležitosť a podstatu hlbokého stabilizačného systému – CORE. Prakticky zvládnuť metódy na zlepšenie stavu, úrovne CORE. Poznať nesprávne pohybové návyky a činnosti."
+              ],
+              [
+                "Posilňovacie, balančné a koordinačné cvičenia",
+                "11",
+                "Využitie gravitácie a vlastnej hmotnosti tela v tréningu\nPosilňovacie cvičenia s využitím vonkajšej záťaže\nMetodika cvičenia na posilňovacích strojoch (I. časť) – konštrukčné typy strojov, ich funkcia a biomechanické výhody pri izolovanom zaťažení svalov\nMetodika cvičenia na posilňovacích strojoch (II. časť) – analýza pozitív a negatív, riziká nesprávnej techniky a možnosti komplexného rozvoja svalstva\nOrganizácia tréningového procesu v posilňovni\nTréning na nestabilných plošinách (BOSU, fitlopty)\nCvičenia s elastickými materiálmi (odporové gumy, expandéry)\nBodybuilding ako tréningový systém\nBody Toning a formovanie postavy\nStreet Workout a kalistenika\nPorovnanie a integrácia tréningových metód",
+                "Zvládnuť konkrétne posilňovacie cvičenia s využitím gravitácie. Vytvoriť konkrétne posilňovacie cvičenia s využitím vonkajšej záťaže. Poznať pozitíva a negatíva cvičení na posilňovacích strojoch. Poznať jednotlivé cvičebné zostavy pri vytváraní krátkych cvičebných jednotiek. Ovládať cvičenia na nestabilných plošinách. Vytvoriť cvičenia s elastickými materiálmi. Oboznámiť sa s metodikou Bodybuilding a Body Toning. Oboznámiť sa s metodikou Workout, Kalistenika."
+              ],
+              [
+                "Inovácia v športe a v pohybovom myslení",
+                "4",
+                "Moderné športy\nNové športové hry\nNové metódy cvičenia\nVýber metódy cvičenia",
+                "Oboznámiť sa s modernými druhmi športov (Tae Bo, capoeira, spinning, brušné tance, curling, frisbee, hokejbal, pétanque, Pilates, floorball, streetball, tabata). Charakterizovať nové druhy športových hier. Charakterizovať nové metódy cvičení. Zdôvodniť vhodný výber cvičenia a oboznámiť sa s jeho princípom."
+              ],
+              [
+                "Aeróbne pohybové aktivity",
+                "7",
+                "Teoretické východiská aeróbnych pohybových aktivít\nAdaptácia srdcovocievneho a dýchacieho systému na aeróbny tréning\nMetodika pešej turistiky a Nordic Walking (severská chôdza)\nJogging a bežecký tréning ako nástroje vytrvalosti\nCyklistika a plávanie: aeróbne aktivity s nízkym rizikom zaťaženia kĺbov\nTanec ako forma aeróbneho tréningu\nTvorba aeróbneho tréningového programu",
+                "Prakticky predviesť jednotlivé druhy aeróbnych pohybových aktivít. Ovládať jednotlivé vytrvalostné aktivity. Vybrať vhodný druh aeróbnej aktivity podľa záujmu. Poukázať na vplyv aeróbnych aktivít pre srdcovocievny a dýchací systém človeka."
+              ],
+              [
+                "Spolu",
+                "30",
+                "",
+                ""
+              ]
+            ]
+          }
         }
       ]
     }

@@ -176,9 +176,10 @@ class Numbering:
 
 
 class Source:
-    def __init__(self, archive, asset_prefix=''):
+    def __init__(self, archive, asset_prefix='', *, table_headers=TABLE_HEADERS):
         self.archive = archive
         self.asset_prefix = asset_prefix
+        self.table_headers = table_headers
         self.body = self.parse('word/document.xml').find('w:body', NS)
         self.styles = {
             s.get(name('w', 'styleId')): word(s, 'w:name') for s in self.parse('word/styles.xml')
@@ -270,7 +271,7 @@ class Source:
                 if span > 1:
                     spans.append({'row': row_idx, 'col': column_idx, 'colspan': span})
             rows.append(values)
-        table = {'headers': rows[0], 'rows': rows[1:]} if index in TABLE_HEADERS else {'headers': [], 'rows': rows}
+        table = {'headers': rows[0], 'rows': rows[1:]} if index in self.table_headers else {'headers': [], 'rows': rows}
         if spans:
             table['spans'] = spans
         self.stats['tables'] += 1
