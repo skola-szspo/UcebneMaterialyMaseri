@@ -1,0 +1,210 @@
+{
+  "id": "studijny-program",
+  "title": "Študijný program a učebné zdroje",
+  "lessons": [
+    {
+      "id": "p0-text",
+      "title": "Študijný program a učebné zdroje",
+      "shortTitle": "Študijný program a učebné zdroje",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p0-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image1.png",
+            "alt": "Logo Strednej zdravotníckej školy v Prešove.",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image2-crop-0-9644-0-9772.jpg",
+            "alt": "Masážne stoly v školskej učebni.",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p9",
+          "kind": "text",
+          "paragraphs": [
+            "FYZIKÁLNA TERAPIA",
+            "Interný metodický materiál",
+            "Text neprešiel autorizáciou, vznikol ako študijný materiál pre žiakov v dennej a externej forme štúdia v študijnom odbore masér/masérka v Strednej zdravotníckej škole, Sládkovičova 36, Prešov",
+            "Prešov, 2025",
+            "Študijný odbor 5370 M masér/masérka"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "FYZIKÁLNA TERAPIA",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Interný metodický materiál",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Text neprešiel autorizáciou, vznikol ako študijný materiál pre žiakov v dennej a externej forme štúdia v študijnom odbore "
+              },
+              {
+                "text": "masér/masérka",
+                "bold": true
+              },
+              {
+                "text": " v Strednej zdravotníckej škole, Sládkovičova 36, Prešov"
+              }
+            ],
+            [
+              {
+                "text": "Prešov, 2025",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Študijný odbor 5370 M  masér/masérka",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-1",
+          "kind": "table",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "Názov predmetu",
+                "FYZIKÁLNA TERAPIA"
+              ],
+              [
+                "Ročník",
+                "prvý"
+              ],
+              [
+                "Časový rozsah výučby",
+                "2 hodiny týždenne, spolu 66 vyučovacích hodín"
+              ],
+              [
+                "Ročník",
+                "druhý"
+              ],
+              [
+                "Časový rozsah výučby",
+                "3 hodiny týždenne, spolu 99 vyučovacích hodín"
+              ],
+              [
+                "Ročník",
+                "tretí"
+              ],
+              [
+                "Časový rozsah výučby",
+                "2 hodiny týždenne, spolu 60 vyučovacích hodín"
+              ],
+              [
+                "Ročník",
+                "štvrtý"
+              ],
+              [
+                "Časový rozsah výučby",
+                "2 hodiny týždenne, spolu 60 vyučovacích hodín"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p38",
+          "kind": "text",
+          "paragraphs": [
+            "Študijný odbor 5370 N masér/masérka"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Študijný odbor 5370 N  masér/masérka",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-2",
+          "kind": "table",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "Názov predmetu",
+                "FYZIKÁLNA TERAPIA"
+              ],
+              [
+                "Ročník",
+                "prvý"
+              ],
+              [
+                "Časový rozsah výučby",
+                "2 hodiny týždenne, spolu 66 vyučovacích hodín"
+              ],
+              [
+                "Ročník",
+                "druhý"
+              ],
+              [
+                "Časový rozsah výučby",
+                "2 hodiny týždenne, spolu 60 vyučovacích hodín"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p44",
+          "kind": "text",
+          "paragraphs": [
+            "Učebné zdroje"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Učebné zdroje",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-3",
+          "kind": "table",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "Predmet",
+                "Fyzikálna terapia",
+                ""
+              ],
+              [
+                "",
+                "",
+                "Iný zdroj"
+              ],
+              [
+                "",
+                "Komačeková, D. a kol. 2008. Fyzikálna terapia. Martin: Osveta.\nPlačková, A. 2009. Liečebná masáž. Martin: Osveta",
+                "Ilkay Zihni Chirali. 2020. BAŇKOVÁNÍ. Fontána\nHedwig Piotrowski-Manz. 2013. Léčení baňkovaním. Fontána\nFleck D./Jochum-L. 2006. Čínská masáž horkými kameny. Fontána\nPoděbradský, J., 1998. Fyzikální terapie I. a II. Praha: Grada\nŠos, Z. 2010. Baňkování a moxování pro maséry. Poznání\nCapko J. 1988. Základy fyziatrické léčby. Praha: Grada\nHagovská, M. a kol. 2016. Praktická kinezioterapia. Košice: UPJŚ v Košiciach\nKolář P. et al. 2009. Rehabilitace v klinické praxi. Galén\nDylevský, I., Trojan, S. 1992. Somatológia 1. Martin: Osveta\nDylevský, I., Trojan, S. 1992. Somatológia 2. Martin: Osveta\nJánošdeák, J. 2007. Učebnica masáží. Martin: Osveta\nTrash, A. M. 1995 Hydroterapia. Martin: Alfa Print\nDylevský, I. 2003 Základy anatomie pro maséry. Triton"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

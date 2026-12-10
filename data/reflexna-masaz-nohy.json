@@ -1,0 +1,2479 @@
+{
+  "id": "reflexna-masaz-nohy",
+  "title": "Reflexná masáž nohy",
+  "lessons": [
+    {
+      "id": "p2736",
+      "title": "Charakteristika reflexnej masáže nohy",
+      "shortTitle": "Charakteristika reflexnej masáže nohy",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p2737",
+          "kind": "text",
+          "paragraphs": [
+            "Reflexná masáž nohy je najstaršia a najúčinnejšia terapeutická technika, je najuznávanejším typom doplňujúcej liečby na celom svete. Využíva sa pôsobenie tlaku rúk. Cieľom je obnoviť telesné funkcie (poškodené napr. pri operácii). Využiva sa v prevencii i liečbe. Má účinok na metabolizmus, pokožku, svaly a nervy, krvné cievy a bunky, prekrvenie organizmu.",
+            "História"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reflexná masáž nohy",
+                "bold": true
+              },
+              {
+                "text": " je najstaršia a najúčinnejšia terapeutická technika, je najuznávanejším typom "
+              },
+              {
+                "text": "doplňujúcej liečby ",
+                "italic": true
+              },
+              {
+                "text": "na celom svete. Využíva sa "
+              },
+              {
+                "text": "pôsobenie tlaku rúk. ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "Cieľom ",
+                "bold": true
+              },
+              {
+                "text": "je obnoviť telesné funkcie (poškodené napr. pri operácii). Využiva sa v prevencii i liečbe. Má "
+              },
+              {
+                "text": "účinok ",
+                "bold": true
+              },
+              {
+                "text": "na metabolizmus, pokožku, svaly a nervy, krvné cievy a bunky, prekrvenie organizmu."
+              }
+            ],
+            [
+              {
+                "text": "História",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2739",
+          "kind": "text",
+          "items": [
+            "praktizovali ju predkovia v snahe tlmiť bolesť a zmierniť ťažkosti,",
+            "najstaršie poznatky – staroveký Egypt, z Indie do Japonska a Číny ju doniesli budhistickí mnísi,",
+            "čínsky lekár Wang Wei palcami tlačil na bolestivé miesta na chodidlách,",
+            "Európa – poznatky zo 16. storočia – tzv. zónová liečba,",
+            "RM vznikla začiatkom 20. storočia – americký lekár William Fitzgerald vypracoval systém tlakových bodov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2744",
+      "title": "Orientácia na chodidle",
+      "shortTitle": "Orientácia na chodidle",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p2745",
+          "kind": "text",
+          "paragraphs": [
+            "Reflexná masáž chodidiel"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reflexná masáž chodidiel",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2746",
+          "kind": "text",
+          "items": [
+            "technika posilňujúca zdravie a ovplyvňujúca chorobné RZ,",
+            "súbor masážnych hmatov zameraných na tlakové body v oblasti nohy: plantárnej, dorzálnej, vonkajšej, vnútornej,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2748",
+          "kind": "text",
+          "items": [
+            "využíva vzťahy medzi orgánmi a reflexnými bodmi na plôškach nôh,",
+            "medzi nervovými zakončeniami na chodidlách a orgánmi existuje reflexné prepojenie (dá sa očakávať odozva v určitej časti tela/na vnútornom orgáne/na inom systéme),",
+            "podráždenie z povrchu tela sa dosiahne kutiviscerálnym reflexom (pomocou CNS vzniká výsledok podráždenia),",
+            "ovplyvňujeme telesný aj psychický stav pacienta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2752",
+          "kind": "text",
+          "paragraphs": [
+            "Príčiny únavy a bolesti nôh"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príčiny únavy a bolesti nôh",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2753",
+          "kind": "text",
+          "items": [
+            "nadmerné a jednostranné zaťaženie, nevhodná obuv, nesprávna starostlivosť o kožu, nedostatočné prekrvenie,",
+            "telesná záťaž, namáhavá práca, degeneratívne ochorenia, športovanie a nadváha, deformity nôh,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2755",
+          "kind": "text",
+          "items": [
+            "poškodenie svalov a šliach, rednutie kostí, atrofia svalov, zápaly drobných kĺbov, poklesnutá klenba nohy,",
+            "poranenia, pooperačné stavy,",
+            "miestne preťaženie nohy: zápal celých šliach, zápal väziva, puzdra, postihnutie Achillovej šľachy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2758",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky masáže",
+            "a) Miestne účinky masáže – prejavujú sa na koži, podkoží, svalstve, kostiach"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky masáže",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "a) Miestne účinky masáže ",
+                "bold": true
+              },
+              {
+                "text": "– prejavujú sa na"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "koži, podkoží, svalstve, kostiach"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2760",
+          "kind": "text",
+          "items": [
+            "uvoľnenie napätia a stuhnutia,",
+            "odstránenie bolestivosti nôh,",
+            "zvýšenie prekrvenia, rýchlejšie vyprázdňovanie povrchových žíl,",
+            "podpora toku lymfy,",
+            "zlepšenie výživy periostu (tlakom na kostné plochy)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2765",
+          "kind": "text",
+          "paragraphs": [
+            "b) Vzdialené účinky masáže – prejavujú sa na orgánoch a systémoch reflexným pôsobením"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "b) Vzdialené",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "účinky masáže ",
+                "bold": true
+              },
+              {
+                "text": "– prejavujú sa na"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "orgánoch a systémoch reflexným pôsobením"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2766",
+          "kind": "text",
+          "items": [
+            "sedatívny (upokojujúci) účinok,",
+            "podpora spánku,",
+            "uvoľnenie celkového napätia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2769",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava masáže – na dosiahnutie liečivého účinku je dôležité optimálne vybavenie, čistota, estetika, osvetlenie, teplota miestnosti.",
+            "Vybavenie – ležadlo, otáčavá stolička, biele plachty, uteráky, deka, dezinfekčné prostriedky, podložka pod hlavu a členkové kĺby.",
+            "Hygienické zásady",
+            "Masér – vhodné oblečenie, neporanené ruky (bez prsteňov, náramkov a hodiniek), ostrihané nechty.",
+            "Pacient (klient) – nohy má hygienicky pripravené.",
+            "Poloha pacienta – ľah na chrbte (pod hlavou môže byť podložka), HKK položené voľne vedľa tela, nemasírovaná končatina prikrytá plachtou/dekou, masírovaná končatina podložená valcom alebo noha mimo podložky.",
+            "Poloha maséra – sed pri nohách pacienta, pozor na preťažovanie tela a strnulosť!"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava masáže ",
+                "bold": true
+              },
+              {
+                "text": "– na dosiahnutie liečivého účinku je dôležité optimálne vybavenie, čistota, estetika, osvetlenie, teplota miestnosti."
+              }
+            ],
+            [
+              {
+                "text": "Vybavenie – ",
+                "bold": true
+              },
+              {
+                "text": "ležadlo, otáčavá stolička, biele plachty, uteráky, deka, dezinfekčné prostriedky, podložka pod hlavu a členkové kĺby."
+              }
+            ],
+            [
+              {
+                "text": "Hygienické zásady",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Masér",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – vhodné oblečenie, neporanené ruky (bez prsteňov, náramkov a hodiniek), ostrihané nechty."
+              }
+            ],
+            [
+              {
+                "text": "Pacient (klient)",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – nohy má hygienicky pripravené."
+              }
+            ],
+            [
+              {
+                "text": "Poloha pacienta ",
+                "bold": true
+              },
+              {
+                "text": "– ľah na chrbte (pod hlavou môže byť podložka), HKK položené voľne vedľa tela, nemasírovaná končatina prikrytá plachtou/dekou, masírovaná končatina podložená valcom alebo noha mimo podložky."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra ",
+                "bold": true
+              },
+              {
+                "text": "– sed pri nohách pacienta, "
+              },
+              {
+                "text": "pozor na preťažovanie tela a strnulosť!",
+                "bold": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2776",
+      "title": "Hmaty reflexnej masáže nohy",
+      "shortTitle": "Hmaty reflexnej masáže nohy",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p2777",
+          "kind": "text",
+          "paragraphs": [
+            "Všeobecné zásady – dodržiavame smer a sled hmatov.",
+            "Smer hmatov – postupujeme od prstov, cez chodidlo a pätu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Všeobecné zásady ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "dodržiavame "
+              },
+              {
+                "text": "smer",
+                "bold": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "sled ",
+                "bold": true
+              },
+              {
+                "text": "hmatov."
+              }
+            ],
+            [
+              {
+                "text": "Smer hmatov ",
+                "bold": true
+              },
+              {
+                "text": "– postupujeme od prstov, cez chodidlo a pätu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2779",
+          "kind": "text",
+          "items": [
+            "na chrbte nohy – prsty, chrbát nohy po členkové kĺby,",
+            "na vnútornej strane nohy – od palca po pätu,",
+            "na vonkajšej strane nohy – od malíčka k vonkajšiemu členku."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2782",
+          "kind": "text",
+          "paragraphs": [
+            "Sled hmatov – základná technika je"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Sled hmatov ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "základná technika je"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2783",
+          "kind": "text",
+          "items": [
+            "prísuvná špirála,",
+            "priamočiary posun,",
+            "rytmický kruhový pohyb na brušká prstov a reflexné zóny."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2786",
+          "kind": "text",
+          "paragraphs": [
+            "Ťahy hmatov sú krátke a aj dlhšie pozdĺž nohy, smerujú aj do strán a na reflexných bodoch je hmat krúživý a tlakový.",
+            "Tlak hmatov – prispôsobujeme ho veku a diagnóze pacienta"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ťahy hmatov ",
+                "bold": true
+              },
+              {
+                "text": "sú krátke a aj dlhšie pozdĺž nohy, "
+              },
+              {
+                "text": "smerujú",
+                "bold": true
+              },
+              {
+                "text": " aj do strán a na reflexných bodoch je hmat "
+              },
+              {
+                "text": "krúživý",
+                "bold": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "tlakový.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Tlak hmatov ",
+                "bold": true
+              },
+              {
+                "text": "– prispôsobujeme ho "
+              },
+              {
+                "text": "veku a diagnóze ",
+                "bold": true
+              },
+              {
+                "text": "pacienta"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2788",
+          "kind": "text",
+          "items": [
+            "pred masážou je vhodný čiastočný kúpeľ nôh s prísadami soli (koža zmäkne, navodia sa uvoľňujúce pocity),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2789",
+          "kind": "text",
+          "items": [
+            "pri masírovaní nepoužívame emulzie a oleje,",
+            "je vhodné, aby si masér pred masážou potrel ruky (bylinkovým krémom, gélom, nechtíkovou masťou),",
+            "čas trvania masáže: 45 – 60 minút na obidve nohy,",
+            "po masáži sa odporúča minút, potom 15 minút oddych na lôžku a pitie tekutín (nohy natrieme olejom alebo nechtíkovým balzamom – protizápalový účinok)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2793",
+      "title": "Reflexné plôšky chodidiel",
+      "shortTitle": "Reflexné plôšky chodidiel",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p2794",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž je fyzikálny podnet – pôsobíme raz viac na sympatikus, inokedy viac na parasympatikus. Pri reflexnej masáži (RM) sa nedá presne určiť, ktorý hmat ako pôsobí (sympatikotonicky alebo parasympatikotonicky). Zlepšuje sa prekrvenie, z tkaniva sa uvoľnia škodlivé produkty látkovej premeny (pri predávkovaní vzniká porucha prekrvenia = poškodenie). Účinok masáže je závislý od reakcie človeka, v priebehu dňa môže meniť – zrána a dopoludnia sú ľudia odolnejší proti vonkajším podnetom, popoludní a večer odolnosť klesá. Oporúča sa masírovať predpoludním.",
+            "Dávkovanie masáže"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž ",
+                "bold": true
+              },
+              {
+                "text": "je "
+              },
+              {
+                "text": "fyzikálny podnet",
+                "bold": true
+              },
+              {
+                "text": " – pôsobíme raz viac na sympatikus, inokedy viac na parasympatikus. Pri reflexnej masáži (RM) sa nedá presne určiť, ktorý hmat ako pôsobí"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(sympatikotonicky alebo parasympatikotonicky). "
+              },
+              {
+                "text": "Zlepšuje sa ",
+                "bold": true
+              },
+              {
+                "text": "prekrvenie, z tkaniva sa uvoľnia škodlivé produkty látkovej premeny (pri predávkovaní vzniká porucha prekrvenia = poškodenie). "
+              },
+              {
+                "text": "Účinok masáže ",
+                "bold": true
+              },
+              {
+                "text": "je závislý od reakcie človeka, v priebehu dňa môže meniť – zrána a dopoludnia sú ľudia odolnejší proti vonkajším podnetom, popoludní a večer odolnosť klesá. Oporúča sa masírovať "
+              },
+              {
+                "text": "predpoludním.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Dávkovanie masáže",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2796",
+          "kind": "text",
+          "items": [
+            "liečebné účinky RM dosiahneme správnym dávkovaním masáže",
+            "zostavu a dĺžku masáže ordinuje lekár (masér s ním komunikuje o technike a spôsobe vykonávania masáže),",
+            "účinok RM sa prejavuje cez VNS (vegetatívny NS – dôležitý činiteľ, ktorý ovplyvňuje výsledok masáže),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2799",
+          "kind": "text",
+          "items": [
+            "dávkovanie je závislé od",
+            "veku: dieťa, dospelý, starý človek,",
+            "stavby tela: vychudnutý, silnejší, obézny,",
+            "typu práce: duševne a manuálne pracujúci,",
+            "chorí ľudia sú citliví a reagujú veľmi intenzívne",
+            "ak prevláda sympatikus: masírujeme silnejšie,",
+            "ak prevláda parasympatikus: masírujeme jemnejšie,",
+            "na podráždenie sú citlivejšie ženy ako muži."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2807",
+          "kind": "text",
+          "paragraphs": [
+            "Reakcia VNS"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reakcia VNS",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2808",
+          "kind": "text",
+          "items": [
+            "ak vo vegetatívnom nervstve stúpa podráždenie sympatika, klesá jeho dráždivosť,",
+            "pri predávkovaní masáže sa prejaví na výkonnom orgáne opačný výsledok,",
+            "vegetatívny systém má schopnosť vyvolať dvojitý protismerný výsledok na základe zvyšovania množstva podnetov, napr: pri aplikácii tepla na povrch tela sa na koži zjavia parasympat. prejavy – nastáva prekrvenie, koža je červená, pokožka hladká a vlhká,",
+            "pri zvyšovaní tepla (napr. prikladaním teplých obkladov) koža zbledne, zúžia sa cievy a stráca sa vlhkosť,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2812",
+          "kind": "text",
+          "items": [
+            "vykonanie masáže po svalovom zaťažení zrýchľuje pulz,",
+            "ak je organizmus vo vyrovnanom stave, pulz sa masážou spomaľuje,",
+            "masáž môže mať opačný účinok a niekedy aj uškodiť!",
+            "u každého pacienta je iný stupeň podráždenia, preto sa riadime dermografizmom kože (pri zvýšenom vegetatívnom napätí sa rýchlo prejaví výrazný a dlhšie trvajúci dermografizmus),",
+            "reakciu na podráždenie zistíme diagnostickými hmatmi RM,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2817",
+          "kind": "text",
+          "items": [
+            "ak po masáži zostane biele miesto s miernym opuchom alebo na tele vzniknú malé pľuzgieriky, je to prejav mimoriadne silného podráždenia – vtedy masáž nerobíme (alebo len veľmi jemne),",
+            "pri dávkovaní masáže sa riadime:",
+            "celkovou reakciou pacienta, stavom podráždenia organizmu,",
+            "typom telesnej stavby, vekom, pohlavím, druhom zamestnania,",
+            "prejavmi a zmenami štruktúr, štádiom a dĺžkou ochorenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2822",
+          "kind": "text",
+          "paragraphs": [
+            "Sila masáže",
+            "Masáž bez pocitu bolesti vykonávame pri ochoreniach srdca, žalúdka, dvanástnika a tenkého čreva. Masáž, ktorá vyvolá mierny pocit bolesti vykonávame pri reumatických ochoreniach, ochoreniach ciev, hlavy, pečene a žlčníka. Masáž, ktorá vyvolá pocit silnejšej bolesti vykonávame pri ochoreniach dýchacieho systému, vylučovacieho systému, ochoreniach hrubého čreva, chrbtice a kostí. Liečivý účinok bude vždy závislý od správnej ordinácie, dobrých odborných vedomostí a od kvalitnej a poctivo vykonanej práce maséra."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Sila masáže",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Masáž "
+              },
+              {
+                "text": "bez pocitu bolesti ",
+                "bold": true
+              },
+              {
+                "text": "vykonávame pri ochoreniach srdca, žalúdka, dvanástnika a tenkého čreva. Masáž, ktorá vyvolá "
+              },
+              {
+                "text": "mierny pocit bolesti ",
+                "bold": true
+              },
+              {
+                "text": "vykonávame pri reumatických ochoreniach, ochoreniach ciev, hlavy, pečene a žlčníka. Masáž, ktorá vyvolá "
+              },
+              {
+                "text": "pocit silnejšej bolesti ",
+                "bold": true
+              },
+              {
+                "text": "vykonávame pri ochoreniach dýchacieho systému, vylučovacieho systému, ochoreniach hrubého čreva, chrbtice a kostí. "
+              },
+              {
+                "text": "Liečivý účinok bude vždy závislý od správnej ordinácie, dobrých odborných vedomostí a od kvalitnej a poctivo vykonanej práce maséra.",
+                "bold": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2824",
+      "title": "Možnosti aplikácie reflexnej masáže nohy",
+      "shortTitle": "Možnosti aplikácie reflexnej masáže nohy",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p2825",
+          "kind": "text",
+          "paragraphs": [
+            "Nohy zabezpečujú statickú a dynamickú funkciu tela, sú dôležité pri chôdzi, držaní tela a ostatných pohyboch.",
+            "RM nôh a chodidiel",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nohy ",
+                "bold": true
+              },
+              {
+                "text": "zabezpečujú "
+              },
+              {
+                "text": "statickú ",
+                "bold": true
+              },
+              {
+                "text": "a"
+              },
+              {
+                "text": " dynamickú funkciu tela, ",
+                "bold": true
+              },
+              {
+                "text": "sú dôležité pri chôdzi, držaní tela a ostatných pohyboch."
+              }
+            ],
+            [
+              {
+                "text": "RM nôh a chodidiel",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "POSTUP ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2828",
+          "kind": "text",
+          "items": [
+            "chodidlo – ploska nohy (plantárna časť),",
+            "chrbát nohy,",
+            "vnútorný okraj plosky nohy (mediálna časť),",
+            "vonkajšia časť chodidla (laterálna časť),"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            }
+          ]
+        },
+        {
+          "id": "p2832",
+          "kind": "text",
+          "paragraphs": [
+            "Upokojujúci hmat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Upokojujúci hmat",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2833",
+          "kind": "text",
+          "items": [
+            "ruky položíme protismerne celými plochami na chrbát nohy, špičky prstov smerujú k podložke,",
+            "ruky musia byť teplé, pacient by mal cítiť vyrovnanosť a pohodu, po 30 sekundách je vhodné ruky vymeniť."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2835",
+          "kind": "text",
+          "paragraphs": [
+            "Uvoľňovanie nohy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Uvoľňovanie nohy",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2836",
+          "kind": "text",
+          "items": [
+            "ruky položíme na plosku nohy (palce smerujú hore),",
+            "palcami a svalmi tenaru robíme rovné ťahy cez celé chodidlo do strán,",
+            "postupujeme od prstov až po koniec päty, nohu uvoľníme a vznikne pocit otvorenosti."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2839",
+          "kind": "text",
+          "paragraphs": [
+            "Prísuvné špirály"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prísuvné špirály",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2840",
+          "kind": "text",
+          "items": [
+            "tento hmat vykonávame posunom palcov a tenarov obidvoch rúk, používame techniku prísuvnej špirály,",
+            "2 krát zakrúžime na mieste posúvame sa ďalej (špirálky smerujú od seba),",
+            "postupujeme od päty k začiatkom prstov, hmaty opakujeme niekoľkokrát."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2843",
+          "kind": "text",
+          "paragraphs": [
+            "Mozog"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Mozog",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2844",
+          "kind": "text",
+          "items": [
+            "brušká prstov sú reflexne prepojené na mozog,",
+            "články palcov pod bruškami sú prepojené aj na hypotalamus, hypofýzu a epifýzu,",
+            "ľavá ruka fixuje prsty z chrbtovej strany nohy,",
+            "pravá ruka bruškom palca robí kruhový tlakový pohyb – obkružuje brušká prstov (na pravej nohe v protismere hodinových ručičiek),",
+            "články palcov masírujeme prísuvnými špirálkami (na pravej nohe v protismere hodinových ručičiek)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2849",
+          "kind": "text",
+          "paragraphs": [
+            "Oko"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Oko",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2850",
+          "kind": "text",
+          "items": [
+            "masírujeme články 2. a 3. prsta z plantárnej strany (tam sú reflexné body oka),",
+            "jedna ruka pridržiava brušká prstov a druhá vykonáva prísuvnú špirálu až po koniec prstov,",
+            "začíname v smere od palca, ťahy sú krátke (na pravej nohe v protismere hodinových ručičiek)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2853",
+          "kind": "text",
+          "paragraphs": [
+            "Ucho"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ucho",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2854",
+          "kind": "text",
+          "items": [
+            "masírujeme články 3. a 4. prsta z plantárnej strany (tam sú receptory ucha),",
+            "jedna ruka pridržiava brušká prstov a druhá vykonáva prísuvnú špirálu až po koniec prstov,",
+            "začíname v smere od palca, ťahy sú krátke (na pravej nohe v protismere hodinových ručičiek)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2857",
+          "kind": "text",
+          "paragraphs": [
+            "Zóna ramenného pletenca (ramena)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zóna ramenného pletenca (ramena)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2858",
+          "kind": "text",
+          "items": [
+            "je to vyvýšené miesto planty tesne pod prstami nohy,",
+            "masírujeme ho prísuvnou špirálou (oblúkovito od malíčka k palcu),",
+            "krúžime bodovo a ďalší posun palca je v krátkych ťahoch (na pravej nohe v smere hodinových ručičiek),",
+            "vhodné je masírovať pravú nohu palcom ľavej ruky a ľavú nohu pravým bruškom palca,",
+            "hmat opakujeme niekoľkokrát."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2863",
+          "kind": "text",
+          "paragraphs": [
+            "Bod nohy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Bod nohy",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2864",
+          "kind": "text",
+          "items": [
+            "nachádza sa na spojnici malíčka a palca, vyhmatávame horizontálne nadol stredom 3. prsta,",
+            "je účinný pri veľkých bolestiach nohy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2866",
+          "kind": "text",
+          "paragraphs": [
+            "Bod imunity"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Bod imunity",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2867",
+          "kind": "text",
+          "items": [
+            "nachádza sa na spojnici malíčka a palca, vyhmatávame horizontálne nadol stredom 2. prsta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2868",
+          "kind": "text",
+          "paragraphs": [
+            "Štítna žľaza"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Štítna žľaza",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2869",
+          "kind": "text",
+          "items": [
+            "tlačíme na bod pod palcom,",
+            "jedna ruka fixuje prsty z chrbtovej strany nohy, druhá ruka vykonáva bodový kruhový pohyb."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2871",
+          "kind": "text",
+          "paragraphs": [
+            "Rameno"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rameno",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2872",
+          "kind": "text",
+          "items": [
+            "bod ramena sa nachádza sa pod malíčkom, robíme kruhový pohyb kde tlak je do plosky nohy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2873",
+          "kind": "text",
+          "paragraphs": [
+            "Pľúca"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pľúca",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2874",
+          "kind": "text",
+          "items": [
+            "nachádzajú sa nad bodom pečene, presnejšie v strede plosky nohy v úrovni 3. prsta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2875",
+          "kind": "text",
+          "paragraphs": [
+            "Srdce"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Srdce",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2876",
+          "kind": "text",
+          "items": [
+            "nachádza sa na ľavej nohe v úrovni 3. prsta,",
+            "presnejšie na vyčnievajúcej metatarzálnej kosti šikmo od bodu ramena."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2878",
+          "kind": "text",
+          "paragraphs": [
+            "Žalúdok"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Žalúdok",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2879",
+          "kind": "text",
+          "items": [
+            "nachádza sa nižšie pod bodom štítnej žľazy, presnejšie pod metatarzálnou kosťou na strane palca,",
+            "zatláčame bruškom palca."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2881",
+          "kind": "text",
+          "paragraphs": [
+            "Pečeň"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pečeň",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2882",
+          "kind": "text",
+          "items": [
+            "nachádza sa nižšie od bodu ramena, presnejšie v úrovni 4. prsta, smerom do stredu chodidla,",
+            "je na pravej nohe."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2884",
+          "kind": "text",
+          "paragraphs": [
+            "Podžalúdkova žľaza"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podžalúdkova žľaza",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2885",
+          "kind": "text",
+          "items": [
+            "nachádza sa v oblasti, ktorá smeruje od bodu pečene do stredu plosky nohy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2886",
+          "kind": "text",
+          "paragraphs": [
+            "Žlčník"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Žlčník",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2887",
+          "kind": "text",
+          "items": [
+            "nachádza sa nižšie dole pod nervovými zakončeniami pečene, je na pravej nohe."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2888",
+          "kind": "text",
+          "paragraphs": [
+            "Obličky a nadobličky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obličky a nadobličky",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2889",
+          "kind": "text",
+          "items": [
+            "nachádzajú sa tesne nad zónou drieku, presnejšie v úrovni 2. prsta smerom nadol."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2890",
+          "kind": "text",
+          "paragraphs": [
+            "Slezina"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Slezina",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2891",
+          "kind": "text",
+          "items": [
+            "nachádza sa v oblasti od srdca nižšie k vonkajšej hrane nohy, je na ľavej nohe."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2892",
+          "kind": "text",
+          "paragraphs": [
+            "Druhý poloblúk (Zóna drieku)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Druhý poloblúk (Zóna drieku)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2893",
+          "kind": "text",
+          "items": [
+            "používame techniku prísuvnej špirály (bruškom palca), druhá ruka fixuje chrbtovú stranu nohy,",
+            "začíname na vonkajšej hrane pod metatarzálnymi kosťami (asi v 1/2 chodidla),",
+            "smer hmatu je priečny až na vnútorný okraj nohy – od malíčka k palcu,",
+            "hmat vykonávame niekoľkokrát."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2897",
+          "kind": "text",
+          "paragraphs": [
+            "Hrubé črevo"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hrubé črevo",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2898",
+          "kind": "text",
+          "items": [
+            "oblasť sa začína nad pätou z vonkajšej strany pravej nohy,",
+            "pokračuje smeruje nahor, potom priečne cez chodidlá,",
+            "ďalej smerom nadol k začiatku okraja päty na vonk. strane ľavej nohy, robíme prísuvnú špirálu",
+            "masáž má smer peristaltiky hrubého čreva."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2902",
+          "kind": "text",
+          "paragraphs": [
+            "Tenké črevo"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tenké črevo",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2903",
+          "kind": "text",
+          "items": [
+            "nachádza sa v časti ohraničenej nervovými zakončeniami pre hrubé črevo,",
+            "vykonávame prísuvnú špirálu v tvare kruhu (v smere hodinových ručičiek)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2905",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž plosky nohy v celom rozsahu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž plosky nohy v celom rozsahu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2906",
+          "kind": "text",
+          "items": [
+            "robíme prísuvné špirály palcom ruky (ťahy sú dlhšie – špirálky laterálnym smerom),",
+            "začíname tesne nad pätou na strane palca, končíme pri prstoch nôh."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2908",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž päty (Panva a pohlavné orgány)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž päty (Panva a pohlavné orgány)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2909",
+          "kind": "text",
+          "items": [
+            "je náročnejšia pre maséra (tuhá koža), robíme hmaty kruhovo cez pätu (špirálky mediálnym smerom),",
+            "robíme priečne hmaty do strán (pomocou oboch palcov ruky)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2911",
+          "kind": "text",
+          "paragraphs": [
+            "Chrbát nohy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Chrbát nohy",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2912",
+          "kind": "text",
+          "items": [
+            "začíname masírovať od prstov nôh po členkový kĺb,",
+            "palcami a svalmi tenaru robíme prísuvnú špirálu cez celú plochu (špirálky v smere od seba),",
+            "uvoľňujeme reflexné zóny a napätie kože, hmat opakujeme niekoľkokrát."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2915",
+          "kind": "text",
+          "paragraphs": [
+            "Hlava a dutiny (vlasy)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hlava a dutiny (vlasy)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2916",
+          "kind": "text",
+          "items": [
+            "bruškom palca tlačíme na nechtové lôžka,",
+            "cieľom je prekrviť a pôsobiť na receptory uložené pod nechtami,",
+            "nechtové lôžka na palcoch nohy = vlasy,",
+            "nechtové lôžka na 2. 3. 4. a 5. prste nohy = robíme krúživý pohyb."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2920",
+          "kind": "text",
+          "paragraphs": [
+            "Lymfatické uzliny a šijový pletenec"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Lymfatické uzliny a šijový pletenec",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2921",
+          "kind": "text",
+          "items": [
+            "články palcov masírujeme prísuvnou špirálou, ideme od konca nechtov po metatarzálne kosti."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2922",
+          "kind": "text",
+          "paragraphs": [
+            "Oči a uši"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Oči a uši",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2923",
+          "kind": "text",
+          "items": [
+            "články prstov masírujeme prísuvnou špirálou, ideme od konca nechtov po metatarzálne kosti,",
+            "na článkoch 2. a 3. prsta sú reflexné body oka, na článkoch 4. a 5. prsta sú receptory ucha."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2925",
+          "kind": "text",
+          "paragraphs": [
+            "Body v celom rozsahu chrbta nohy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Body v celom rozsahu chrbta nohy",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2926",
+          "kind": "text",
+          "items": [
+            "Patria tu: prsia, priedušky, pľúca, hrubé a tenké črevo, žlčník, trieslové uzliny, vajíčkovody.",
+            "masírujeme jemnejším tlakom (niektoré miesta sú pokryté len kožou),",
+            "1. hmat: bruškami 4 prstov vedľa seba smerom k členkovému kĺbu,",
+            "2. hmat: bruškami prstov za sebou vo viacerých dráhach (v smere za malíčkom ruky),",
+            "3. hmat: bruškami 4 prstov vedľa seba priečne od malíčka k palcu nohy,",
+            "masírujeme bruškami prstov – prísuvnou špirálou,",
+            "prechádzame cez dorzum nohy až k členkovým kĺbom – hmat vykonávame v dlhších ťahoch,",
+            "brušká prstov sú pri masáži uložené za sebou, alebo aj priečne cez nohu,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2934",
+          "kind": "text",
+          "items": [
+            "1. hmat: bruškami 4 prstov vedľa seba smerom k členkovému kĺbu,",
+            "2. hmat: bruškami prstov za sebou vo viacerých dráhach (v smere za malíčkom ruky),",
+            "3. hmat: bruškami 4 prstov vedľa seba priečne od malíčka k palcu nohy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2937",
+          "kind": "text",
+          "paragraphs": [
+            "Vnútorný okraj plosky nohy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vnútorný okraj plosky nohy",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2938",
+          "kind": "text",
+          "items": [
+            "masírujeme pozdĺž klenby od článkov palca až po okraj päty prísuvnou špirálou (bruškom palca),",
+            "sú tu nervové zakončenia pre celú chrbticu: C, Th, L chrbtica, krížová kosť a kostrč,",
+            "smerom k členkovému kĺbu sú reflexné zóny pre oblasť panvy,",
+            "ľavou rukou fixujeme predkolenie nad vnútorným členkom,",
+            "1. hmat: palcom cez celú mediálnu hranu nohy,",
+            "2. hmat: trošku vyššie a špirála má kratší priebeh,",
+            "3. hmat: bližšie k plante,",
+            "4. hmat: pracujeme prstami v celom priebehu,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2946",
+          "kind": "text",
+          "items": [
+            "5. hmat: pracujeme prstami až po kostrč, noha je obchytená zdola, posúvame sa v smere malíčka."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2947",
+          "kind": "text",
+          "paragraphs": [
+            "Nie je správne, ak sa vysvetľuje, že reflexná masáž nôh odstráni všetky ťažkosti pri ochoreniach chrbtice!",
+            "Vonkajšia časť chodidiel",
+            "Ramenný kĺb"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nie je správne, ak sa vysvetľuje, že reflexná masáž nôh odstráni všetky ťažkosti pri ochoreniach chrbtice!",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Vonkajšia časť chodidiel",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Ramenný kĺb",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2950",
+          "kind": "text",
+          "items": [
+            "bruškom palca zatláčame v oblasti pod malíčkom, robíme bodový kruhový pohyb,",
+            "spolu s masážou ramenného pletenca je účinok efektívnejší."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2952",
+          "kind": "text",
+          "paragraphs": [
+            "Lakeť, koleno a bedrový kĺb"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Lakeť, koleno a bedrový kĺb",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2953",
+          "kind": "text",
+          "items": [
+            "masírujeme body kostí a kĺbov, prísuvná špirálu bruškami prstov smerom k päte,",
+            "1. hmat: špirálu ťaháme vedľa seba uloženými prstami až k päte (ruku posúvame za jej malíčkom),",
+            "2. hmat: špirálu tlačíme zhora nadol od malíčka k päte (v smere dorzálnej strany ruky),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2956",
+          "kind": "text",
+          "items": [
+            "trenie chodidla sa robí na záver masáže, obe ruky položíme celými plochami na nohu,",
+            "celé chodidlo trieme protismerným pohybom, jedna ruka je na dorzálnej, druhá na plantárnej strane nohy, prsty a palec ruky smerujú rovnakým smerom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2958",
+      "title": "Indikácie a kontraindikácie reflexnej masáže nohy",
+      "shortTitle": "Indikácie a kontraindikácie reflexnej masáže nohy",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p2959",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2960",
+          "kind": "text",
+          "items": [
+            "únava a bolesti nôh,",
+            "poúrazové a posttraumatické stavy v štádiu hojenia, stavy po zlomeninách v štádiu hojenia,",
+            "neurologické ochorenia, spastické parézy, reumatické a degeneratívne ochorenia,",
+            "vertebrogénne syndrómy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2964",
+          "kind": "text",
+          "paragraphs": [
+            "Kontraindikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2965",
+          "kind": "text",
+          "items": [
+            "akútne bolestivé stavy, zápalové ochorenia nohy, otvorené rany,",
+            "kožné ochorenia, mykózy, bakteriálne infekcie,",
+            "infekčné ochorenia,",
+            "čerstvé jazvy po operáciách,",
+            "lymfedém nohy,",
+            "cukrovka – podľa ordinácie lekára,",
+            "zvýšená citlivosť nôh,",
+            "pokročilá osteoporóza,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2973",
+          "kind": "text",
+          "items": [
+            "akútne úrazy a zlomeniny DKK,",
+            "zápaly žíl DKK."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

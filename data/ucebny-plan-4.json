@@ -1,0 +1,150 @@
+{
+  "id": "ucebny-plan-4",
+  "title": "Učebný plán 4. ročník",
+  "lessons": [
+    {
+      "id": "p4623-text",
+      "title": "Učebný plán 4. ročník",
+      "shortTitle": "Učebný plán 4. ročník",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p4623",
+          "kind": "text",
+          "paragraphs": [
+            "4. ročník",
+            "Ciele výchovy a vzdelávania"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "4. ročník",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Ciele výchovy a vzdelávania",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4625",
+          "kind": "text",
+          "items": [
+            "Vysvetliť fyzikálnu podstatu podnetov, biologické a fyziologické účinky, indikácie a kontraindikácie fototerapie a elektroterapie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4626",
+          "kind": "text",
+          "items": [
+            "Definovať a dodržiavať indikácie a kontraindikácie segmentovej techniky reflexnej masáže pri fototerapeutických, balneoterapeutických a klimatoterapeutických procedúr pri jednotlivých ochoreniach.",
+            "Charakterizovať špecifiká segmentovej techniky reflexnej masáže pri ochoreniach jednotlivých systémov (srdcového, dýchacieho, tráviaceho, vylučovacieho, gynekologického) a pri vertebrogénnych syndrómoch (VAS, CCS, CBS, LIS).",
+            "Popísať špecifiká reflexnej masáže a nálezy reflexných zmien u konkrétnych typov ochorení, princípy aplikácie balneoterapeutických procedúr a rozmanitosť klimatických faktorov ovplyvňujúcich liečebný účinok.",
+            "Dodržiavať predpisy bezpečnosti a ochrany zdravia pri práci (BOZP), zásady hygieny práce a správne manipulovať s prístrojovou technikou a pomôckami pri aplikácii elektroterapie a fototerapie.",
+            "Sledovať, posudzovať a zaznamenávať lokálne a celkové účinky a reakcie organizmu pacienta na aplikované mechano-, foto- a elektro- podnety."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4631",
+          "kind": "text",
+          "paragraphs": [
+            "Rozpracované vzdelávacie štandardy zo ŠVP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rozpracované vzdelávacie štandardy zo ŠVP ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-12",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "Tematický celok",
+              "Počet\nhodín",
+              "Obsahový štandard",
+              "Výkonový štandard"
+            ],
+            "rows": [
+              [
+                "Špecifiká segmentovej techniky reflexnej masáže",
+                "20",
+                "Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach srdca\nNálezy reflexných zmien pri ochoreniach srdca\nŠpecifiká segmentovej techniky reflexnej masáže pri ochoreniach dýchacieho systému\nNálezy reflexných zmien pri ochoreniach dýchacieho systému\nŠpecifiká segmentovej techniky reflexnej masáže pri ochoreniach tráviaceho systému\nNálezy reflexných zmien pri ochoreniach tráviaceho systému\nŠpecifiká segmentovej techniky reflexnej masáže pri ochoreniach vylučovacieho systému\nNálezy reflexných zmien pri ochoreniach vylučovacieho systému\nŠpecifiká segmentovej techniky reflexnej masáže pri VAS\nNálezy reflexných zmien pri VAS\nŠpecifiká segmentovej techniky reflexnej masáže pri CCS\nNálezy reflexných zmien pri CCS\nŠpecifiká segmentovej techniky reflexnej masáže pri CBS\nNálezy reflexných zmien pri CBS\nŠpecifiká segmentovej techniky reflexnej masáže pri LIS\nNálezy reflexných zmien pri LIS\nŠpecifiká segmentovej techniky reflexnej masáže pri gynekologických ochoreniach\nNálezy reflexných zmien pri gynekologických ochoreniach\nPresuny reflexov pri segmentovej technike reflexnej masáže\nIndikácie a kontraindikácie segmentovej techniky reflexnej masáže.",
+                "Charakterizovať špecifiká segmentovej techniky reflexnej masáže pri ochoreniach jednotlivých systémov. Popísať špecifiká segmentovej techniky reflexnej masáže pri ochoreniach srdca. Popísať špecifiká segmentovej techniky reflexnej masáže pri ochoreniach dýchacieho systému. Popísať špecifiká segmentovej techniky reflexnej masáže pri ochoreniach tráviaceho systému. Popísať špecifiká segmentovej techniky reflexnej masáže pri ochoreniach vylučovacieho systému. Popísať špecifiká segmentovej techniky reflexnej masáže pri VAS, CCS, CBS, LIS. Popísať špecifiká segmentovej techniky reflexnej masáže pri gynekologických ochoreniach. Vysvetliť presuny reflexov pri segmentovej technike reflexnej masáže. Definovať indikácie a kontraindikácie segmentovej techniky reflexnej masáže pri jednotlivých ochoreniach."
+              ],
+              [
+                "Fototerapia",
+                "12",
+                "Definícia fototerapie\nRozdelenie fototerapie\nFyzikálna podstata fototerapie, základné pojmy a jednotky fototerapie\nRozdelenie optického spektra\nUltrafialové a infračervené žiarenie\nDruhy fototerapie\nFyziologické a biologické účinky fototerapie\nPrincípy a zásady fototerapeutických procedúr\nIndikácie procedúr fototerapie\nKontraindikácie procedúr fototerapie\nAplikačné techniky fototerapeutických procedúr\nZásady bezpečnosti práce pri aplikácii fototerapie",
+                "Definovať fototerapiu a opísať jej rozdelenie. Vysvetliť fyzikálnu podstatu fototerapie. Definovať základné pojmy a jednotky fototerapie. Charakterizovať optické spektrum. Opísať jednotlivé druhy fototerapie. Objasniť fyziologické a biologické účinky fototerapie. Vysvetliť princípy a zásady fototerapeutických procedúr. Zdôvodniť indikácie a kontraindikácie procedúr fototerapie. Preukázať znalosti o bezpečnosti práce pri aplikácii fototerapie. Porovnať nákup prístrojov na fototerapiu v hotovosti a na splátky."
+              ],
+              [
+                "Elektroterapia",
+                "10",
+                "Definícia elektroterapie\nRozdelenie elektroterapie\nFyzikálna podstata elektroterapie\nDruhy elektrických prúdov\nTerapia galvanickým prúdom\nNízkofrekvenčná terapia\nStrednofrekvenčná terapia\nVysokofrekvenčná terapia\nMagnetoterapia\nAplikačné techniky elektroterapeutických procedúr",
+                "Definovať elektroterapiu a opísať jej rozdelenie. Vysvetliť fyzikálnu podstatu elektroterapie. Opísať jednotlivé druhy elektrických prúdov. Vysvetliť fyzikálnu podstatu terapie galvanickým prúdom. Vysvetliť fyzikálnu podstatu nízkofrekvenčnej terapie. Vysvetliť fyzikálnu podstatu strednofrekvenčnej terapie. Vysvetliť fyzikálnu podstatu vysokofrekvenčnej terapie. Vysvetliť fyzikálnu podstatu magnetoterapie a opísať jej účinky. Vymenovať aplikačné techniky elektroterapeutických procedúr."
+              ],
+              [
+                "Balneoterapia",
+                "12",
+                "Charakteristika balneoterapie\nCiele a úlohy balneoterapie\nDelenie balneoterapie\nÚčinky prírodných liečivých zdrojov\nPrincípy a zásady aplikácie balneoterapeutických procedúr\nMiesta výskytu prírodných liečivých zdrojov na Slovensku\nAplikačné techniky jednotlivých balneoterapeutických procedúr\nLiečba liečivými vodami, peloidy\nOxygenoterapia\nPitná liečba a inhalácie\nBezpečnostné a hygienické opatrenia pri balneoterapii\nIndikácie a kontraindikácie\nbalneoterapeutických procedúr",
+                "Definovať balneoterapiu. Vymenovať ciele a úlohy balneoterapie. Uviesť rozdelenie balneoterapie. Vysvetliť účinky prírodných liečivých zdrojov. Popísať princípy a zásady aplikácie balneoterapeutických procedúr. Uviesť miesta výskytu prírodných liečivých zdrojov na Slovensku. Opísať aplikačné techniky jednotlivých balneoterapeutických procedúr. Objasniť význam liečby liečivými vodami a peloidmi. Vysvetliť princípy a zásady oxygenoterapie. Objasniť význam pitnej liečby a inhalácii. Popísať bezpečnostné a hygienické opatrenia. Reprodukovať indikácie a kontraindikácie jednotlivých balneoterapeutických procedúr."
+              ],
+              [
+                "Bioklimatoterapia",
+                "6",
+                "Definícia klimatoterapie a jej delenie, ciele a úlohy\nČinitele ovplyvňujúce charakter podnebia, vplyv klímy na ľudský organizmus\nMechanizmus účinku meteorologických faktorov, liečivé využitie klimatických zmien\nKlimatické faktory ovplyvňujúce liečebný účinok\nIndikácie a kontraindikácie klimatoterapie\nAeroterapia, helioterapia, talasoterapia, speleoterapia",
+                "Charakterizovať klimatoterapiu a objasniť jej delenie. Vymenovať ciele a úlohy klimatoterapie. Vymenovať činitele ovplyvňujúce charakter podnebia. Objasniť vplyv klímy na ľudský organizmus. Charakterizovať liečivé využitie klimatických zmien. Opísať rozmanitosť klimatických faktorov ovplyvňujúcich liečebný účinok. Reprodukovať indikácie a kontraindikácie klimatoterapie. Definovať aeroterapiu, helioterapiu a talasoterapiu. Objasniť význam speleoterapie."
+              ],
+              [
+                "Spolu",
+                "60",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

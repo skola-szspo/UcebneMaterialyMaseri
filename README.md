@@ -1,27 +1,24 @@
 # UcebneMaterialyMaseri
 
-Digitálna učebnica k 1. kapitole predmetu FYT, Úvod do fyzikálnej terapie, pre odbor masér/masérka. Obsahuje šesť tematických celkov, slovník, vyhľadávanie v učive a otázky s rozklikávacími odpoveďami po každom celku.
+Digitálna učebnica fyzikálnej terapie pre odbor masér/masérka. Zahŕňa učivo štyroch ročníkov zo zdrojového dokumentu `FYT 2026+tvvp.docx`, učebné plány, ilustrácie, tabuľky a literatúru. Po tematických celkoch sú otázky s rozklikávacími odpoveďami. Vyhľadávanie prehľadáva všetky ročníky.
+
+[Otvoriť učebnicu na GitHub Pages](https://skola-szspo.github.io/UcebneMaterialyMaseri/)
 
 ## Spustenie
 
-Otvorte [učebnicu na GitHub Pages](https://skola-szspo.github.io/UcebneMaterialyMaseri/) aj na mobile.
-
-Otvorte `index.html` v prehliadači alebo použite projekt ako statický web. Pri kopírovaní na iné zariadenie ponechajte priečinok `assets/` vedľa `index.html`. Učivo, obrázky, navigácia a vyhľadávanie fungujú aj bez internetu. Odkazy na pôvodné zdroje obrázkov vedú na web.
+Otvorte `index.html` v prehliadači alebo použite projekt ako statický web. Pri kopírovaní učebnice ponechajte vedľa `index.html` priečinky `kapitoly/` a `assets/` aj súbor `vyhladavanie.js`. Na čítanie a hľadanie v takto skopírovanej učebnici netreba internet. Odkazy na pôvodné zdroje obrázkov a literatúry môžu viesť na web.
 
 ## Úprava učiva
 
-- `data/chapter-1.json` obsahuje učivo, otázky, slovník a odkazy na obrázky. Zdrojom je 1. kapitola dokumentu `FYT 2026+tvvp.docx`.
+- `data/catalog.json` určuje poradie kapitol, ich názvy, ročníky a súbory s obsahom.
+- Súbory kapitol v `data/` obsahujú výklad, zoznamy, tabuľky a odkazy na obrázky. `chapter-1.json` obsahuje aj otázky a slovník prvej kapitoly.
+- `data/review-years-*.json` obsahujú ďalšie otázky podľa ID podkapitoly. `data/glossary-book.json` dopĺňa slovník o pojmy z ďalších ročníkov.
 - `web/` obsahuje šablónu, štýly a správanie webovej učebnice.
-- `assets/` obsahuje štyri obrázky zo zdrojovej kapitoly.
 
-Po úprave dát alebo webových súborov vygenerujte `index.html` príkazom:
+Po úprave dát alebo webových súborov vygenerujte web príkazom `python3 scripts/build.py`. Vygenerované súbory sú `index.html`, `kapitoly/*.html` a `vyhladavanie.js`. Na otvorenie hotovej učebnice Python netreba.
 
-```sh
-python3 scripts/build.py
-```
-
-Na otvorenie vygenerovanej stránky Python netreba.
+Ak potrebujete znova načítať učivo z Wordu, použite `python3 scripts/import_docx.py 'FYT 2026+tvvp.docx'` v prostredí s balíkom Pillow a skontrolujte zmeny pred novým zostavením webu. Import zachová ručne spracovanú úvodnú kapitolu. Pôvodný dokument je uložený iba lokálne.
 
 ## Použitie v mobilnej aplikácii
 
-Mobilná aplikácia môže použiť ten istý súbor `data/chapter-1.json` a priečinok `assets/`. Polia `lessons`, `blocks`, `questions` a `glossary` obsahujú text a štruktúru bez HTML. Každý celok, blok, otázka a heslo má vlastné ID. Pri úprave textu ID ponechajte, aby odkazy zo slovníka a uložené odkazy na učivo ostali platné. Odkaz zo slovníka tvorí dvojica `lessonId` a `blockId`.
+Mobilná aplikácia môže použiť ten istý katalóg, súbory v `data/` a priečinok `assets/`. Údaje obsahujú text a štruktúru bez HTML. Každá podkapitola, blok, otázka a heslo má ID. Pri úprave textu ID ponechajte, aby odkazy zo slovníka a uložené odkazy na učivo ostali platné.

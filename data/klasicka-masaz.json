@@ -1,0 +1,1818 @@
+{
+  "id": "klasicka-masaz",
+  "title": "Klasická masáž",
+  "lessons": [
+    {
+      "id": "p427",
+      "title": "Charakteristika, cieľ klasickej masáže",
+      "shortTitle": "Charakteristika, cieľ klasickej masáže",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p428",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž – činnosť, pri ktorej pôsobíme rukami na povrch tela (manuálna masáž). Cieľom je priaznivo ovplyvniť zmeny vyvolané chorobou/námahou, posilniť zdravie, zvýšiť celkovú odolnosť organizmu.",
+            "Klasická masáž – sústava masážnych hmatov, ktoré vykonáva masér na tele pacienta – koža, podkožné fascie, svaly. Dosiahnutie preventívneho a liečebného účinku si vyžaduje aplikáciu niekoľkých masáží po sebe v jednej kúre.",
+            "Rozdelenie klasickej masáže",
+            "Celková masáž",
+            "Podľa spôsobu vykonávania"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž",
+                "bold": true
+              },
+              {
+                "text": " – činnosť, pri ktorej pôsobíme rukami na povrch tela (manuálna masáž). Cieľom je priaznivo ovplyvniť zmeny vyvolané chorobou/námahou, posilniť zdravie, zvýšiť celkovú odolnosť organizmu."
+              }
+            ],
+            [
+              {
+                "text": "Klasická masáž",
+                "bold": true
+              },
+              {
+                "text": " – sústava masážnych hmatov, ktoré vykonáva masér na tele pacienta – koža, podkožné fascie, svaly. Dosiahnutie preventívneho a liečebného účinku si vyžaduje aplikáciu niekoľkých masáží po sebe v jednej kúre."
+              }
+            ],
+            [
+              {
+                "text": "Rozdelenie klasickej masáže",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Celková masáž",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Podľa spôsobu vykonávania",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p433",
+          "kind": "text",
+          "items": [
+            "vzostupná (zdola hore) – vykonáva sa v poradí: DKK – zadná plocha, chrbát, DKK – predná plocha, brucho, hrudník, HKK, šija a plecia, hlava a tvár (len na osobitný predpis),",
+            "zostupná (zhora dole) – masážne smery jednotlivých hmatov ostávajú rovnaké, mení sa iba poradie jednotlivých zostáv – hlava, HKK, hrudník, brucho, DKK – predná plocha, šija a plecia, chrbát, DKK – zadná plocha. Je indikovaná u ľudí s vysokým krvným tlakom."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            }
+          ]
+        },
+        {
+          "id": "p435",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa požadovaného účinku"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa požadovaného účinku",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p436",
+          "kind": "text",
+          "items": [
+            "upokojujúca – obmedzenie agresívnejších úkonov tepania, nízka intenzita hmatov pri pomalom tempe, pravidelné opakovanie hmatov, dlhšie trvanie masáže,",
+            "povzbudzujúca (dráždivá)."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p438",
+      "title": "Základné princípy aplikácie masáže. Dávkovanie, intenzita, dĺžka trvania a spôsob masáže",
+      "shortTitle": "Základné princípy aplikácie masáže. Dávkovanie, intenzita, dĺžka trvania a spôsob masáže",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p439",
+          "kind": "text",
+          "paragraphs": [
+            "Lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu, dĺžku masáže.",
+            "Pri dávkovaní masáže sa riadi"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Lekár ordinuje",
+                "bold": true
+              },
+              {
+                "text": " aplikačnú techniku, dávkovanie, intenzitu, dĺžku masáže."
+              }
+            ],
+            [
+              {
+                "text": "Pri "
+              },
+              {
+                "text": "dávkovaní masáže",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " sa riadi"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p441",
+          "kind": "text",
+          "items": [
+            "celkovou reakciou pacienta, stavom podráždenia organizmu,",
+            "typom telesnej stavby, vekom, pohlavím, druhom zamestnania,",
+            "prejavmi a zmenami tkanív, štádiom a dĺžkou ochorenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p444",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava pacienta – pacient má právo spolurozhodovať o postupe, postup masáže zrozumiteľne vysvetlíme a opíšeme / ukážeme zariadenie.",
+            "Masér – odbúranie obavy z procedúry, vhodná komunikácia, profesionálne vystupovanie, empatia, podpora dôvery v odborné schopnosti, motivácia pacienta – aktívna spolupráca.",
+            "Účinná KM si vyžaduje, aby masér ovládal"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava pacienta ",
+                "bold": true
+              },
+              {
+                "text": "– pacient má právo spolurozhodovať o postupe, postup masáže zrozumiteľne vysvetlíme a opíšeme / ukážeme zariadenie."
+              }
+            ],
+            [
+              {
+                "text": "Masér",
+                "bold": true
+              },
+              {
+                "text": " – odbúranie obavy z procedúry, vhodná komunikácia, profesionálne vystupovanie, empatia, podpora dôvery v odborné schopnosti, motivácia pacienta – aktívna spolupráca."
+              }
+            ],
+            [
+              {
+                "text": "Účinná KM si vyžaduje, aby masér ovládal ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p447",
+          "kind": "text",
+          "items": [
+            "všeobecné zásady masáže,",
+            "smery účinného pôsobenia a techniku masážnych hmatov,",
+            "trvanie jednotlivých zostáv,",
+            "spôsoby vykonávania celkovej masáže,",
+            "pravidlá dávkovania."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p452",
+          "kind": "text",
+          "paragraphs": [
+            "Reaktivitu organizmu ovplyvňuje typ vyššej nervovej sústavy, aktuálny zdravotný stav, vek pacienta/klienta. Aplikácia masáže si vyžaduje maximálnu pozornosť a individuálny prístup. Počas masáže i po jej skončení je nevyhnutné sledovať reakcie a subjektívne pocity pacienta."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reaktivitu organizmu ovplyvňuje",
+                "bold": true
+              },
+              {
+                "text": " typ vyššej nervovej sústavy, aktuálny zdravotný stav, vek pacienta/klienta. Aplikácia masáže si vyžaduje maximálnu pozornosť a individuálny prístup. Počas masáže i po jej skončení je nevyhnutné sledovať reakcie a subjektívne pocity pacienta."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p452-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image16-crop-10035-1608-12781-11135.png",
+            "alt": "Obrázok z časti Základné princípy aplikácie masáže. Dávkovanie, intenzita, dĺžka trvania a spôsob masáže",
+            "caption": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "p453",
+      "title": "Smery účinného pôsobenia masážnych hmatov",
+      "shortTitle": "Smery účinného pôsobenia masážnych hmatov",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p454",
+          "kind": "text",
+          "paragraphs": [
+            "Pri KM treba presne dodržiavať"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pri KM treba "
+              },
+              {
+                "text": "presne dodržiavať",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p455",
+          "kind": "text",
+          "items": [
+            "SMER,",
+            "PORADIE,",
+            "SLED masážnych hmatov,",
+            "smer hmatov má byť DOSTREDIVÝ – smerom k srdcu (podpora krvného obehu a toku lymfy)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p459",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 8 Smery účinného pôsobenia masážnych hmatov spredu a zozadu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obrázok 8 Smery účinného pôsobenia masážnych hmatov spredu a zozadu",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p460",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž končatín začína na prstoch a hmaty smerujú k"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž končatín ",
+                "bold": true
+              },
+              {
+                "text": "začína na prstoch a hmaty smerujú k"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p461",
+          "kind": "text",
+          "items": [
+            "pletencom HKK,",
+            "pletencom DKK,",
+            "účinný tlak vyvíjame pohybom rúk v smere:",
+            "od periférie,",
+            "ku koreňu končatiny,",
+            "pri spätnom pohybe posúvame ruky bez tlaku."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p467",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž chrbta – používame dva základné smery masážnych hmatov:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž chrbta",
+                "bold": true
+              },
+              {
+                "text": " – používame dva základné smery masážnych hmatov:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p468",
+          "kind": "text",
+          "items": [
+            "pozdĺžny – popri chrbtici, pozdĺž priebehu svalov,",
+            "priečny – naprieč chrbtice, v smere priebehu rebier."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p470",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž hrudníka – základný smer je daný priebehom rebier a ciev, ide o pozdĺžny a priečny smer pri pohľade na sternum (mostík).",
+            "Masáž brucha – základný smerom je priebeh hrubého čreva"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž hrudníka",
+                "bold": true
+              },
+              {
+                "text": " – základný smer je daný priebehom rebier a ciev, ide o pozdĺžny a priečny smer pri pohľade na sternum (mostík)."
+              }
+            ],
+            [
+              {
+                "text": "Masáž brucha",
+                "bold": true
+              },
+              {
+                "text": " – základný smerom je priebeh "
+              },
+              {
+                "text": "hrubého čreva",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p472",
+          "kind": "text",
+          "items": [
+            "začíname v oblasti pravej slabiny, pokračujeme oblúkom popod pravé podrebrie k ľavému,",
+            "oblúkom k ľavej slabine (smer chodu hodin. ručičiek – od 7 po 5, vynechávame 6 = močový mechúr),",
+            "niektoré hmaty sa robia aj pozdĺž/naprieč priamych brušných svalov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p475",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž šije – základný smer:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž šije ",
+                "bold": true
+              },
+              {
+                "text": "– základný smer:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p476",
+          "kind": "text",
+          "items": [
+            "od záhlavia k pleciam,",
+            "od záhlavia pozdĺž krčnej chrbtice."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p478",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž tváre – základný smer udávajú mimické svaly, ich priebeh a tvar.",
+            "Masáž hlavy – dvojaký spôsob: začíname pri tvárovej časti, pokračujeme cez mozgovú časť lebky k záhlaviu, končíme na linea nuchae terminalis, 5 hmatov („cyklistická prilba“), smer je priečny a hmaty smerujú od ucha k uchu."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž tváre",
+                "bold": true
+              },
+              {
+                "text": " – základný smer udávajú mimické svaly, ich priebeh a tvar."
+              }
+            ],
+            [
+              {
+                "text": "Masáž hlavy",
+                "bold": true
+              },
+              {
+                "text": " – dvojaký spôsob: začíname pri tvárovej časti, pokračujeme cez mozgovú časť lebky k záhlaviu, končíme na linea nuchae terminalis, 5 hmatov („cyklistická prilba“), smer je priečny a hmaty smerujú od ucha k uchu."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p480",
+      "title": "Zostavy klasickej masáže",
+      "shortTitle": "Zostavy klasickej masáže",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p481",
+          "kind": "text",
+          "items": [
+            "Masážna zostava dolná končatina predná strana",
+            "Masážna zostava dolná končatina zadná strana",
+            "Masážna zostava koleno",
+            "Masážna zostava chrbát",
+            "Masážna zostava krížová oblasť",
+            "Masážna zostava brucho",
+            "Masážna zostava horná končatina",
+            "Masážna zostava šija a plecia"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p489",
+          "kind": "text",
+          "items": [
+            "Masážna zostava hrudník",
+            "Masážna zostava tvár",
+            "Masážna zostava hlava"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p492",
+      "title": "Smery účinného pôsobenia masážnych hmatov. Poradie a sled hmatov",
+      "shortTitle": "Smery účinného pôsobenia masážnych hmatov. Poradie a sled hmatov",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p493",
+          "kind": "text",
+          "paragraphs": [
+            "Jednotlivé skupiny hmatov sa pri klasickej masáži vykonávajú v poradí trenie, vytieranie a roztieranie, hnetenie, tepanie a chvenie. Hmaty na seba plynulé nadväzujú. Trenie slúži ako úvodný hmat, pri ktorom sa tkanivo prekrví a zahreje. Zároveň slúži na nanesenie masážneho prostriedku, preto možno túto skupinu hmatov vsunúť medzi ostatné hmaty, ak treba masážny prostriedok opätovne naniesť. Podlá pocitov masírovaného sa môže niektorá skupina hmatov vynechať (napr. tepacie úkony, ak sú pre pacienta nepríjemné alebo bolestivé).",
+            "Aplikácia masáže závisí od cieľa masáže, chorobných zmien na aplikačnom mieste, jeho rozsahu, fyzickej zdatnosti, kondície pacienta, stavby tela, veku. Jednotlivé zostavy sa aplikujú denne v sérii 15 – 20 masáží v rozsahu:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Jednotlivé skupiny hmatov sa pri klasickej masáži vykonávajú v poradí "
+              },
+              {
+                "text": "trenie, vytieranie ",
+                "bold": true
+              },
+              {
+                "text": "a "
+              },
+              {
+                "text": "roztieranie, hnetenie, tepanie ",
+                "bold": true
+              },
+              {
+                "text": "a "
+              },
+              {
+                "text": "chvenie.",
+                "bold": true
+              },
+              {
+                "text": " Hmaty na seba plynulé nadväzujú. Trenie slúži ako úvodný hmat, pri ktorom sa tkanivo prekrví a zahreje. Zároveň slúži na nanesenie masážneho prostriedku, preto možno túto skupinu hmatov vsunúť medzi ostatné hmaty, ak treba masážny prostriedok opätovne naniesť. Podlá pocitov masírovaného sa môže niektorá skupina hmatov vynechať (napr. tepacie úkony, ak sú pre pacienta nepríjemné alebo bolestivé)."
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia masáže závisí od cieľa masáže, chorobných zmien na aplikačnom mieste, jeho rozsahu, fyzickej zdatnosti, kondície pacienta, stavby tela, veku. "
+              },
+              {
+                "text": "Jednotlivé zostavy ",
+                "bold": true
+              },
+              {
+                "text": "sa aplikujú denne v sérii 15 – 20 masáží v rozsahu:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p495",
+          "kind": "text",
+          "items": [
+            "10 minút – oblasť šije a pliec, brucha, hrudníka, končatiny z obidvoch strán,",
+            "15 minút – chrbát."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p497",
+          "kind": "text",
+          "paragraphs": [
+            "Čiastočná masáž jednotlivých kĺbov a priľahlých oblastí: 3 – 5 minút. Po čiastočnej masáži kĺbu sa po trení vytiera a roztiera najprv proximálna časť (časť nad kĺbom) s cieľom zlepšiť prekrvenie a odtok krvi a lymfy.",
+            "Celková masáž trvá 50 – 60 minút. Opakuje sa 2 – 3 krát týždenne v sérii 10 – 20 aplikácií bez zostavy pre hlavu, tvár a hrudník. Tieto časti zaraďujeme do celkovej masáže len vtedy, keď sú osobitne uvedené v predpise. V rámci celkovej masáže sa čas jednotlivých zostáv úmerne skracuje, najčastejšie trvajú 5,7 až10 minút."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Čiastočná masáž ",
+                "bold": true
+              },
+              {
+                "text": "jednotlivých kĺbov a priľahlých oblastí: 3 – 5 minút. Po čiastočnej masáži kĺbu sa po trení vytiera a roztiera najprv proximálna časť (časť nad kĺbom) s cieľom zlepšiť prekrvenie a odtok krvi a lymfy."
+              }
+            ],
+            [
+              {
+                "text": "Celková masáž ",
+                "bold": true
+              },
+              {
+                "text": "trvá 50 – 60 minút. Opakuje sa 2 – 3 krát týždenne v sérii 10 – 20 aplikácií bez zostavy pre hlavu, tvár a hrudník. Tieto časti zaraďujeme do celkovej masáže len vtedy, keď sú osobitne uvedené v predpise. V rámci celkovej masáže sa čas jednotlivých zostáv úmerne skracuje, najčastejšie trvajú 5,7 až10 minút."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p499",
+      "title": "Metodika klasickej masáže",
+      "shortTitle": "Metodika klasickej masáže",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p500",
+          "kind": "text",
+          "paragraphs": [
+            "Metodika – lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu a trvanie masáže, predpis procedúry je pre maséra záväzný, masér je zodpovedný za vykonanie masáže, s pacientom je v nepretržitom kontakte.",
+            "Príprava na masáž – podľa naplánovaných masáží uvedených v dennom harmonograme si masér musí pripraviť potrebné pomôcky, technické vybavenie, príp. prístrojovú techniku.",
+            "Masér"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Metodika – ",
+                "bold": true
+              },
+              {
+                "text": "lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu a trvanie masáže, predpis procedúry je pre maséra záväzný, masér je zodpovedný za vykonanie masáže, s pacientom je v nepretržitom kontakte."
+              }
+            ],
+            [
+              {
+                "text": "Príprava na masáž ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "podľa naplánovaných masáží uvedených v dennom harmonograme si masér musí pripraviť potrebné pomôcky, technické vybavenie, príp. prístrojovú techniku."
+              }
+            ],
+            [
+              {
+                "text": "Masér",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p503",
+          "kind": "text",
+          "items": [
+            "vykonáva masáž teplými umytými rukami: pred každou masážou a po každej masáži,",
+            "s nakrátko ostrihanými nechtami a bez akýchkoľvek ozdôb (prstene, retiazky, hodinky),",
+            "v záujme ochrany zdravia pacienta, ale aj v záujme vlastného zdravia musí mať pokožku na rukách zdravú a nenarušenú, bez záderov v okolí nechtového lôžka, odrenín a alergických alebo zápalových procesov,",
+            "pred aplikáciou musí posúdiť stav kože, podkožia a svalstva, všímať si každú zmenu: poškodenie celistvosti kožného krytu v mieste aplikácie je všeobecnou kontraindikáciou masáže,",
+            "musí sledovať lokálne a celkové účinky masáže a o nežiaducich reakciách informovať lekára,",
+            "priebeh masáže, účinky a subjektívne pocity pacienta po aplikácii je nutné zaznamenať do dokumentácie,",
+            "počas procedúr musí dodržiavať hygienické predpisy, technické normy a zásady bezpečnosti práce."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p510",
+          "kind": "text",
+          "paragraphs": [
+            "Miestnosť"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Miestnosť",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p511",
+          "kind": "text",
+          "items": [
+            "vyvetraná / klimatizovaná, ideálna teplota v miestnosti: 22 – 24°C,",
+            "dobre osvetlená, najvhodnejšie osvetlením: denné svetlo (pri umelom osvetlení: skreslenie farueb),",
+            "odporúčané rozmery miestnosti: 3 x 3,5 m – priestor na pohyb (komfort),",
+            "podlaha: v záujme bezpečnosti a dodržiavania hygienických predpisov je vhodná nekĺzavá, dobre umývateľná, vodotesná úprava stien."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p515",
+          "kind": "text",
+          "paragraphs": [
+            "Vybavenie v miestnosti"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vybavenie v miestnosti",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p516",
+          "kind": "text",
+          "items": [
+            "masážna lavica, 2 otáčavé stoličky, pomôcky na polohovanie,",
+            "umývadlo s teplou / studenou vodou,",
+            "skrinka na odloženie čistej bielizne a masážnych prostriedkov,",
+            "kôš na použitú bielizeň,",
+            "príjemná atmosféra: celková úprava miestnosti – farebnosť, kvety, obrazy..."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p521",
+          "kind": "text",
+          "paragraphs": [
+            "Masážne lôžko (masážna lavica, masážny stôl)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masážne lôžko ",
+                "bold": true
+              },
+              {
+                "text": "(masážna lavica, masážny stôl)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p522",
+          "kind": "text",
+          "items": [
+            "primeraná výška (nastaviteľné lôžko) s otvorom pre tvár,",
+            "mäkký, nepremokavý povrch s možnosťou ľahkej údržby a dezinfekcie – prekrýva sa bavlnenou plachtou (výmena po každej masáži),",
+            "polohovanie jednotlivých častí podľa individuálnych potrieb."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p525",
+      "title": "Masážne prostriedky a ich účinky",
+      "shortTitle": "Masážne prostriedky a ich účinky",
+      "level": 2,
+      "number": 7,
+      "blocks": [
+        {
+          "id": "p526",
+          "kind": "text",
+          "paragraphs": [
+            "Masážne prostriedky (základné, špeciálne, pomocné) – chemicky ide o látky na báze tukov, ktoré sa používajú samostatne alebo s prísadami – uľahčenie masáže – zlepšenie pohybu rúk po tele, masáž urýchľujú a zjemňujú.",
+            "Mydlo – základný masážny prostriedok. Najvhodnejšie sú detské mydlá s obsahom lanolínu a s neutrálnym pH, ktoré majú dobré klzavé účinky. Citlivý pacient – koža sa môže vysušiť / dráždiť – po osprchovaní sa krémuje.",
+            "Oleje a maste"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masážne prostriedky ",
+                "bold": true
+              },
+              {
+                "text": "(základné, špeciálne, pomocné) – chemicky ide o látky na báze tukov, ktoré sa používajú samostatne alebo s prísadami – uľahčenie masáže – zlepšenie pohybu rúk po tele, masáž urýchľujú a zjemňujú."
+              }
+            ],
+            [
+              {
+                "text": "Mydlo ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "základný masážny prostriedok. Najvhodnejšie sú detské mydlá s obsahom lanolínu a s neutrálnym pH, ktoré majú dobré klzavé účinky. Citlivý pacient – koža sa môže vysušiť / dráždiť – po osprchovaní sa krémuje."
+              }
+            ],
+            [
+              {
+                "text": "Oleje a maste",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p529",
+          "kind": "text",
+          "items": [
+            "rastlinné oleje – olovový, slnečnicový, sójový, minerálny olej (parafínový),",
+            "bravčová masť, masť z ovčej vlny (lanolín),",
+            "vosky, glycerínový gél, vazelíny (žltá, biela, bórová)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p532",
+          "kind": "text",
+          "paragraphs": [
+            "Nevýhody – veľká priľnavosť na kožu a upchávanie kožných pórov (najmä vazelíny, minerálne oleje), ťažko sa zmývajú (očistný kúpeľ).",
+            "Indulony – samostatná skupina masážnych prostriedkov, používa sa najmä masážna a športová.",
+            "Emulzie – priemyselne vyrábané masážne prostriedky (napr. Emspoma), základná emulzia je biela, má takmer tekutú konzistenciu, je mierne aromatická a používa sa na masáž väčších plôch. Zvyčajne sa rozlišujú aj podľa farieb: modrá – chladivá, červená – hrejivá, zelená – športová, proti bolesti a svalovej únave.",
+            "Výhody – nenarušuje fyziologické funkcie kože (kožné dýchanie, priebežné potenie, termoreguláciu), nedráždi pokožku, ľahko sa zmýva (aj bez mydla), obsahuje dezinfekčné prostriedky, ktoré chránia povrch tela pred infekciou, vhodná na liečebnú, kondičnú i športovú prípravnú masáž.",
+            "Liehové prípravky sú prchavé, na zlepšenie kĺzavosti sa k nim pridávajú tukové látky (napr: Športovka).",
+            "Špeciálne masážne prostriedky obsahujú rozličné prísady, ktorými sa zosilňuje účinok masáže.",
+            "Podľa druhu prísady a špeciálneho účinku rozlišujeme masážne prostriedky (MP): zahrievajúce, prekrvujúce a dráždiace, ochladzujúce, uvoľňujúce a protibolestivé, ochranné (izolačné).",
+            "Zahrievajúce, prekrvujúce a dráždiace MP (napr. Emspoma special O a Športovka typ B) sa používajú pri dráždivých a krátkotrvajúcich masážach, vyvolávajú podráždenie nervových zakončení v koži, rozširujú krvné cievy, zlepšujú prekrvenie / zahrievajú telo. Takéto účinky majú aj niektoré farmaceutické prípravky (Pain expeller, Rhemosin alebo Calovat), aplikujú sa však v menších dávkach – ich účinky sú veľmi silné."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nevýhody ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– veľká priľnavosť na kožu a upchávanie kožných pórov (najmä vazelíny, minerálne oleje), ťažko sa zmývajú (očistný kúpeľ)."
+              }
+            ],
+            [
+              {
+                "text": "Indulony ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "samostatná skupina masážnych prostriedkov, používa sa najmä masážna a športová."
+              }
+            ],
+            [
+              {
+                "text": "Emulzie ",
+                "bold": true
+              },
+              {
+                "text": "– priemyselne vyrábané masážne prostriedky (napr. Emspoma), základná emulzia je biela, má takmer tekutú konzistenciu, je mierne aromatická a používa sa na masáž väčších plôch. Zvyčajne sa rozlišujú aj podľa farieb: modrá – chladivá, červená – hrejivá, zelená – športová, proti bolesti a svalovej únave."
+              }
+            ],
+            [
+              {
+                "text": "Výhody",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "nenarušuje fyziologické funkcie kože (kožné dýchanie, priebežné potenie, termoreguláciu), nedráždi pokožku, ľahko sa zmýva (aj bez mydla), obsahuje dezinfekčné prostriedky, ktoré chránia povrch tela pred infekciou, vhodná na liečebnú, kondičnú i športovú prípravnú masáž."
+              }
+            ],
+            [
+              {
+                "text": "Liehové prípravky ",
+                "bold": true
+              },
+              {
+                "text": "sú prchavé, na zlepšenie kĺzavosti sa k nim pridávajú tukové látky (napr: Športovka)."
+              }
+            ],
+            [
+              {
+                "text": "Špeciálne masážne prostriedky ",
+                "bold": true
+              },
+              {
+                "text": "obsahujú rozličné prísady, ktorými sa zosilňuje účinok masáže."
+              }
+            ],
+            [
+              {
+                "text": "Podľa druhu prísady a špeciálneho účinku rozlišujeme masážne prostriedky (MP): "
+              },
+              {
+                "text": "zahrievajúce, prekrvujúce a dráždiace, ochladzujúce, uvoľňujúce a protibolestivé, ochranné (izolačné).",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Zahrievajúce, prekrvujúce ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "a ",
+                "italic": true
+              },
+              {
+                "text": "dráždiace MP ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "(napr"
+              },
+              {
+                "text": ". ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "Emspoma special O",
+                "italic": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "Športovka typ B",
+                "italic": true
+              },
+              {
+                "text": ") sa používajú pri dráždivých a krátkotrvajúcich masážach, vyvolávajú podráždenie nervových zakončení v koži, rozširujú krvné cievy, zlepšujú prekrvenie / zahrievajú telo. Takéto účinky majú aj niektoré "
+              },
+              {
+                "text": "farmaceutické prípravky",
+                "italic": true
+              },
+              {
+                "text": " (Pain expeller, Rhemosin alebo Calovat), aplikujú sa však v menších dávkach – ich účinky sú veľmi silné."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p540",
+          "kind": "text",
+          "paragraphs": [
+            "Ochladzujúce MP (Emspoma special M a Športovka typ C) s prísadou mentolu pôsobia osviežujúco aj cez kožné nervové zakončenia, sú vhodné na upokojujúce masáže, odstránenie únavy.",
+            "Uvoľňujúce a protibolestivé MP (napr. Emspoma special 2). Používajú sa na odstránenie miestnej únavy a bolesti, zmiernenie napätia unavených svalov, celkové telesné osvieženie.",
+            "Ochranné (izolačné) MP (napr. Emspoma special S) s obsahom silikónu, zabraňujú tepelným stratám a udržiavajú svalstvo pri výkone primerane zahriate."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ochladzujúce MP",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (Emspoma special M",
+                "italic": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "Športovka typ C) ",
+                "italic": true
+              },
+              {
+                "text": "s prísadou mentolu pôsobia osviežujúco aj cez kožné nervové zakončenia, sú vhodné na upokojujúce masáže, odstránenie únavy."
+              }
+            ],
+            [
+              {
+                "text": "Uvoľňujúce ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "a ",
+                "italic": true
+              },
+              {
+                "text": "protibolestivé MP ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "(napr. Emspoma special",
+                "italic": true
+              },
+              {
+                "text": " 2). Používajú sa na odstránenie miestnej únavy a bolesti, zmiernenie napätia unavených svalov, celkové telesné osvieženie."
+              }
+            ],
+            [
+              {
+                "text": "Ochranné (izolačné) MP ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "(napr. Emspoma special S) ",
+                "italic": true
+              },
+              {
+                "text": "s obsahom silikónu, zabraňujú tepelným stratám a udržiavajú svalstvo pri výkone primerane zahriate."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p544",
+      "title": "Antisepsa pri aplikácii masáže",
+      "shortTitle": "Antisepsa pri aplikácii masáže",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p545",
+          "kind": "text",
+          "paragraphs": [
+            "Hygienicko – epidemiologický režim – komplex hygienických požiadaviek na prevádzku zariadení a komplex epidemiologických opatrení zameraných na ochranu zdravia pacientov a zamestnancov zariadení a na predchádzanie vzniku a šíreniu nemocničných nákaz. Musí byť vypracovaný na každom pracovisku.",
+            "Asepsa – súbor opatrení, ktorými bránime prístupu alebo zaneseniu choroboplodných mikroorganizmov (aj ich spór) do otvorených rán alebo obnažených telových dutín. Asepsa v praxi znamená používanie sterilných pomôcok a materiálov.",
+            "Antisepsa – zámerné, cielené ničenie mikroorganizmov v prostredí, na pokožke, predmetoch, pomôckach, odevoch... Po kontaminácii prostredia a pomôcok choroboplodnými mikroorganizmami je nutné zabezpečiť ich dekontamináciu.",
+            "Dekontaminácia je súčasťou hygienicko-epidemiologického režimu zdravotníckeho zariadenia, využíva základné metódy asepsy a antisepsy (odstraňuje mikroorganizmy z prostredia a pomôcok) – prebieha v niekoľkých etapách:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hygienicko – epidemiologický režim",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "komplex hygienických požiadaviek na prevádzku zariadení a komplex epidemiologických opatrení zameraných na ochranu zdravia pacientov a zamestnancov zariadení a na predchádzanie vzniku a šíreniu nemocničných nákaz.",
+                "italic": true
+              },
+              {
+                "text": " Musí byť vypracovaný na každom pracovisku."
+              }
+            ],
+            [
+              {
+                "text": "Asepsa ",
+                "bold": true
+              },
+              {
+                "text": "– súbor opatrení, ktorými bránime prístupu alebo zaneseniu choroboplodných mikroorganizmov (aj ich spór) do otvorených rán alebo obnažených telových dutín. Asepsa v praxi znamená používanie sterilných pomôcok a materiálov."
+              }
+            ],
+            [
+              {
+                "text": "Antisepsa",
+                "bold": true
+              },
+              {
+                "text": " – ",
+                "italic": true
+              },
+              {
+                "text": "zámerné, cielené ničenie mikroorganizmov v prostredí, na pokožke, predmetoch, pomôckach, odevoch... Po kontaminácii prostredia a pomôcok choroboplodnými mikroorganizmami je nutné zabezpečiť ich dekontamináciu."
+              }
+            ],
+            [
+              {
+                "text": "Dekontaminácia",
+                "bold": true
+              },
+              {
+                "text": " je súčasťou hygienicko-epidemiologického režimu zdravotníckeho zariadenia, využíva základné metódy asepsy a antisepsy (odstraňuje mikroorganizmy z prostredia a pomôcok) – prebieha v niekoľkých etapách:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p549",
+          "kind": "text",
+          "items": [
+            "mechanická očista,",
+            "preddezinfekčná etapa,",
+            "dezinfekcia,",
+            "sterilizácia."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            },
+            {
+              "level": 0,
+              "label": "c)"
+            },
+            {
+              "level": 0,
+              "label": "d)"
+            }
+          ]
+        },
+        {
+          "id": "p553",
+          "kind": "text",
+          "paragraphs": [
+            "Dezinfekcia je proces, pri ktorom sa mikroorganizmy ničia pôsobením chemických alebo fyzikálnymi zásahmi pôsobením tepla alebo žiarenia, prípadne ich kombináciou. Ide o prerušenie cesty nákazy od zdroja infekcie k vnímavému jedincovi.",
+            "Germicídne žiariče sú vysoko kvalitné prístroje, ktoré sa využívajú predovšetkým v miestnostiach, kde je potrebná rýchla a účinná dezinfekcia vzduchu i všade tam, kde sa pracuje s biologickými materiálmi. Germicídne žiariče bez prítomností ľudí – priame pôsobenie otvoreným žiaričom – pri žiarení nesmú byť prítomní ľudia, v izbe zatvoríme okná a vstup do izby viditeľne označíme, aby bolo jasné, že v miestnosti prebieha žiarenie a je do nej zakázaný vstup. Germicídne žiariče za prítomností ľudí – nepriame pôsobenie uzavretým žiaričom. Pri tomto druhu dezinfekcie ide o nepretržité čistenie vzduchu núteným obehom vzduchu okolo trubíc v tesnej vzdialenosti, pričom vychádza extrémne krátky expozičný čas. Nepoužívajú sa žiadne chemikálie."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Dezinfekcia",
+                "bold": true
+              },
+              {
+                "text": " je proces, pri ktorom sa mikroorganizmy ničia pôsobením chemických alebo fyzikálnymi zásahmi pôsobením tepla alebo žiarenia"
+              },
+              {
+                "text": ",",
+                "italic": true
+              },
+              {
+                "text": " prípadne ich kombináciou"
+              },
+              {
+                "text": ".",
+                "italic": true
+              },
+              {
+                "text": " Ide o prerušenie cesty nákazy od zdroja infekcie k vnímavému jedincovi."
+              }
+            ],
+            [
+              {
+                "text": "Germicídne žiariče ",
+                "bold": true
+              },
+              {
+                "text": "sú"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "vysoko kvalitné prístroje, ktoré sa využívajú predovšetkým v miestnostiach, kde je potrebná rýchla a účinná dezinfekcia vzduchu i všade tam, kde sa pracuje s biologickými materiálmi. "
+              },
+              {
+                "text": "Germicídne žiariče bez prítomností ľudí",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – priame pôsobenie otvoreným žiaričom – pri žiarení nesmú byť prítomní ľudia, v izbe zatvoríme okná a vstup do izby viditeľne označíme, aby bolo jasné, že v miestnosti prebieha žiarenie a je do nej zakázaný vstup. "
+              },
+              {
+                "text": "Germicídne žiariče za prítomností ľudí",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "italic": true
+              },
+              {
+                "text": "– nepriame pôsobenie uzavretým žiaričom. Pri tomto druhu dezinfekcie ide o nepretržité čistenie vzduchu núteným obehom vzduchu okolo trubíc v tesnej vzdialenosti, pričom vychádza extrémne krátky expozičný čas. Nepoužívajú sa žiadne chemikálie."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p555",
+      "title": "Indikácie a kontraindikácie klasickej masáže",
+      "shortTitle": "Indikácie a kontraindikácie klasickej masáže",
+      "level": 2,
+      "number": 9,
+      "blocks": [
+        {
+          "id": "p556",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie",
+            "Ochorenia pohybového systému"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Ochorenia pohybového systému",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p558",
+          "kind": "text",
+          "items": [
+            "subakútne a chronické kĺbové zápalové procesy, degeneratívne kĺbové poruchy (osteoartróza),",
+            "vertebrogénne syndrómy: cervikokraniálny (CCS), cervikobrachiálny (CBS) a lumboischiadický syndróm (LIS),",
+            "degeneratívne kĺbové poruchy chrbtice: spondylartrózy, poruchy medzistavcových platničiek DI: spondylózy,",
+            "ochorenia svalového aparátu: myalgie, atrofie, ochorenia šliach a fascií, ochorenia kĺbových puzdier a väzov,",
+            "deformácie chrbtice a chyby držania tela, chronické reumatické ochorenia: artritídy, deformujúce artrózy,",
+            "zápalové a degeneratívne reumatické choroby vrátane mimokíbového reumatizmu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p564",
+          "kind": "text",
+          "paragraphs": [
+            "Stavy po úrazoch a operáciách na kostiach a kĺboch si často vyžadujú dlhší pokoj na lôžku alebo znehybnenie končatiny"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stavy po úrazoch a operáciách na kostiach a kĺboch ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "si často vyžadujú dlhší pokoj na lôžku alebo znehybnenie končatiny"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p565",
+          "kind": "text",
+          "items": [
+            "natrhnutie šliach a kĺbových puzdier,tvorba jaziev po popáleninách, pooperačné a poúrazové stavy,",
+            "masáž pomáha o dstrániť zvýšené napätie svalov a zabraňuje vzniku kontraktúr,",
+            "zlepšuje sa prekrvenie svalstva a iných tkanív, zabraňuje sťahovaniu väziva pri hojení rán,",
+            "pomáha predchádzať vzniku preležanín a zápalom žíl na DKK,",
+            "podporuje hojivé procesy, vstrebávanie krvných výronov a výpotkov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p570",
+          "kind": "text",
+          "paragraphs": [
+            "Ochorenia nervového systému"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ochorenia nervového systému",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p571",
+          "kind": "text",
+          "items": [
+            "poruchy hybnosti: hemiparézy, hemiplégie, paraplégie, najmä u plegikov sa nerobia nárazové úkony,",
+            "stavy po detskej mozgovej obrne DMO, stavy po roztrúsenej mozgovomiechovej obrne: sclerosís multiplex,",
+            "M so stimulujúcim účinkom sa vykonáva pred cvičením,",
+            "tonizujúca masáž brucha má pomôcť pri nácviku vyprázdňovania močového mechúra."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p575",
+          "kind": "text",
+          "paragraphs": [
+            "Ochorenia tráviaceho systému"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ochorenia tráviaceho systému",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p576",
+          "kind": "text",
+          "items": [
+            "zápcha, pokles žalúdka a čriev, obezita, poruchy metabolizmu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p577",
+          "kind": "text",
+          "items": [
+            "pri atonickej zápche sa robí silná masáž brucha na podporu peristaltiky hrubého čreva (svaly sú mäkké),",
+            "pri zápche spastického typu sa robí slabá masáž brucha (svaly napnuté, na pohmat tuhé, brucho ako „doska”),",
+            "pri poklesnutí a ochabnutí žalúdka a čriev a pri obezite sa masážou podporujú tie oblasti, ktoré sú zaťažené nadmernou hmotnosťou,",
+            "pri poruchách metabolizmu sa masáž používa na doplnenie medikamentóznej liečby – vykonáva sa pred kinezioterapiou."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p581",
+          "kind": "text",
+          "paragraphs": [
+            "Ochorenia dýchacích ciest"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ochorenia dýchacích ciest",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p582",
+          "kind": "text",
+          "items": [
+            "ochorenia dolných dýchacích ciest, stavy po zápale, operáciách pľúc, po zápale pohrudnice, emfyzém pľúc,",
+            "chronický zápal priedušiek, bronchiálna astma, uvoľnenie medzirebrových a pomocných dýchacích svalov,",
+            "sťažené vykašliavanie a na podporu vstrebávania zápalového výpotku (napr. zápal pohrudnice)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p585",
+          "kind": "text",
+          "paragraphs": [
+            "Stavy dlhodobého znehybnenia, svalová únava"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stavy dlhodobého znehybnenia, svalová únava",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p586",
+          "kind": "text",
+          "items": [
+            "M aktivizujeme tie časti, ktoré nie sú znehybnené, a tým podporujeme krvný obeh a zabraňujeme nežiaducim účinkom dlhodobého znehybnenia,vykonáva sa aj na znehybnených častiach, ak to dovolí forma fixácie,",
+            "M treba prispôsobiť stavu organizmu a používať len také hmaty, ktoré podporia prekrvenie v príslušnej časti, a tým aj proces hojenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p588",
+          "kind": "text",
+          "paragraphs": [
+            "Rekonvalescencia – masáž má podporiť proces rekonvalescencie, uľahčuje regeneráciu svalov i celého organizmu. Stavy po fyzickom vyčerpaní a svalovej únave si vyžadujú opatrnú masáž a rešpektovanie subjektívnych pocitov pacienta.",
+            "Kontraindikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rekonvalescencia ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "masáž má podporiť proces rekonvalescencie, uľahčuje regeneráciu svalov i celého organizmu. Stavy po fyzickom vyčerpaní a svalovej únave si vyžadujú opatrnú masáž a rešpektovanie subjektívnych pocitov pacienta."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p590",
+          "kind": "text",
+          "items": [
+            "akútne horúčkové ochorenia, infekčné ochorenia,",
+            "celková telesná slabosť,",
+            "hnisavé ochorenia kože, plesne, infekcie,",
+            "pokročila artérioskleróza,",
+            "osteoporóza,",
+            "krvácavé stavy,",
+            "akútne zápalové ochorenia a zlyhávanie životne dôležitých funkcií."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

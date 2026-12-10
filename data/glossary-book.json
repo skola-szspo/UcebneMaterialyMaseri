@@ -1,0 +1,167 @@
+[
+  {
+    "id": "vakuova-terapia",
+    "term": "Vákuová terapia",
+    "definition": "Vákuová terapia je liečba s regulovaným podtlakom (s použitím sacieho zariadenia).",
+    "aliases": [
+      "vákuum",
+      "podtlak"
+    ],
+    "lessonId": "p245",
+    "blockId": "p246",
+    "page": "kapitoly/mechanoterapia.html"
+  },
+  {
+    "id": "razova-vlna",
+    "term": "Terapia rázovou vlnou",
+    "definition": "Terapia rázovou vlnou – liečebná metóda využívajúca mechanickú tlakovú – šokovú vlnu.",
+    "aliases": [
+      "šoková vlna"
+    ],
+    "lessonId": "p273",
+    "blockId": "p274",
+    "page": "kapitoly/mechanoterapia.html"
+  },
+  {
+    "id": "terapia-ultrazvukom",
+    "term": "Terapia ultrazvukom",
+    "definition": "Terapia ultrazvukom je liečba, ktorá využíva konverziu (premenu) elektrickej energie (vysokofrekvenčného prúdu) na energiu ultrazvuku (mechanická a tepelná).",
+    "aliases": [
+      "ultrasonoterapia",
+      "USG",
+      "UZ"
+    ],
+    "lessonId": "p318",
+    "blockId": "p319",
+    "page": "kapitoly/mechanoterapia.html"
+  },
+  {
+    "id": "klasicka-masaz",
+    "term": "Klasická masáž",
+    "definition": "Klasická masáž – sústava masážnych hmatov, ktoré vykonáva masér na tele pacienta – koža, podkožné fascie, svaly.",
+    "aliases": [
+      "KM"
+    ],
+    "lessonId": "p427",
+    "blockId": "p428",
+    "page": "kapitoly/klasicka-masaz.html"
+  },
+  {
+    "id": "sportova-masaz",
+    "term": "Športová masáž",
+    "definition": "Športová masáž (ŠM) je druh KM, ktorý je špeciálne prispôsobený pre športovcov, pre osoby, ktoré podávajú náročné fyzické výkony.",
+    "aliases": [
+      "ŠM"
+    ],
+    "lessonId": "p686",
+    "blockId": "p687",
+    "page": "kapitoly/sportova-masaz.html"
+  },
+  {
+    "id": "automasaz",
+    "term": "Automasáž",
+    "definition": "Automasáž (AM) = sebamasáž – masáž, ktorú robí pacient/športovec sám na sebe (podľa odporúčania odborníka).",
+    "aliases": [
+      "AM",
+      "sebamasáž"
+    ],
+    "lessonId": "p885",
+    "blockId": "p886",
+    "page": "kapitoly/sportova-masaz.html"
+  },
+  {
+    "id": "reflexna-terapia",
+    "term": "Reflexná terapia",
+    "definition": "Reflexná terapia sú liečebné zásahy, ktoré ovplyvňujú chorobné procesy prostredníctvom nervových spojov (v oblasti zvolených reflexných oblúkov).",
+    "aliases": [],
+    "lessonId": "p2148",
+    "blockId": "p2149",
+    "page": "kapitoly/reflexna-masaz.html"
+  },
+  {
+    "id": "vazivova-zona",
+    "term": "Väzivová zóna",
+    "definition": "Väzivová zóna (VZ) je morfologická zmena. Vzniká na základe neuroreflexných procesov, na jej vzniku sa zúčastňuje VNS.",
+    "aliases": [
+      "VZ"
+    ],
+    "lessonId": "p2311",
+    "blockId": "p2312",
+    "page": "kapitoly/vazivova-technika.html"
+  },
+  {
+    "id": "okostica",
+    "term": "Okostica",
+    "definition": "Okostica – periost je väzivová blana, bohato zásobená krvnými cievami a nervami. Pokrýva celú kosť (okrem kĺbových plôch s vrstvičkou chrupky).",
+    "aliases": [
+      "periost"
+    ],
+    "lessonId": "p2616",
+    "blockId": "p2619",
+    "page": "kapitoly/periostova-technika.html"
+  },
+  {
+    "id": "manualna-lymfodrenaz",
+    "term": "Manuálna lymfodrenáž",
+    "definition": "Manuálna lymfodrenáž je špeciálna hmatová technika zameraná na lymfatický systém.",
+    "aliases": [
+      "MLD"
+    ],
+    "lessonId": "p3532",
+    "blockId": "p3533",
+    "page": "kapitoly/manualna-lymfodrenaz.html"
+  },
+  {
+    "id": "lymfedem",
+    "term": "Lymfedém",
+    "definition": "Lymfedém je proteínový opuch zapríčinený zmenšenou transportnou a proteolytickou kapacitou lymfatického systému.",
+    "aliases": [
+      "lymfatický opuch"
+    ],
+    "lessonId": "p3563",
+    "blockId": "p3564",
+    "page": "kapitoly/manualna-lymfodrenaz.html"
+  },
+  {
+    "id": "indiferentny-tepelny-bod",
+    "term": "Indiferentný tepelný bod",
+    "definition": "Indiferentný (izotermický) tepelný bod je taká teplota látky, ktorú nevnímame ako teplú/studenú.",
+    "aliases": [
+      "izotermický tepelný bod"
+    ],
+    "lessonId": "p4114",
+    "blockId": "p4115",
+    "page": "kapitoly/termoterapia.html"
+  },
+  {
+    "id": "peloidy",
+    "term": "Peloidy",
+    "definition": "Peloidy = kašoviny sú látky, ktoré vznikli v prírode geologickými procesmi.",
+    "aliases": [
+      "kašoviny"
+    ],
+    "lessonId": "p5228",
+    "blockId": "p5229",
+    "page": "kapitoly/balneoterapia.html"
+  },
+  {
+    "id": "inhalacia",
+    "term": "Inhalácia",
+    "definition": "Inhalácia je zámerné aktívne vdychovanie plynov, pár, hmlovín pod umelo zmeneným tlakom / pri nezmenenom tlaku.",
+    "aliases": [
+      "inhalácie"
+    ],
+    "lessonId": "p5312",
+    "blockId": "p5313",
+    "page": "kapitoly/balneoterapia.html"
+  },
+  {
+    "id": "lieciva-klima",
+    "term": "Liečivá klíma",
+    "definition": "Liečivá klíma – komplex priaznivých fyzikálnych faktorov, ktoré pôsobia na ľudský organizmus.",
+    "aliases": [],
+    "lessonId": "p5349",
+    "blockId": "p5350",
+    "page": "kapitoly/bioklimatoterapia.html"
+  }
+]

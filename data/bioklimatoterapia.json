@@ -1,0 +1,809 @@
+{
+  "id": "bioklimatoterapia",
+  "title": "Bioklimatoterapia",
+  "lessons": [
+    {
+      "id": "p5349",
+      "title": "Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie",
+      "shortTitle": "Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p5350",
+          "kind": "text",
+          "paragraphs": [
+            "Klimatoterapia využíva účinné faktory klímy pri udržiavaní a podpore zdravia (prevencia), pri liečbe ochorení a patologických stavov, obnovení stratených funkcií a schopností (prinavrátenie zdravia).",
+            "Liečivá klíma – komplex priaznivých fyzikálnych faktorov, ktoré pôsobia na ľudský organizmus.",
+            "Znaky klimaticky priaznivých miest – mierne výkyvy teplôt, malé množstvo alergénov, dostatok slnečného svitu, čistý vzduch, zvýšená hodnota atmosferickej elektriny, dostatok aorosólov (vodné toky a ihličnaté porasty).",
+            "Delenie klimatoterapie podľa faktorov, ktoré majú hlavný podiel na jej liečebnom účinku:",
+            "Helioterapia – liečba s využitím slnečného žiarenia.",
+            "Talasoterapia – liečba s využitím morskej klímy, základom je aeroterapia.",
+            "Aeroterapia – pobyt na čerstvom vzduchu – základ klimatoterapie; pokojová liečba sa strieda s pobybom na čerstvom vzduchu – kinezioterpia.",
+            "Speleoterapia – liečba s využitím klimatických podmienok v jaskyni."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Klimatoterapia",
+                "bold": true
+              },
+              {
+                "text": " využíva účinné faktory klímy pri udržiavaní a podpore zdravia "
+              },
+              {
+                "text": "(prevencia)",
+                "italic": true
+              },
+              {
+                "text": ", pri "
+              },
+              {
+                "text": "liečbe",
+                "italic": true
+              },
+              {
+                "text": " ochorení a patologických stavov, obnovení stratených funkcií a schopností "
+              },
+              {
+                "text": "(prinavrátenie zdravia).",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Liečivá klíma ",
+                "bold": true
+              },
+              {
+                "text": "– komplex priaznivých fyzikálnych faktorov, ktoré pôsobia na ľudský organizmus."
+              }
+            ],
+            [
+              {
+                "text": "Znaky ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "klimaticky priaznivých miest – mierne výkyvy teplôt, malé množstvo alergénov, dostatok slnečného svitu, čistý vzduch, zvýšená hodnota atmosferickej elektriny, dostatok aorosólov (vodné toky a ihličnaté porasty)."
+              }
+            ],
+            [
+              {
+                "text": "Delenie klimatoterapie",
+                "bold": true
+              },
+              {
+                "text": " podľa faktorov, ktoré majú hlavný podiel na jej liečebnom účinku:"
+              }
+            ],
+            [
+              {
+                "text": "Helioterapia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – liečba s využitím slnečného žiarenia."
+              }
+            ],
+            [
+              {
+                "text": "Talasoterapia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – liečba s využitím morskej klímy, základom je aeroterapia."
+              }
+            ],
+            [
+              {
+                "text": "Aeroterapia ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– pobyt na čerstvom vzduchu – základ klimatoterapie; "
+              },
+              {
+                "text": "pokojová",
+                "italic": true
+              },
+              {
+                "text": " liečba sa strieda s "
+              },
+              {
+                "text": "pobybom ",
+                "italic": true
+              },
+              {
+                "text": "na čerstvom vzduchu – kinezioterpia."
+              }
+            ],
+            [
+              {
+                "text": "Speleoterapia ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– liečba s využitím klimatických podmienok v jaskyni."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5358",
+          "kind": "text",
+          "paragraphs": [
+            "Umelá klíma sa v súčasnosti využíva v tzv. klimatických komorách. Presne sa definuje: presne určená teplota, parciálny tlak plynov, vlhkosť vzduchu."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Umelá klíma ",
+                "bold": true
+              },
+              {
+                "text": "sa"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "v"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "súčasnosti využíva v tzv. klimatických komorách. Presne sa definuje: "
+              },
+              {
+                "text": "presne určená teplota, parciálny tlak plynov, vlhkosť vzduchu.",
+                "italic": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5359",
+      "title": "Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus",
+      "shortTitle": "Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p5360",
+          "kind": "text",
+          "paragraphs": [
+            "Účinnosť klimatickej liečby: charakter klímy musí byť odlišný od podnebia v stálom bydlisku. Meteorologické vplyvy pôsobia najmä na receptory v koži, sliznicu dýchacích ciest a zmyslové orgány."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinnosť klimatickej liečby: charakter klímy musí byť "
+              },
+              {
+                "text": "odlišný",
+                "italic": true
+              },
+              {
+                "text": " od podnebia v stálom bydlisku. Meteorologické vplyvy pôsobia najmä na receptory v koži, sliznicu dýchacích ciest a zmyslové orgány."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5361",
+          "kind": "caption",
+          "paragraphs": [
+            "Tabuľka 7 Reakcia receptorov na jednotlivé podnety klímy"
+          ]
+        },
+        {
+          "id": "table-13",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "RECEPTOR",
+              "PODNETY KLÍMY"
+            ],
+            "rows": [
+              [
+                "Koža",
+                "tepelné, mechanické, vlhkostné, elektromagnetické"
+              ],
+              [
+                "Sliznica dýchacích ciest",
+                "plynné súčasti, aerosoly\nióny morskej vody, alegény, prachové častice rozptýlené vo vzduchu"
+              ],
+              [
+                "Zmyslové orgány",
+                "čuchové, akustické, zrakové podnety\nticho, svetelný šum – smog, svetlo – elektromagnetické vlnenie..."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p5362",
+          "kind": "text",
+          "paragraphs": [
+            "Klimatoterapiu ordinuje lekár, prihliada na zdravotný stav pacienta, charakter klímy v danom mieste, vhodnosť terapie v ročnom období, výber klimatického miesta (vysokohorské podnebie, nížiny...). Počas celej liečby sa sledujú účinky jednotlivých faktorov na pacienta na podľa toho sa ďalej klimatoterapia prispôsobuje."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5363",
+      "title": "Mechanizmus účinku meteorologických faktorov",
+      "shortTitle": "Mechanizmus účinku meteorologických faktorov",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p5364",
+          "kind": "text",
+          "paragraphs": [
+            "Počasie – momentálny fyzikálny stav atmosféry na určitom mieste, ktorý sa mení v priebehu dňa a roka.",
+            "Meteorológia – vedný odbor, ktorý sa zaoberá podstatou a zmenami počasia.",
+            "Klíma/podnebie – dlhoročný charakter počasia na určitom mieste. Závisí od slnečného žiarenia, fyzikálnych a geologických podmienok, pomerov atmosferickej cirkulácie.",
+            "Klíma je určená zemepisnou šírkou a nadmorskou výškou.",
+            "Podľa zemepisnej šírky – tropická, subtropická, mierna, subarktická, arktická.",
+            "Podľa nadmorskej výšky (SR)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Počasie",
+                "bold": true
+              },
+              {
+                "text": " – momentálny fyzikálny stav atmosféry na určitom mieste, ktorý sa mení v priebehu dňa a roka."
+              }
+            ],
+            [
+              {
+                "text": "Meteorológia ",
+                "bold": true
+              },
+              {
+                "text": "– vedný odbor, ktorý sa zaoberá podstatou a zmenami počasia."
+              }
+            ],
+            [
+              {
+                "text": "Klíma/podnebie ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "dlhoročný charakter počasia na určitom mieste. Závisí od slnečného žiarenia, fyzikálnych a geologických podmienok, pomerov atmosferickej cirkulácie. "
+              }
+            ],
+            [
+              {
+                "text": "Klíma ",
+                "bold": true
+              },
+              {
+                "text": "je určená zemepisnou šírkou a nadmorskou výškou."
+              },
+              {
+                "text": " ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Podľa zemepisnej šírky ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "tropická, subtropická, mierna, subarktická, arktická.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Podľa nadmorskej výšky (SR)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5370",
+          "kind": "text",
+          "items": [
+            "nížinná (do 400 m.n.m.)",
+            "podhorská (400 – 800 m.n.m.)",
+            "horská (800 – 1 200 m.n.m.)",
+            "vysokohorská (1 200 – 2 500 m.n.m.)",
+            "veľhorská (nad 2 500 m.n.m.)"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5375",
+          "kind": "text",
+          "paragraphs": [
+            "Charakter podnebia je daný faktormi"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Charakter podnebia je daný faktormi",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5376",
+          "kind": "text",
+          "items": [
+            "slnečné žiarenie – intenzita ultrafialového žiarenia, dĺžka slnečného svitu, celkové tepelné žiarenie,",
+            "teplota ovzdušia – ovplyvňuje ju intenzita a dĺžka slnečného žiarenia,",
+            "barometrický tlak – súvisí s ním parciálny tlak kyslíka,",
+            "vlhkosť vzduchu – obsah vodných pár,",
+            "pohyb vzduchu, ionizácia vzduchu, smer vetra, prítomnosť prachových častíc a baktérií,",
+            "zloženie pôdy, vegetácia, hustota osídlenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5382",
+          "kind": "text",
+          "paragraphs": [
+            "Klimatické komory sú umelo zostrojené (obdoba skleníkov), dajú sa v regulavať jednotlivé faktory: tlak vzduchu, vlhkosť, teplota a iné parametre, slúžia na analýzu/terapiu (napr. bronchiálna astma).",
+            "Komplexy faktorov podnebia – faktory podnebia nepôsobia na ľudský organizmus izolovane, ale v synergickom spojení ostatných meteorologických prvkov, ľudský organizmus sa s nimi vyrovnáva pomocou adaptačných a regulačných mechanizmov.",
+            "Delenie atmosférických komplexov podľa Flacha a Pfleiderera",
+            "Fotoaktinický komplex – zahŕňa vplyvy slnečného žiarenia (oblačnosť, podiel ultrafialového žiarenia, dĺžka slnečného svitu...).",
+            "Termický komplex – tepelné vplyvy (priemerná teplota, rýchlosť prúdenia vzduchu, vlkosť vzduchu...).",
+            "Aerochemický komlex – parciálny tlak kyslíka, stopové množstvá tzv. vzdušných vitamínov, ozónu, oxidov dusíka, éterických olejov, aerosólov, priemyselných exhalátov (negatívne).",
+            "Neurotropný komplex – priemerný a momentálny atmosférický tlak vzduchu, prechod fronty, elektrické vlastnosti atmosféry."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Klimatické komory ",
+                "bold": true
+              },
+              {
+                "text": "sú umelo zostrojené (obdoba skleníkov), dajú sa v regulavať jednotlivé faktory: tlak vzduchu, vlhkosť, teplota a iné parametre, slúžia na analýzu/terapiu (napr. bronchiálna astma)."
+              }
+            ],
+            [
+              {
+                "text": "Komplexy faktorov podnebia ",
+                "bold": true
+              },
+              {
+                "text": "– faktory podnebia nepôsobia na ľudský organizmus izolovane, ale v synergickom spojení ostatných meteorologických prvkov, ľudský organizmus sa s nimi vyrovnáva pomocou adaptačných a regulačných mechanizmov."
+              }
+            ],
+            [
+              {
+                "text": "Delenie atmosférických komplexov podľa Flacha a Pfleiderera",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Fotoaktinický komplex",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– zahŕňa vplyvy slnečného žiarenia (oblačnosť, podiel ultrafialového žiarenia, dĺžka slnečného svitu...)."
+              }
+            ],
+            [
+              {
+                "text": "Termický komplex",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– tepelné vplyvy (priemerná teplota, rýchlosť prúdenia vzduchu, vlkosť vzduchu...)."
+              }
+            ],
+            [
+              {
+                "text": "Aerochemický komlex",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– parciálny tlak kyslíka, stopové množstvá tzv. vzdušných vitamínov, ozónu, oxidov dusíka, éterických olejov, aerosólov, priemyselných exhalátov (negatívne)."
+              }
+            ],
+            [
+              {
+                "text": "Neurotropný komplex",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– priemerný a momentálny atmosférický tlak vzduchu, prechod fronty, elektrické vlastnosti atmosféry."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5389",
+      "title": "Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok",
+      "shortTitle": "Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p5390",
+          "kind": "text",
+          "paragraphs": [
+            "Popisujú sa štyri skupiny miest, v ktorých sa aplikuje klimatoterapia."
+          ]
+        },
+        {
+          "id": "p5391",
+          "kind": "text",
+          "items": [
+            "skupina 0 – šetriaca klíma – nížiny – malé termoregulačné nároky, primeraný parciálny tlak kyslíka – kardiovaskulárne ochorenia, nešpecifické respiračné ochorenia, reumatické ochorenia – Trenčianske Teplice, Piešťany, Bardejov.",
+            "skupina 1 – mierne tonizujúca klíma – slabo prospievajúce deti, rekonvalescencia, neurózy, respiračné ochorenia – Lučivná, Lúčky, Ľubochňa, Štós.",
+            "skupina 2 – tonizujúci účinok vyššej polohy – anémie, alergie, znížená imunita, tuberkulóza – Tatranská Polianka, Tatranská Lomnica, Starý/Nový Smokovec, Vyšné Hágy.",
+            "skupina 3 – vystupňovaná tonizujúca klíma – výrazný schladzovací účinok, znížený parciálny tlak kyslíka, vysoká intenzita slnečného žiarenia – alergie, anémie, respiračné ochorenia – Štrbské Pleso (1 330 m. n. m.)"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5395",
+          "kind": "text",
+          "paragraphs": [
+            "Klimatoerapia sa odporúča ako súčasť komplexnej kúpeľnej liečby. Jednotlivé indikácie rešpektujú charakter príslušnej klímy, pre dosiahnutie efektu je potrebné absolvovať minimálne 4 týždne.",
+            "Aklimatizácia – zmena klímy – organizmus sa musí prispôsobiť novým podmienkam pre udržanie stabilného vnútorného prostredia – musí sa aklimatizovať. Pri aklimatizácii hľadáme rovnováhu medzi vnútorným a vonkajším prostredím. Je to stav/proces prebiehajúci vo fázach",
+            "1. fáza: adaptácia začína sa v prvých sekundách, trvá niekoľko minút, hodín až dní, najviac sa ovplyvňuje dýchací a kardiovaskulárny systém, metabolizmus a endokrinné žľazy.",
+            "2. fáza: habituácia – organizmus účelovo a správne reaguje na zmenené prostredie, jednotlivé funkcie v organizme sa stabilizujú.",
+            "3. fáza: optimálne ustálenie funkcií – dokončenie aklimatizácie – optimálne fungovanie organizmu v nových (zmenených) podmienkach.",
+            "Proces aklimatizácie trvá najmenej 4 týždne, pri prechode do extrémnych podmienok aj niekoľko mesiacov alebo rokov. Slovensko sa rozprestiera pozdĺž rovnobežiek a v smere poludníkov, preto nemá výrazné klimatické rozdiely, ide tu skôr o výškovú aklimatizáciu.",
+            "Všeobecné indikácie – respiračné ochorenia, kožné ochorenia, reumatické ochorenia, stavy po infarkte myokardu (doplnková liečba po 2 mesiacoch), anémie, rekonvalescencia po infekčných ochorenia, operáciách, chemoterapii.",
+            "Kontraindikácie – dekompenzované kardiovaskulárne ochorenia, oslabení rekonvalescenti, štrukturálny emfyzém."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Klimatoerapia",
+                "bold": true
+              },
+              {
+                "text": " sa odporúča ako súčasť komplexnej kúpeľnej liečby. Jednotlivé indikácie rešpektujú charakter príslušnej klímy, pre dosiahnutie efektu je potrebné absolvovať minimálne 4 týždne."
+              }
+            ],
+            [
+              {
+                "text": "Aklimatizácia – zmena klímy",
+                "bold": true
+              },
+              {
+                "text": " – organizmus sa musí prispôsobiť novým podmienkam pre udržanie stabilného vnútorného prostredia – musí sa aklimatizovať. Pri aklimatizácii hľadáme rovnováhu medzi vnútorným a vonkajším prostredím. Je to stav/proces prebiehajúci vo fázach"
+              }
+            ],
+            [
+              {
+                "text": "1. fáza: adaptácia ",
+                "bold": true
+              },
+              {
+                "text": "začína sa v prvých sekundách, trvá niekoľko minút, hodín až dní, najviac sa ovplyvňuje dýchací a kardiovaskulárny systém, metabolizmus a endokrinné žľazy."
+              }
+            ],
+            [
+              {
+                "text": "2. fáza: habituácia ",
+                "bold": true
+              },
+              {
+                "text": "– organizmus účelovo a správne reaguje na zmenené prostredie, jednotlivé funkcie v organizme sa stabilizujú."
+              }
+            ],
+            [
+              {
+                "text": "3. fáza: optimálne ustálenie funkcií",
+                "bold": true
+              },
+              {
+                "text": " – dokončenie aklimatizácie – optimálne fungovanie organizmu v nových (zmenených) podmienkach."
+              }
+            ],
+            [
+              {
+                "text": "Proces aklimatizácie",
+                "bold": true
+              },
+              {
+                "text": " trvá najmenej 4 týždne, pri prechode do extrémnych podmienok aj niekoľko mesiacov alebo rokov. "
+              },
+              {
+                "text": "Slovensko",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "sa rozprestiera pozdĺž rovnobežiek a v smere poludníkov, preto nemá výrazné klimatické rozdiely, ide tu skôr o výškovú aklimatizáciu."
+              }
+            ],
+            [
+              {
+                "text": "Všeobecné indikácie",
+                "bold": true
+              },
+              {
+                "text": " – respiračné ochorenia, kožné ochorenia, reumatické ochorenia, stavy po infarkte myokardu (doplnková liečba po 2 mesiacoch), anémie, rekonvalescencia po infekčných ochorenia, operáciách, chemoterapii."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – dekompenzované kardiovaskulárne ochorenia, oslabení rekonvalescenti, štrukturálny emfyzém."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5403",
+          "kind": "text",
+          "paragraphs": [
+            "Meteorosenzitívni ľudia reagujú na zmeny počasia veľmi intenzívne (asi 10 % celkovej populácie) Príčinou je zvýšená vnímavosť nervovej sústavy.",
+            "Meteorotropizmus sú rozličné ťažkosti a chorobné stavy, ktoré súvisia so zmenami počasia. Patria tu reumatické bolesti, bolesti po amputáciách, kardiovaskulárne poruchy, alergické ochorenia (senná nádcha, bronchiálna astma), ekzémy, pooperačné jazvy. Počasie môže ovplyvňovať aj psychický stav (samovraždy, úrazy, kriminálne činy). Pri zmenách meteorologickej situácie sa môže objaviť zvýšená únava, bolesti hlavy, náladovosť, nespavosť. Zníženie meteorosenzitivity – systematické, pomalé a dlhodobé otužovanie. Posilní sa mechanická imunita (podľa Pavlova) – zvýši sa odolnosť organizmu proti fyzikálnym faktorom.",
+            "Helioterapia – liečebné využitie dráždivého účinku slnečného žiarenia. Terapia účinná v horách, kde je ultrafialové žiarenie intenzívnejšie, vo vyšších nadmorských výškach (bez prehriatia organizmu – nižšia dávka infračerveného žiarenia). Súčasťou je aj aeroterapia – pobyt na čerstvom vzduchu, kde hlavný účinok spočívav otužovaní organizmu.",
+            "Indikácie – znížená imunita organizmu, rekonvalescencia po operáciách a ochoreniach, astma bronchiale, psoriáza, recidivujúce bronchitídy, neurovegetatívne dystónie, tuberkulóza pohybového systému a lymfatických uzlín.",
+            "Kontraindikácie – akútne horúčkové stavy, exsudatívna pľúcna tuberkulóza, vredová choroba žalúdka, epilepsia, hypertyreóza, lupus erythomatodes, fotodermatózy.",
+            "Speleoterapia – liečba s využitím klimatických podmienok v jaskyni. Dominuje liečebnými faktormi"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Meteorosenzitívni ľudia",
+                "bold": true
+              },
+              {
+                "text": " reagujú na zmeny počasia veľmi intenzívne (asi 10 % celkovej populácie) Príčinou je zvýšená vnímavosť nervovej sústavy."
+              }
+            ],
+            [
+              {
+                "text": "Meteorotropizmus",
+                "bold": true
+              },
+              {
+                "text": " sú rozličné ťažkosti a chorobné stavy, ktoré súvisia so zmenami počasia. Patria tu reumatické bolesti, bolesti po amputáciách, kardiovaskulárne poruchy, alergické ochorenia (senná nádcha, bronchiálna astma), ekzémy, pooperačné jazvy. Počasie môže ovplyvňovať aj psychický stav (samovraždy, úrazy, kriminálne činy). Pri "
+              },
+              {
+                "text": "zmenách meteorologickej situácie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "sa môže objaviť zvýšená únava, bolesti hlavy, náladovosť, nespavosť. "
+              },
+              {
+                "text": "Zníženie meteorosenzitivity",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – systematické, pomalé a dlhodobé otužovanie. Posilní sa mechanická imunita"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(podľa Pavlova) – zvýši sa odolnosť organizmu proti fyzikálnym faktorom."
+              }
+            ],
+            [
+              {
+                "text": "Helioterapia ",
+                "bold": true
+              },
+              {
+                "text": "– liečebné využitie dráždivého účinku slnečného žiarenia. Terapia účinná v horách, kde je ultrafialové"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "žiarenie intenzívnejšie, vo vyšších nadmorských výškach (bez prehriatia organizmu – nižšia dávka infračerveného žiarenia). Súčasťou je aj "
+              },
+              {
+                "text": "aeroterapia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– pobyt na čerstvom vzduchu, kde hlavný účinok spočívav otužovaní organizmu."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – znížená imunita organizmu, rekonvalescencia po operáciách a ochoreniach, astma bronchiale, psoriáza, recidivujúce bronchitídy, neurovegetatívne dystónie, tuberkulóza pohybového systému a lymfatických uzlín."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie ",
+                "bold": true
+              },
+              {
+                "text": "– akútne horúčkové stavy, exsudatívna pľúcna tuberkulóza, vredová choroba žalúdka, epilepsia, hypertyreóza, lupus erythomatodes, fotodermatózy."
+              }
+            ],
+            [
+              {
+                "text": "Speleoterapia ",
+                "bold": true
+              },
+              {
+                "text": "– liečba s využitím klimatických podmienok v jaskyni. Dominuje "
+              },
+              {
+                "text": "liečebnými faktormi",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5409",
+          "kind": "text",
+          "items": [
+            "je bez alergénov, bez prachových častíc vo vzduchu, má malé množstvo baktérií,",
+            "v jaskyni je rovnaká teplota celý rok, pH relatívne nízke, vysoký stupeň ionizácie vzduchu,",
+            "malé prúdenie vzduchu, akustický pokoj."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

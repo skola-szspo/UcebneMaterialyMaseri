@@ -1,0 +1,2535 @@
+{
+  "id": "termoterapia",
+  "title": "Termoterapia",
+  "lessons": [
+    {
+      "id": "p4114",
+      "title": "Podstata termoregulácie",
+      "shortTitle": "Podstata termoregulácie",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p4115",
+          "kind": "text",
+          "paragraphs": [
+            "Teplo je fyzikálna forma kinetickej energie, môže sa meniť na iné formy energie. Prívod tepla – ohriatie = prísun energie. Základnou jednotku je joule (J).",
+            "Chlad je fyziologický pojem, ktorý sa nedá vymedziť ako fyzikálna veličina.",
+            "Indiferentný (izotermický) tepelný bod je taká teplota látky, ktorú nevnímame ako teplú/studenú.",
+            "Pocit tepla závisí od teploty látky a vodivosti látky.",
+            "Človek pociťuje ako indiferentnú teplotu pri vode 34-36°C a pri vzduchu – vonkajšie okolie 24-29°C.",
+            "Tvorba tepla sa zabezpečuje sa mechanizmami"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Teplo ",
+                "bold": true
+              },
+              {
+                "text": "je fyzikálna forma kinetickej energie, môže sa meniť na iné formy energie. Prívod tepla – ohriatie = prísun energie. Základnou jednotku je joule (J)."
+              }
+            ],
+            [
+              {
+                "text": "Chlad",
+                "bold": true
+              },
+              {
+                "text": " je fyziologický pojem, ktorý sa nedá vymedziť ako fyzikálna veličina."
+              }
+            ],
+            [
+              {
+                "text": "Indiferentný (izotermický) tepelný bod ",
+                "bold": true
+              },
+              {
+                "text": "je taká teplota látky, ktorú nevnímame ako teplú/studenú."
+              }
+            ],
+            [
+              {
+                "text": "Pocit tepla závisí od",
+                "bold": true
+              },
+              {
+                "text": " teploty látky a vodivosti látky."
+              }
+            ],
+            [
+              {
+                "text": "Človek",
+                "bold": true
+              },
+              {
+                "text": " pociťuje ako indiferentnú teplotu pri vode 34-36"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C a pri vzduchu – vonkajšie okolie 24-29"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C."
+              }
+            ],
+            [
+              {
+                "text": "Tvorba tepla sa zabezpečuje sa mechanizmami",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4121",
+          "kind": "text",
+          "items": [
+            "Neustála premena energie v bunkách – hlavný zdroj tepla u človeka.",
+            "Pohyb tela – svalová práca.",
+            "Chladová triaška – svalová aktivita s viditeľným chvením – výrazný deficit teploty.",
+            "Zvýšenie metabolizmu v tukovom tkanive – u novorodencov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4125",
+      "title": "Mechanizmy odovzdávania tepla medzi organizmom a prostredím",
+      "shortTitle": "Mechanizmy odovzdávania tepla medzi organizmom a prostredím",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p4126",
+          "kind": "text",
+          "paragraphs": [
+            "Výmena tepla medzi ľudským telom a prostredím sa uskutočňuje procesmi:"
+          ]
+        },
+        {
+          "id": "p4127",
+          "kind": "text",
+          "items": [
+            "VEDENIE – kondukcia",
+            "PRÚDENIE – konvekcia",
+            "VYŽAROVANIE – sálanie – radiácia",
+            "VYPAROVANIE – evaporácia"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4131",
+          "kind": "text",
+          "paragraphs": [
+            "Telesné jadro tvoria ho vnútorné orgány brušnej dutiny, hrudníkovej dutiny a lebky. Má konštantnú teplotu, ktorá nezávislá od vonkajšieho prostredia.",
+            "Telesný obal tvorí ho koža, podkožné tkanivá a koncové (akrálne) časti končatín. Má nekonštantnú teplotu, ktorá závisí od teploty vonkajšieho prostredia. Podlieha kontrole termoregulačného centra. Má úlohu tepelného izolátora medzi telesným jadrom a vonkajším okolím. Sú v ňom uložené termoreceptory. Z telesného jadra prechádza tepelná energia do povrchových vrstiev kože kondukciou a konvekciou (prúdením krvi). Radiácia teploty predstavuje cca 60 %. Evaporácia kožou a pľúcami cca 25 % celkovej straty teploty. Potenie človeka nastáva pri vonkajšej teplote 28 – 29°C. Pot a potné žľazy – prekročená miera prirodzeného odparovania z povrchu tela. Stráca sa veľké množstvo teploty a telo sa fyziologicky ochladzuje.",
+            "Termoregulácia slúži na udržanie telesnej teploty tela v takom rozmedzí, pri ktorom môžu prebiehať biochemické a iné procesy potrebné na fungovanie organizmu. Rovnováha medzi tvorbou a výdajom energie z tela – udržanie normálnej telesnej teploty (faktor homeostázy vnútorného prostredia).",
+            "Fyziologická teplota meraná"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Telesné jadro ",
+                "bold": true
+              },
+              {
+                "text": "tvoria ho vnútorné orgány brušnej dutiny, hrudníkovej dutiny a lebky. Má konštantnú teplotu, ktorá nezávislá od vonkajšieho prostredia."
+              }
+            ],
+            [
+              {
+                "text": "Telesný obal",
+                "bold": true
+              },
+              {
+                "text": " tvorí ho koža, podkožné tkanivá a koncové (akrálne) časti končatín. Má nekonštantnú teplotu, ktorá závisí od teploty vonkajšieho prostredia. Podlieha kontrole termoregulačného centra. Má úlohu tepelného izolátora medzi telesným jadrom a vonkajším okolím. Sú v ňom uložené termoreceptory. Z telesného jadra prechádza tepelná energia do povrchových vrstiev kože kondukciou a konvekciou (prúdením krvi). Radiácia teploty predstavuje cca 60 %. Evaporácia kožou a pľúcami cca 25 % celkovej straty teploty. Potenie človeka nastáva pri vonkajšej teplote 28 – 29"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. Pot a potné žľazy – prekročená miera prirodzeného odparovania z povrchu tela. Stráca sa veľké množstvo teploty a telo sa fyziologicky ochladzuje."
+              }
+            ],
+            [
+              {
+                "text": "Termoregulácia ",
+                "bold": true
+              },
+              {
+                "text": "slúži na udržanie telesnej teploty tela v takom rozmedzí, pri ktorom môžu prebiehať biochemické a iné procesy potrebné na fungovanie organizmu. Rovnováha medzi tvorbou a výdajom energie z tela – udržanie normálnej telesnej teploty (faktor homeostázy vnútorného prostredia)."
+              }
+            ],
+            [
+              {
+                "text": "Fyziologická teplota meraná",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4135",
+          "kind": "text",
+          "items": [
+            "v ústach 35 – 37,5°C,",
+            "v rekte o 0,3 – 0,5°C vyššia ako v ústach,",
+            "v podpazuší o 0,5°C nižšia ako v ústach."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4138",
+          "kind": "text",
+          "paragraphs": [
+            "Zdravý človek znesie určitý čas zmeny vonkajšej teploty okolia od -50 do +100°C. V jadre toleruje teplotný rozdiel len 4°C.",
+            "Riadiacie centrum tregulácie – jadrá v hypotalame zabezpečujú fyziologickú teplotu telesného jadra.",
+            "Termoreceptory vysielajú informácie o teplote do riadiaceho centra."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zdravý človek",
+                "bold": true
+              },
+              {
+                "text": " znesie určitý čas zmeny vonkajšej teploty okolia od "
+              },
+              {
+                "text": "-50 do +100°C",
+                "bold": true
+              },
+              {
+                "text": ". V jadre toleruje teplotný rozdiel "
+              },
+              {
+                "text": "len 4°C.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Riadiacie centrum tregulácie ",
+                "bold": true
+              },
+              {
+                "text": "– jadrá v "
+              },
+              {
+                "text": "hypotalame z",
+                "bold": true
+              },
+              {
+                "text": "abezpečujú fyziologickú teplotu telesného jadra."
+              }
+            ],
+            [
+              {
+                "text": "Termoreceptory",
+                "bold": true
+              },
+              {
+                "text": " vysielajú informácie o teplote do riadiaceho centra."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4141",
+          "kind": "text",
+          "items": [
+            "Krauseho telieska: reagujú na chlad, sú v koži a slizniciach.",
+            "Ruffiniho telieska: reagujú na prehriatie, sú v hypotalamovom jadre."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4143",
+          "kind": "text",
+          "paragraphs": [
+            "Centrum termoregulácie vyhodnotenie informácií a spúšťanie výkonných mechanizmov termoregulácie."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Centrum termoregulácie",
+                "bold": true
+              },
+              {
+                "text": " vyhodnotenie informácií a spúšťanie výkonných mechanizmov termoregulácie."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4144",
+          "kind": "text",
+          "items": [
+            "Termoregulačné správanie – vyzlečenie sa.",
+            "Metabolická termoregulácia – svalová aktivita, triaška.",
+            "Vazomotroická termoregulácia – zmena lúmenu ciev.",
+            "Motorická termoregulácia – potenie, vyparovanie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4148",
+          "kind": "text",
+          "paragraphs": [
+            "Tepelné podnety pôsobia na organizmus"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tepelné podnety pôsobia na organizmus",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4149",
+          "kind": "text",
+          "items": [
+            "Priamo: spôsobujú fyzikálne a biochemické zmeny v tkanivách.",
+            "Nepriamo: sú sprostredkované nervovým a endokrinným systémom.",
+            "Iné účinky: placebo efekt."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4152",
+          "kind": "text",
+          "paragraphs": [
+            "Hlavný význam: nepriame účinky (zmena prekrvenia jednotlivých orgánov). Platí tzv. Dasterovo – Moratovo pravidlo reakcie ciev jednotlivých orgánov na tepelný podnet: „cievy vnútorných orgánov reagujú opačne ako cievy kože“. Celková pozitívna termoterapia sa prejaví rozšírením (vazodilatáciou) ciev v koži a zúžením (vazokonstrikciou) ciev vo vnútorných orgánoch a svaloch.",
+            "Nepriame účinky lokálnej aplikácie tepelných procedúr"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hlavný význam:",
+                "bold": true
+              },
+              {
+                "text": " nepriame účinky (zmena prekrvenia jednotlivých orgánov). Platí tzv. "
+              },
+              {
+                "text": "Dasterovo – Moratovo pravidlo ",
+                "bold": true
+              },
+              {
+                "text": "reakcie ciev jednotlivých orgánov na tepelný podnet: "
+              },
+              {
+                "text": "„cievy vnútorných orgánov reagujú opačne ako cievy kože“",
+                "italic": true
+              },
+              {
+                "text": ". Celková pozitívna termoterapia sa prejaví "
+              },
+              {
+                "text": "rozšírením (vazodilatáciou) ciev ",
+                "bold": true
+              },
+              {
+                "text": "v koži a "
+              },
+              {
+                "text": "zúžením (vazokonstrikciou) ",
+                "bold": true
+              },
+              {
+                "text": "ciev vo vnútorných orgánoch a svaloch."
+              }
+            ],
+            [
+              {
+                "text": "Nepriame účinky lokálnej aplikácie tepelných procedúr",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4155",
+          "kind": "text",
+          "items": [
+            "Konsenzuálne reakcie: súhlasné. Zahriatie akrálnych častí jednej konč. spôsobí postupné zahriatie akrálnych častí ostatných končatín.",
+            "Kultiviscerálne reakcie (z kože na orgán): pozitívny tepelný podnet aplikovaný na určitú oblasť pokožky vyvolá reflexnú reakciu v podobe zvýšeného prekrvenia vnútorného orgánu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4157",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky pozitívnej termoterapie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky pozitívnej termoterapie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4158",
+          "kind": "text",
+          "items": [
+            "Vazomotorika ciev (cievny systém): aplikácia horúceho podnetu = prechodné zúženie ciev, potom ho strieda vazodilatácia ciev.",
+            "Myorelaxačný a spazmolitický účinok.",
+            "Trofický účinok: zlepšenie výživy.",
+            "Resorbčný účinok: zlepšuje látkovú výmenu.",
+            "Analgetický účinok – zmiernenie bolesti, uvoľnenie svalstva, prekrvenie, zásobovanie kyslíkom a živinami).",
+            "Imunobiologický účinok."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4163-pozn5",
+          "kind": "text",
+          "paragraphs": [
+            "(Poznámka 5 v zdroji: Napr : pri zvýšenej telesnej teplote o 1 ° C = zrýchlenie srdcovej činnosti o 12-20 úderov za minútu. Systolický tlak krvi stúpa pri kúpeľoch nad 40 ° C a pri teplote vonkajšieho prostredia nad 50 ° C. Teplo zvyšuje dychovú frekvenciu, zvýšenie teploty o 1 ° C zvýši frekvenciu o 5-6 dychov.)"
+          ]
+        },
+        {
+          "id": "p4164",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky negatívnej termoterapie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky negatívnej termoterapie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4165",
+          "kind": "text",
+          "items": [
+            "Vazodilatácia (roztiahnutie ciev): najprv sa zužujú (vazokonstrikcia), potom rozširujú.",
+            "Po skončení vzniká reaktívna hyperémia: prekrvenie.",
+            "Chladový erytém.",
+            "Analgetický účinok – spomalenie vedenia vzruchov nervovými vláknami a zníženie dráždivosti receptorov.",
+            "Tlmenie aktivity zápalu/zmenšenie opuchu – spomalenie, resp. zníženie metabolizmu v podchladených tkanivách."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4169-pozn6",
+          "kind": "text",
+          "paragraphs": [
+            "(Poznámka 6 v zdroji: Napr : v kúpeli sa zvyšuje systolický a diastolický tlak krvi. Reflexne sa spomaľuje činnosť srdca a prehlbuje sa dýchanie.)"
+          ]
+        },
+        {
+          "id": "p4170",
+          "kind": "text",
+          "paragraphs": [
+            "Základné princípy aplikácie termoterapie",
+            "Reakcia organizmu na tepelné podnety závisí od východiskovej teploty, intenzity podnetu, plochy vystavenej pôsobeniu podnetu, trvania podnetu.",
+            "Reaktivitu organizmu ovplyvňuje typ vyššej nervovej sústavy, aktuálny zdravotný stav, vek, lieky.",
+            "Pri aplikácii termoprocedúr sa vyžaduje maximálna pozornosť, individuálny prístup, subjektívne pocity.",
+            "Všeobecné kontraindikácie termoterpie – poruchy cirkulácie krvi, znížená citlivosť na teplo a bolesť, deti (nedostatočne vyvinutá termoregulácia), starší ľudia (znížená tolerancia tepelných podnetov – kardivaskulárne a respiračné zmeny).",
+            "Termoterapia – liečba teplom, metóda fyzikálnej terapie, pri ktorej na organizmus pôsobia termické podnety.",
+            "Využitie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Základné princípy aplikácie termoterapie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Reakcia organizmu na tepelné podnety závisí od ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "východiskovej teploty, intenzity podnetu, plochy vystavenej pôsobeniu podnetu, trvania podnetu."
+              }
+            ],
+            [
+              {
+                "text": "Reaktivitu organizmu ovplyvňuje ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "typ vyššej nervovej sústavy, aktuálny zdravotný stav, vek, lieky."
+              }
+            ],
+            [
+              {
+                "text": "Pri aplikácii termoprocedúr ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "sa vyžaduje maximálna pozornosť, individuálny prístup, subjektívne pocity."
+              }
+            ],
+            [
+              {
+                "text": "Všeobecné kontraindikácie termoterpie",
+                "bold": true
+              },
+              {
+                "text": " – poruchy cirkulácie krvi, znížená citlivosť na teplo a bolesť, deti (nedostatočne vyvinutá termoregulácia), starší ľudia (znížená tolerancia tepelných podnetov – kardivaskulárne a respiračné zmeny)."
+              }
+            ],
+            [
+              {
+                "text": "Termoterapia – liečba teplom",
+                "bold": true
+              },
+              {
+                "text": ", metóda fyzikálnej terapie, pri ktorej na organizmus pôsobia "
+              },
+              {
+                "text": "termické podnety.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Využitie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4177",
+          "kind": "text",
+          "items": [
+            "udržiavanie a podpora zdravia (prevencia),",
+            "liečba ochorení a patologických stavov,",
+            "obnova stratených funkcií a schopností (prinavrátenie zdravia)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4180",
+          "kind": "text",
+          "paragraphs": [
+            "História",
+            "Aplikácia termoterapie patrí medzi najstaršie formy terapie fyzikálnymi podnetmi – v Praveku využívali teplo a chlad na zníženie bolesti). Sú zachované písomné správy od starých Egypťanov, Číňanov, Indov z obdobia niekoľkých tisícročí p.n.l., kde využívali teplo na liečebné účely.",
+            "Rozdelenie termoterapie",
+            "Podľa použitej teploty"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "História",
+                "bold": true
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Rozdelenie termoterapie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Podľa použitej teploty",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4184",
+          "kind": "text",
+          "items": [
+            "Pozitívna: do organizmu teplo privádzame.",
+            "Negatívna: z organizmu teplo odvádzame.",
+            "Procedúry s indiferentnou teplotou (hranica medzi pozitívnou a negatívnou).",
+            "Procedúry so vzostupnou alebo zostupnou teplotou od indiferentnej teploty (postupné zvyšovanie/znižovanie).",
+            "Striedavé procedúry: strieda sa hypertermický a hypotermický podnet v rámci aplikácie jednej procedúry."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4189",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa rozsahu aplikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa rozsahu aplikácie",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4190",
+          "kind": "text",
+          "items": [
+            "celková,",
+            "lokálna (čiastočná)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4192",
+          "kind": "text",
+          "paragraphs": [
+            "Nosič tepelného podnetu – látka (pevná, tekutá, plynná).",
+            "Podľa toho rozlilišujeme procedúry s využitím vody, vzduchu, plynu, parafínu a peloidov.",
+            "Metodika termoterapie",
+            "Lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu a dĺžku pôsobenia procedúry.",
+            "Masér je zodpovedný za vykonanie procedúry. Predpis je preňho záväzný. Udržiava nepretržitý kontakt s pacientom. Posúdi stav kože (poškodenie celistvosti kožného krytu je kontraindikácia). Pozná lokálne a celkové účinky a nežiadúce reakcie. Priebeh zaznamenáva do rehabilitačnej dokumentácie. Dodržiava hygienické predpisy, technické normy a zásady bezpečnosti práce. Zabezpečuje prípravu pomôcok a prístrojového vybavenia.",
+            "Príprava pacienta – pacient má právo spolurozhodovať o postupe pri procedúre. Procedúru mu vysvetlíme, opíšeme, prípadne ukážeme. Dôležitá je motivácia a spolupráca pacienta, komunikácia, profesionálne vystupovanie, empatia a odbúranie obavy."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nosič tepelného podnetu – látka ",
+                "bold": true
+              },
+              {
+                "text": "(pevná, tekutá, plynná)."
+              }
+            ],
+            [
+              {
+                "text": "Podľa toho rozlilišujeme procedúry s využitím ",
+                "bold": true
+              },
+              {
+                "text": "vody, vzduchu, plynu, parafínu a peloidov."
+              }
+            ],
+            [
+              {
+                "text": "Metodika termoterapie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Lekár",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ordinuje aplikačnú techniku, dávkovanie, intenzitu a dĺžku pôsobenia procedúry."
+              }
+            ],
+            [
+              {
+                "text": "Masér",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " je zodpovedný za vykonanie procedúry. Predpis je preňho záväzný. Udržiava "
+              },
+              {
+                "text": "nepretržitý kontakt ",
+                "bold": true
+              },
+              {
+                "text": "s pacientom. Posúdi "
+              },
+              {
+                "text": "stav kože ",
+                "bold": true
+              },
+              {
+                "text": "(poškodenie celistvosti kožného krytu je kontraindikácia). "
+              },
+              {
+                "text": "Pozná",
+                "bold": true
+              },
+              {
+                "text": " lokálne a celkové účinky a nežiadúce reakcie. Priebeh "
+              },
+              {
+                "text": "zaznamenáva",
+                "bold": true
+              },
+              {
+                "text": " do rehabilitačnej dokumentácie. "
+              },
+              {
+                "text": "Dodržiava",
+                "bold": true
+              },
+              {
+                "text": " hygienické predpisy, technické normy a zásady bezpečnosti práce. "
+              },
+              {
+                "text": "Zabezpečuje",
+                "bold": true
+              },
+              {
+                "text": " prípravu pomôcok a prístrojového vybavenia."
+              }
+            ],
+            [
+              {
+                "text": "Príprava pacienta",
+                "bold": true
+              },
+              {
+                "text": " – pacient má právo "
+              },
+              {
+                "text": "spolurozhodovať",
+                "bold": true
+              },
+              {
+                "text": " o postupe pri procedúre. Procedúru mu vysvetlíme, opíšeme, prípadne ukážeme. Dôležitá je motivácia a spolupráca pacienta, komunikácia, profesionálne vystupovanie, empatia a odbúranie obavy."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4199",
+      "title": "Pozitívna termoterapia",
+      "shortTitle": "Pozitívna termoterapia",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p4200",
+          "kind": "text",
+          "paragraphs": [
+            "Aplikačná teplota sa pohybuje v rozmedzí indiferentného tepelného bodu a bodu tolerancie tepla.",
+            "Indiferentný tepelný bod – pre vzduch je 24 – 29°C a pre vodu 34 – 36 °C.",
+            "Bod tolerancie tepla je vo vodnom prostredí 42°C, pre lokálny kúpeľ 46°C, pre vzduch: 100 – 130°C, pri parafínových procedúrach 60°C a pri aplikácii peloidov 48°C.",
+            "Aplikačné techniky – podľa rozsahu aplikovanej procedúry máme celkové a lokálne. Aplikovať ich môžeme s použitím vody, vzduchu, peloidu, parafínu a kompresu.",
+            "Účinky pozitívnej termoterapie – pri hypertermii sa"
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Indiferentný tepelný bod",
+                "bold": true
+              },
+              {
+                "text": " – pre vzduch je 24 – 29"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C a pre vodu 34 – 36 "
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. "
+              }
+            ],
+            [
+              {
+                "text": "Bod tolerancie tepla",
+                "bold": true
+              },
+              {
+                "text": " je vo vodnom prostredí 42"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C, pre lokálny kúpeľ 46"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C, pre vzduch: 100 – 130"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C, pri parafínových procedúrach 60"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C a pri aplikácii peloidov 48"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. "
+              }
+            ],
+            [
+              {
+                "text": "Aplikačné techniky",
+                "bold": true
+              },
+              {
+                "text": " – podľa rozsahu aplikovanej procedúry máme celkové a lokálne. Aplikovať ich môžeme s použitím "
+              },
+              {
+                "text": "vody, vzduchu, peloidu, parafínu a kompresu.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Účinky pozitívnej termoterapie ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "pri hypertermii sa",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4205",
+          "kind": "text",
+          "items": [
+            "zrýchľuje látková výmena a imunitné reakcie, stimuluje endokrinný systém, znižuje svalový tonus,",
+            "zvyšuje elastickosť väzivových tkanív, stúpa spotreba kyslíka (o 10 – 20 %), zvyšuje vylučovanie potu,",
+            "zvyšuje frekvencia srdca (100 – 120/min), zvyšuje minimálny objem srdca (o 100 – 200 %)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4208",
+          "kind": "text",
+          "paragraphs": [
+            "CELKOVÁ pozitívnna termoterapia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "CELKOVÁ pozitívnna termoterapia ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4209",
+          "kind": "text",
+          "items": [
+            "vodný kúpeľ: celkový vodný kúpeľ,",
+            "peloidný kúpeľ, peloidný zábal,",
+            "sauna, parný kúpeľ."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4212",
+          "kind": "text",
+          "paragraphs": [
+            "LOKÁLNA pozitívna termoterapia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "LOKÁLNA pozitívna termoterapia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4213",
+          "kind": "text",
+          "items": [
+            "parafínový obklad, zábal,",
+            "peloidný obklad, zábal,",
+            "parapeloidný obklad, zábal,",
+            "Hauffeho kúpeľ."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4217",
+          "kind": "text",
+          "paragraphs": [
+            "Vodný kúpeľ – celkový vodný kúpeľ – aplikuje sa vo vani a v bazéne."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vodný kúpeľ – celkový vodný kúpeľ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– aplikuje sa vo vani a v bazéne."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4218",
+          "kind": "text",
+          "items": [
+            "izotermický (indiferentný): teplota vody je 34 – 36°C (pri príprave 36 – 37°C). Pôsobí upokojujúco a trvá 20 – 30 minút.",
+            "teplý: teplota vody je 36 – 38°C. Nastáva relaxácia priečne pruhovaných svalov (pri svalových kontraktúrach, príprava pred klasickou masážou a kinezioterapiou). Trvá 10 – 20 minút.",
+            "vzostupne hypertermický (so stúpajúcou teplotou): teplota na začiatku je 35°C, potom sa zvyšuje o 1°C každých 5 minút, až po teplotu 38 – 42°C. Trvanie je 30 minút. Účinkom je zvýšenie obranyschopnosti organizmu, podpora potenia a uvoľnenie spazmov pri kolikách. Indikácie sú chronické zápalové ochorenia, chronický kĺbový reumatizmus v pokojovom štádiu a polimyelitída."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            },
+            {
+              "level": 0,
+              "label": "c)"
+            }
+          ]
+        },
+        {
+          "id": "p4221",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava pomôcok – optimálna teplota a vlhkosť (70 % relatívnej vlhkosti) v miestnosti s teplotou 23 – 25°C, pri hypertermickej procedúre 18 – 24°C. Teplotu masér opakovane kontroluje. Masér pripraví: osušky, uteráky, plachty, deky na relaxačnú fázu – suchý zábal na lôžku 30 minút.",
+            "Príprava pacienta – minimálne jednu hodinu po konzumácii jedla (pri väčšej dávke 2 – 3 hodiny) v tráviacom systéme vzniká hyperémia a počas aplikácie procedúry hrozí kolaps. Pred procedúrou pacienta vyzveme, aby sa vymočil a vyprázdnil. Pacient vstupuje do vany nahý, do bazéna po osprchovaní.",
+            "Pracovný postup – pri hypertermickom kúpeli meriame pacientovi každých 5 minút telesnú teplotu v ústach pod jazykom (maximálne 38 – 39,5°C) a pulzovú frekvenciu na krčnej tepne (max. 120 – 160/minútu). Pri subjektívne nepriaznivých pocitoch ochladzujeme vodu, vynárame časti tela, ochladzujeme tvár, šiju-krk a oblasť srdca. Pri probléme okamžité prerušenie procedúry s rýchlym postavením sa vo vani (rýchla vertikalizácia) nie je správne, môže nastať kolaps. Preto vypúšťame horúcu vodu a pripúšťame studenú. Na konci procedúry je suchý zábal, ktorý trvá 30 minút.",
+            "Peloidný kúpeľ, peloidný zábal",
+            "Peloidy – kašoviny sú prírodné látky vznikajúce pri geologických procesoch. Patria k prírodným liečivým zdrojom.",
+            "Terapeutický účinok je založený na opakovaných hypertermiách. Z fyzikálneho hľadiska majú peloidy horšiu tepelnú vodivosť ako voda, teplo odovzdávajú pomalšie, majú vyššiu tepelnú toleranciu, ale nižšiu tepelnú kapacitu na jednotku objemu.",
+            "Celkovy peloidný kúpeľ aplikuje sa v špeciálnych vaniach s teplotou peloidu 45-46°C. Aplikácia trvá maximálne 20 minút. Teplota telesného jadra sa zvýši cca o 2°C.",
+            "Celkový peloidný zábal – teplota je 38 – 48°C, trvanie procedúry 20 – 30 minút. Teplota telesného jadra sa zvýši o 0,5°C."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava pomôcok ",
+                "bold": true
+              },
+              {
+                "text": "– optimálna teplota a vlhkosť (70 % relatívnej vlhkosti) v miestnosti s teplotou 23 – 25"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C, pri hypertermickej procedúre 18 – 24"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. Teplotu masér opakovane kontroluje. Masér pripraví: osušky, uteráky, plachty, deky na relaxačnú fázu – suchý zábal na lôžku 30 minút."
+              }
+            ],
+            [
+              {
+                "text": "Príprava pacienta",
+                "bold": true
+              },
+              {
+                "text": " – minimálne jednu hodinu po konzumácii jedla (pri väčšej dávke 2 – 3 hodiny) v tráviacom systéme vzniká hyperémia a počas aplikácie procedúry hrozí kolaps. Pred procedúrou pacienta vyzveme, aby sa vymočil a vyprázdnil. Pacient vstupuje do vany nahý, do bazéna po osprchovaní."
+              }
+            ],
+            [
+              {
+                "text": "Pracovný postup",
+                "bold": true
+              },
+              {
+                "text": " – pri hypertermickom kúpeli meriame pacientovi každých 5 minút telesnú teplotu v ústach pod jazykom (maximálne 38 – 39,5°C) a pulzovú frekvenciu na krčnej tepne (max. 120 – 160/minútu). Pri subjektívne nepriaznivých pocitoch ochladzujeme vodu, vynárame časti tela, ochladzujeme tvár, šiju-krk a oblasť srdca. Pri probléme okamžité prerušenie procedúry s rýchlym postavením sa vo vani (rýchla vertikalizácia) nie je správne, môže nastať kolaps. Preto vypúšťame horúcu vodu a pripúšťame studenú. Na konci procedúry je suchý zábal, ktorý trvá 30 minút."
+              }
+            ],
+            [
+              {
+                "text": "Peloidný kúpeľ, peloidný zábal",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Peloidy ",
+                "italic": true
+              },
+              {
+                "text": "– kašoviny sú prírodné látky vznikajúce pri geologických procesoch. Patria k prírodným liečivým zdrojom. "
+              }
+            ],
+            [
+              {
+                "text": "Terapeutický účinok",
+                "bold": true
+              },
+              {
+                "text": " je založený na opakovaných hypertermiách. Z fyzikálneho hľadiska majú peloidy horšiu tepelnú vodivosť ako voda, teplo odovzdávajú pomalšie, majú vyššiu tepelnú toleranciu, ale nižšiu tepelnú kapacitu na jednotku objemu."
+              }
+            ],
+            [
+              {
+                "text": "Celkovy peloidný kúpeľ",
+                "bold": true
+              },
+              {
+                "text": " aplikuje sa v špeciálnych vaniach s teplotou peloidu 45-46"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. Aplikácia trvá maximálne 20 minút. Teplota telesného jadra sa zvýši cca o 2"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C."
+              }
+            ],
+            [
+              {
+                "text": "Celkový peloidný zábal",
+                "bold": true
+              },
+              {
+                "text": " – teplota je 38 – 48"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C, trvanie procedúry 20 – 30 minút. Teplota telesného jadra sa zvýši o 0,5"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4229",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava pomôcok – osušky, uteráky, peloidný zábal s tromi vrstvami: vlnená deka, plachta z nepremokavého materiálu (igelit) a bavlnené prestieradlo.",
+            "Pracovný postup – do vane vstupuje pacient pomaly (pre zníženie začiatočnej tepelnej záťaže), leží pokojne, bez pohybu (aby sa nenarušila obalová vrstva peloidu). Pri peloidnom zábale pred aplikáciou rozprestrieme na lôžko vlnenú deku, na ňu položíme nepremokavé prestieradlo a na vrch bavlnenú plachtu, na ňu nanesieme v hrúbke asi tri centimetre teplú peloidovú kašu s teplotou 38-46°C. Pacient si na pripravené lôžko ľahne a nanesieme tenkú vrstvu peloidovej kaše (končatiny, brucho, hrudník). Po skončení nasleduje relaxačná fáza formou suchého zábalu, ktorý trvá 30 minút.",
+            "Sauna, parný kúpeľ",
+            "Saunovanie je celkový hypertermický kúpeľ horúcim vzduchom s teplotou 60 – 100°C, pri relatívnej vlhkosti 5 až15 %. Po ňom nasleduje ochladenie tela. Striedanie tepelných podnetov sa cyklicky opakuje 2 – 3 krát, končí sa relaxačnou fázou.",
+            "Saunovanie prebieha v špeciálnom komplexe. Tvoria ho šatne, sprchy, toalety, vlastná sauna – potiareň, miestnosť na ochladzovanie a relaxačná miestnosť.",
+            "Vlastná sauna – potiareň má teplotu 60 – 110°C. Podľa výškovej úrovne je teplota nižšia pri podlahe 40°C a vyššia pod stropom 110°C. Je obložená drevom, sú v nej drevené roštové ležadlá (v medzerách roštu prúdi horúci vzduch) väčšinou v 3 výškových úrovniach. Vyhrievacie teleso obložené kameňmi sa polieva 0,5 litrom vody, aby sa prudko zvýšila vlhkosť vzduchu, vzniká parný náraz. Ten zabráni odparovaniu potu s ochladzovaním a teplota tela sa zvyšuje.",
+            "Miestnosť na ochladzovanie môže byť bazén. Kaďa, sprcha, vonkajší priestor s chladným vzduchom.",
+            "Relaxačná miestnosť pozostáva z ležadiel, na ktorých sú deky."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava pomôcok",
+                "bold": true
+              },
+              {
+                "text": " – osušky, uteráky, peloidný zábal s tromi vrstvami: vlnená deka, plachta z nepremokavého materiálu (igelit) a bavlnené prestieradlo."
+              }
+            ],
+            [
+              {
+                "text": "Pracovný postup",
+                "bold": true
+              },
+              {
+                "text": " – do vane vstupuje pacient pomaly (pre zníženie začiatočnej tepelnej záťaže), leží pokojne, bez pohybu (aby sa nenarušila obalová vrstva peloidu). Pri peloidnom zábale pred aplikáciou rozprestrieme na lôžko vlnenú deku, na ňu položíme nepremokavé prestieradlo a na vrch bavlnenú plachtu, na ňu nanesieme v hrúbke asi tri centimetre teplú peloidovú kašu s teplotou 38-46"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. Pacient si na pripravené lôžko ľahne a nanesieme tenkú vrstvu peloidovej kaše (končatiny, brucho, hrudník). Po skončení nasleduje relaxačná fáza formou suchého zábalu, ktorý trvá 30 minút."
+              }
+            ],
+            [
+              {
+                "text": "Sauna, parný kúpeľ",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Saunovanie je celkový "
+              },
+              {
+                "text": "hypertermický kúpeľ horúcim vzduchom ",
+                "bold": true
+              },
+              {
+                "text": "s teplotou "
+              },
+              {
+                "text": "60 – 100°C",
+                "bold": true
+              },
+              {
+                "text": ", pri relatívnej vlhkosti "
+              },
+              {
+                "text": "5 až15 %",
+                "bold": true
+              },
+              {
+                "text": ". Po ňom nasleduje "
+              },
+              {
+                "text": "ochladenie tela. S",
+                "bold": true
+              },
+              {
+                "text": "triedanie tepelných podnetov sa "
+              },
+              {
+                "text": "cyklicky opakuje 2 – 3 krát, ",
+                "bold": true
+              },
+              {
+                "text": "končí sa relaxačnou fázou."
+              }
+            ],
+            [
+              {
+                "text": "Saunovanie",
+                "bold": true
+              },
+              {
+                "text": " prebieha v špeciálnom komplexe. Tvoria ho šatne, sprchy, toalety, vlastná sauna – potiareň, miestnosť na ochladzovanie a relaxačná miestnosť."
+              }
+            ],
+            [
+              {
+                "text": "Vlastná sauna – potiareň ",
+                "bold": true
+              },
+              {
+                "text": "má teplotu "
+              },
+              {
+                "text": "60 – 110°C. ",
+                "bold": true
+              },
+              {
+                "text": "Podľa výškovej úrovne je teplota nižšia pri podlahe "
+              },
+              {
+                "text": "40°C ",
+                "bold": true
+              },
+              {
+                "text": "a vyššia pod stropom "
+              },
+              {
+                "text": "110°C.",
+                "bold": true
+              },
+              {
+                "text": " Je obložená drevom, sú v nej drevené roštové ležadlá (v medzerách roštu prúdi horúci vzduch) väčšinou v 3 výškových úrovniach. Vyhrievacie teleso obložené kameňmi sa polieva 0,5 litrom vody, aby sa prudko zvýšila vlhkosť vzduchu, vzniká "
+              },
+              {
+                "text": "parný náraz. ",
+                "bold": true
+              },
+              {
+                "text": "Ten"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "zabráni odparovaniu potu s ochladzovaním a teplota tela sa zvyšuje."
+              }
+            ],
+            [
+              {
+                "text": "Miestnosť na ochladzovanie",
+                "bold": true
+              },
+              {
+                "text": " môže byť bazén. Kaďa, sprcha, vonkajší priestor s chladným vzduchom."
+              }
+            ],
+            [
+              {
+                "text": "Relaxačná miestnosť ",
+                "bold": true
+              },
+              {
+                "text": "pozostáva z ležadiel, na ktorých sú deky."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4237",
+          "kind": "text",
+          "paragraphs": [
+            "Saunovanie má preventívny účinok, slúži na posilnenie antistresogénnych mechanizmov a podporu obranných mechanizmov, regeneráciu a relaxáciu.",
+            "Druhy sáun – suchá – Fínska, parná, infrasauna, Bio-sauna.",
+            "Fázy saunovania",
+            "Vyhrievacia fáza – zvyšuje teplotu jadra o 1°C za 10 minút. Odparuje sa pot z tela Evaporáciou a tým sa organizmus ochladzuje. Je to príjemná fáza, dobre tolerovaná, najväčšia záťaž pre organizmus je pri prudkom ochladení.",
+            "Indikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Saunovanie ",
+                "bold": true
+              },
+              {
+                "text": "má preventívny účinok, slúži na posilnenie antistresogénnych mechanizmov a podporu obranných mechanizmov, regeneráciu a relaxáciu."
+              }
+            ],
+            [
+              {
+                "text": "Druhy sáun – ",
+                "bold": true
+              },
+              {
+                "text": "suchá – Fínska, parná, infrasauna, Bio-sauna."
+              }
+            ],
+            [
+              {
+                "text": "Fázy saunovania",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Vyhrievacia fáza –",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "zvyšuje teplotu jadra o "
+              },
+              {
+                "text": "1°C za 10 minút. ",
+                "bold": true
+              },
+              {
+                "text": "Odparuje sa pot z tela Evaporáciou a tým sa organizmus ochladzuje. Je to príjemná fáza, dobre tolerovaná, najväčšia záťaž pre organizmus je pri prudkom ochladení."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4242",
+          "kind": "text",
+          "items": [
+            "chronické zápaly dýchacích ciest, chronické reumatické ochorenia, funkčné cirkulačné poruchy,",
+            "psychosomatické dysfunkčné stavy, klimakterické ťažkosti."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4244",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava pomôcok – masér zabezpečuje optimálnu teplotu, vlhkosť. Dodržiava hygienické a bezpečnostné štandardy. Pripraví: bavlnené prestieradla, osušky, uteráky, deky (na relaxačnú fázu procedúry), pomôcky na zvýšenie prekrvenia kože (najlepšie z prírodného materiálu): brezové metličky, kefy a žinky z morskej trávy.",
+            "Pracovný postup – do sauny vstupuje pacient nahý. Najprv si sadne/ľahne na 1. výškovú úroveň.",
+            "1. Predhrievacia fáza – ak ju zvláda, presunie sa na vyššie položené ležadlo (zvýši sa teplota a relatívna vlhkosť je nižšia). Stimulácia prekrvenia kože: šlahanie, kefovanie, masáž mechanickými pomôckami. Parný náraz vzniká po poliatí horúcich kameňov vodou, zvýši sa vlhkosť vzduchu v saune a zabráni sa ochladzovaniu tela odparovaním potu. Trvanie je 10 – 15 minút (po pocit neznesiteľného tepla, inak môže nastať kolaps).",
+            "Príprava pacienta – vysvetlenie postupu a významu jednotlivých fáz saunovania. Do sauny vstupuje 1 – 2 hodiny po jedení. Je dôležité dopĺňanie tekutín: stolová voda, minerálka, nesladený ovocný čaj, džús. Pred vstupom do sauny sa pacient vymočí, osprchuje a dosucha poutiera.",
+            "2. Ochladzovacia fáza prebieha v osobitnej miestnosti. Ochladzovanie pomocou polievania, sprchy (kúpeľ chladnou vodou/vzduchom). Nasleduje vyutieranie dosucha a cyklus pokračuje.",
+            "3. Relaxačná fáza prebieha v relaxačnej miestnosti s teplotou 22 – 24°C. Pacient odpočíva na ležadle, je zabalený v prestieradle a prikrytý dekou. Táto fáza trvá 20 – 30 minút.",
+            "Kontraindikácie – všetky akútne stavy a dekompenzácia chronických ochorení, srdcové zlyhávanie, celková artérioskleróza, hypertenzia, krvácavé ochorenia a stavy, malígne nádory, infekčné choroby (chrípka), aktívna tuberkulóza, epilepsia, gravidita, kachexia, vek nad 60 – 70 rokov.",
+            "Parný kúpeľ"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava pomôcok",
+                "bold": true
+              },
+              {
+                "text": " – masér zabezpečuje optimálnu teplotu, vlhkosť. Dodržiava hygienické a bezpečnostné štandardy. Pripraví: bavlnené prestieradla, osušky, uteráky, deky (na relaxačnú fázu procedúry), pomôcky na zvýšenie prekrvenia kože (najlepšie z prírodného materiálu): brezové metličky, kefy a žinky z morskej trávy."
+              }
+            ],
+            [
+              {
+                "text": "Pracovný postup",
+                "bold": true
+              },
+              {
+                "text": " – do sauny vstupuje pacient nahý. Najprv si sadne/ľahne na 1. výškovú úroveň."
+              }
+            ],
+            [
+              {
+                "text": "1. Predhrievacia fáza",
+                "italic": true
+              },
+              {
+                "text": " – ak ju zvláda, presunie sa na vyššie položené ležadlo (zvýši sa teplota a relatívna vlhkosť je nižšia). Stimulácia prekrvenia kože: šlahanie, kefovanie, masáž mechanickými pomôckami. Parný náraz vzniká po poliatí horúcich kameňov vodou, zvýši sa vlhkosť vzduchu v saune a zabráni sa ochladzovaniu tela odparovaním potu. Trvanie je 10 – 15 minút (po pocit neznesiteľného tepla, inak môže nastať kolaps). "
+              }
+            ],
+            [
+              {
+                "text": "Príprava pacienta ",
+                "bold": true
+              },
+              {
+                "text": "– vysvetlenie postupu a významu jednotlivých fáz saunovania. Do sauny vstupuje 1 – 2 hodiny po jedení. Je dôležité dopĺňanie tekutín: stolová voda, minerálka, nesladený ovocný čaj, džús. Pred vstupom do sauny sa pacient vymočí, osprchuje a dosucha poutiera."
+              }
+            ],
+            [
+              {
+                "text": "2. Ochladzovacia fáza",
+                "italic": true
+              },
+              {
+                "text": " prebieha v osobitnej miestnosti. Ochladzovanie pomocou polievania, sprchy (kúpeľ chladnou vodou/vzduchom). Nasleduje vyutieranie dosucha a cyklus pokračuje."
+              }
+            ],
+            [
+              {
+                "text": "3. Relaxačná fáza ",
+                "italic": true
+              },
+              {
+                "text": "prebieha v relaxačnej miestnosti s teplotou 22 – 24°C. Pacient odpočíva na ležadle, je zabalený v prestieradle a prikrytý dekou. Táto fáza trvá 20 – 30 minút."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie ",
+                "bold": true
+              },
+              {
+                "text": "– všetky akútne stavy a dekompenzácia chronických ochorení, srdcové zlyhávanie, celková artérioskleróza, hypertenzia, krvácavé ochorenia a stavy, malígne nádory, infekčné choroby (chrípka), aktívna tuberkulóza, epilepsia, gravidita, kachexia, vek nad 60 – 70 rokov."
+              }
+            ],
+            [
+              {
+                "text": "Parný kúpeľ",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4252",
+          "kind": "text",
+          "paragraphs": [
+            "Procedúra so striedaním tepelných podnetov. Organizmus sa ohrieva horúcim vzduchom nasýteným vodnou parou pri teplote 40 – 50°C. Je tu zhoršené ochladzovanie organizmu evaporáciou, pot sa z tela neodparuje, ale steká po tele a stúpa telesná teplota jadra. Obľúbené sú Rímske a Turecké kúpele: kombinácia teplo-vzdušného kúpeľa s parným kúpeľom, ochladením organizmu a masážou.",
+            "Lokálna pozitívna termoterapia – parafínový, peloidný, parapeloidný obklad a zábal, Hauffeho kúpeľ.",
+            "Účinky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Procedúra so "
+              },
+              {
+                "text": "striedaním tepelných podnetov. ",
+                "bold": true
+              },
+              {
+                "text": "Organizmus sa ohrieva horúcim vzduchom nasýteným vodnou parou pri teplote "
+              },
+              {
+                "text": "40 – 50°C. J",
+                "bold": true
+              },
+              {
+                "text": "e tu zhoršené ochladzovanie organizmu evaporáciou, pot sa z tela neodparuje, ale steká po tele a stúpa telesná teplota jadra. Obľúbené sú Rímske a Turecké kúpele: kombinácia teplo-vzdušného kúpeľa s parným kúpeľom, ochladením organizmu a masážou."
+              }
+            ],
+            [
+              {
+                "text": "Lokálna pozitívna termoterapia – ",
+                "bold": true
+              },
+              {
+                "text": "parafínový, peloidný, parapeloidný obklad a zábal, Hauffeho kúpeľ.",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Účinky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4255",
+          "kind": "text",
+          "items": [
+            "zvýšenie prekrvenia (hyperémia je menej výdatná, menej intenzívne potenie),",
+            "uvoľnenie priečne pruhovaného svalstva a reflexne aj hladkého svalstva vnútorných orgánov = spazmolytický účinok,",
+            "rýchlejšie vstrebávanie výpotkov tkanív – resorpčný účinok,",
+            "zmäkčenie a uvoľnenie väzivových štruktúr,",
+            "zníženie dráždivosti receptorov bolesti – analgetický účinok."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4260",
+          "kind": "text",
+          "paragraphs": [
+            "Parafín – zmes tuhých uhľovodíkov, ktorý sa získava pri odparafínovaní minerálnych olejov. Bod topenia je 52 – 55°C. Má má nízku tepelnú vodivosť, teplo preniká do tkanív pomaly. Organizmus toleruje pri aplikácii teplotu 60°C. Na kožu sa môže aplikovať tvrdý biely parafín v tekutej forme 55 – 60°C:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Parafín",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – zmes tuhých uhľovodíkov, ktorý sa získava pri odparafínovaní minerálnych olejov. Bod topenia je 52 – 55"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. Má má nízku tepelnú vodivosť, teplo preniká do tkanív pomaly. Organizmus toleruje pri aplikácii teplotu 60"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. Na kožu sa môže aplikovať tvrdý biely parafín v tekutej forme 55 – 60"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4261",
+          "kind": "text",
+          "items": [
+            "priamym ponorením,",
+            "opakovaným namáčaním,",
+            "nanášaním štetcom,",
+            "prikladaním parafínových plástov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4265",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava pomôcok – masér roztopí parafín vo vaničke špeciálneho prístroja, pridá doňho parafínový olej 5 – 10 % (zabráni vytrhovaniu chĺpkov z pokožky).",
+            "Pracovný postup – aplikujeme na drobné kĺby končatín opakovaným krátkym ponáraním do vaničky, alebo nanášaním štetcom. Prikladáme rúška nasiaknuté parafínom, alebo prikladáme parafínové plásty (nalejeme 5 – 10 milimetrov do kovovej/silikónovej formy). Lokálne ho môžeme naniesť aj pomocou špeciálnej pištole. Trvanie procedúry 15 – 20 minút, séria má 10 – 20 procedúr. Po aplikácii miesto aplikácie prekryjeme bavlneným uterákom. Odpočinok trvá 20 – 30 minút.",
+            "Príprava pomôcok – masér opakovane zohne aktivátor vo vrecúšku, spustí sa chemický proces a zvýši sa teplota. Po procedúre vychladne, povaríme ho 10 – 20 minút vo vodnom kúpeli.",
+            "Paralingo – zmes čistého parafínu a rozmletého brezového dreva.",
+            "Parafango – zmes čistého parafínu a bahna s obsahom minerálnych látok = zlúčeniny železa, uhličitany, vápnik, síra. Parafango „Battaglia“ je parfín a bahno sopečných jazier na severe Talianska.",
+            "Peloidy – prírodné kašoviny, majú menšiu tepelnú vodivosť. Tolerančnú teplotu majú nižšiu ako voda.",
+            "Pracovný postup: aplikácia formou zábalovej zmesi. Trvanie procedúry je 15-30 minút. Zábal s teplotou 38 – 48°C má vrstvu hrubú 5 centimetrov a aplikuje sa priamo na obnažený povrch tela.",
+            "Kompresy – pomôcky na aplikáciu lokálnej pozitívnej termoterapie. Napríklad priemyselne vyrábaný Lavatherm (absahuje nátriumacetát). Veľkosť vrecúška môže byť 7x12, 13x23, 20x20, 15x46 a 23x47 centimetrov. Teplota je 54°C."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava pomôcok",
+                "bold": true
+              },
+              {
+                "text": " – masér roztopí parafín vo vaničke špeciálneho prístroja, pridá doňho parafínový olej 5 – 10 % (zabráni vytrhovaniu chĺpkov z pokožky)."
+              }
+            ],
+            [
+              {
+                "text": "Pracovný postup ",
+                "bold": true
+              },
+              {
+                "text": "– aplikujeme na drobné kĺby končatín opakovaným krátkym ponáraním do vaničky, alebo nanášaním štetcom. Prikladáme rúška nasiaknuté parafínom, alebo prikladáme parafínové plásty (nalejeme 5 – 10 milimetrov do kovovej/silikónovej formy). Lokálne ho môžeme naniesť aj pomocou špeciálnej pištole. Trvanie procedúry 15 – 20 minút, séria má 10 – 20 procedúr. Po aplikácii miesto aplikácie prekryjeme bavlneným uterákom. Odpočinok trvá 20 – 30 minút."
+              }
+            ],
+            [
+              {
+                "text": "Príprava pomôcok ",
+                "bold": true
+              },
+              {
+                "text": "– masér opakovane zohne aktivátor vo vrecúšku, spustí sa chemický proces a zvýši sa teplota. Po procedúre vychladne, povaríme ho 10 – 20 minút vo vodnom kúpeli."
+              }
+            ],
+            [
+              {
+                "text": "Paralingo",
+                "bold": true
+              },
+              {
+                "text": " – zmes čistého parafínu a rozmletého brezového dreva."
+              }
+            ],
+            [
+              {
+                "text": "Parafango",
+                "bold": true
+              },
+              {
+                "text": " – zmes čistého parafínu a bahna s obsahom minerálnych látok = zlúčeniny železa, uhličitany, vápnik, síra. Parafango „Battaglia“ je parfín a bahno sopečných jazier na severe Talianska."
+              }
+            ],
+            [
+              {
+                "text": "Peloidy ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "prírodné kašoviny, majú menšiu tepelnú vodivosť. Tolerančnú teplotu majú nižšiu ako voda."
+              }
+            ],
+            [
+              {
+                "text": "Pracovný postup",
+                "bold": true
+              },
+              {
+                "text": ": aplikácia formou zábalovej zmesi. Trvanie procedúry je 15-30 minút. Zábal s teplotou 38 – 48"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C má vrstvu hrubú 5 centimetrov a aplikuje sa  priamo na obnažený povrch tela."
+              }
+            ],
+            [
+              {
+                "text": "Kompresy",
+                "bold": true
+              },
+              {
+                "text": " – pomôcky na aplikáciu lokálnej pozitívnej termoterapie. Napríklad priemyselne vyrábaný "
+              },
+              {
+                "text": "Lavatherm",
+                "italic": true
+              },
+              {
+                "text": " (absahuje nátriumacetát). Veľkosť vrecúška môže byť 7x12, 13x23, 20x20, 15x46 a 23x47 centimetrov. Teplota je 54"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4273",
+          "kind": "text",
+          "paragraphs": [
+            "Hauffeho-schweningerov kúpeľ",
+            "Kúpeľ vo vode so vzostupnou teplotou od 37 – 40 °C aplikovaný na všetky končatiny. Je vhodný na prehriatie celého tela, účinok sa prejavuje na akrálnych častiach končatín.",
+            "Indikácie – angina pectoris, chronické reumatoidné ochorenia, funkčné a organické poruchy prekrvenia dolných končatín.",
+            "Kontraindikácie – porušený kožný kryt v mieste aplikácie (akéhokoľvek pôvodu), poruchy vnímania pocitov tepla a bolesti.",
+            "Príprava pacienta – pred aplikáciou nesmie byť pacient podchladený a nemá mať pocit zimy. Pokožka pred plikáciou musí byť úplne suchá (inak hrozí poškodenie - oparenie).",
+            "Pracovný postup – pacient si sadne do pripraveného kúpeľa s indiferentnou teplotou vody a ponorí všetky končatiny. Trup a neponorené končatiny prekryjeme prestieradlom, alebo dekou. V priebehu 5-10 minút zvyšujeme teplotu vody na 37 – 42 °C. Trvanie procedúry je 30 – 40 minút. Po kúpeli pacienta osušíme, prikryjeme a nasleduje 20 – 30 minútový odpočinok.",
+            "Príklad: hypertermický kúpeľ",
+            "Pri subjektívne nepriaznivých pocitoch:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hauffeho-schweningerov kúpeľ",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Kúpeľ vo vode so vzostupnou teplotou od 37 – 40 "
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C aplikovaný na všetky končatiny. Je vhodný na prehriatie celého tela, účinok sa prejavuje na akrálnych častiach končatín."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – angina pectoris, chronické reumatoidné ochorenia, funkčné a organické poruchy prekrvenia dolných končatín."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – porušený kožný kryt v mieste aplikácie (akéhokoľvek pôvodu), poruchy vnímania pocitov tepla a bolesti."
+              }
+            ],
+            [
+              {
+                "text": "Príprava pacienta",
+                "bold": true
+              },
+              {
+                "text": " – pred aplikáciou nesmie byť pacient podchladený a nemá mať pocit zimy. Pokožka pred  plikáciou musí byť úplne suchá (inak hrozí poškodenie - oparenie)."
+              }
+            ],
+            [
+              {
+                "text": "Pracovný postup",
+                "bold": true
+              },
+              {
+                "text": " – pacient si sadne do pripraveného kúpeľa s indiferentnou teplotou vody a ponorí všetky končatiny. Trup a neponorené končatiny prekryjeme prestieradlom, alebo dekou. V priebehu 5-10 minút zvyšujeme teplotu vody na 37 – 42 "
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C. Trvanie procedúry je 30 – 40 minút. Po kúpeli pacienta osušíme, prikryjeme a nasleduje 20 – 30 minútový odpočinok."
+              }
+            ],
+            [
+              {
+                "text": "Príklad: hypertermický kúpeľ",
+                "italic": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p4281",
+          "kind": "text",
+          "items": [
+            "ochladenie vody, vynorenie častí tela, ochladenie tváre, šije, krku a oblasti srdca,",
+            "pri probléme – okamžité prerušenie procedúry s rýchlym postavením sa vo vani (rýchla vertikalizácia) nie je správne. Môže nastať kolaps. Je vhodné vypúšťanie horúcej vody a pripúšťanie studenej."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4283",
+      "title": "Negatívna termoterapia",
+      "shortTitle": "Negatívna termoterapia",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p4284",
+          "kind": "text",
+          "paragraphs": [
+            "Negatívna termoterapia sa používala už v staroveku pre analgetický účinok liečby chladom. Hippokrates, Galenos, Celsus – liečili prikladaním studených a ľadových obkladov. Curie (18. storočie) používal studené kúpele pri horúčkovitých ochoreniach na zníženie telesnej teploty. Priessnitz a Kneipp (19. storočie): terapia s využitím účinkov studenej vody (Preissnitzove obklady, Kneippova hydroterapia). Faye a Smith: terapia bolesti pri nádorových ochoreniach (prikladanie vaku s ľadom) na oblasť brucha.",
+            "V roku 1979 použil japonský lekár Yamouchi procedúru s teplotou mínus 175 0C prostredníctvom tekutého dusíka pri ochoreniach kĺbov a chrbtice. V Európe ju rozšíril a zdokonalil R. Fricke z reumatologickej kliniky. Okrem lokálnej kryoterapie začal aplikovať aj celkovú kryoterapiu v špeciálnych chladiacich boxoch – kryokomorách (1985).",
+            "Kryoterapia – liečba chladom. Využíva procedúry negatatívnej termoterapie s teplotou 0oC a menej. Z organizmu odoberá tepelnú energiu. Reakcie organizmu závisia od toho, ako rýchlo, ako dlho a z akej veľkej plochy teplo odoberáme. Aplikácia – celková a lokálna.",
+            "Terapia vyvoláva"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Negatívna termoterapia sa používala už v "
+              },
+              {
+                "text": "staroveku",
+                "bold": true
+              },
+              {
+                "text": " pre analgetický účinok liečby chladom. "
+              },
+              {
+                "text": "Hippokrates",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Galenos",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Celsus",
+                "bold": true
+              },
+              {
+                "text": " – liečili prikladaním studených a ľadových "
+              },
+              {
+                "text": "obkladov.",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "Curie (18. storočie)",
+                "bold": true
+              },
+              {
+                "text": " používal studené kúpele pri horúčkovitých ochoreniach na zníženie telesnej teploty. "
+              },
+              {
+                "text": "Priessnitz a Kneipp (19. storočie)",
+                "bold": true
+              },
+              {
+                "text": ": terapia s využitím účinkov studenej vody (Preissnitzove obklady, Kneippova hydroterapia). "
+              },
+              {
+                "text": "Faye a Smith",
+                "bold": true
+              },
+              {
+                "text": ": terapia bolesti pri nádorových ochoreniach (prikladanie vaku s ľadom) na oblasť brucha. "
+              }
+            ],
+            [
+              {
+                "text": "V roku 1979 použil japonský lekár Yamouchi procedúru s teplotou mínus 175 "
+              },
+              {
+                "text": "0",
+                "script": "superscript"
+              },
+              {
+                "text": "C prostredníctvom tekutého dusíka pri ochoreniach kĺbov a chrbtice. V Európe ju rozšíril a zdokonalil "
+              },
+              {
+                "text": "R.",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "Fricke",
+                "bold": true
+              },
+              {
+                "text": " z reumatologickej kliniky. Okrem lokálnej kryoterapie začal aplikovať aj celkovú kryoterapiu v špeciálnych chladiacich boxoch – kryokomorách (1985)."
+              }
+            ],
+            [
+              {
+                "text": "Kryoterapia ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "liečba chladom. Využíva procedúry negatatívnej termoterapie s teplotou 0"
+              },
+              {
+                "text": "o",
+                "script": "superscript"
+              },
+              {
+                "text": "C a menej. Z organizmu "
+              },
+              {
+                "text": "odoberá",
+                "bold": true
+              },
+              {
+                "text": " tepelnú energiu. Reakcie organizmu závisia od toho, ako rýchlo, ako dlho a z akej veľkej plochy teplo odoberáme. "
+              },
+              {
+                "text": "Aplikácia ",
+                "bold": true
+              },
+              {
+                "text": "– celková a lokálna."
+              }
+            ],
+            [
+              {
+                "text": "Terapia vyvoláva",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4288",
+          "kind": "text",
+          "items": [
+            "relatívnu vazodilatáciu, analgéziu, tlmí zápal, podporuje imunologické procesy,",
+            "ovplyvňuje hormonálny systém, pomáha uvoľňovať endorfíny,",
+            "chlad spomaľuje vodivosť v nervovej sústave,",
+            "stimuluje hypofýzu a nadobličky."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4292",
+          "kind": "text",
+          "paragraphs": [
+            "Celková negatívna kryoterapia – aplikačná technika celková kryoterapia.",
+            "Lokálna negatívna termoterapia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Celková negatívna kryoterapia ",
+                "bold": true
+              },
+              {
+                "text": "– aplikačná technika "
+              },
+              {
+                "text": "celková kryoterapia.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Lokálna negatívna termoterapia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4294",
+          "kind": "text",
+          "items": [
+            "Aplikačná technika odoberania tepelnej energie vedením (kondukciou).",
+            "Aplikačná technika odoberania tepelnej E prúdením (konvekciou).",
+            "Aplikačná technika odoberania tepelnej E vyparovaním (evaporáciou)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4297",
+          "kind": "text",
+          "paragraphs": [
+            "Celková negatívna termoterapia sa aplikuje sa v chladovom boxe – kryokomore. Je to systém dýz s aplikácia studenej vzduchovej hmloviny. V predsieni je teplota od mínus 20 do mínus 50oC a doba trvania je 1 – 2 minúty. V hlavnej komore je terapeutická teplota – 180oC a doba trvania 2 – 3 minúty, maximálne 4 minúty). Dávkovanie a presný postup predpisuje lekár. Indikuje sa 1 – 2 krát denne s troj hodinovým odstupom.",
+            "Príprava pomôcok – teplota v miestnosti pred aplikáciu 24 – 27oC, bavlnené prestieradlo, osušky, vlnená deka a ochranné rúško na tvár.",
+            "Príprava pacienta – najmenej 1 – 2 hodiny by pacient nemal jesť, nesmie byť podchladený. Pred aplikáciou sa odporúča celkové predhriatie celého tela, teplý kúpeľ/sprcha. Pacient je vymočený, obuje si zatvorenú obuv, oblečie odev (bavlnená bielizeň, rukavice, rúško na tvár – ochrana dýchacích ciest). Pozornosť sa kladie na akrálne časti tváre (nos, brada ušnice). Po sknočení je dôležitá intenzívna aktívna pohybová terapia – kinezioterapia.",
+            "Indikácie – chronické zápalové ochorenia kĺbov, reumatické ochorenia mäkkých tkanív.",
+            "Kontraindikácie – poruchy srdcového rytmu, zlyhávanie srdca, periférneho prekrvenia, poruchy citlivosti, výrazné oslabenie organizmu, kachexia, alergia na chlad.",
+            "Lokálna (parciálna) negatívna termoterapia",
+            "Podľa použitého fyzikálneho mechanizmu straty tepla poznáme",
+            "1. ochladzovanie tkanív kondukciou – vedením"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Celková negatívna termoterapia ",
+                "bold": true
+              },
+              {
+                "text": "sa aplikuje sa v chladovom boxe – "
+              },
+              {
+                "text": "kryokomore",
+                "bold": true
+              },
+              {
+                "text": ". Je to systém dýz s aplikácia studenej vzduchovej hmloviny. V predsieni je teplota od mínus 20 do mínus 50"
+              },
+              {
+                "text": "o",
+                "script": "superscript"
+              },
+              {
+                "text": "C a doba trvania je 1 – 2 minúty. V hlavnej komore je terapeutická teplota – 180"
+              },
+              {
+                "text": "o",
+                "script": "superscript"
+              },
+              {
+                "text": "C a doba trvania 2 – 3 minúty, maximálne 4 minúty). Dávkovanie a presný postup predpisuje lekár. Indikuje sa 1 – 2 krát denne s troj hodinovým odstupom. "
+              }
+            ],
+            [
+              {
+                "text": "Príprava pomôcok ",
+                "bold": true
+              },
+              {
+                "text": "– teplota v miestnosti pred aplikáciu 24 – 27"
+              },
+              {
+                "text": "o",
+                "script": "superscript"
+              },
+              {
+                "text": "C, bavlnené prestieradlo, osušky, vlnená deka a ochranné rúško na tvár. "
+              }
+            ],
+            [
+              {
+                "text": "Príprava pacienta",
+                "bold": true
+              },
+              {
+                "text": " – najmenej 1 – 2 hodiny by pacient nemal jesť, nesmie byť podchladený. Pred aplikáciou sa odporúča celkové predhriatie celého tela, teplý kúpeľ/sprcha. Pacient je vymočený, obuje si zatvorenú obuv, oblečie odev (bavlnená bielizeň, rukavice, rúško na tvár – ochrana dýchacích ciest). Pozornosť sa kladie na akrálne časti tváre (nos, brada ušnice). Po sknočení je dôležitá intenzívna aktívna pohybová terapia – "
+              },
+              {
+                "text": "kinezioterapia.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – chronické zápalové ochorenia kĺbov, reumatické ochorenia mäkkých tkanív."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – poruchy srdcového rytmu, zlyhávanie srdca, periférneho prekrvenia, poruchy citlivosti, výrazné oslabenie organizmu, kachexia, alergia na chlad."
+              }
+            ],
+            [
+              {
+                "text": "Lokálna (parciálna) negatívna termoterapia",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Podľa použitého fyzikálneho mechanizmu straty tepla poznáme",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "1.",
+                "bold": true
+              },
+              {
+                "text": " ochladzovanie tkanív "
+              },
+              {
+                "text": "kondukciou – vedením",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4305",
+          "kind": "text",
+          "items": [
+            "ľad, ľadové kryštály (v uteráku), ľadové kocky: terapia s teplotou cca 0,5°C , čas cca 5 – 7 minút,",
+            "tečúca studená voda, ľadová drť,",
+            "ľadové kompresy: pripravené zmrazením textílie (froté materiál) predtým napustenej soľným roztokom (1 kg kuchynskej soli do päť litrov vody). Teplota od mínus 5 do mínus 15°C, pri teplote mínus 5°C je čas 2 – 3 minúty a pri komprese s teplotou mínus 10°C je čas cca jedna minúta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4308",
+          "kind": "text",
+          "paragraphs": [
+            "Chemické kompresy – termochymické, priemyselne vyrábané pomôcky vo forme sáčku/manžety (pozitívna termoterapia = lavatherm). Teplota je od mínus 6 do mínus 20°C, aplikácia trvá 20 – 30 minút bez chladového poškodenia tkanív. Chemickú reakciu v obale kompresu naštartujeme viacnásobným zalomením/prehnutím indikátora.",
+            "2. ochladzovanie tkanív konvekciou – prúdením"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Chemické kompresy",
+                "bold": true
+              },
+              {
+                "text": " – termochymické, priemyselne vyrábané pomôcky vo forme sáčku/manžety (pozitívna termoterapia = lavatherm). Teplota je od mínus 6 do mínus 20"
+              },
+              {
+                "text": "°",
+                "bold": true
+              },
+              {
+                "text": "C, aplikácia trvá 20 – 30 minút bez chladového poškodenia tkanív. Chemickú reakciu v obale kompresu naštartujeme viacnásobným zalomením/prehnutím indikátora."
+              }
+            ],
+            [
+              {
+                "text": "2.",
+                "bold": true
+              },
+              {
+                "text": " ochladzovanie tkanív "
+              },
+              {
+                "text": "konvekciou – prúdením",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4310",
+          "kind": "text",
+          "items": [
+            "studený suchý vzduch – z prístrojového zariadenia s teplotou od mínus 30°C do mínus 40°C, aplikácia trvá 1 – 5 minút.",
+            "tekutý dusík premenený do plynného stavu – teplota je od mínus 160°C do mínus 180°C. Je to prírodný produkt bez zápachu a nemá vedľajšie účinky. Aplikácia trvá 1 – 4 minúty. Príprava pomôcok – nastavenie prístrojovej techniky. Pracovný postup – suchý vzduch/dusík v plynnom stave aplikujeme na obnažený suchý povrch. Plyn sa aplikuje cez dýzu krúživým pohybom vo vzdialenosti 15 centimetrov. Po procedúre pacientova pokožka nesmie byť bledá/namodraná s pocitom zimy, má byť sčervenaná."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4312",
+          "kind": "text",
+          "paragraphs": [
+            "3. ochladzovanie tkanív evaporáciou – vyparovaním"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "3.",
+                "bold": true
+              },
+              {
+                "text": " ochladzovanie tkanív "
+              },
+              {
+                "text": "evaporáciou – vyparovaním",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4313",
+          "kind": "text",
+          "items": [
+            "na telo sa aplikujú prchavé látky: etylchlorid (kelén), metylchlorid, fluórometán, chlorofluorometán. Pri aplikácii hrozí poškodenie chladom (sú to výbušné a horľavé látky). Aplikačnú techniku indikuje a aplikuje lekár."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4315",
+          "kind": "text",
+          "paragraphs": [
+            "Pracovný postup – aplikujeme na suchú neporušenú pokožku. Na aplikačné miesto vždy vložíme medzi pokožku a pomôcku suchý bavlnený uterák, ktorý ochráni povrchové štruktúry pred poškodením chladom. Ľadová masáž sa robí miernym tlakom, 5 – 10 minút na ploche cca 25 cm2. Masáž ľadovou kockou striedanie aj s technikou klasickej a reflexnej masáže.",
+            "Indikácie – akútne úrazy a zápaly pohybového systému, poúrazové stavy pohybového systému, chronické reumatické ochorenia pohybového systému (Reumatoidná artritída), reflexné svalové zmeny, centrálna spzasticita, atrofia z inaktivity.",
+            "Kontraindikácie – arteriálne poruchy prekrvenia (ischemická choroba srdca dolných končatín), poruchy citlivosti, alergia na chlad, angina pectoris, hypertyreóza, celkové výrazné oslabenie organizmu, kachexia, anémia.",
+            "Príklad: kryosáčok",
+            "Na aplikačné miesto vždy vložíme medzi pokožku a pomôcku suchý bavlnený uterák. ktorý ochráni povrchové štruktúry pred poškodením chladom."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pracovný postup ",
+                "bold": true
+              },
+              {
+                "text": "– aplikujeme na suchú neporušenú pokožku. Na aplikačné miesto vždy vložíme medzi pokožku a pomôcku suchý bavlnený uterák, ktorý ochráni povrchové štruktúry pred poškodením chladom. Ľadová masáž sa robí miernym tlakom, 5 – 10 minút na ploche cca 25 cm"
+              },
+              {
+                "text": "2",
+                "script": "superscript"
+              },
+              {
+                "text": ". Masáž ľadovou kockou striedanie aj s technikou klasickej a reflexnej masáže."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – akútne úrazy a zápaly pohybového systému, poúrazové stavy pohybového systému, chronické reumatické ochorenia pohybového systému (Reumatoidná artritída), reflexné svalové zmeny, centrálna spzasticita, atrofia z inaktivity."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – arteriálne poruchy prekrvenia (ischemická choroba srdca dolných končatín), poruchy citlivosti, alergia na chlad, angina pectoris, hypertyreóza, celkové výrazné oslabenie organizmu, kachexia, anémia."
+              }
+            ],
+            [
+              {
+                "text": "Príklad: kryosáčok",
+                "italic": true
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    }
+  ]
+}

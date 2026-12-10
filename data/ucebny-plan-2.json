@@ -1,0 +1,162 @@
+{
+  "id": "ucebny-plan-2",
+  "title": "Učebný plán 2. ročník",
+  "lessons": [
+    {
+      "id": "p923-text",
+      "title": "Učebný plán 2. ročník",
+      "shortTitle": "Učebný plán 2. ročník",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p923",
+          "kind": "text",
+          "paragraphs": [
+            "2. ročník",
+            "Ciele výchovy a vzdelávania"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "2. ročník",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Ciele výchovy a vzdelávania",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p925",
+          "kind": "text",
+          "items": [
+            "Zopakovať anatomicko-fyziologické poznatky kostrovo-svalovej sústavy a prepojiť ich s indikáciami a špecifickými kontraindikáciami jednotlivých masážnych zostáv."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p926",
+          "kind": "text",
+          "items": [
+            "Prakticky ovládať a bezpečne aplikovať techniku komplexných masážnych zostáv klasickej masáže (dolné a horné končatiny, hlava, krk, chrbát, brucho, hrudník) podľa stanovených metodických postupov.",
+            "Charakterizovať špecifiká športovej masáže (vrátane auto-masáže) a určiť hlavné rozdiely v porovnaní s masážou klasickou.",
+            "Vysvetliť podstatu a prakticky zvládnuť orientáciu, hmaty a zostavy reflexnej masáže nohy (chodidla) vrátane určenia jej indikácií a kontraindikácií.",
+            "Pochopiť základné prvky, význam a možnosti využitia konceptu bazálnej stimulácie v masérskej praxi.",
+            "Dodržiavať prísne hygienické, bezpečnostné štandardy (BOZP) a psychologicko-etické zásady pri komunikácii a priamom výkone masáže u klienta či pacienta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p931",
+          "kind": "text",
+          "paragraphs": [
+            "Rozpracované vzdelávacie štandardy zo ŠVP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rozpracované vzdelávacie štandardy zo ŠVP ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-7",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "Tematický celok",
+              "Počet\nhodín",
+              "Obsahový štandard",
+              "Výkonový štandard"
+            ],
+            "rows": [
+              [
+                "Aplikačné techniky jednotlivých zostáv klasickej masáže",
+                "22",
+                "Zhrnutie anatomicko–fyziologických poznatkov\nAplikačné techniky zostáv klasickej masáže\nPríprava pacienta a pracovný postup pre masážnu zostavu dolná\nMasážna zostava dolná končatina predná strana\nMasážna zostava koleno\nMasážna zostava dolná končatina zadná strana\nPríprava pacienta a pracovný postup pre masážnu zostavu chrbát\nMasážna zostava chrbát\nPríprava pacienta a pracovný postup pre masážnu zostavu krížová oblasť\nMasážna zostava krížová oblasť\nPríprava pacienta a pracovný postup pre masážnu zostavu brucho\nMasážna zostava brucho\nPríprava pacienta a pracovný postup pre masážnu zostavu horná končatina\nMasážna zostava horná končatina\nPríprava pacienta a pracovný postup pre masážnu zostavu šija a plecia\nMasážna zostava šija a plecia\nPríprava pacienta a pracovný postup pre masážnu zostavu hrudník\nMasážna zostava hrudník\nPríprava pacienta a pracovný postup pre masážnu zostavu tvár\nMasážna zostava tvár\nPríprava pacienta a pracovný postup pre masážnu zostavu hlava\nMasážna zostava hlava\nZákladné prvky konceptu bazálnej stimulácie",
+                "Zopakovať anatomicko-fyziologické poznatky kostrovo-svalovej sústavy. Reprodukovať zásady hygienických a bezpečnostných štandardov pre aplikáciu klasickej masáže. Vyjadriť aspekty psychologicko – etického konania pri výkone masáže. Reprodukovať špecifické kontraindikácie jednotlivých masážnych zostáv. Popísať základné hmaty a ich modifikáciu v jednotlivých zostavách. Ovládať prípravu pacienta v rámci jednotlivých masážnych zostáv. Popísať jednotlivé zostavy klasickej masáže a pracovný postup. Pochopiť teoretické základy konceptu bazálnej stimulácie. Definovať základné prvky konceptu. Uvedomiť si vzájomný vzťah hlavných prvkov konceptu a ich význam pri ošetrovateľskej starostlivosti."
+              ],
+              [
+                "Lávové kamene",
+                "10",
+                "Chlad, teplo a lávové kamene\nCharakteristika aplikačných techník s využitím lávových kameňov\nHistória masáže lávovými kameňmi\nFyziologické účinky masáže lávovými kameňmi na orgány a systémy\nAplikačné techniky s využitím lávových kameňov\nPrincípy aplikácie lávovými kameňmi\nPríprava a postup pri masáži lávovými kameňmi\nZostava masáže lávovými kameňmi pre chrbát\nZostava masáže lávovými kameňmi pre horné a dolné končatiny\nIndikácie a kontraindikácie lávových kameňov",
+                "Definovať chlad, teplo, lávové kamene. Opísať históriu masáže lávovými kameňmi. Charakterizovať využitie lávových kameňov. Popísať fyziologické účinky aplikačných techník lávovými kameňmi na orgány a systémy. Vysvetliť princípy aplikačných techník – dávkovanie, intenzita, dĺžka trvania, spôsob. Vymedziť zásady prípravy aplikačných techník – miestnosť, pomôcky, pacient, masér. Charakterizovať zostavy masáží lávovými kameňmi. Vymedziť indikácie a kontraindikácie lávových kameňov."
+              ],
+              [
+                "Bankovanie",
+                "10",
+                "Charakteristika bankovania\nHistória bankovania\nÚčinky bankovania\nAplikačné techniky bankovania\nSpôsoby bankovania\nPríprava pacienta/klienta pred bankovaním\nPracovný postup pri bankovaní\nDruhy baniek\nZostavy masáží bankami\nIndikácie a kontraindikácie bankovania",
+                "Definovať bankovanie. Popísať históriu bankovania. Opísať mechanizmus pôsobenia bankovania. Popísať fyziologické účinky bankovania na orgány a systémy. Vymedziť zásady prípravy aplikačných techník – miestnosť, pomôcky, pacient, masér. Vysvetliť princípy aplikačných techník – dávkovanie, intenzita, dĺžka trvania, spôsob. Zdôvodniť aplikáciu jednotlivých druhov baniek. Popísať zostavy masáží bankami. Vymedziť indikácie a kontraindikácie bankovania."
+              ],
+              [
+                "Reflexná masáž",
+                "20",
+                "Charakteristika reflexnej masáže\nHistorický pohľad na reflexnú masáž\nAnatomicko-fyziologická podstata reflexnej masáže\nAnatomicko-fyziologická podstata nervovej sústavy\nKoreňové oblasti\nMechanizmus pôsobenia reflexnej masáže\nRozdelenie reflexnej masáže\nReflexné prejavy\nReflexné zmeny\nPresuny reflexov\nReflexná projekcia jednotlivých orgánov na povrch tela\nZákladné princípy aplikácie reflexnej masáže\nZásady hygienických a bezpečnostných štandardov pre aplikáciu reflexnej masáže\nMetodika reflexnej masáže\nVznik nežiaducich prejavov pri aplikácii reflexnej masáže\nVyšetrovací postup pred reflexnou masážou\nDiagnostické hmaty\nRozdiel medzi reflexnou a klasickou masážou\nIndikácie reflexnej masáže\nKontraindikácie reflexnej masáže",
+                "Definovať reflexnú masáž. Popísať účinky reflexnej masáže na organizmus. Definovať techniky a základné pojmy objasňujúce ich podstatu a využitie reflexnej masáže. Popísať historický pohľad na reflexnú masáž. Vysvetliť mechanizmus pôsobenia reflexnej masáže. Popísať anatomicko-fyziologickú podstatu nervovej sústavy. Popísať rozdelenie reflexnej masáže. Vysvetliť mechanizmus pôsobenia reflexnej masáže. Charakterizovať reflexné prejavy a jednotlivé druhy reflexov. Charakterizovať základné princípy aplikácie reflexnej masáže. Reprodukovať zásady hygienických a bezpečnostných štandardov pre aplikáciu reflexnej masáže. Uviesť psychologicko – etické aspekty pri výkonoch masáže. Vysvetliť rozdielnosť reflexných zmien v jednotlivých tkanivách. Vysvetliť vznik nežiaducich prejavov pri aplikácii reflexnej masáže – presuny reflexov. Popísať diagnostické hmaty. Vysvetliť rozdiel medzi klasickou a reflexnou masážou. Zdôvodniť indikácie a kontraindikácie reflexnej masáže."
+              ],
+              [
+                "Väzivová technika reflexnej masáže",
+                "17",
+                "Charakteristika väzivovej techniky\nVäzivová zóna\nÚčinky vyvolané väzivovou technikou reflexnej masáže\nPodstata aplikácie väzivovej techniky\nZákladné princípy aplikácie väzivovej techniky\nMasážne hmaty väzivovej techniky\nMasážne zostavy väzivovej techniky\nPlytká väzivová technika\nTechnika trením\nKožná, podkožná technika väzivovej techniky reflexnej masáže\nFasciálna technika väzivovej techniky reflexnej masáže\nMalá zostava väzivovej techniky reflexnej masáže\nVeľká zostava väzivovej techniky reflexnej masáže\nZostava pre chrbát väzivovej techniky reflexnej masáže\nZostava šija a krk väzivovej techniky reflexnej masáže\nIndikácie a kontraindikácie väzivovej techniky reflexnej masáže\nNajčastejšie chyby pri aplikácii reflexnej masáže",
+                "Charakterizovať väzivovú techniku reflexnej masáže. Popísať väzivovú zónu. Vysvetliť podstatu aplikácie väzivovej techniky. Uviesť princípy aplikácie väzivovej techniky. Popísať jednotlivé hmaty väzivovej techniky. Popísať jednotlivé zostavy väzivovej techniky (Plytká väzivová technika, Technika trením, Kožná, podkožná a fasciálna technika, Malá a veľká zostava, Zostava pre chrbát, Zostava šija a krk). Reprodukovať indikácie a kontraindikácie väzivovej techniky. Rozpoznať najčastejšie chyby pri aplikácii reflexnej masáže."
+              ],
+              [
+                "Periostová technika reflexnej masáže",
+                "7",
+                "Charakteristika periostovej techniky\nÚčinky a prejavy periostovej techniky\nPrincípy aplikácie periostovej techniky\nMasážne hmaty periostovej techniky\nMiesta aplikácie periostovej techniky na lebke, chrbtici a rebrách\nMiesta aplikácie periostovej techniky na dolných a horných končatinách\nIndikácie a kontraindikácie periostovej techniky",
+                "Charakterizovať periostovú techniku reflexnej masáže. Popísať periost a vyskytujúce sa reflexné zmeny. Zdôvodniť aplikáciu periostovej techniky. Popísať účinky a javy vyvolané masážou. Opísať správnu postupnosť aplikácie periostovej techniky. Popísať masážne hmaty periostovej techniky. Lokalizovať miesta aplikácie periostovej techniky. Poznať indikácie periostovej techniky.\nZdôvodniť kontraindikácie periostovej techniky."
+              ],
+              [
+                "Reflexná masáž nohy",
+                "13",
+                "Charakteristika reflexnej masáže nohy\nPodstata a účinky reflexnej masáže nohy\nPríčiny únavy a bolesti nôh\nStarostlivosť o chodidlá\nÚčinky a javy vyvolané reflexnou masážou chodidla\nOrientácia na chodidle\nReflexné plôšky na chodidle\nMožnosti aplikácie reflexnej masáže nohy\nHmaty a zostavy reflexnej masáže nohy na plantárnej a dorzálnej strane\nHmaty reflexnej masáže nohy na mediálnej a laterálnej strane\nIndikácie a kontraindikácie reflexnej masáže nohy\nZákladné prvky konceptu bazálnej stimulácie\nFilozofia konceptu a terminológia bazálnej stimulácie",
+                "Vysvetliť podstatu a účinky reflexnej masáže nohy. Zdôvodniť starostlivosť o chodidlá. Popísať účinky a javy vyvolané reflexnou masážou chodidla. Zvládnuť orientáciu na chodidle. Vyhľadať reflexné plôšky na chodidle. Stanoviť možnosti aplikácie masáže chodidiel. Charakterizovať jednotlivé druhy hmatov. Popísať jednotlivé zostavy reflexnej masáže nohy. Poznať indikácie a kontraindikácie reflexnej masáže nohy. Pochopiť teoretické základy konceptu bazálnej stimulácie. Definovať základné prvky konceptu. Uvedomiť si vzájomný vzťah hlavných prvkov konceptu a ich význam pri starostlivosti o pacienta."
+              ],
+              [
+                "Spolu",
+                "99",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

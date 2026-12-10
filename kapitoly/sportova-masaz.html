@@ -1,0 +1,1149 @@
+<!doctype html>
+<html lang="sk" data-root="../" data-page="kapitoly/sportova-masaz.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Digitálna učebnica fyzikálnej terapie pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Športová masáž, automasáž | FYT</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.chapter-nav h2 {
+  margin: .55rem 0 .65rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 1.7rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.cover {
+  padding: clamp(1.45rem, 5vw, 3.1rem);
+  border-top: 6px solid #7dd8be;
+  border-radius: .62rem;
+  background: var(--navy);
+  color: var(--white);
+}
+.cover-kicker { margin: 0 0 .72rem; color: #b9e8db; font-size: .95rem; font-weight: 650; }
+.cover h1 { margin: 0; max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4.2rem); letter-spacing: -.035em; line-height: 1.06; }
+.cover-meta { margin: 1rem 0 .7rem; color: #daf1eb; font-size: .98rem; }
+.cover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: #d7ffe9;
+  font-weight: 700;
+}
+.cover-link:focus-visible { outline-color: #96eed1; }
+
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+#search-dialog {
+  max-width: 100%;
+  width: min(39rem, calc(100% - 1.5rem));
+  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
+  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search {
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  padding: .58rem .75rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+}
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
+.result-title { display: block; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .cover-link, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .cover { padding: 0 0 1rem; border: 0; background: none; color: #000; }
+  .cover-kicker, .cover-meta { color: #000; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+
+.catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
+.catalog h2 { margin: 0 0 .85rem; }
+.year-nav ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.15rem; padding: 0; list-style: none; }
+.year-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .3rem .7rem;
+  border: 1px solid #acc7c2;
+  border-radius: .4rem;
+  background: #e5f1ee;
+  font-weight: 700;
+}
+.year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
+.year-section h3 { margin: 0 0 .45rem; }
+.catalog-links { margin: 0; padding: 0; list-style: none; }
+.catalog-links li + li { border-top: 1px solid var(--line); }
+.catalog-links a {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .53rem .15rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.catalog-number {
+  flex: 0 0 1.3rem;
+  color: var(--subtle);
+  font-size: .85rem;
+  text-align: center;
+}
+.catalog .supplements { max-width: var(--text-width); }
+.intro-chapter {
+  margin-top: 3rem;
+  padding: .85rem 0 1rem;
+  border-block: 1px solid #9db8b3;
+}
+.intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
+.intro-chapter h2 { margin: 0; }
+.chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.block figure { margin-top: .4rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--teal); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.wide-table { min-width: 35rem; table-layout: auto; }
+.wide-table th { width: auto; }
+.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+#show-more { margin-top: .75rem; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid #a76b16;
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media (max-width: 40rem) {
+  .year-grid { grid-template-columns: 1fr; }
+  .table-hint { display: block; }
+}
+@media print {
+  .catalog, .chapter-pager, .table-hint { display: none; }
+  .wide-table { min-width: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html"><strong>FYT</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p686"><span class="nav-index">5.1</span><span>Charakteristika športovej masáže</span></a></li><li><a href="#p717"><span class="nav-index">5.2</span><span>Rozdelenie športovej masáže</span></a></li><li><a href="#p775"><span class="nav-index">5.3</span><span>Základné zostavy športovej masáže</span></a><ul class="nav-sub"><li><a href="#p776">DKK – predná strana</a></li><li><a href="#p827">DKK – zadná strana a sedacie svalstvo</a></li><li><a href="#p840">Chrbát a šija</a></li><li><a href="#p856">Horné končatiny</a></li></ul></li><li><a href="#p885"><span class="nav-index">5.4</span><span>Charakteristika automasáže</span></a></li><li><a href="#p897"><span class="nav-index">5.5</span><span>Základné účinky a aplikácia automasáže</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
+        <h2 id="desktop-nav-title">Obsah</h2>
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p686"><span class="nav-index">5.1</span><span>Charakteristika športovej masáže</span></a></li><li><a href="#p717"><span class="nav-index">5.2</span><span>Rozdelenie športovej masáže</span></a></li><li><a href="#p775"><span class="nav-index">5.3</span><span>Základné zostavy športovej masáže</span></a><ul class="nav-sub"><li><a href="#p776">DKK – predná strana</a></li><li><a href="#p827">DKK – zadná strana a sedacie svalstvo</a></li><li><a href="#p840">Chrbát a šija</a></li><li><a href="#p856">Horné končatiny</a></li></ul></li><li><a href="#p885"><span class="nav-index">5.4</span><span>Charakteristika automasáže</span></a></li><li><a href="#p897"><span class="nav-index">5.5</span><span>Základné účinky a aplikácia automasáže</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="cover"><p class="cover-kicker">1. ročník / Kapitola 5</p><h1>Športová masáž, automasáž</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
+<section class="lesson" id="p686" aria-labelledby="p686-heading">
+<h2 id="p686-heading" tabindex="-1"><span class="lesson-index">5.1</span> Charakteristika športovej masáže</h2>
+<div class="block block-definition" id="p686-p687" tabindex="-1">
+<span class="kind-label">Definícia</span>
+<p>Športová masáž (ŠM) je druh KM, ktorý je špeciálne prispôsobený<strong> </strong>pre športovcov, pre osoby, ktoré podávajú náročné fyzické výkony. Využíva všetky hmaty KM<strong> </strong>– trenie, vytieranie a roztieranie, hnetenie, tepanie a chvenie. </p>
+<p><em><strong>Využitie:</strong></em> pri aktívnych športovcov počas celoročnej športovej prípravy. Aplikuje sa v rámci prípravy:</p>
+</div>
+<div class="block block-text" id="p686-p689" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> PRED ZÁŤAŽOU (šport. výkonom, zápasom, pretekom, súťažou, turnajom...).</li><li><span class="list-label">•</span> POČAS ZÁŤAŽE (športovým výkonom...).</li><li><span class="list-label">•</span> PO ZÁŤAŽI jej cieľom je regenerácia síl).</li></ul>
+</div>
+<div class="block block-text" id="p686-p692" tabindex="-1">
+<p><strong>Pri jej aplikácii je nutné rešpektovať </strong>druh športu, fázu športovej prípravy, rozsah a intenzitu zaťaženia, časové možnosti, podmienky v športovom družstve...</p>
+<p><strong>Masážne prostriedky</strong> – využívame všetky druhy, ich výber záleží od druhu športovej masáže, počasia, v ktorom sa realizuje športový výkon, cieľa masáže, iných faktorov.</p>
+<p><strong>Indikácie</strong> </p>
+<p><strong>1. Pred výkonom (aktivizačná fáza)</strong></p>
+</div>
+<div class="block block-text" id="p686-p696" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> príprava svalov a tkanív na fyzickú záťaž, zvýšenie výkonnosti a prevencia zranení,</li><li><span class="list-label">•</span> zlepšenie prekrvenia, ohybnosti a svalovej pružnosti, zníženie psychickej tenzie.</li></ul>
+</div>
+<div class="block block-text" id="p686-p698" tabindex="-1">
+<p><strong>2. Počas výkonu (u vytrvalostných športov)</strong></p>
+</div>
+<div class="block block-text" id="p686-p699" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> odstránenie svalového napätia medzi jednotlivými výkonmi, udržanie optimálneho svalového tonusu.</li></ul>
+</div>
+<div class="block block-text" id="p686-p700" tabindex="-1">
+<p><strong>3. Po výkone (regeneračná fáza)</strong></p>
+</div>
+<div class="block block-text" id="p686-p701" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> urýchlenie odstraňovania metabolitov (napr. kyseliny mliečnej), podpora regenerácie svalových vlákien,</li><li><span class="list-label">•</span> zníženie rizika svalovice, prevencia pretrvávajúceho preťaženia.</li></ul>
+</div>
+<div class="block block-text" id="p686-p703" tabindex="-1">
+<p><strong>4. Mimo sezóny / v tréningovej príprave</strong></p>
+</div>
+<div class="block block-text" id="p686-p704" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> odstránenie chronických spazmov, zlepšenie rozsahu pohybu a flexibility,</li><li><span class="list-label">•</span> podpora celkového zotavenia organizmu.</li></ul>
+</div>
+<div class="block block-alert" id="p686-p706" tabindex="-1">
+<span class="kind-label">Klinické upozornenie</span>
+<p><strong>Všeobecné kontraindikácie</strong></p>
+</div>
+<div class="block block-text" id="p686-p707" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> horúčka a akútne infekčné ochorenia, akútne zápalové ochorenia (napr. myozitída, artritída),</li><li><span class="list-label">•</span> krvácavé stavy a poruchy zrážanlivosti krvi, trombóza alebo flebitída, nádorové ochorenia,</li><li><span class="list-label">•</span> kožné choroby (infekčné, hnisavé, plesňové, alergické prejavy),</li><li><span class="list-label">•</span> poranenia mäkkých tkanív (rozsiahle hematómy, čerstvé natrhnutia, výrony, výrony), zlomeniny a luxácie,</li><li><span class="list-label">•</span> kardiovaskulárne ochorenia (napr. neliečený vysoký tlak, srdcová insuficiencia),</li><li><span class="list-label">•</span> psychické poruchy a stavy, kde nie je možná spolupráca pacienta.</li></ul>
+</div>
+<div class="block block-alert" id="p686-p713" tabindex="-1">
+<span class="kind-label">Klinické upozornenie</span>
+<p><strong>Kontraindikácie špecifické pre športovú masáž</strong></p>
+</div>
+<div class="block block-text" id="p686-p714" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> bezprostredne po výkone pri vyčerpaní alebo dehydratácii,</li><li><span class="list-label">•</span> masáž bez predchádzajúceho lekárskeho vyšetrenia pri bolestivom stave,</li><li><span class="list-label">•</span> po podaní liekov (analgetiká, myorelaxanciá), ktoré maskujú bolesť.</li></ul>
+</div>
+<section class="review" aria-labelledby="p686-review">
+<h3 id="p686-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p686-otazka-1"><summary data-search-title>Ako sa športová masáž vzťahuje ku klasickej masáži?</summary><div class="answer"><p>Je druhom klasickej masáže prispôsobeným športovcom a osobám podávajúcim náročné fyzické výkony. Využíva všetky jej základné hmaty.</p></div></details>
+<details class="question" id="p686-otazka-2"><summary data-search-title>Ktoré fázy športového zaťaženia sa spájajú so športovou masážou?</summary><div class="answer"><p>Aplikuje sa pred záťažou, počas záťaže a po záťaži, keď sa zameriava na regeneráciu síl.</p></div></details>
+<details class="question" id="p686-otazka-3"><summary data-search-title>Ktoré špecifické kontraindikácie športovej masáže uvádza text?</summary><div class="answer"><p>Vyčerpanie alebo dehydratáciu bezprostredne po výkone, bolestivý stav bez predchádzajúceho lekárskeho vyšetrenia a podanie liekov, ktoré maskujú bolesť.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p717" aria-labelledby="p717-heading">
+<h2 id="p717-heading" tabindex="-1"><span class="lesson-index">5.2</span> Rozdelenie športovej masáže</h2>
+<div class="block block-text" id="p717-p718" tabindex="-1">
+<p><strong>Z hľadiska vzťahu športovec – zaťaženie </strong>rozlišujeme štyri druhy športovej masáže:</p>
+</div>
+<div class="block block-text" id="p717-p719" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">a)</span> prípravná – tréningová masáž,</li><li><span class="list-label">b)</span> masáž odstraňujúca únavu,</li><li><span class="list-label">c)</span> masáž obnovujúca,</li><li><span class="list-label">d)</span> masáž pri doliečovaní.</li></ol>
+</div>
+<div class="block block-text" id="p717-p723" tabindex="-1">
+<p><strong>I.  Prípravná – tréningová – </strong>cieľom je pripraviť športovca na zaťaženie, bežne trvá <em>40 – 60 minút,</em></p>
+</div>
+<div class="block block-text" id="p717-p724" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> v procese športovej prípravy by sa mala celková masáž striedať s lokálnou masážou s dopĺnením hydroterapeutickými procedúrami, automasážou,</li><li><span class="list-label">•</span> rozsah masáže závisí od veľkosti zaťaženia, druhu športu, telesnej hmotnosti športovca.</li></ul>
+</div>
+<div class="block block-text" id="p717-p726" tabindex="-1">
+<p><strong>Podľa účinku môže byť prípravná masáž </strong><em>zahrievacia, dráždivá </em>a<em> tlmivá upokojujúca.</em></p>
+<p><strong>1) Zahrievacia masáž </strong>trvá 5 – 10 minút, sa aplikuje sa</p>
+</div>
+<div class="block block-text" id="p717-p728" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pred krátkodobou záťažou, napr. u cyklistov (časovka), u bežcov (krátke trate), u futbalistov, hokejistov (zápas prípadne tréning), u zjazdárov, u rôznych ďalších športovcov...</li></ul>
+</div>
+<div class="block block-text" id="p717-p729" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pred dlhšie trvajúcim zaťažením, napr. v chladnom prostredí pri vytrvalostných športových disciplínach (triatlon, bežecké lyžovanie, diaľkové plávanie...).</li></ul>
+</div>
+<div class="block block-text" id="p717-p730" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vykonáva sa v rýchlom tempe, cieľom je zahriať kožu, podkožie a svaly,</li><li><span class="list-label">•</span> končí tesne pred zaťažením (výkonom).</li></ul>
+</div>
+<div class="block block-text" id="p717-p733" tabindex="-1">
+<p><strong>2) Dráždivá masáž s</strong>a<strong> </strong>využíva u športovcov, ktorí nie sú dostatočne aktivovaní, trvá <em>2 – 8 minút</em></p>
+</div>
+<div class="block block-text" id="p717-p734" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vykonáva sa tesne pred výkonom,</li><li><span class="list-label">•</span> pomocou rýchlych pohybov, zmenami smerov masážnych hmatov a striedaním tempa hmatov sa snažíme optimálne aktivizovať športovca,</li><li><span class="list-label">•</span> uplatňuje sa najmä trenie, tepanie a otriasanie na exponovaných častiach tela = na veľkých plochách – chrbát, stehná, lýtka, ramená).</li></ul>
+</div>
+<div class="block block-text" id="p717-p737" tabindex="-1">
+<p><strong>3) Tlmivá upokojujúca masáž </strong>sa vykonáva niekoľko hodín (deň/dva) pred štartom, prípadne počas turnajov, trvá <em>10 – 20 minút</em></p>
+</div>
+<div class="block block-text" id="p717-p738" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> je určená športovcom, ktorí sú nadmerne aktivovaní,</li><li><span class="list-label">•</span> má pravidelný a pomalý rytmus,</li><li><span class="list-label">•</span> robí sa miernym tlakom, vynecháva sa tepanie,</li><li><span class="list-label">•</span> zameriavame sa na väčšie plochy (masáž má mať upokojujúcia uvoľňujúci efekt).</li></ul>
+</div>
+<div class="block block-text" id="p717-p742" tabindex="-1">
+<p><strong>II.  Masáž odstraňujúca únavu </strong>sa využíva <em><strong>po skončení výkonu</strong></em>, aplikácia závisí od intenzity zaťaženia, dĺžky odpočinku... Únava je pri športe bežným sprievodným javom – jej prejavy sú rôzne, môže byť: lokálna / celková, akútna / dlhodobá, ľahká / ťažká.</p>
+<p><em><strong>1. skorá masáž odstraňujúca únavu – </strong></em><em>do 2 hodín od zaťaženia</em><strong> </strong>(výkonu),</p>
+</div>
+<div class="block block-text" id="p717-p744" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> upokojujúca, nedráždivá (trenie, vytieranie, hnetenie a pomalé rytmické otriasanie),</li><li><span class="list-label">•</span> nepoužívame tepanie!!! (napr. po zápase, preteku...)</li></ul>
+</div>
+<div class="block block-text" id="p717-p746" tabindex="-1">
+<p><em><strong>2. masáž na druhý deň po výkone</strong></em></p>
+</div>
+<div class="block block-text" id="p717-p747" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pri veľkom zaťažení (maratón, 50 km beh na lyžiach, ťažký zápas, prípadne celodenný turnaj a pod.),</li><li><span class="list-label">•</span> aplikuje sa masáž bez dráždivých úkonov,</li><li><span class="list-label">•</span> po menšom zaťažení (menšia únava) sa vykonáva mierne dráždivá až dráždivá masáž.</li></ul>
+</div>
+<div class="block block-text" id="p717-p750" tabindex="-1">
+<p><strong>III.  Masáž obnovujúca výkon</strong> sa aplikuje <em>v </em><em><strong>prestávkach neskončených výkonov</strong></em></p>
+</div>
+<div class="block block-text" id="p717-p751" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> podľa prestávok medzi výkonmi postupujeme takto:</li></ul>
+</div>
+<div class="block block-text" id="p717-p752" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">1.</span> prestávka dlhšia ako 2 minúty</li></ol>
+</div>
+<div class="block block-text" id="p717-p753" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> využíva sa pri lokálnej únave,</li><li><span class="list-label">•</span> masáž je mierne tonizačná,</li><li><span class="list-label">•</span> dĺžka aplikácie 2 – 6 minút, napr. v prestávke počas zápasu,</li></ul>
+</div>
+<div class="block block-text" id="p717-p756" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">2.</span> prestávka kratšia ako 1 hodina</li></ol>
+</div>
+<div class="block block-text" id="p717-p757" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> po 10 – 15 minútach odpočinku aplikujeme relaxačnú masáž na zaťažené svalové skupiny,</li><li><span class="list-label">•</span> dĺžka aplikácie 5 – 10 minút, napr. v prestávkach počas turnaja,</li></ul>
+</div>
+<div class="block block-text" id="p717-p759" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">3.</span> prestávka 1 – 3 hodiny</li></ol>
+</div>
+<div class="block block-text" id="p717-p760" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> po odpočinku aplikujeme M na celkové uvoľnenie zaťažovaných svalov,</li><li><span class="list-label">•</span> dĺžka aplikácie 7 – 15 minút, možnosť opakovať päť minútovú masáž s hodinovými odstupmi,</li></ul>
+</div>
+<div class="block block-text" id="p717-p762" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">4.</span> prestávka 4 a viac hodín</li></ol>
+</div>
+<div class="block block-text" id="p717-p763" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> odporúča sa aplikovať sprchovanie (zahrievanie) trvajúce asi 10 minút,</li><li><span class="list-label">•</span> potom celkovú masáž v trvaní asi 20 min. = 80% času masáže venujeme najviac zaťažovaným svalom.</li></ul>
+</div>
+<div class="block block-text" id="p717-p765" tabindex="-1">
+<p><strong>IV.  Masáž pri doliečovaní </strong>sa aplikuje sa u športovcov, ktorí utrpeli úraz, jej charakter závisí od druhu a fázy poranenia, je prísne individuálny, je riadený lekárom prípadne fyzioterapeutom!</p>
+<p><strong>Nikdy nemasírujeme</strong></p>
+</div>
+<div class="block block-text" id="p717-p767" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> oblasť zákolennej, lakťovej a pazuchovej jamy, prednú časť krku, hrany a tŕňové výbežky kostí,</li><li><span class="list-label">•</span> u žien oblasť prsníkov (sú aj výnimky), u mužov oblasť bradaviek, oblasť rozkroku.</li></ul>
+</div>
+<div class="block block-text" id="p717-p769" tabindex="-1">
+<p><strong>Dočasne sa masáž nemá vykonávať v prípadoch</strong></p>
+</div>
+<div class="block block-text" id="p717-p770" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> do 30 minút po jedení,</li><li><span class="list-label">•</span> počas menštruácie a v gravidite (nemasírujeme oblasť brucha, drieku a stehien),</li><li><span class="list-label">•</span> pri kožných poraneniach, pri infikovaní miest po bodnutí hmyzom,</li><li><span class="list-label">•</span> pri lokalizovaných chorobných procesoch (apendicitída, zápal vaječníkov a pod.),</li><li><span class="list-label">•</span> pri akútnych krvných výronoch.</li></ul>
+</div>
+<section class="review" aria-labelledby="p717-review">
+<h3 id="p717-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p717-otazka-1"><summary data-search-title>Aké štyri druhy športovej masáže rozlišuje učivo podľa vzťahu k zaťaženiu?</summary><div class="answer"><p>Prípravnú (tréningovú), odstraňujúcu únavu, obnovujúcu výkon a masáž pri doliečovaní.</p></div></details>
+<details class="question" id="p717-otazka-2"><summary data-search-title>Kedy sa používa masáž obnovujúca výkon a kedy masáž pri doliečovaní?</summary><div class="answer"><p>Obnovujúca sa aplikuje v prestávkach neskončených výkonov. Doliečovacia sa používa u športovcov po úraze a riadi ju lekár, prípadne fyzioterapeut.</p></div></details>
+<details class="question" id="p717-otazka-3"><summary data-search-title>Aké typy prípravnej masáže uvádza text podľa účinku?</summary><div class="answer"><p>Zahrievaciu, dráždivú a tlmivú upokojujúcu.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p775" aria-labelledby="p775-heading">
+<h2 id="p775-heading" tabindex="-1"><span class="lesson-index">5.3</span> Základné zostavy športovej masáže</h2>
+<section class="lesson sublesson" id="p776" aria-labelledby="p776-heading">
+<h3 id="p776-heading" tabindex="-1">DKK – predná strana</h3>
+<div class="block block-text" id="p776-p777" tabindex="-1">
+<p><strong>Poloha pacienta – </strong>ľah na chrbte, DKK mierne ohnuté v kolenných kĺboch (podložené), päty sa opierajú o masážnu lavicu.</p>
+<p><em><strong>Trenie</strong></em></p>
+</div>
+<div class="block block-text" id="p776-p779" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> celej končatiny proximálnym smerom,</li><li><span class="list-label">•</span> celými plochami rúk súčasne (10 – 12 krát),</li><li><span class="list-label">•</span> ruka cez ruku striedavo.</li></ul>
+</div>
+<div class="block block-text" id="p776-p782" tabindex="-1">
+<p><em><strong>Ostatné hmaty</strong></em></p>
+<p><strong>Noha</strong></p>
+</div>
+<div class="block block-text" id="p776-p784" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> plošné vytieranie stupaje,</li><li><span class="list-label">•</span> vytieranie palcami – chrbát nohy (spaknožie), jazdcový hmat – chrbát nohy,</li><li><span class="list-label">•</span> lúčový hmat – chrbát nohy,</li><li><span class="list-label">•</span> pätkou dlane – stupaj,</li><li><span class="list-label">•</span> hánkami prstov – stupaj,</li><li><span class="list-label">•</span> záverečné trenie.</li></ul>
+</div>
+<div class="block block-text" id="p776-p790" tabindex="-1">
+<p><strong>Členkový kĺb</strong></p>
+</div>
+<div class="block block-text" id="p776-p791" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> kruhové vytieranie bruškami prstov,</li><li><span class="list-label">•</span> kruhové vytieranie bruškami palcov.</li></ul>
+</div>
+<div class="block block-text" id="p776-p793" tabindex="-1">
+<p><strong>Predkolenie</strong></p>
+</div>
+<div class="block block-text" id="p776-p794" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> plošné trenie – celými plochami rúk súčasne/striedavo (ruka cez ruku),</li><li><span class="list-label">•</span> bruškami palcov striedavo/súčasne (slalom) – medz svalové ryhy,</li><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> krúživé hnetenie.</li></ul>
+</div>
+<div class="block block-text" id="p776-p798" tabindex="-1">
+<p><strong>Lýtko </strong>(DK ohnutá v KK)</p>
+</div>
+<div class="block block-text" id="p776-p799" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> plošné trenie,</li><li><span class="list-label">•</span> bruškami palcov striedavo/súčasne – medzikostné ryhy,</li><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> krúživé hnetenie,</li><li><span class="list-label">•</span> váľanie lýtka,</li><li><span class="list-label">•</span> šklbanie a zmetanie,</li><li><span class="list-label">•</span> otriasanie lýtka,</li><li><span class="list-label">•</span> bruškami palcov a prstami oblasť Achillovej šľachy,</li></ul>
+</div>
+<div class="block block-text" id="p776-p807" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> záverečné trenie.</li></ul>
+</div>
+<div class="block block-text" id="p776-p808" tabindex="-1">
+<p><strong>Kolenný kĺb</strong></p>
+</div>
+<div class="block block-text" id="p776-p809" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> krúživé vytieranie dlaňami, prstami a palcami po stranách,</li><li><span class="list-label">•</span> intenzívny krížový hmat,</li><li><span class="list-label">•</span> špirálky bruškami prstov a palcami – jabĺčko,</li><li><span class="list-label">•</span> krčenie a naťahovanie úponu m. quadriceps,</li><li><span class="list-label">•</span> krúživé vytieranie.</li></ul>
+</div>
+<div class="block block-text" id="p776-p814" tabindex="-1">
+<p><strong>Stehno</strong></p>
+</div>
+<div class="block block-text" id="p776-p815" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> plošné trenie,</li><li><span class="list-label">•</span> bruškami palcov a prstov súčasne/striedavo – medzikostné ryhy,</li><li><span class="list-label">•</span> pätkou dlane – vonkajšia strana stehna,</li><li><span class="list-label">•</span> jazdcový hmat,</li><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> krúživé hnetenie,</li><li><span class="list-label">•</span> prerušovaný stisk,</li><li><span class="list-label">•</span> váľanie stehna,</li></ul>
+</div>
+<div class="block block-text" id="p776-p823" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> tepanie vejárom, hrsťou, dlaňou, päsťou,</li><li><span class="list-label">•</span> šklbanie a zmetanie,</li><li><span class="list-label">•</span> chvenie svalstva stehna,</li><li><span class="list-label">•</span> záverečné trenie celej končatiny spojené s chvením.</li></ul>
+</div>
+
+</section>
+<section class="lesson sublesson" id="p827" aria-labelledby="p827-heading">
+<h3 id="p827-heading" tabindex="-1">DKK – zadná strana a sedacie svalstvo</h3>
+<div class="block block-text" id="p827-p828" tabindex="-1">
+<p><strong>Poloha pacienta </strong>–<strong> </strong>ľah na bruchu, nohy prečnievajú cez okraj masážnej lavice.</p>
+<p><strong>Zostava </strong>–<strong> </strong>technika masáže DK je rovnaká ako pri prednej strane,</p>
+</div>
+<div class="block block-text" id="p827-p830" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> postupujeme od stupaje cez lýtka, Achillovú šľachu, KK až po oblasť stehna,</li><li><span class="list-label">•</span> masáž ukončíme trením a chvením celej DKK.</li></ul>
+</div>
+<div class="block block-text" id="p827-p832" tabindex="-1">
+<p><em><strong>Masážne hmaty</strong></em></p>
+<p><strong>Sedacie svaly</strong></p>
+</div>
+<div class="block block-text" id="p827-p834" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> trenie dlaňami súčasne, slučky prstami, roztieranie prstami, pätkou dlane, päsťou,</li><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> tepanie – všetky druhy,</li><li><span class="list-label">•</span> chvenie dlaňou, päsťou,</li><li><span class="list-label">•</span> záverečné trenie dlaňami súčasne a slučkami.</li></ul>
+</div>
+<div class="block block-text" id="p827-p839" tabindex="-1">
+<p><strong>Poznámka:</strong> celková masáž stehna v polohe na chrbte s ohnutými KK sa robí iba pri pohotovostnej dráždivej masáži. Pri iných typoch masáže je táto poloha nevýhodná pre nedostatočné uvoľnenie svalstva.</p>
+</div>
+
+</section>
+<section class="lesson sublesson" id="p840" aria-labelledby="p840-heading">
+<h3 id="p840-heading" tabindex="-1">Chrbát a šija</h3>
+<div class="block block-text" id="p840-p841" tabindex="-1">
+<p><strong>Poloha pacienta </strong>–<strong> </strong>ľah na bruchu, nohy prečnievajú cez okraj masážnej lavice, HKK voľne položené pozdĺž tela.</p>
+<p><em><strong>Trenie</strong></em><strong> </strong>–<strong> </strong>chrbát obťahovaním šije a krku plošne dlaňami.</p>
+<p><em><strong>Vytieranie</strong></em></p>
+</div>
+<div class="block block-text" id="p840-p844" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> plošne celými plochami rúk s abdukovanými palcami,</li><li><span class="list-label">•</span> pätkou dlane (smerom k ramenu) – lopatkové svaly,</li><li><span class="list-label">•</span> bruškami prstov (smerom laterálne od chrbtice) – medzirebrové svaly,</li><li><span class="list-label">•</span> osmičkový hmat dlaňou – oblasť lopatiek,</li><li><span class="list-label">•</span> palcami, tenarom, pätkou dlane – mediálny okraj lopatiek,</li><li><span class="list-label">•</span> bruškami prstov (špirálky) – PVS (kaudálnym smerom),</li><li><span class="list-label">•</span> bruškami všetkých prstov položených kolmejšie – lopatkové svalstvo a obidve polovice chrbta.</li></ul>
+</div>
+<div class="block block-text" id="p840-p851" tabindex="-1">
+<p><em><strong>Hnetenie</strong></em></p>
+</div>
+<div class="block block-text" id="p840-p852" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vlnovité hnetenie – oblasť zadného axilárneho okraja, zadný vonkajší obrys krku a horný okraj pleca,</li><li><span class="list-label">•</span> vlnovité hnetenie – vzpriamovač chrbtice (m. erector spinae).</li></ul>
+</div>
+<div class="block block-text" id="p840-p854" tabindex="-1">
+<p><em><strong>Tepanie </strong></em><em>–</em><em><strong> </strong></em>plošné formy hrsťou, dlaňou.</p>
+<p><em><strong>Záverečné trenie</strong></em> – ako na úvod masáže.</p>
+</div>
+
+</section>
+<section class="lesson sublesson" id="p856" aria-labelledby="p856-heading">
+<h3 id="p856-heading" tabindex="-1">Horné končatiny</h3>
+<div class="block block-text" id="p856-p857" tabindex="-1">
+<p><strong>Poloha pacienta </strong>–<strong> </strong>sed na otáčavej stoličke/na masážnej lavici.</p>
+<p><em><strong>Trenie </strong></em><em>–</em><em><strong> </strong></em>na úvod masáže celou plochou ruky a jazdcovým hmatom.</p>
+<p><strong>Ruka</strong></p>
+</div>
+<div class="block block-text" id="p856-p860" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> trenie striedavo palmárna časť a dorzálna časť ruky,</li><li><span class="list-label">•</span> trenie pätkou dlane,</li><li><span class="list-label">•</span> trenie štipkou a vidličkou – jednotlivé prsty,</li><li><span class="list-label">•</span> lúčový hmat – chrbát ruky (metakarpálne priestory),</li><li><span class="list-label">•</span> trenie hánkami a päsťou (kruhovité roztieranie) – palmárna časť,</li><li><span class="list-label">•</span> trenie bruškami prstov – tenarová a antitenarová časť,</li><li><span class="list-label">•</span> záverečné trenie ruky,</li><li><span class="list-label">•</span> trenie tenarmi a bruškami prstov – zápästný kĺb (+ pasívne pohyby v zápästnom kĺbe).</li></ul>
+</div>
+<div class="block block-text" id="p856-p868" tabindex="-1">
+<p><strong>Predlaktie</strong></p>
+</div>
+<div class="block block-text" id="p856-p869" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> trenie, vytieranie jazdcovým hmatom,</li><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> stláčanie prstami,</li><li><span class="list-label">•</span> bruškami prstov – vonkajšia oblasť lakťového kĺbu.</li></ul>
+</div>
+<div class="block block-text" id="p856-p873" tabindex="-1">
+<p><strong>Rameno</strong></p>
+</div>
+<div class="block block-text" id="p856-p874" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> trenie prednej plochy (m. biceps brachii), trenie zadnej plochy (m. triceps brachii),</li><li><span class="list-label">•</span> jazdcový hmat, vlnovité hnetenie,</li><li><span class="list-label">•</span> váľanie ramena,</li><li><span class="list-label">•</span> šklbanie a zmetanie,</li><li><span class="list-label">•</span> záverečné trenie ramena.</li></ul>
+</div>
+<div class="block block-text" id="p856-p879" tabindex="-1">
+<p><strong>Plece a ramenný kĺb</strong></p>
+</div>
+<div class="block block-text" id="p856-p880" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> trenie pätkami dlaní (m. deltoideus),</li><li><span class="list-label">•</span> plošné vytieranie palcami,</li><li><span class="list-label">•</span> vytieranie bruškami prstov,</li><li><span class="list-label">•</span> vlnovité hnetenie,</li><li><span class="list-label">•</span> záverečné trenie celej končatiny.</li></ul>
+</div>
+
+</section>
+<section class="review" aria-labelledby="p775-review">
+<h3 id="p775-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p775-otazka-1"><summary data-search-title>Ako sa v športovej zostave líši poloha pri masáži dolnej končatiny spredu a zozadu?</summary><div class="answer"><p>Spredu pacient leží na chrbte s mierne ohnutými, podloženými kolenami a pätami opretými o lavicu. Pri zadnej zostave leží na bruchu s nohami cez okraj lavice.</p></div></details>
+<details class="question" id="p775-otazka-2"><summary data-search-title>V akej polohe je pacient pri zostave chrbta a šije a pri zostave horných končatín?</summary><div class="answer"><p>Pri chrbte a šiji leží na bruchu s hornými končatinami voľne pozdĺž tela. Pri horných končatinách sedí na otáčavej stoličke alebo masážnej lavici.</p></div></details>
+<details class="question" id="p775-otazka-3"><summary data-search-title>Ktoré tri časti hornej končatiny nasledujú v prehľade zostavy po ošetrení ruky?</summary><div class="answer"><p>Predlaktie, rameno a plece s ramenným kĺbom.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p885" aria-labelledby="p885-heading">
+<h2 id="p885-heading" tabindex="-1"><span class="lesson-index">5.4</span> Charakteristika automasáže</h2>
+<div class="block block-text" id="p885-p886" tabindex="-1">
+<p><strong>Automasáž (AM) = sebamasáž </strong>–<strong> </strong>masáž, ktorú robí pacient/športovec sám na sebe (podľa odporúčania odborníka). Uplatňujú sa techniky KM<strong> </strong>(v určitých situáciách sú modifikované). Cieľom je odstrániť lokálnu únavu, znížiť bolestivosť, zregenerovať sily. Možnosti AM sú z hľadiska aplikácie obmedzené. </p>
+<p><strong>AM sa najlepšie uplatňuje na</strong></p>
+</div>
+<div class="block block-text" id="p885-p888" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> DKK,</li><li><span class="list-label">•</span> tvári,</li><li><span class="list-label">•</span> hlave (obidvoma rukami),</li><li><span class="list-label">•</span> šiji,</li><li><span class="list-label">•</span> chrbte,</li><li><span class="list-label">•</span> bruchu,</li><li><span class="list-label">•</span> hrudníku (tiež obidvoma rukami, ale horší prístup),</li><li><span class="list-label">•</span> HKK (len jednou rukou).</li></ul>
+</div>
+<div class="block block-text" id="p885-p896" tabindex="-1">
+<p><strong>AM</strong> je vhodné doplniť hydroterapeutickými procedúrami<strong> </strong>(napr. prísadový kúpeľ z výťažkov liečivých rastlín).</p>
+</div>
+<section class="review" aria-labelledby="p885-review">
+<h3 id="p885-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p885-otazka-1"><summary data-search-title>Čo je automasáž a aké ciele pri nej učivo uvádza?</summary><div class="answer"><p>Je to sebamasáž, ktorú pacient alebo športovec vykonáva sám na sebe podľa odporúčania odborníka. Má odstrániť lokálnu únavu, znížiť bolestivosť a zregenerovať sily.</p></div></details>
+<details class="question" id="p885-otazka-2"><summary data-search-title>Ako sa v možnostiach automasáže líši hlava od horných končatín?</summary><div class="answer"><p>Hlava sa môže masírovať obidvoma rukami. Pri automasáži horných končatín sa používa len jedna ruka.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p897" aria-labelledby="p897-heading">
+<h2 id="p897-heading" tabindex="-1"><span class="lesson-index">5.5</span> Základné účinky a aplikácia automasáže</h2>
+<div class="block block-text" id="p897-p898" tabindex="-1">
+<p><strong>Automasáž – dolná končatina </strong>je vhodná pri únave DKK (napr. práca kde dlhodobo stojíme – vznik kŕčových žíl), ak už pacient varixy má, je to <strong>kontraindikácia!</strong></p>
+<p><strong>Postup </strong>–<strong> </strong>masírovanú končatinu obnažíme, sedíme tak, aby sme mohli bez problémov robiť jednotlivé masážne hmaty. Masírujeme nasucho alebo s masážnym prostriedkom.</p>
+<p><em><strong>Trenie </strong></em>– celej plochy DK dlaňami súčasne/striedavo.</p>
+<p><em><strong>Vytieranie a roztieranie</strong></em></p>
+</div>
+<div class="block block-text" id="p897-p902" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> prsty (od palca po malíček) – bruškami palcov striedavo/súčasne,</li><li><span class="list-label">•</span> medzikostné ryhy – bruškami prstov (lúčové vytieranie), jazdcový hmat,</li><li><span class="list-label">•</span> stupaj – bruškami prstov, hánkami prstov, pätkou dlane,</li><li><span class="list-label">•</span> päta – bruškami palcov striedavo, vŕtavý pohyb,</li><li><span class="list-label">•</span> členkový kĺb – dvojitý krúživý hmat,</li><li><span class="list-label">•</span> Achillova šľacha – bruškami palcov súčasne/striedavo, vytieranie vidličkou,</li><li><span class="list-label">•</span> lýtko – medzikostné a medzisvalové priestory bruškami palcov a prstov súčasne/striedavo, jazdcový hmat,</li><li><span class="list-label">•</span> stehno – medzikostné a medzisvalové priestory bruškami palcov a prstov súčasne/striedavo, jazdcový hmat,</li></ul>
+</div>
+<div class="block block-text" id="p897-p910" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> kolenný kĺb – dlaňami dvojitý krúživý hmat po stranách, krížový hmat, bruškami palcov súčasne.</li></ul>
+</div>
+<div class="block block-text" id="p897-p911" tabindex="-1">
+<p><em><strong>Hnetenie</strong></em> – <strong>lýtko a stehno </strong>– vlnovité a krúživé hnetenie, váľanie.</p>
+<p><em><strong>Tepanie</strong></em><strong> – podľa lokality</strong>: vejárovité tepanie, tepanie dlaňou/päsťou, šklbanie.</p>
+<p><em><strong>Chvenie</strong></em> – otriasanie svalov končatiny.</p>
+<p><strong>Automasáž – šija a plecia </strong>– najčastejší dôvod tejto masáže – stuhnutie strednej a hornej časti m. Trapezius, stuhnutie m. Levator scapulae, CBS, CCS, migrenózne stavy. Masáž sa môže robiť bez masážneho prostriedku a obnaženia a nielen v domácom prostredí.</p>
+<p><em><strong>Trenie – </strong></em>od záhlavnej časti po plecia prstami súčasne.</p>
+<p><em><strong>Vytieranie a roztieranie</strong></em></p>
+</div>
+<div class="block block-text" id="p897-p917" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vidličkou (od processus mastoideus po akromion),</li><li><span class="list-label">•</span> bruškami 2. – 3. prsta súčasne (oblasť medzistavcových priestorov C1 – Th8),</li><li><span class="list-label">•</span> dlaňami súčasne (oblasť m. Trapezius), prsty sa dotýkajú horného uhla lopatky a dlane sa s primeraným tlakom presúvajú ventrálnym smerom až po kľúčnu kosť.</li></ul>
+</div>
+<div class="block block-text" id="p897-p920" tabindex="-1">
+<p><em><strong>Hnetenie</strong></em> – vlnovité hnetenie, pretláčanie bruškami prstov súčasne.</p>
+<p><em><strong>Tepanie </strong></em>– šklbanie obidvoma rukami striedavo.</p>
+</div>
+<section class="review" aria-labelledby="p897-review">
+<h3 id="p897-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p897-otazka-1"><summary data-search-title>Ktorý nález na dolných končatinách je podľa učiva kontraindikáciou ich automasáže?</summary><div class="answer"><p>Prítomné varixy, teda kŕčové žily.</p></div></details>
+<details class="question" id="p897-otazka-2"><summary data-search-title>Ktoré svaly učivo spája so stuhnutím pri automasáži šije a pliec?</summary><div class="answer"><p>Strednú a hornú časť trapézového svalu (m. trapezius) a zdvíhač lopatky (m. levator scapulae).</p></div></details>
+</section>
+</section>
+<nav class="chapter-pager" aria-label="Prechod medzi kapitolami"><a href="../kapitoly/masazne-hmaty.html"><span>Predchádzajúca kapitola</span>Jednotlivé masážne hmaty klasickej masáže</a><a href="../kapitoly/zostavy-klasickej-masaze.html"><span>Nasledujúca kapitola</span>Aplikačné techniky jednotlivých zostáv klasickej masáže</a></nav>
+      <footer class="footer">
+        <p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p>
+        <p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="search-panel">
+      <div class="search-heading">
+        <h2 id="search-title">Hľadať v učebnici</h2>
+        <form method="dialog">
+          <button type="submit" class="tool-button close-search">Zavrieť</button>
+        </form>
+      </div>
+      <label class="sr-only" for="search">Hľadaný výraz</label>
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+      <ol class="search-results" id="search-results"></ol>
+      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    </div>
+  </dialog>
+  <script>
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const searchButton = document.querySelector('[data-open-search]');
+  const searchInput = document.querySelector('#search');
+  const searchStatus = document.querySelector('#search-status');
+  const searchResults = document.querySelector('#search-results');
+  const showMore = document.querySelector('#show-more');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
+  const normalize = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('sk')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function focusTarget(target) {
+    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    anchor.focus({ preventScroll: true });
+    return anchor;
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    focusTarget(target).scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function openLinkedQuestion() {
+    const target = targetFrom(location.hash);
+    if (!target?.matches('details')) return;
+    target.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  window.addEventListener('hashchange', openLinkedQuestion);
+  openLinkedQuestion();
+  const initialTarget = targetFrom(location.hash);
+  if (initialTarget) focusTarget(initialTarget);
+
+  let navigationFrame = null;
+  let activeSection = null;
+
+  function markCurrentSection() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > line) break;
+      active = section;
+    }
+    if (activeSection === active) return;
+    activeSection = active;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleCurrentSection() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentSection);
+  }
+
+  window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+  window.addEventListener('resize', scheduleCurrentSection);
+  scheduleCurrentSection();
+
+  if (typeof dialog.showModal !== 'function') return;
+
+  const pageSize = 24;
+  let entries;
+  let loading = false;
+  let searchError = false;
+  let lastQuery = undefined;
+  let hits = [];
+  let drawn = 0;
+
+  function loadSearch() {
+    if (entries || loading) return;
+    loading = true;
+    searchError = false;
+    const indexScript = document.createElement('script');
+    function fail() {
+      loading = false;
+      searchError = true;
+      indexScript.remove();
+      renderSearch();
+    }
+    indexScript.src = doc.dataset.searchSrc;
+    indexScript.onerror = fail;
+    indexScript.onload = () => {
+      if (!Array.isArray(window.fytSearchIndex)) {
+        fail();
+        return;
+      }
+      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
+        page, id, title, text, kind, context,
+        titleKey: normalize(title),
+        textKey: normalize(title + ' ' + text + ' ' + aliases),
+      }));
+      delete window.fytSearchIndex;
+      loading = false;
+      renderSearch();
+    };
+    document.head.append(indexScript);
+  }
+
+  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+
+  function rank(entry, query, words) {
+    if (!words.every(word => entry.textKey.includes(word))) return -1;
+    const weight = kindWeights[entry.kind];
+    if (entry.kind !== 'passage') {
+      if (entry.titleKey === query) return 40 + weight;
+      if (entry.titleKey.startsWith(query)) return 30 + weight;
+      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
+    }
+    if (entry.textKey.includes(query)) return 10 + weight;
+    return weight;
+  }
+
+  function excerpt(text, query) {
+    const key = normalize(text);
+    const exact = key.indexOf(query);
+    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
+    const start = Math.max(0, hit - 34);
+    const end = Math.min(text.length, start + 140);
+    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+
+  function drawNextPage(query) {
+    const end = Math.min(drawn + pageSize, hits.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of hits.slice(drawn, end)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
+      link.href = path + '#' + entry.id;
+      const type = document.createElement('span');
+      type.className = 'result-type';
+      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
+      const title = document.createElement('strong');
+      title.className = 'result-title';
+      title.textContent = entry.title;
+      link.append(type, title);
+      if (entry.text) {
+        const snippet = document.createElement('span');
+        snippet.className = 'result-snippet';
+        snippet.textContent = excerpt(entry.text, query);
+        link.append(snippet);
+      }
+      row.append(link);
+      fragment.append(row);
+    }
+    searchResults.append(fragment);
+    drawn = end;
+    showMore.hidden = drawn === hits.length;
+    searchStatus.textContent = hits.length
+      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
+      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+  }
+
+  function renderSearch() {
+    const query = normalize(searchInput.value);
+    if (lastQuery === query) return;
+    searchResults.replaceChildren();
+    showMore.hidden = true;
+    drawn = 0;
+    if (query.length < 2) {
+      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      searchStatus.textContent = searchError
+        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
+        : 'Načítavam vyhľadávanie…';
+      return;
+    }
+    lastQuery = query;
+    const words = query.split(' ');
+    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
+      .filter(hit => hit.rank >= 0)
+      .sort((a, b) => b.rank - a.rank);
+    drawNextPage(query);
+  }
+
+  function updateSearchViewport() {
+    const viewport = window.visualViewport;
+    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
+  }
+
+  searchButton.hidden = false;
+  searchButton.addEventListener('click', () => {
+    mobileContents.open = false;
+    updateSearchViewport();
+    dialog.showModal();
+    searchInput.focus();
+    searchInput.select();
+    loadSearch();
+    renderSearch();
+  });
+  window.visualViewport?.addEventListener('resize', updateSearchViewport);
+  searchInput.addEventListener('input', () => {
+    lastQuery = undefined;
+    renderSearch();
+  });
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      searchResults.querySelector('a')?.click();
+    }
+  });
+  showMore.addEventListener('click', () => {
+    const previouslyDrawn = drawn;
+    drawNextPage(lastQuery);
+    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+})();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1190 @@
+<!doctype html>
+<html lang="sk" data-root="../" data-page="kapitoly/balneoterapia.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Digitálna učebnica fyzikálnej terapie pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Balneoterapia | FYT</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.chapter-nav h2 {
+  margin: .55rem 0 .65rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 1.7rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.cover {
+  padding: clamp(1.45rem, 5vw, 3.1rem);
+  border-top: 6px solid #7dd8be;
+  border-radius: .62rem;
+  background: var(--navy);
+  color: var(--white);
+}
+.cover-kicker { margin: 0 0 .72rem; color: #b9e8db; font-size: .95rem; font-weight: 650; }
+.cover h1 { margin: 0; max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4.2rem); letter-spacing: -.035em; line-height: 1.06; }
+.cover-meta { margin: 1rem 0 .7rem; color: #daf1eb; font-size: .98rem; }
+.cover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: #d7ffe9;
+  font-weight: 700;
+}
+.cover-link:focus-visible { outline-color: #96eed1; }
+
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+#search-dialog {
+  max-width: 100%;
+  width: min(39rem, calc(100% - 1.5rem));
+  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
+  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search {
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  padding: .58rem .75rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+}
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
+.result-title { display: block; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .cover-link, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .cover { padding: 0 0 1rem; border: 0; background: none; color: #000; }
+  .cover-kicker, .cover-meta { color: #000; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+
+.catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
+.catalog h2 { margin: 0 0 .85rem; }
+.year-nav ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.15rem; padding: 0; list-style: none; }
+.year-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .3rem .7rem;
+  border: 1px solid #acc7c2;
+  border-radius: .4rem;
+  background: #e5f1ee;
+  font-weight: 700;
+}
+.year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
+.year-section h3 { margin: 0 0 .45rem; }
+.catalog-links { margin: 0; padding: 0; list-style: none; }
+.catalog-links li + li { border-top: 1px solid var(--line); }
+.catalog-links a {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .53rem .15rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.catalog-number {
+  flex: 0 0 1.3rem;
+  color: var(--subtle);
+  font-size: .85rem;
+  text-align: center;
+}
+.catalog .supplements { max-width: var(--text-width); }
+.intro-chapter {
+  margin-top: 3rem;
+  padding: .85rem 0 1rem;
+  border-block: 1px solid #9db8b3;
+}
+.intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
+.intro-chapter h2 { margin: 0; }
+.chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.block figure { margin-top: .4rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--teal); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.wide-table { min-width: 35rem; table-layout: auto; }
+.wide-table th { width: auto; }
+.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+#show-more { margin-top: .75rem; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid #a76b16;
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media (max-width: 40rem) {
+  .year-grid { grid-template-columns: 1fr; }
+  .table-hint { display: block; }
+}
+@media print {
+  .catalog, .chapter-pager, .table-hint { display: none; }
+  .wide-table { min-width: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html"><strong>FYT</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p5095"><span class="nav-index">21.1</span><span>Charakteristika balneoterapie. Ciele a úlohy balneoterapie</span></a></li><li><a href="#p5114"><span class="nav-index">21.2</span><span>Účinky prírodných liečivých zdrojov</span></a></li><li><a href="#p5126"><span class="nav-index">21.3</span><span>Miesta výskytu prírodných liečivých zdrojov na Slovensku</span></a></li><li><a href="#p5150"><span class="nav-index">21.4</span><span>Aplikačné techniky jednotlivých balneoterapeutických procedúr</span></a></li><li><a href="#p5178"><span class="nav-index">21.5</span><span>Indikácie a kontraindikácie jednotlivých balneoterapeutických procedúr</span></a></li><li><a href="#p5181"><span class="nav-index">21.6</span><span>Liečba liečivými vodami</span></a></li><li><a href="#p5228"><span class="nav-index">21.7</span><span>Peloidy</span></a></li><li><a href="#p5263"><span class="nav-index">21.8</span><span>Oxygenoterapia</span></a></li><li><a href="#p5276"><span class="nav-index">21.9</span><span>Pitná liečba</span></a></li><li><a href="#p5312"><span class="nav-index">21.10</span><span>Inhalácie</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
+        <h2 id="desktop-nav-title">Obsah</h2>
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p5095"><span class="nav-index">21.1</span><span>Charakteristika balneoterapie. Ciele a úlohy balneoterapie</span></a></li><li><a href="#p5114"><span class="nav-index">21.2</span><span>Účinky prírodných liečivých zdrojov</span></a></li><li><a href="#p5126"><span class="nav-index">21.3</span><span>Miesta výskytu prírodných liečivých zdrojov na Slovensku</span></a></li><li><a href="#p5150"><span class="nav-index">21.4</span><span>Aplikačné techniky jednotlivých balneoterapeutických procedúr</span></a></li><li><a href="#p5178"><span class="nav-index">21.5</span><span>Indikácie a kontraindikácie jednotlivých balneoterapeutických procedúr</span></a></li><li><a href="#p5181"><span class="nav-index">21.6</span><span>Liečba liečivými vodami</span></a></li><li><a href="#p5228"><span class="nav-index">21.7</span><span>Peloidy</span></a></li><li><a href="#p5263"><span class="nav-index">21.8</span><span>Oxygenoterapia</span></a></li><li><a href="#p5276"><span class="nav-index">21.9</span><span>Pitná liečba</span></a></li><li><a href="#p5312"><span class="nav-index">21.10</span><span>Inhalácie</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="cover"><p class="cover-kicker">4. ročník / Kapitola 21</p><h1>Balneoterapia</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
+<section class="lesson" id="p5095" aria-labelledby="p5095-heading">
+<h2 id="p5095-heading" tabindex="-1"><span class="lesson-index">21.1</span> Charakteristika balneoterapie. Ciele a úlohy balneoterapie</h2>
+<div class="block block-text" id="p5095-p5096" tabindex="-1">
+<p><strong>Balneológia </strong>(<em>balneum</em> – kúpeľ, <em>logos</em> – veda), interdisciplinárny, ktorý sa zaoberá vznikom, výskytom, analýzou, úpravou a využitím <strong>prírodných liečivých zdrojov na liečebné účely. </strong><em>Moderná kúpeľná liečba je komplexná. Využíva prostriedky</em></p>
+</div>
+<div class="block block-text" id="p5095-p5097" tabindex="-1">
+<ul class="word-list"><li class="list-level-2"><span class="list-label">•</span> balneoterapie,</li><li class="list-level-2"><span class="list-label">•</span> klimatoterapie,</li><li class="list-level-2"><span class="list-label">•</span> fyzikálnej terapie (termoT, hydroT, fotoT, elektroT a mechanoT),</li><li class="list-level-2"><span class="list-label">•</span> kinezioterapie,</li><li class="list-level-2"><span class="list-label">•</span> farmakoterapie a psychoterapie.</li></ul>
+</div>
+<div class="block block-text" id="p5095-p5102" tabindex="-1">
+<p><em>Významnú úlohu má samotný kúpeľný režim.</em></p>
+<p><strong>Balneoterapia </strong>– liečebné postupy, pri ktorých sa používajú prírodné liečivé prostriedky, viazané na určité miesto, resp. špecifické pre určité miesto. Aplikuje sa v rámci komplexnej kúpeľnej liečby.</p>
+<p><strong>Využitie</strong></p>
+</div>
+<div class="block block-text" id="p5095-p5105" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> udržiavanie a podpora zdravia (prevencia),</li><li class="list-level-1"><span class="list-label">•</span> liečba ochoreení a patologických stavov,</li><li class="list-level-1"><span class="list-label">•</span> obnova stratených funkcií a schopností.</li></ul>
+</div>
+<div class="block block-text" id="p5095-p5108" tabindex="-1">
+<p>Podstata liečby spočíva v preladení organizmu vplyvom série nových podnetov v novom prostredí – tzv. kúpeľná reakcia, ktorá prebieha v piatich fázach:</p>
+<p><em><strong>1. vstupná kúpeľná reakcia</strong></em> (3 – 4 dni) – prechod z domova do kúpeľov, prechod psychickej a fyzickej záťaže pred nástupom, zážitky z nového prostredia.</p>
+<p><em><strong>2. aklimatizačná fáza</strong></em><strong> </strong>(7 – 12 dní) – prispôsobovanie sa novému prostrediu a liečbe, nastáva tu prvý reaktívno – kritický vrchol.</p>
+<p><em><strong>3. záťažová fáza</strong></em><strong> </strong>(8 – 22 dní) – druhý reaktívno – kritický vrchol (nie tak výrazný).</p>
+<p><em><strong>4. koncová fáza </strong></em><em>– </em>stav na konci kúpeľnej liečby.</p>
+<p><em><strong>5. reaklimatizačná fáza </strong></em>– efekt návratu domov.</p>
+</div>
+<section class="review" aria-labelledby="p5095-review">
+<h3 id="p5095-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5095-otazka-1"><summary data-search-title>Čím sa zaoberá balneológia a čo označuje balneoterapia?</summary><div class="answer"><p>Balneológia sa zaoberá vznikom, výskytom, analýzou, úpravou a liečebným využitím prírodných zdrojov. Balneoterapia označuje liečebné postupy využívajúce prírodné liečivé prostriedky viazané na určité miesto.</p></div></details>
+<details class="question" id="p5095-otazka-2"><summary data-search-title>Ktoré ďalšie prostriedky okrem balneoterapie využíva komplexná kúpeľná liečba?</summary><div class="answer"><p>Klimatoterapiu, ďalšie metódy fyzikálnej terapie, kinezioterapiu, farmakoterapiu a psychoterapiu. Súčasťou je aj kúpeľný režim.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5114" aria-labelledby="p5114-heading">
+<h2 id="p5114-heading" tabindex="-1"><span class="lesson-index">21.2</span> Účinky prírodných liečivých zdrojov</h2>
+<div class="block block-text" id="p5114-p5115" tabindex="-1">
+<p><strong>Prírodné liečivé zdroje</strong></p>
+<p>1. Liečivé vody.</p>
+<p>2. Liečivé peloidy (kašoviny).</p>
+<p>3. Liečivé plyny.</p>
+<p>4. Liečivá klíma – klimatoterapia.</p>
+<p><strong>Pôsobenie prírodných liečivých zdrojov na ľudský organizmus</strong></p>
+<p><em><strong>Nozotropný účinok </strong></em>–<em><strong> </strong></em>ovplyvňuje priamo postihnutý orgán a uplatňuje sa bezprostredne po aplikácii podnetu (hyperémia po aplik. tepla), má optimálnu dĺžku pobytu (vymedzená je odstránením/pozitívnym ovplyvnením chorobného prejavu), má <em>špecifický </em>charakter v rámci jednotlivých prírodných liečivých zdrojov.</p>
+<p><em><strong>Astenotropný účinok </strong></em>je podmienený opakovanými dráždivými podnetmi priaznivo ovplyvňuje adaptačné a regulačné procesy v organizme, má optimálnu dĺžku pobytu (4 týždne), má <em>nešpecifický</em> charakter.</p>
+</div>
+<div class="block block-text" id="p5114-p5123" tabindex="-1">
+<p><strong>Liečivé vody a peloidy sa používajú na liečenie pri</strong></p>
+</div>
+<div class="block block-text" id="p5114-p5124" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vonkajšej balneoterapii – kúpele, obklady, výplachy, polievanie...</li><li><span class="list-label">•</span> vnútornej balneoterapii – pitná liečba, inhalácie...</li></ul>
+</div>
+<section class="review" aria-labelledby="p5114-review">
+<h3 id="p5114-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5114-otazka-1"><summary data-search-title>Ktoré štyri skupiny prírodných liečivých zdrojov učivo uvádza?</summary><div class="answer"><p>Liečivé vody, peloidy, plyny a liečivú klímu.</p></div></details>
+<details class="question" id="p5114-otazka-2"><summary data-search-title>Aký je rozdiel medzi nozotropným a astenotropným účinkom?</summary><div class="answer"><p>Nozotropný účinok pôsobí bezprostredne a špecificky na postihnutý orgán. Astenotropný účinok vyplýva z opakovaných podnetov, ktoré nešpecificky ovplyvňujú adaptačné a regulačné procesy.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5126" aria-labelledby="p5126-heading">
+<h2 id="p5126-heading" tabindex="-1"><span class="lesson-index">21.3</span> Miesta výskytu prírodných liečivých zdrojov na Slovensku</h2>
+<div class="block block-text" id="p5126-p5127" tabindex="-1">
+<p><strong>Kúpeľná starostlivosť v mestách na Slovensku</strong></p>
+</div>
+<div class="block block-text" id="p5126-p5128" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Bardejovské kúpele</li><li><span class="list-label">•</span> Bojnice – pohyb. sústava</li><li><span class="list-label">•</span> Brusno – tráviaca sústava</li><li><span class="list-label">•</span> Číž – pohyb. sústava</li><li><span class="list-label">•</span> Dudince – srdcovo-cievne ochorenia, pohybová sústava</li><li><span class="list-label">•</span> Korytnica – tráviaca sústava</li><li><span class="list-label">•</span> Kováčová</li><li><span class="list-label">•</span> Lučivná</li></ul>
+</div>
+<div class="block block-text" id="p5126-p5136" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Lúčky – gynekologické poruchy a ochorenia</li><li><span class="list-label">•</span> Nimnica – dýchacie cesty, pohybová sústava</li><li><span class="list-label">•</span> Nový Smokovec – dýchacie cesty</li><li><span class="list-label">•</span> Piešťany – pohybová sústava</li><li><span class="list-label">•</span> Rajecké Teplice – pohybová sústava</li><li><span class="list-label">•</span> Sklené Teplice – pohybová sústava</li><li><span class="list-label">•</span> Sliač – srdcovo-cievne ochorenia</li><li><span class="list-label">•</span> Smrdáky – kožné ochorenia</li></ul>
+</div>
+<div class="block block-text" id="p5126-p5144" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Štós</li><li><span class="list-label">•</span> Štrbské pleso – dýchacie cesty</li><li><span class="list-label">•</span> Tatranské Matliare</li><li><span class="list-label">•</span> Trenčianske Teplice – pohybová sústava</li><li><span class="list-label">•</span> Turčianske Teplice – pohybová sústava, močové cesty</li><li><span class="list-label">•</span> Vyšné Ružbachy – nervový systém</li></ul>
+</div>
+<section class="review" aria-labelledby="p5126-review">
+<h3 id="p5126-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5126-otazka-1"><summary data-search-title>Ktoré miesta z prehľadu sa uvádzajú napríklad pri ochoreniach pohybovej sústavy?</summary><div class="answer"><p>Napríklad Bojnice, Číž, Dudince, Piešťany, Rajecké Teplice, Sklené Teplice a Trenčianske Teplice.</p></div></details>
+<details class="question" id="p5126-otazka-2"><summary data-search-title>Ktoré oblasti starostlivosti uvádza prehľad pri Brusne, Sliači, Lúčkach a Smrdákoch?</summary><div class="answer"><p>Brusno pri tráviacej sústave, Sliač pri srdcovo-cievnych ochoreniach, Lúčky pri gynekologických ochoreniach a Smrdáky pri kožných ochoreniach.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5150" aria-labelledby="p5150-heading">
+<h2 id="p5150-heading" tabindex="-1"><span class="lesson-index">21.4</span> Aplikačné techniky jednotlivých balneoterapeutických procedúr</h2>
+<div class="block block-text" id="p5150-p5151" tabindex="-1">
+<p><strong>Plynný uhličitý kúpeľ</strong></p>
+</div>
+<div class="block block-text" id="p5150-p5152" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> celotelový sa aplikuje v uzavretých vaniach, v ktorých je otvor pre hlavu utesnený, resorpcia CO2 závisí od vlhkosti pokožky,</li><li><span class="list-label">•</span> čiastkový sa aplikuje v uzavretých polyetylénových vreckách, v sklených valcoch na končatiny alebo v plynnom bazéne (CO2 siaha do výšky 50 – 60cm).</li></ul>
+</div>
+<div class="block block-text" id="p5150-p5154" tabindex="-1">
+<p><em><strong>Pomôcky </strong></em><em>–</em><em><strong> </strong></em>vodný kúpeľ s teplotou (indikuje lekár), osušky, uteráky, plachty a deky na relaxačnú fázu.</p>
+<p><strong>POSTUP</strong></p>
+</div>
+<div class="block block-text" id="p5150-p5156" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pacient sa osprchuje a vymočí (CO2 má vplyv na diurézu),</li><li><span class="list-label">•</span> opatrne si sadá, aby nezvíril vodu a CO2 predčasne nevyprchal,</li><li><span class="list-label">•</span> sedí pokojne s hlavou nad okrajom vane, vaňa sa prekryje nepriedušnou plachtou až po krk,</li><li><span class="list-label">•</span> CO2 sa usadzuje na koži v podobe plynných bubliniek – vzniká masívna vazodilatácia,</li><li><span class="list-label">•</span> kúpeľ trvá 10 – 20 minút.</li></ul>
+</div>
+<div class="block block-text" id="p5150-p5161" tabindex="-1">
+<p><strong>Indikácie</strong> – ICHS a končatín, hypertenzia, angina pectoris, algodystrofický syndróm (pri hojení zlomeniny), všetky kožné defekty spojené so zlou výživou kože (dekubity, trofické vredy na DKK...).</p>
+<p><strong>Kontraindikácie</strong> – všeobecné kontraindikácie kúpeľa, sklon ku kolapsom, ťažká hypertenzia, čerstvý akútny IM, vrodené srdcové chyby ťažkého stupňa. </p>
+<p><strong>Sírny kúpeľ </strong>sa pripravuje</p>
+<p> <strong>1. z prírodnej sírnej vody </strong>(Smrdáky, Piešťany, Dudince, Trenčianske Teplice),</p>
+<p> <strong>2. umelo:</strong> sírna voda ako prísada sulfuridu Solfatanu.</p>
+<p><strong>Vodný kúpeľ</strong> – <em>celotelový</em> alebo <em>čiastkový.</em></p>
+<p><em><strong>Pomôcky </strong></em>– vodný kúpeľ s teplotou (indikuje lekár = 36 – 40°C, 100 g Solfatanu na jednu vaňu, osušky, uteráky, plachty, deky na relaxačnú fázu.</p>
+<p><strong>POSTUP</strong></p>
+</div>
+<div class="block block-text" id="p5150-p5169" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pacient sa osprchuje a vymočí, kúpeľ trvá 20-30 minút, po skončení kúpeľa = suchý zábal,</li><li><span class="list-label">•</span> po skončení sa pacient nemá aspoň 2 hodiny sprchovať – resorpcia síry kožou.</li></ul>
+</div>
+<div class="block block-text" id="p5150-p5171" tabindex="-1">
+<p><strong>Indikácie </strong>– subakútne a chronické kĺbové zápalové procesy, degeneratívne ochorenia, deformácie chrbtice, ochorenia svalstva, stavy po úrazoch a operáciách na kostiach a kĺboch, chronické zápaly dýchacích ciest.</p>
+<p><strong>Kontraindikácie </strong>– všeobecné kontraindikácie celkového a čiastkového kúpeľa.</p>
+<p><strong>Jódový kúpeľ </strong>sa pripravuje z prírodnej jódovej vody (kúpele Číž) alebo umelo ako prísadový kúpeľ.</p>
+<p><em><strong>Pomôcky </strong></em>–<em><strong> </strong></em>vodný kúpeľ s teplotou okolo 37°C, do vane pridáme 15 g jodidu draselného (KJ) a 7,5 g benzénchlóramínu, osušky, uteráky, plachty, deky na relaxačnú fázu.</p>
+<p><strong>POSTUP</strong></p>
+</div>
+<div class="block block-text" id="p5150-p5176" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pacient sa osprchuje a vymočí, kúpeľ trvá 20 – 30 minút, po skončení = suchý zábal.</li></ul>
+</div>
+<div class="block block-text" id="p5150-p5177" tabindex="-1">
+<p><strong>Indikácie</strong> – hypertenzia I. a II. stupňa, tuberkulóza kostí a kĺbov, artérioskleróza, chronická bronchitída, ochorenia svalstva.</p>
+</div>
+<section class="review" aria-labelledby="p5150-review">
+<h3 id="p5150-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5150-otazka-1"><summary data-search-title>Ktoré možnosti uvádza text pri čiastkovom plynnom uhličitom kúpeli?</summary><div class="answer"><p>Uzavreté polyetylénové vrecká, sklenené valce na končatiny alebo plynný bazén.</p></div></details>
+<details class="question" id="p5150-otazka-2"><summary data-search-title>Aké dva spôsoby prípravy jódového kúpeľa sa uvádzajú?</summary><div class="answer"><p>Z prírodnej jódovej vody, napríklad v kúpeľoch Číž, alebo umelo ako prísadový kúpeľ.</p></div></details>
+<details class="question" id="p5150-otazka-3"><summary data-search-title>Ktorá vlastnosť pokožky ovplyvňuje resorpciu CO₂ pri celotelovom plynnom uhličitom kúpeli?</summary><div class="answer"><p>Vlhkosť pokožky.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5178" aria-labelledby="p5178-heading">
+<h2 id="p5178-heading" tabindex="-1"><span class="lesson-index">21.5</span> Indikácie a kontraindikácie jednotlivých balneoterapeutických procedúr</h2>
+<div class="block block-alert" id="p5178-p5179" tabindex="-1">
+<span class="kind-label">Klinické upozornenie</span>
+<p><strong>Indikácie </strong>–<strong> </strong>kardiovaskulárne ochorenia, ochorenia dýchacieho systému, obličiek a močových ciest, neurologické ochorenia, ochorenia tráviaceho systému, poruchy výživy a metabolizmu, ochorenia pohybového systému, duševné choroby, kožné choroby a stavy po popáleninách, gynekologické ochorenia, preventívne pobyty.</p>
+<p><strong>Kontraindikácie</strong> –<strong> </strong>prenosné, epidemiologicky závažné ochorenia, bacilonosičstvo, všeobecne ochorenia v akútnom štádiu, epilepsia (konzultácia neurológa), obehová nedostatočnosť, opakované závažné krvácanie rôzneho typu, narkománia a alkoholizmus, nádorový proces, gravidita, stavy po hlbokej trombóze (do 3 mesiacov po odznení ochorenia), stavy po povrchovej tromboflebitíde (do 6 týždňov po odznení ochenia).</p>
+</div>
+<section class="review" aria-labelledby="p5178-review">
+<h3 id="p5178-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5178-otazka-1"><summary data-search-title>Ktoré príklady indikácií balneoterapeutických procedúr učivo uvádza?</summary><div class="answer"><p>Napríklad ochorenia pohybového, dýchacieho a tráviaceho systému, kardiovaskulárne, kožné alebo gynekologické ochorenia a preventívne pobyty.</p></div></details>
+<details class="question" id="p5178-otazka-2"><summary data-search-title>Ako sa v prehľade posudzujú prenosné ochorenia a ochorenia v akútnom štádiu?</summary><div class="answer"><p>Prenosné a epidemiologicky závažné ochorenia aj ochorenia v akútnom štádiu sú uvedené medzi kontraindikáciami.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5181" aria-labelledby="p5181-heading">
+<h2 id="p5181-heading" tabindex="-1"><span class="lesson-index">21.6</span> Liečba liečivými vodami</h2>
+<div class="block block-text" id="p5181-p5182" tabindex="-1">
+<p>Slovensko je bohaté na minerálne pramene – takmer <em>1 500 minerálnych prameňov</em>.<strong> </strong>Pri niektorých vznikli kúpele, voda z iných sa plní do fliaš.</p>
+<p><strong>Liečivé vody </strong>–<strong> </strong>všetky vody, ktoré sa vyskytujú v prírode a majú vedecky dokázaný liečivý účinok, podmienený chemickým zložením a fyzikálnymi vlastnosťami.</p>
+<p><strong>Minerálny vody </strong>–<strong> </strong>prírodné – vyskytujú sa v prírode a pri prameni obsahujú minimálne 1 000 mg pevných látok v jednom litri vody. Odlišujú sa</p>
+</div>
+<div class="block block-text" id="p5181-p5185" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> prirodzenou teplotou,</li><li class="list-level-1"><span class="list-label">•</span> celkovou mineralizáciou,</li><li class="list-level-1"><span class="list-label">•</span> prevládajúcimi iónovými zložkami,</li><li class="list-level-1"><span class="list-label">•</span> osmotickým tlakom,</li><li class="list-level-1"><span class="list-label">•</span> obsahom rozpustených plynov,</li><li class="list-level-1"><span class="list-label">•</span> aktuálnou reakciou – hodnotou pH.</li></ul>
+</div>
+<div class="block block-text" id="p5181-p5191" tabindex="-1">
+<p><strong>Účinky </strong>liečivých vôd<strong> </strong>spočívajú v pôsobení</p>
+</div>
+<div class="block block-text" id="p5181-p5192" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> tepelných,</li><li><span class="list-label">•</span> tlakových,</li><li><span class="list-label">•</span> chemických podnetov, ktoré sa navzájom ovplyvňujú (zvyšujú),</li><li><span class="list-label">•</span> dôležitý je analgetický efekt, ktorý je významným účinkom liečivých vôd.</li></ul>
+</div>
+<div class="block block-text" id="p5181-p5196" tabindex="-1">
+<p><strong>Rozdelenie liečivých vôd</strong></p>
+<p><em><strong>Podľa prirodzenej teploty pri prameni = voda</strong></em></p>
+</div>
+<div class="block block-text" id="p5181-p5198" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> termálna = nad 20°C,</li><li><span class="list-label">•</span> studená = do 20°C,</li><li><span class="list-label">•</span> vlažná = 20 – 35°C,</li><li><span class="list-label">•</span> teplá = 35 – 42°C,</li><li><span class="list-label">•</span> horúca = nad 42°C.</li></ul>
+</div>
+<div class="block block-text" id="p5181-p5203" tabindex="-1">
+<p><em><strong>Podľa celkovej mineralizácie </strong></em></p>
+</div>
+<div class="block block-text" id="p5181-p5204" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">1)</span> jednoduché – celkový obsah rozpustených pevných látok v 1 litri vody je 1 000 mg,</li><li><span class="list-label">2)</span> slabo mineralizované – 1 000 mg – 4 000 mg,</li><li><span class="list-label">3)</span> stredne mineralizované – 4 000 – 15 000 mg,</li><li><span class="list-label">4)</span> silne mineralizované – viac ako 15 000 mg.</li></ol>
+</div>
+<div class="block block-text" id="p5181-p5208" tabindex="-1">
+<p><em><strong>Podľa prevládajúcich iónových zložiek</strong></em></p>
+<p><strong>1. Pri zaraďovaní do tried je rozhodujúcim kritériom obsah prevládajúceho aniónu </strong>–<strong> </strong>chloridové, síranové, uhličitanové, hydrogénuličitanové.</p>
+<p><strong>2. Pri zaraďovaní do skupín je rozhodujúci obsah prevládajúceho katiónu </strong>– sodné, horečnaté, vápenaté, draslíkové, železité,</p>
+</div>
+<div class="block block-text" id="p5181-p5211" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> obsah aniónov a katiónov sa vyjadruje v milimóloch (mmol),</li><li><span class="list-label">•</span> označenie vôd sa uvádzajú v poradí od najvyššieho obsahu najprv anióny, potok katióny (síranovo-horečnatá voda, síranovo chloridová voda, hydrogénuhličitanová voda, vápenato-horečnatá voda).</li></ul>
+</div>
+<div class="block block-text" id="p5181-p5213" tabindex="-1">
+<p><em><strong>Podľa osmotického tlaku rozlišujeme vody </strong></em>(vyjadruje sa miliosmoloch na 1liter – mOsm/1 l/)</p>
+</div>
+<div class="block block-text" id="p5181-p5214" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">a)</span> Hypotonické – osmotický tlak do 280 mOsm/l,</li><li><span class="list-label">b)</span> Izotonické – 280 – 350 mOsm/l,</li><li><span class="list-label">c)</span> Hypertonické – nad 350 mOsm/l.</li></ol>
+</div>
+<div class="block block-text" id="p5181-p5217" tabindex="-1">
+<p><em><strong>Podľa obsahu rozpustených plynov rozlišujeme vody</strong></em></p>
+<p><em>1. Uhličité</em> (kyselky) – jeden liter vody obsahuje najmenej 1 000 mg rozpusteného oxidu uhličitého (CO<sub>2</sub>),</p>
+<p><em>2. Sírne</em><strong> </strong>–<strong> </strong>jeden liter vody obsahuje najmenej jeden mg sírovodíka (sulfánu H<sub>2</sub>S).</p>
+<p><em><strong>Podľa farmakodynamických súčastí rozdeľujeme vody</strong></em></p>
+</div>
+<div class="block block-text" id="p5181-p5221" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Sírne – obsahujú najmenej jeden mg titrovateľnej síry v jednom litri vody – H2S, SH-, S2O32- atď.,</li><li><span class="list-label">•</span> Jódové – obsahujú najmenej 5 mg jodidového katiónu v jednom litri vody – J,</li><li><span class="list-label">•</span> Železité – obsahujú najmenej 10 mg železnatého iónu v jednom litri vody – Fe2+,</li><li><span class="list-label">•</span> Vody so zvýšeným obsahom iónov (fluóru, medi, zinku, lítia...).</li></ul>
+</div>
+<div class="block block-text" id="p5181-p5225" tabindex="-1">
+<p><em><strong>Podľa aktuálnej reakcie – hodoty pH</strong></em></p>
+</div>
+<div class="block block-text" id="p5181-p5226" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">1)</span> kyslé vody (pH pod 7,4),</li><li><span class="list-label">2)</span> zásadité vody (pH nad 7,4).</li></ol>
+</div>
+<section class="review" aria-labelledby="p5181-review">
+<h3 id="p5181-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5181-otazka-1"><summary data-search-title>Čo podľa textu podmieňuje liečivý účinok prírodnej vody?</summary><div class="answer"><p>Jej chemické zloženie a fyzikálne vlastnosti.</p></div></details>
+<details class="question" id="p5181-otazka-2"><summary data-search-title>Ktoré vlastnosti odlišujú minerálne vody?</summary><div class="answer"><p>Napríklad prirodzená teplota, celková mineralizácia, prevládajúce ióny, osmotický tlak, rozpustené plyny a pH.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5228" aria-labelledby="p5228-heading">
+<h2 id="p5228-heading" tabindex="-1"><span class="lesson-index">21.7</span> Peloidy</h2>
+<div class="block block-text" id="p5228-p5229" tabindex="-1">
+<p><strong>Peloidy = kašoviny </strong>sú látky, ktoré vznikli v prírode geologickými procesmi. V balneoterapii sa aplikujú v zmesi s vodou = uplatňuje sa termofyzikálny efekt. Pri každom peloide sa okrem chemického zloženia hodnotí</p>
+</div>
+<div class="block block-text" id="p5228-p5230" tabindex="-1">
+<ul class="word-list"><li class="list-level-2"><span class="list-label">•</span> schopnosť viazať vodu (vodná kapacita),</li><li class="list-level-2"><span class="list-label">•</span> schopnosť udržiavať teplo (tepelná kapacita),</li><li class="list-level-2"><span class="list-label">•</span> schladzovacia veličina.</li></ul>
+</div>
+<div class="block block-text" id="p5228-p5233" tabindex="-1">
+<p><strong>Rozdelenie</strong></p>
+<p><strong>1 Pravé peloidy </strong>sa v prírode sa nachádzajú v drobnozrnitej štruktúre, bez väčších úprav sa môžu používať na liečbu (napr.: rašelina, slatina, bahná...).</p>
+<p><strong>2. Nepravé peloidy </strong>– pred aplikáciou je potrebné ich upraviť – pomlieť, rozdrviť (napr.: sadrovec, tuf, fenolit...).</p>
+<p><strong>Účinky </strong>liečivých peloidov</p>
+</div>
+<div class="block block-text" id="p5228-p5237" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">a)</span> nešpecifické (principiálne sa nelíšia od charakteristických účinkov termoT procedúr),</li><li><span class="list-label">b)</span> špecifické (závisia aj od chemického zloženia aplik. peloidu a množstva resorbovaných častí kožou).</li></ol>
+</div>
+<div class="block block-text" id="p5228-p5239" tabindex="-1">
+<p><strong>Rašelina </strong>– patrí medzi <strong>pravé peloidy, </strong>obsahuje viac ako <strong>90 % organických látok, </strong>jej <strong>pH (3 – 4,5)</strong> je nižšie ako pH kože (lokálna hyperémia), pre nízke pH má aj <strong>bakteriostatické</strong> účinky, má aj <strong>protizápalový</strong> účinok.</p>
+<p><strong>Slatiny </strong>patria medzi <strong>pravé peloidy, </strong>obsahujú <strong>50 – 95 % organických látok, pH 6 – 6,5, </strong>majú výborné <strong>termofyzikálne</strong> vlastnosti.</p>
+</div>
+<div class="block block-text" id="p5228-p5240-pozn8" tabindex="-1">
+<p>(Poznámka 8 v zdroji: Slatinisko: močaristá plocha vzniknutá zarastením vodnej plochy v nízkych polohách)</p>
+</div>
+<div class="block block-text" id="p5228-p5241" tabindex="-1">
+<p><strong>Bahná </strong>majú <strong>termofyzikálny</strong> účinok, podľa <strong>miesta výskytu </strong>sú <em>riečne, jazerné, morské</em> (liečivý účinok + chemické zloženie), <em>limanové, krenogénne.</em></p>
+<p><strong>Nepravé peloidy </strong>–<strong> </strong>obohacujú sa o minerály, extrakty rastlín, oleje, účinky: <strong>termofyzikálne</strong> a <strong>farmakobiologické.</strong></p>
+<p><strong>Metodika balneoterapie</strong></p>
+</div>
+<div class="block block-text" id="p5228-p5244" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu, dĺžku procedúr,</li><li><span class="list-label">•</span> masér je zodpovedný za vykonanie procedúr, počas procedúry musí byť s pacientom v nepretržitom kontakte, informácie zaznamenáva do RHB dokumentácie,</li><li><span class="list-label">•</span> pred aplikáciou masér posúdi stav kože pacienta,</li><li><span class="list-label">•</span> poškodenie celistvosti kožného krytu v mieste aplikácie je všeobecnou kontraindikáciou,</li><li><span class="list-label">•</span> sleduje lokálne a celkové účinky procedúr, o nežiaducich reakciách informuje lekára,</li><li><span class="list-label">•</span> dodržiava hygienické predpisy, technické normy, zásady BOZP.</li></ul>
+</div>
+<div class="block block-text" id="p5228-p5250" tabindex="-1">
+<p><strong>Vonkajšia balneoterapia </strong>– používajú sa</p>
+</div>
+<div class="block block-text" id="p5228-p5251" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> uhličité, jódové, sírne a síranové vody,</li><li class="list-level-1"><span class="list-label">•</span> prírodné/umelo mineralizované peloidy.</li></ul>
+</div>
+<div class="block block-text" id="p5228-p5253" tabindex="-1">
+<p><strong>Aplikačná technika – uhličitý kúpeľ</strong></p>
+<p><strong>Oxid uhličitý CO</strong><sub><strong>2 </strong></sub>= má špecifické a priame účinky na kapiláry a receptory</p>
+<p><strong>Aplikácia </strong>– <em><strong>vodný kúpeľ</strong></em> – celotelový / čiastkový a <em><strong>plynný kúpeľ</strong></em> – celotelový / čiastkový.</p>
+<p><strong>Optimálny liečebný účinok závisí od</strong></p>
+</div>
+<div class="block block-text" id="p5228-p5257" tabindex="-1">
+<ul class="word-list"><li class="list-level-2"><span class="list-label">•</span> koncentrácie CO2 (prahová dávka = 400 mg CO2/l, až do 1 400, vyššia nemá terapeutické opodstatnenie),</li><li class="list-level-2"><span class="list-label">•</span> aplikačnej teploty = 33 – 35°C (nad 37°C CO2 vyprcháva),</li><li class="list-level-2"><span class="list-label">•</span> veľkosti aplikačnej plochy,</li><li class="list-level-2"><span class="list-label">•</span> trvania aplikácie ( minimálne 20 minút, optimálne 30),</li><li class="list-level-2"><span class="list-label">•</span> celkového počtu aplikácii a ich frekvencie.</li></ul>
+</div>
+<div class="block block-text" id="p5228-p5262" tabindex="-1">
+<p><strong>Vodný uhličitý kúpeľ </strong>– <em>prírodné uhličité vody</em> (Brusno, Sliač, Vyšné Ružbachy, Bardejovské Kúpele) a <em>umelo pripravené</em> – miešanie studenej H<sub>2</sub>0 v saturátore s CO<sub>2</sub> = zmieša sa s teplou H<sub>2</sub>0.</p>
+</div>
+<section class="review" aria-labelledby="p5228-review">
+<h3 id="p5228-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5228-otazka-1"><summary data-search-title>Čo sú peloidy a ako vznikajú?</summary><div class="answer"><p>Sú to kašoviny tvorené v prírode geologickými procesmi.</p></div></details>
+<details class="question" id="p5228-otazka-2"><summary data-search-title>Čím sa líšia pravé a nepravé peloidy?</summary><div class="answer"><p>Pravé majú prirodzene drobnozrnitú štruktúru a nevyžadujú väčšiu úpravu. Nepravé treba pred použitím upraviť, napríklad pomlieť alebo rozdrviť.</p></div></details>
+<details class="question" id="p5228-otazka-3"><summary data-search-title>Čo sa hodnotí pri peloidoch popri ich chemickom zložení?</summary><div class="answer"><p>Schopnosť viazať vodu, schopnosť udržiavať teplo a schladzovacia veličina.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5263" aria-labelledby="p5263-heading">
+<h2 id="p5263-heading" tabindex="-1"><span class="lesson-index">21.8</span> Oxygenoterapia</h2>
+<div class="block block-text" id="p5263-p5264" tabindex="-1">
+<p>Oxygenoterapia (podľa Ardenna)</p>
+</div>
+<div class="block block-text" id="p5263-p5265" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> regeneračná kyslíková liečba,</li><li><span class="list-label">•</span> celková dĺžka: 36 hodín,</li><li><span class="list-label">•</span> zvyčajne sa aplikuje v 2 – hodinových sedeniach 18 dní,</li><li><span class="list-label">•</span> pacient vdychuje vzduch maskou/sondou,</li><li><span class="list-label">•</span> vzduch obsahuje 45 % kyslíka.</li></ul>
+</div>
+<div class="block block-text" id="p5263-p5270" tabindex="-1">
+<p><strong>Indikácie </strong>– rekonvalescencia (podpora regenerácie), ochorenia CNS (poruchy prekrvenia mozgu, akútne prejavy ischémie), ochorenia KVS (ICHS, prevencia IM, predoperačná liečba).</p>
+<p><strong>Kontraindikácie </strong>–<strong> </strong>akútne infekcie, tuberkulóza, dekompenzovaná ICHS, autoimunitné ochorenia, munosupresívna liečba.</p>
+<p><strong>POSTUP</strong></p>
+</div>
+<div class="block block-text" id="p5263-p5273" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">1.</span> krok: 30 minút pred začiatkom sedenia sa podá prípravok Oxygenabudd,</li><li><span class="list-label">2.</span> krok: inhalácia kyslíka dve hodiny s objemom 4 l/minútu (počas procedúry sa odporúča duševná práca každých 20 minút dvoj minútové telesné cvičenie),</li><li><span class="list-label">3.</span> krok: medzi jednotlivými sedeniami sa odporúča pohybová aktivita.</li></ol>
+</div>
+<section class="review" aria-labelledby="p5263-review">
+<h3 id="p5263-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5263-otazka-1"><summary data-search-title>Čo označuje oxygenoterapia podľa Ardenna v učebnom texte?</summary><div class="answer"><p>Regeneračnú kyslíkovú liečbu. Pacient vdychuje vzduch obohatený o kyslík cez masku alebo sondu.</p></div></details>
+<details class="question" id="p5263-otazka-2"><summary data-search-title>Aký obsah kyslíka má vdychovaný vzduch v opise tejto metódy?</summary><div class="answer"><p>Podľa textu 45 %.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5276" aria-labelledby="p5276-heading">
+<h2 id="p5276-heading" tabindex="-1"><span class="lesson-index">21.9</span> Pitná liečba</h2>
+<div class="block block-text" id="p5276-p5277" tabindex="-1">
+<p>Pitná liečba spočíva v pravidelnom <strong>pití liečivej vody </strong>niekoľko týždňov. Patrí medzi nešpecifické podnetové procedúry. Používajú sa všetky typy vôd v</p>
+</div>
+<div class="block block-text" id="p5276-p5278" tabindex="-1">
+<ul class="word-list"><li class="list-level-4"><span class="list-label">•</span> malých dávkach (10 ml/kg/24 h),</li><li class="list-level-4"><span class="list-label">•</span> stredných dávkach (15 ml/kg/24 h),</li><li class="list-level-4"><span class="list-label">•</span> veľkých dávkach (20 ml/kg/24 h),</li><li class="list-level-4"><span class="list-label">•</span> veľkých dávkach (25 ml/kg/24 h) – výnimočne.</li></ul>
+</div>
+<div class="block block-text" id="p5276-p5282" tabindex="-1">
+<p><strong>Množstvo 100 ml u človeka s hmotnosťou 70 kg = dávka s farmakodynamickým efektom.</strong></p>
+<p><strong>Dávkovanie a dĺžku terapie </strong>určuje lekár</p>
+</div>
+<div class="block block-text" id="p5276-p5284" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> celodenná dávka je rozdelená do niekoľkých porcií,</li><li><span class="list-label">•</span> takmer všetky minerálne vody sa pijú nalačno (okrem železitých vôd),</li><li><span class="list-label">•</span> jedna dávka sa pije malými dúškami 3 – 5 až 8 minút,</li><li><span class="list-label">•</span> medzi jednotlivými pohármi treba dodržať prestávku 10 – 15 minút s pohybom = podpora transportu minerálnych látok,</li><li><span class="list-label">•</span> pri ochoreniach tráviaceho systému trvá min. 21 dní.</li></ul>
+</div>
+<div class="block block-text" id="p5276-p5289" tabindex="-1">
+<p><strong>Indikácie </strong>závisia od farmakodynamických súčasti prírodnej liečivej vody.</p>
+<p>Pitná liečba s CO<sub>2</sub> – spomalená peristaltika, nechuť do jedenia, pri urologických ochoreniach na podporu diurézy...</p>
+<p><strong>Minerálne vody vo voľnom predaji</strong></p>
+<p><strong>KORYTNICA</strong></p>
+</div>
+<div class="block block-text" id="p5276-p5293" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> ochorenia tráviaceho systému a pečene,</li><li><span class="list-label">•</span> Diabetes mellitus, ochorenia KVS,</li><li><span class="list-label">•</span> ochorenia kostí (nedostatok vápnika),</li><li><span class="list-label">•</span> poruchy látkovej výmeny, obezita spojená s poruchami metabolizmu.</li></ul>
+</div>
+<div class="block block-text" id="p5276-p5297" tabindex="-1">
+<p><strong>MITICKÁ</strong></p>
+</div>
+<div class="block block-text" id="p5276-p5298" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> poruchy tráviaceho systému,</li><li><span class="list-label">•</span> zápalové ochorenia močových ciest,</li><li><span class="list-label">•</span> doplnenie dennej potreby Ca a Mg.</li></ul>
+</div>
+<div class="block block-text" id="p5276-p5301" tabindex="-1">
+<p><strong>BUDIŠ </strong>– obsahuje zvýšené množstvo sodíka</p>
+</div>
+<div class="block block-text" id="p5276-p5302" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> žalúdočné ochorenia, tvorba kameňov,</li><li><span class="list-label">•</span> katary horných dýchacích ciest,</li><li><span class="list-label">•</span> Diabetes mellitus.</li></ul>
+</div>
+<div class="block block-text" id="p5276-p5305" tabindex="-1">
+<p><strong>FATRA </strong>– má vysoký obsah alkalických zložiek</p>
+</div>
+<div class="block block-text" id="p5276-p5306" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> trávenie, tráviace poruchy, zvýšeny obsahu žalúdočnej kyseliny, žlčníkových kameňoch,</li><li><span class="list-label">•</span> Diabetes mellitus.</li></ul>
+</div>
+<div class="block block-text" id="p5276-p5308" tabindex="-1">
+<p><strong>BALDOVSKÁ </strong>–<strong> </strong>pomáha uvoľňovať škodlivé látky z tela.</p>
+<p><strong>CIGEĽKA</strong></p>
+</div>
+<div class="block block-text" id="p5276-p5310" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> ťažkosti tráviaceho systému s prebytkom kyselín, ochorenia látkovej výmeny</li><li><span class="list-label">•</span> ochorenia lymfatického systému, ochorenia dýchacích ciest.</li></ul>
+</div>
+<section class="review" aria-labelledby="p5276-review">
+<h3 id="p5276-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5276-otazka-1"><summary data-search-title>V čom spočíva pitná liečba a kto určuje jej dávkovanie a dĺžku?</summary><div class="answer"><p>Je to pravidelné pitie liečivej vody počas niekoľkých týždňov. Dávkovanie a dĺžku určuje lekár.</p></div></details>
+<details class="question" id="p5276-otazka-2"><summary data-search-title>Ako sa podľa učiva rozdeľuje celodenná dávka liečivej vody a ktorá voda je výnimkou pri pití nalačno?</summary><div class="answer"><p>Celodenná dávka sa rozdeľuje na niekoľko porcií. Výnimkou pri pití nalačno sú železité vody.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5312" aria-labelledby="p5312-heading">
+<h2 id="p5312-heading" tabindex="-1"><span class="lesson-index">21.10</span> Inhalácie</h2>
+<div class="block block-text" id="p5312-p5313" tabindex="-1">
+<p><strong>Inhalácia </strong>je zámerné aktívne vdychovanie plynov, pár, hmlovín pod umelo zmeneným tlakom / pri nezmenenom tlaku. <em><strong>Cieľom </strong></em>je liečiť ochorenia dýchacieho systému (+ prevencia).</p>
+<p><strong>Inhalátory</strong></p>
+</div>
+<div class="block block-text" id="p5312-p5315" tabindex="-1">
+<ul class="word-list"><li class="list-level-2"><span class="list-label">•</span> dýzový,</li><li class="list-level-2"><span class="list-label">•</span> ultrazvukový,</li><li class="list-level-2"><span class="list-label">•</span> odstredivý,</li><li class="list-level-2"><span class="list-label">•</span> tlakový,</li><li class="list-level-2"><span class="list-label">•</span> príručný dávkovací.</li></ul>
+</div>
+<div class="block block-text" id="p5312-p5320" tabindex="-1">
+<p><strong>Inhalácie</strong></p>
+</div>
+<div class="block block-text" id="p5312-p5321" tabindex="-1">
+<ul class="word-list"><li class="list-level-2"><span class="list-label">•</span> aerodisperzoidné,</li><li class="list-level-2"><span class="list-label">•</span> pneumatické,</li><li class="list-level-2"><span class="list-label">•</span> elektroinhalácie (inhalačná látka obsahuje viac elektricky nabitých častíc = veľký elektrický náboj, vzduch obohatený o ióny).</li></ul>
+</div>
+<div class="block block-text" id="p5312-p5324" tabindex="-1">
+<p><strong>Aerodisperzoidná inhalácia </strong>– vdychovanie častíc kvapalných/tuhých látok rozptýlených vo vzduchu alebo inom dýchateľnom plynnom prostredí. Podľa <strong>veľkosti kvapôčiek</strong> rozlišujeme <em><strong>aerosóly</strong></em><strong> </strong>a <em><strong>spreje.</strong></em></p>
+<p><strong>Aerosóly </strong>–<strong> rozmer</strong> častíc nepresahuje 10 µm (1 milióntina metra), ľahko prenikajú do <strong>dolných dýchacích ciest </strong>a usádzajú sa v nich: (priedušky, priedušničky, pľúcne mechúriky).</p>
+<p><strong>Spreje</strong> – <strong>rozmer</strong> častíc presahuje 10 µm, usadzujú sa prevažne v horných dýchacích cestách (ústa, nosohltan, hrtan, priedušnica, priedušky).</p>
+<p><strong>Na inhaláciu sa používajú látky s farmakodynamickým účinkom</strong></p>
+<p><em><strong>Minerálne vody</strong></em></p>
+</div>
+<div class="block block-text" id="p5312-p5329" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> alkalické,</li><li><span class="list-label">•</span> soľné-chloridosodné,</li><li><span class="list-label">•</span> alkalicko-salinické,</li><li><span class="list-label">•</span> alkalicko-zemité.</li></ul>
+</div>
+<div class="block block-text" id="p5312-p5333" tabindex="-1">
+<p><em><strong>Expektorancia a mukolytiká </strong></em>– látky, ktoré znižujú povrchové napätie tekutín a zrieďujú sekrét sliznice dých. ciest.</p>
+<p><em><strong>Bronchodilatanciá </strong></em>– antiastmatické prípravky vyrábané v tlakových nádobách.</p>
+<p><strong>Dĺžka inhalácie</strong></p>
+</div>
+<div class="block block-text" id="p5312-p5336" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vysokoúčinné látky, ktoré pôsobia proti spazmom priedušiek, sa inhalujú z príručného dávkovacieho inhalátora iba 1 – 2 vdychmi,</li><li><span class="list-label">•</span> prístrojová inh. týchto látok trvá 0,5 – 2 minúty / 3 krát po 30 sekúnd s troj minitovými prestávkami</li><li class="list-level-1"><span class="list-label">•</span> bežná individuálna prístrojová inh. zvyčajne nepresahuje 10 – 15 minút,</li><li class="list-level-1"><span class="list-label">•</span> skupinová priestorová inh. trvá 30 minút až 3 hodiny (inhalácia v stane).</li></ul>
+</div>
+<div class="block block-text" id="p5312-p5340" tabindex="-1">
+<p><strong>Frekvencia inhalácií</strong></p>
+</div>
+<div class="block block-text" id="p5312-p5341" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> prístrojová = 1 – 6 krát denne,</li><li class="list-level-1"><span class="list-label">•</span> priestorová = 1 krát denne.</li></ul>
+</div>
+<div class="block block-text" id="p5312-p5343" tabindex="-1">
+<p><strong>Pneumatická inhalácia (plynová) </strong>– vdychovanie vzduchu/inej dýchateľnej zmesi pod zmeneným tlakom<strong> </strong>– pri zvýšenom/zníženom barometrickom tlaku vzduchu/pri zvýšenom parciálnom tlaku jedného plynu v plynovej sústave.</p>
+<p><strong>Pneumatické inhalačné techniky</strong></p>
+</div>
+<div class="block block-text" id="p5312-p5345" tabindex="-1">
+<ul class="word-list"><li class="list-level-2"><span class="list-label">•</span> oxygeno,</li><li class="list-level-2"><span class="list-label">•</span> pneumatické komory,</li><li class="list-level-2"><span class="list-label">•</span> dýchacie prístroje.</li></ul>
+</div>
+<section class="review" aria-labelledby="p5312-review">
+<h3 id="p5312-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5312-otazka-1"><summary data-search-title>Čo je inhalácia a aké tri druhy inhalácií sa uvádzajú?</summary><div class="answer"><p>Zámerné aktívne vdychovanie plynov, pár alebo hmlovín. Učivo rozlišuje aerodisperzoidné inhalácie, pneumatické inhalácie a elektroinhalácie.</p></div></details>
+<details class="question" id="p5312-otazka-2"><summary data-search-title>Čím sa podľa učiva líšia aerosóly a spreje veľkosťou častíc a miestom usadenia?</summary><div class="answer"><p>Pri aerosóloch častice nepresahujú 10 µm a ľahko prenikajú do dolných dýchacích ciest. Spreje obsahujú väčšie častice, ktoré sa usadzujú prevažne v horných dýchacích cestách.</p></div></details>
+</section>
+</section>
+<nav class="chapter-pager" aria-label="Prechod medzi kapitolami"><a href="../kapitoly/elektroterapia.html"><span>Predchádzajúca kapitola</span>Elektroterapia</a><a href="../kapitoly/bioklimatoterapia.html"><span>Nasledujúca kapitola</span>Bioklimatoterapia</a></nav>
+      <footer class="footer">
+        <p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p>
+        <p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="search-panel">
+      <div class="search-heading">
+        <h2 id="search-title">Hľadať v učebnici</h2>
+        <form method="dialog">
+          <button type="submit" class="tool-button close-search">Zavrieť</button>
+        </form>
+      </div>
+      <label class="sr-only" for="search">Hľadaný výraz</label>
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+      <ol class="search-results" id="search-results"></ol>
+      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    </div>
+  </dialog>
+  <script>
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const searchButton = document.querySelector('[data-open-search]');
+  const searchInput = document.querySelector('#search');
+  const searchStatus = document.querySelector('#search-status');
+  const searchResults = document.querySelector('#search-results');
+  const showMore = document.querySelector('#show-more');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
+  const normalize = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('sk')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function focusTarget(target) {
+    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    anchor.focus({ preventScroll: true });
+    return anchor;
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    focusTarget(target).scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function openLinkedQuestion() {
+    const target = targetFrom(location.hash);
+    if (!target?.matches('details')) return;
+    target.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  window.addEventListener('hashchange', openLinkedQuestion);
+  openLinkedQuestion();
+  const initialTarget = targetFrom(location.hash);
+  if (initialTarget) focusTarget(initialTarget);
+
+  let navigationFrame = null;
+  let activeSection = null;
+
+  function markCurrentSection() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > line) break;
+      active = section;
+    }
+    if (activeSection === active) return;
+    activeSection = active;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleCurrentSection() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentSection);
+  }
+
+  window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+  window.addEventListener('resize', scheduleCurrentSection);
+  scheduleCurrentSection();
+
+  if (typeof dialog.showModal !== 'function') return;
+
+  const pageSize = 24;
+  let entries;
+  let loading = false;
+  let searchError = false;
+  let lastQuery = undefined;
+  let hits = [];
+  let drawn = 0;
+
+  function loadSearch() {
+    if (entries || loading) return;
+    loading = true;
+    searchError = false;
+    const indexScript = document.createElement('script');
+    function fail() {
+      loading = false;
+      searchError = true;
+      indexScript.remove();
+      renderSearch();
+    }
+    indexScript.src = doc.dataset.searchSrc;
+    indexScript.onerror = fail;
+    indexScript.onload = () => {
+      if (!Array.isArray(window.fytSearchIndex)) {
+        fail();
+        return;
+      }
+      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
+        page, id, title, text, kind, context,
+        titleKey: normalize(title),
+        textKey: normalize(title + ' ' + text + ' ' + aliases),
+      }));
+      delete window.fytSearchIndex;
+      loading = false;
+      renderSearch();
+    };
+    document.head.append(indexScript);
+  }
+
+  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+
+  function rank(entry, query, words) {
+    if (!words.every(word => entry.textKey.includes(word))) return -1;
+    const weight = kindWeights[entry.kind];
+    if (entry.kind !== 'passage') {
+      if (entry.titleKey === query) return 40 + weight;
+      if (entry.titleKey.startsWith(query)) return 30 + weight;
+      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
+    }
+    if (entry.textKey.includes(query)) return 10 + weight;
+    return weight;
+  }
+
+  function excerpt(text, query) {
+    const key = normalize(text);
+    const exact = key.indexOf(query);
+    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
+    const start = Math.max(0, hit - 34);
+    const end = Math.min(text.length, start + 140);
+    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+
+  function drawNextPage(query) {
+    const end = Math.min(drawn + pageSize, hits.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of hits.slice(drawn, end)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
+      link.href = path + '#' + entry.id;
+      const type = document.createElement('span');
+      type.className = 'result-type';
+      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
+      const title = document.createElement('strong');
+      title.className = 'result-title';
+      title.textContent = entry.title;
+      link.append(type, title);
+      if (entry.text) {
+        const snippet = document.createElement('span');
+        snippet.className = 'result-snippet';
+        snippet.textContent = excerpt(entry.text, query);
+        link.append(snippet);
+      }
+      row.append(link);
+      fragment.append(row);
+    }
+    searchResults.append(fragment);
+    drawn = end;
+    showMore.hidden = drawn === hits.length;
+    searchStatus.textContent = hits.length
+      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
+      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+  }
+
+  function renderSearch() {
+    const query = normalize(searchInput.value);
+    if (lastQuery === query) return;
+    searchResults.replaceChildren();
+    showMore.hidden = true;
+    drawn = 0;
+    if (query.length < 2) {
+      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      searchStatus.textContent = searchError
+        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
+        : 'Načítavam vyhľadávanie…';
+      return;
+    }
+    lastQuery = query;
+    const words = query.split(' ');
+    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
+      .filter(hit => hit.rank >= 0)
+      .sort((a, b) => b.rank - a.rank);
+    drawNextPage(query);
+  }
+
+  function updateSearchViewport() {
+    const viewport = window.visualViewport;
+    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
+  }
+
+  searchButton.hidden = false;
+  searchButton.addEventListener('click', () => {
+    mobileContents.open = false;
+    updateSearchViewport();
+    dialog.showModal();
+    searchInput.focus();
+    searchInput.select();
+    loadSearch();
+    renderSearch();
+  });
+  window.visualViewport?.addEventListener('resize', updateSearchViewport);
+  searchInput.addEventListener('input', () => {
+    lastQuery = undefined;
+    renderSearch();
+  });
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      searchResults.querySelector('a')?.click();
+    }
+  });
+  showMore.addEventListener('click', () => {
+    const previouslyDrawn = drawn;
+    drawNextPage(lastQuery);
+    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+})();
+  </script>
+</body>
+</html>

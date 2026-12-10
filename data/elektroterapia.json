@@ -1,0 +1,752 @@
+{
+  "id": "elektroterapia",
+  "title": "Elektroterapia",
+  "lessons": [
+    {
+      "id": "p5013",
+      "title": "Definícia elektroterapie a jej rozdelenie",
+      "shortTitle": "Definícia elektroterapie a jej rozdelenie",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p5014",
+          "kind": "text",
+          "paragraphs": [
+            "História elektroterapie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "História elektroterapie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5015",
+          "kind": "text",
+          "items": [
+            "najstaršia zachovaná správa o využívaní elektrického výboja: starý Egypt (cca 2500 p.n.l.),",
+            "používal sa vo forme výboja morskej ryby Raje elektrickej, pri ochrnutí končatín (periférnych parézach),",
+            "koncom 18. a začiatkom 19. storočia Galvani a Volta prvý raz opísali dráždenie nervovosvalového preparátu galvanickým (jednosmerným) prúdom,",
+            "obdobie posledných rokov prichádza moderná elektroterapia vplyvom rozvoja elektrotechniky."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5019",
+          "kind": "text",
+          "paragraphs": [
+            "Elektroterapia je metóda fyzikálnej terapie, pri ktorej sa uplatňujú ako fyzikálne podnety elektrické prúdy/impulzy.",
+            "Využitie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Elektroterapia",
+                "bold": true
+              },
+              {
+                "text": " je metóda fyzikálnej terapie, pri ktorej sa uplatňujú ako fyzikálne podnety elektrické prúdy/impulzy."
+              }
+            ],
+            [
+              {
+                "text": "Využitie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5021",
+          "kind": "text",
+          "items": [
+            "udržiavanie a podpora zdravia (prevencia ochorenia),",
+            "diagnostike a liečbe ochorení a patologických stavov,",
+            "obnovovanie stratených funkcií a schopností (prinavrátenie zdravia)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5024",
+          "kind": "text",
+          "paragraphs": [
+            "Účinok elektrického prúdu na tkanivá závisí od typu prúdu a môže byť elektrochemický, tepelný a dráždivý. Závisí od prietoku prúdu jednotlivými tkanivami (koža, tuk, svaly) a od smeru, ktorým prechádza.",
+            "Účinky – analgetický, myorelaxačný, antiedematózny, trofotropný. Ďalšie účinky sú viazané na hyperémiu (prekrvenie tkaniva).",
+            "Elektrický prúd v tele dráždi"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinok",
+                "bold": true
+              },
+              {
+                "text": " elektrického prúdu na tkanivá závisí od typu prúdu a môže byť "
+              },
+              {
+                "text": "elektrochemický, tepelný ",
+                "italic": true
+              },
+              {
+                "text": "a "
+              },
+              {
+                "text": "dráždivý. Z",
+                "italic": true
+              },
+              {
+                "text": "ávisí od prietoku prúdu jednotlivými tkanivami (koža, tuk, svaly) a od smeru, ktorým prechádza."
+              }
+            ],
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "– analgetický, myorelaxačný, antiedematózny, trofotropný. Ďalšie účinky sú viazané na hyperémiu (prekrvenie tkaniva)."
+              }
+            ],
+            [
+              {
+                "text": "Elektrický prúd v tele dráždi",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5027",
+          "kind": "text",
+          "items": [
+            "silné nervové vlákna, ktoré môžu regulovať otvorenie „vrátok“, ktorá prepúšťa bolestivé vzruchy do centrálnej nervovej sústavy,",
+            "tenké vlákna a ovplyvňuje tvorbu endorfínov, ktoré majú význam pre subjektívne vnímanie bolesti. Tým môže byť bolesť potlačená."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5029",
+          "kind": "text",
+          "paragraphs": [
+            "Elektroterapia funguje spôsobom, že použitím špecifických druhov prúdu, frekvencie, amlitúdy a šírky impulzov podporuje chod fyziologických procesov v tkanivách, rozkladá bolesť, ovplyvňuje krvný obeh a látkovú výmenu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5030",
+      "title": "Fyzikálna podstata elektroterapie",
+      "shortTitle": "Fyzikálna podstata elektroterapie",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p5031",
+          "kind": "text",
+          "paragraphs": [
+            "Elektrický náboj"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Elektrický náboj",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5032",
+          "kind": "text",
+          "items": [
+            "záporný, ak je daný absolútnym prebytkom elektrónov,",
+            "kladný, ak obsahuje nedostatok elektrónov,",
+            "súhlasné náboje sa odpudzujú a nesúhlasné sa priťahujú,",
+            "látky s nedostatkom elektrónov sa prejavujú ako kladne nabité a s prebytkom energie ako záporne nabité,",
+            "jednotka: coulomb (C)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5037",
+          "kind": "text",
+          "paragraphs": [
+            "Elektrický prúd"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Elektrický prúd",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5038",
+          "kind": "text",
+          "items": [
+            "usporiadaný pohyb elektrického náboja (elektrónov),",
+            "smer pohybu sa stanovil dohodou ako smer kladných nosičov náboja,",
+            "jednotka: ampér (A),",
+            "v elektroterapii: miliampér (mA) a mikroampér (μA),",
+            "Herz (Hz) – táto jednotka vyjadruje počet kmitov za sekundu v elektrickom obvode."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5043",
+          "kind": "text",
+          "paragraphs": [
+            "Základné princípy aplikácie elektroterapie",
+            "Procedúry predpisuje lekár, kde predpis obsahuje údaje pacienta, diagnózu, presný názov procedúry, aplikačnú techniku, dávkovanie, intenzitu, dĺžku pôsobenia procedúry.",
+            "Aplikovať ju môže lekár, fyzioterapeut, sestra s rozdielovou skúškou z predmetu fyzikálna terapia. Pracovisko musí spĺňať predpísané hygienické, bezpečnostné a technické normy a bezpečnostné predpisy.",
+            "Indikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Základné princípy aplikácie elektroterapie",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5047",
+          "kind": "text",
+          "items": [
+            "nervové/svalové bolesti, reumatizmus mäkkých častí, choroby kĺbov (liečba skolióz),",
+            "vertebrogénne bolestivé syndrómy, bolesti hlavy, migréna, neuralgie,",
+            "zvýšené/znížené svalové napätie, stavy zvýšenia/zníženia dráždivosti motorických nervov,",
+            "polyneuritídy, chabé obrny, poúrazové stavy,",
+            "degeneratívne a chronické zápalové ochorenia pohybovopodporného systému,",
+            "zhoršená výživu a obranyschopnosť organizmu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5053",
+          "kind": "text",
+          "paragraphs": [
+            "Kontraindikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5054",
+          "kind": "text",
+          "items": [
+            "nestanovená diagnóza, poruchy citlivosti, väčšie defekty kože po úrazoch,",
+            "implantované kovové elektródy, metastické procesy, gravidita,",
+            "čerstvé kožné infekcie v mieste priloženia, akútne ochorenia s teplotou,",
+            "pokročilé stavy chorôb srdcovocievneho systému – srdcové zlyhane,",
+            "choroby, pri ktorých je pacient ohrozený embóliou."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5060",
+      "title": "Druhy elektrických prúdov",
+      "shortTitle": "Druhy elektrických prúdov",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p5061",
+          "kind": "text",
+          "paragraphs": [
+            "Druhy elektroterapie podľa spôsobu aplikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Druhy elektroterapie podľa spôsobu aplikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5062",
+          "kind": "text",
+          "items": [
+            "kontaktná elektroterapia – elektrický prúd sa do tela privádza pomocou elektród,",
+            "bezkontaktnú elektroterapia – elektrický prúd sa privádza vo forme elektromagnetického poľa bez vodivého kontaktu s kožou,."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5064",
+          "kind": "text",
+          "paragraphs": [
+            "Elektroterapia podľa frekvencie použitého prúdu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Elektroterapia podľa frekvencie použitého prúdu",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5065",
+          "kind": "text",
+          "items": [
+            "elektroterapia galvanickým prúdom: bez frekvencie (f = 0),",
+            "nízkofrekvenčnými prúdmi: frekvencia = 0 – 1 000 Hz,",
+            "strednofrekvenčnými prúdmi: frekvencia = 1 001 – 100 000 Hz,",
+            "vysokofrekvenčnými prúdmi: frekvencia = nad 100 000 Hz,",
+            "elektrická mechanoterapia: ultrazvuk (USG)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5070",
+      "title": "Terapia galvanickým prúdom",
+      "shortTitle": "Terapia galvanickým prúdom",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p5071",
+          "kind": "text",
+          "paragraphs": [
+            "Galvanoterapia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Galvanoterapia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5072",
+          "kind": "text",
+          "items": [
+            "kontinuálny jednosmerný prúd (f = 0),",
+            "používajú sa kontaktné elektródy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5074",
+          "kind": "text",
+          "paragraphs": [
+            "Aplikácia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": " "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5075",
+          "kind": "text",
+          "items": [
+            "hĺbková galvanizácia,",
+            "končatinový galvanický kúpeľ,",
+            "elektroliečebná vaňa,",
+            "ionoforéza (kombinácia účinkov elektrického prúdu a aplikovaného liečiva)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5079",
+          "kind": "text",
+          "paragraphs": [
+            "Nízkofrekvenčná terapia – prúdy s f = 0 – 1 000 Hz, používajú sa kontaktné elektródy.",
+            "Prúdy – impulzné, striedavé a zmiešané.",
+            "Aplikácia – impulzoterapeutické procedúry, diadynamické procedúry, TENS (Transkutánna elektro neuro-stimulácia).",
+            "Strednofrekvenčná terapia – prúdy s f = 1 001 – 100 000 Hz, používajú sa kontaktné elektródy.",
+            "Aplikácia – modulovaná/nemodulovaná a bipolárna/tetrapolárna.",
+            "Vysokofrekvenčná terapia – prúdy s f nad 100 000 Hz, bez kontaktu s elektódami.",
+            "Aplikácia – diatermia, krátkovlnná, ultrakrátkovlnná, mikrtovlnná."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nízkofrekvenčná terapia",
+                "bold": true
+              },
+              {
+                "text": " – prúdy s f = 0 – 1 000 Hz, používajú sa kontaktné elektródy."
+              }
+            ],
+            [
+              {
+                "text": "Prúdy ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "impulzné, striedavé ",
+                "italic": true
+              },
+              {
+                "text": "a "
+              },
+              {
+                "text": "zmiešané.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": " – impulzoterapeutické procedúry, diadynamické procedúry, TENS (Transkutánna elektro neuro-stimulácia)."
+              }
+            ],
+            [
+              {
+                "text": "Strednofrekvenčná terapia",
+                "bold": true
+              },
+              {
+                "text": " – prúdy s f = 1 001 – 100 000 Hz, používajú sa kontaktné elektródy."
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "modulovaná/nemodulovaná a bipolárna/tetrapolárna."
+              }
+            ],
+            [
+              {
+                "text": "Vysokofrekvenčná terapia",
+                "bold": true
+              },
+              {
+                "text": " – prúdy s f nad 100 000 Hz, bez kontaktu s elektódami."
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": " – diatermia, krátkovlnná, ultrakrátkovlnná, mikrtovlnná."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5086",
+      "title": "Ultrazvuková terapia",
+      "shortTitle": "Ultrazvuková terapia",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p5087",
+          "kind": "text",
+          "paragraphs": [
+            "Premena elektrickej energie vysokofrekvenčného prúdu na mechanickú a tepelnú energiu vytvára ultrazvukovú energiu.",
+            "Aplikácia: kontaktnou elektródou."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": ": kontaktnou elektródou."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5089",
+      "title": "Magnetoterapia",
+      "shortTitle": "Magnetoterapia",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p5090",
+          "kind": "text",
+          "paragraphs": [
+            "Pri magnetoterapii sa yyužívajú biologické účinky magnetickej zložky elektromagnetického poľa.",
+            "Aplikácia: bezkontaktná."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": ": bezkontaktná."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5092",
+      "title": "Aplikačné techniky elektroterapeutických procedúr",
+      "shortTitle": "Aplikačné techniky elektroterapeutických procedúr",
+      "level": 2,
+      "number": 7,
+      "blocks": []
+    }
+  ]
+}

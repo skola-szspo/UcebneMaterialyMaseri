@@ -1,0 +1,1174 @@
+{
+  "p215": [
+    {
+      "id": "1",
+      "question": "Na akom princípe je založená mechanoterapia?",
+      "answer": "Využíva mechanickú energiu a pôsobenie statických a dynamických síl na ľudský organizmus na makroskopickej alebo mikroskopickej úrovni."
+    },
+    {
+      "id": "2",
+      "question": "Kto určuje formu, druh a trvanie mechanoterapie a aké formy uvádza učivo?",
+      "answer": "Určuje ich lekár. Učivo uvádza ručnú a prístrojovú mechanoterapiu a ultrasonoterapiu."
+    },
+    {
+      "id": "3",
+      "question": "Uveď tri príklady využitia mechanickej energie v terapii.",
+      "answer": "Medzi príklady patria trakcia, kompresná terapia, vákuová a vákuum kompresívna terapia, ultrasonoterapia a terapia rázovou vlnou."
+    }
+  ],
+  "p233": [
+    {
+      "id": "1",
+      "question": "Ktoré príklady indikácií mechanoterapie uvádza učivo?",
+      "answer": "Skrátenie mäkkých tkanív, stuhnutosť kĺbov, zhoršená pohyblivosť pacienta pri blokádach a telesné alebo duševné napätie."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré horúčkové, kožné a zápalové stavy uvádza text medzi kontraindikáciami?",
+      "answer": "Horúčkovité stavy, hnisavé a plesňové ochorenia kože a akútne zápalové ochorenia."
+    }
+  ],
+  "p245": [
+    {
+      "id": "1",
+      "question": "Čím sa vyznačuje vákuová terapia a ktoré vrstvy tkaniva ovplyvňuje?",
+      "answer": "Využíva regulovaný podtlak. Podľa intenzity vákua sa vťahuje koža, podkožie a povrchové fascie, pri reflexných zmenách aj hlbšie vrstvy, napríklad svaly."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré prejavy sa podľa učiva môžu vyskytnúť po aplikácii vákuovej terapie?",
+      "answer": "Začervenanie, hematómy a lokalizovaný opuch."
+    }
+  ],
+  "p254": [
+    {
+      "id": "1",
+      "question": "Ktorý fyzikálny princíp využíva vákuum kompresívna terapia?",
+      "answer": "V aplikačnom valci sa strieda pretlak a podtlak. Terapia je na rozhraní elektroterapie a mechanoterapie."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré účinky vákuum kompresívnej terapie uvádza text pri krvnom a lymfatickom obehu?",
+      "answer": "Zlepšuje prekrvenie končatín a odtok lymfy a obnovuje krvné zásobenie."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré žilové kontraindikácie uvádza učivo?",
+      "answer": "Žilové trombózy a žilové embólie."
+    }
+  ],
+  "p273": [
+    {
+      "id": "1",
+      "question": "Aký podnet využíva terapia rázovou vlnou a ktoré tri účinky sa uvádzajú?",
+      "answer": "Využíva mechanickú tlakovú (šokovú) vlnu. Účinky sú fyzikálny, biologický (metabolický) a analgetický."
+    },
+    {
+      "id": "2",
+      "question": "Ako text rozlišuje možnosti aplikácie rázovej vlny?",
+      "answer": "Na plošné, priestorovo ohraničené a bodové."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré stavy súvisiace s krvou uvádza učivo medzi kontraindikáciami rázovej vlny?",
+      "answer": "Poruchy zrážania krvi, užívanie antikoagulantov a trombózu."
+    }
+  ],
+  "p298": [
+    {
+      "id": "1",
+      "question": "Aký je rozdiel medzi extenziou a trakciou podľa miesta pôsobenia ťahu?",
+      "answer": "Extenzia je centrifugálny ťah v osi končatiny. Trakcia je centrifugálny ťah chrbtice alebo koreňového kĺbu."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa delia trakcie podľa zdroja sily a podľa priebehu?",
+      "answer": "Podľa zdroja sily sú prístrojové a manuálne, podľa priebehu kontinuálne alebo intermitentné."
+    },
+    {
+      "id": "3",
+      "question": "Čo znamená pozitívny trakčný test v zozname kontraindikácií?",
+      "answer": "Znamená zhoršenie problémov a patrí medzi kontraindikácie uvedené v texte."
+    }
+  ],
+  "p314": [
+    {
+      "id": "1",
+      "question": "Čo znamená polohovanie a aké druhy učivo rozlišuje?",
+      "answer": "Ide o uloženie chorého alebo časti jeho tela do optimálnej polohy. Druhy sú antalgické (úľavové), preventívne, korekčné a redresné."
+    },
+    {
+      "id": "2",
+      "question": "Kto ordinuje a kto vykonáva terapeutické polohovanie?",
+      "answer": "Procedúru ordinuje lekár a vykonáva ju fyzioterapeut."
+    }
+  ],
+  "p318": [
+    {
+      "id": "1",
+      "question": "Aká premena energie je základom terapie ultrazvukom?",
+      "answer": "Elektrická energia vysokofrekvenčného prúdu sa premieňa na energiu ultrazvuku, ktorá má mechanický a tepelný účinok."
+    },
+    {
+      "id": "2",
+      "question": "Ktorými účinkami sa podľa textu vysvetľuje pôsobenie ultrazvuku v tkanivách?",
+      "answer": "Mikromasážou tkanív, termickým efektom a hyperémiou."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré dve formy aplikácie uvádza učivo a kto terapiu vykonáva?",
+      "answer": "Priamu a subakválnu aplikáciu. Terapiu aplikuje fyzioterapeut. Pri indikáciách je potrebný lekársky predpis."
+    }
+  ],
+  "p354": [
+    {
+      "id": "1",
+      "question": "Aké podnety sa využívajú pri masáži a čím sa aplikujú pri manuálnej masáži?",
+      "answer": "Mechanické podnety, ktoré sa pri manuálnej masáži aplikujú rukami na povrch tela."
+    },
+    {
+      "id": "2",
+      "question": "Aké miesto má podľa zdroja liečebná masáž v starostlivosti a kto ju vykonáva?",
+      "answer": "Má byť súčasťou komplexnej liečby. V praxi ju vykonávajú maséri podľa technických a metodických zásad."
+    }
+  ],
+  "p357": [
+    {
+      "id": "1",
+      "question": "Ako rozdeľujeme masáž podľa spôsobu aplikácie a ako podľa rozsahu?",
+      "answer": "Podľa spôsobu aplikácie na manuálnu, prístrojovú a kombinovanú. Podľa rozsahu na lokálnu a celkovú."
+    },
+    {
+      "id": "2",
+      "question": "Aké druhy manuálnej masáže učivo rozlišuje podľa liečebných účinkov?",
+      "answer": "Klasickú masáž, reflexnú masáž a manuálnu lymfodrenáž."
+    },
+    {
+      "id": "3",
+      "question": "V čom sa líši miesto zásahu pri reflexnej masáži od primárneho postihnutia?",
+      "answer": "Reflexná masáž sa aplikuje na povrchu tela v miestach druhotných reflexných zmien. Miestom zásahu nie je primárne postihnuté tkanivo ani vnútorný orgán."
+    },
+    {
+      "id": "4",
+      "question": "Aký charakter majú hmaty manuálnej lymfodrenáže?",
+      "answer": "Vykonávajú sa na koži a v podkoží. Majú kruhový a špirálový charakter a pomalú frekvenciu."
+    }
+  ],
+  "p402": [
+    {
+      "id": "1",
+      "question": "Čím sa líšia priame a nepriame účinky liečebnej masáže?",
+      "answer": "Priame vyvolávajú fyzikálne a biochemické zmeny v tkanivách. Nepriame sú sprostredkované nervovým a endokrinným systémom."
+    },
+    {
+      "id": "2",
+      "question": "Uveď príklady priamych účinkov liečebnej masáže.",
+      "answer": "Zvýšené prekrvenie, lepšie vstrebávanie edémov, výpotkov a krvných výronov, zlepšenie toku lymfy alebo zmena svalového tonusu podľa zvolených hmatov."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré zmeny uvádza text pri celkových účinkoch masáže?",
+      "answer": "Dráždenie nervových zakončení a vznik biologicky aktívnych látok, zmenu vegetatívnej rovnováhy a látkovej premeny a zmenu činnosti žliaz s vnútornou sekréciou."
+    }
+  ],
+  "p427": [
+    {
+      "id": "1",
+      "question": "Čo je klasická masáž a na ktoré tkanivá pôsobia jej hmaty?",
+      "answer": "Sústava masážnych hmatov na tele pacienta. Masér ich vykonáva na koži, podkožných fasciách a svaloch."
+    },
+    {
+      "id": "2",
+      "question": "Čo sa mení pri prechode zo vzostupnej na zostupnú celkovú masáž?",
+      "answer": "Mení sa poradie jednotlivých zostáv. Smery jednotlivých hmatov zostávajú rovnaké."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré znaky sa uvádzajú pri upokojujúcej klasickej masáži?",
+      "answer": "Nízka intenzita a pomalé tempo, pravidelné opakovanie hmatov, obmedzenie agresívnejších úkonov tepania a dlhšie trvanie masáže."
+    }
+  ],
+  "p438": [
+    {
+      "id": "1",
+      "question": "Čo pri klasickej masáži ordinuje lekár?",
+      "answer": "Aplikačnú techniku, dávkovanie, intenzitu a dĺžku masáže."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré okolnosti učivo uvádza pri dávkovaní masáže?",
+      "answer": "Celkovú reakciu pacienta a stav podráždenia organizmu, telesnú stavbu, vek, pohlavie, zamestnanie, prejavy a zmeny tkanív a štádium i dĺžku ochorenia."
+    },
+    {
+      "id": "3",
+      "question": "Čo je potrebné sledovať počas masáže a po jej skončení?",
+      "answer": "Reakcie a subjektívne pocity pacienta."
+    }
+  ],
+  "p453": [
+    {
+      "id": "1",
+      "question": "Aký je základný smer masážnych hmatov pri klasickej masáži a čo podporuje?",
+      "answer": "Dostredivý, smerom k srdcu. Podporuje krvný obeh a tok lymfy."
+    },
+    {
+      "id": "2",
+      "question": "Aké dva základné smery hmatov uvádza učivo pri masáži chrbta?",
+      "answer": "Pozdĺžny vedie popri chrbtici pozdĺž svalov. Priečny vedie naprieč chrbticou v smere rebier."
+    },
+    {
+      "id": "3",
+      "question": "Čo určuje základný smer masáže tváre?",
+      "answer": "Priebeh a tvar mimických svalov."
+    }
+  ],
+  "p480": [
+    {
+      "id": "1",
+      "question": "Ktoré zostavy uvádza prehľad pre končatiny a koleno?",
+      "answer": "Dolná končatina spredu, dolná končatina zozadu, koleno a horná končatina."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré zostavy sú v prehľade určené pre trup, hlavu a šiju?",
+      "answer": "Chrbát, krížová oblasť, brucho, hrudník, šija a plecia, tvár a hlava."
+    }
+  ],
+  "p492": [
+    {
+      "id": "1",
+      "question": "V akom poradí na seba nadväzujú skupiny hmatov pri klasickej masáži?",
+      "answer": "Trenie, vytieranie a roztieranie, hnetenie, tepanie a chvenie."
+    },
+    {
+      "id": "2",
+      "question": "Prečo je trenie úvodným hmatom a kedy sa môže zopakovať medzi ostatnými hmatmi?",
+      "answer": "Tkanivo prekrví a zahreje a slúži na nanesenie masážneho prostriedku. Možno ho zopakovať, ak treba prostriedok naniesť znova."
+    },
+    {
+      "id": "3",
+      "question": "Kedy sa pri celkovej masáži zaraďujú zostavy hlavy, tváre a hrudníka?",
+      "answer": "Vtedy, keď sú osobitne uvedené v predpise."
+    }
+  ],
+  "p499": [
+    {
+      "id": "1",
+      "question": "Čo sa zaznamenáva do dokumentácie po klasickej masáži?",
+      "answer": "Priebeh masáže, jej účinky a subjektívne pocity pacienta po aplikácii."
+    },
+    {
+      "id": "2",
+      "question": "Čo má masér skontrolovať pred aplikáciou a koho informuje o nežiaducich reakciách?",
+      "answer": "Posúdi stav kože, podkožia a svalstva. O nežiaducich reakciách informuje lekára."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré pravidlá platia pre ruky maséra?",
+      "answer": "Ruky majú byť teplé, umyté pred každou masážou aj po nej, s krátkymi nechtami, bez ozdôb a so zdravou, nenarušenou pokožkou."
+    }
+  ],
+  "p525": [
+    {
+      "id": "1",
+      "question": "Aký je všeobecný účel masážnych prostriedkov?",
+      "answer": "Uľahčujú pohyb rúk po tele a masáž urýchľujú a zjemňujú."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré druhy špeciálnych masážnych prostriedkov rozlišuje učivo podľa účinku?",
+      "answer": "Zahrievajúce, prekrvujúce a dráždiace, ochladzujúce, uvoľňujúce a protibolestivé, ochranné (izolačné)."
+    },
+    {
+      "id": "3",
+      "question": "Aké nevýhody sa uvádzajú pri mastných masážnych prostriedkoch, najmä vazelínach a minerálnych olejoch?",
+      "answer": "Výrazne priľnú ku koži, môžu upchávať kožné póry a ťažko sa zmývajú."
+    }
+  ],
+  "p544": [
+    {
+      "id": "1",
+      "question": "Čím sa líši asepsa od antisepsy?",
+      "answer": "Asepsa bráni prístupu alebo zaneseniu choroboplodných mikroorganizmov do otvorených rán alebo obnažených telových dutín. Antisepsa je ich zámerné, cielené ničenie v prostredí, na pokožke alebo predmetoch."
+    },
+    {
+      "id": "2",
+      "question": "Aké štyri etapy dekontaminácie uvádza text?",
+      "answer": "Mechanická očista, preddezinfekčná etapa, dezinfekcia a sterilizácia."
+    },
+    {
+      "id": "3",
+      "question": "Čím sa podľa textu líši použitie otvoreného a uzavretého germicídneho žiariča?",
+      "answer": "Pri priamom pôsobení otvoreným žiaričom nesmú byť prítomní ľudia. Uzavretý žiarič pôsobí nepriamo a môže sa používať za prítomnosti ľudí."
+    }
+  ],
+  "p555": [
+    {
+      "id": "1",
+      "question": "Ktoré hlavné skupiny stavov uvádza prehľad medzi indikáciami klasickej masáže?",
+      "answer": "Ochorenia pohybového, nervového a tráviaceho systému, ochorenia dýchacích ciest, stavy po úrazoch a operáciách, dlhodobé znehybnenie, svalovú únavu a rekonvalescenciu."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré všeobecné kontraindikácie klasickej masáže uvádza učivo?",
+      "answer": "Akútne horúčkové a infekčné ochorenia, celkovú telesnú slabosť, hnisavé a plesňové ochorenia kože, iné infekcie kože, pokročilú artériosklerózu, osteoporózu, krvácavé stavy, akútne zápalové ochorenia a zlyhávanie životne dôležitých funkcií."
+    },
+    {
+      "id": "3",
+      "question": "Na čo treba podľa textu dbať pri masáži v rekonvalescencii po fyzickom vyčerpaní?",
+      "answer": "Masáž má byť opatrná a treba rešpektovať subjektívne pocity pacienta."
+    }
+  ],
+  "p599": [
+    {
+      "id": "1",
+      "question": "Ako sa líši trenie od vytierania?",
+      "answer": "Trenie pôsobí plošne a povrchovo, prekrvuje a mechanicky predhrieva kožu. Vytieranie sa vykonáva silnejším tlakom, pôsobí hlbšie a zasahuje svaly, šľachy a medzikostné a medzisvalové priestory."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré štruktúry pôsobením tlaku zasahuje roztieranie?",
+      "answer": "Podkožné tkanivo, svaly, šľachy a ich úpony, kĺby a kĺbové puzdrá."
+    },
+    {
+      "id": "3",
+      "question": "Na ktoré tkanivá sa zameriava hnetenie a čo ovplyvňuje voľbu spôsobu?",
+      "answer": "Na hlbšie uložené podkožie a svaly. Spôsob závisí od veľkosti a tvaru masírovanej časti tela."
+    },
+    {
+      "id": "4",
+      "question": "Ako učivo charakterizuje tepanie a kedy ho vynecháva?",
+      "answer": "Tepanie je rytmický nárazový výkon, ktorý má hlavne na svaly tonizačný účinok. Vynecháva sa pri bolestivých stavoch a pri upokojujúcej masáži."
+    },
+    {
+      "id": "5",
+      "question": "Čím sa vyznačuje chvenie a aké príklady uvádza učivo?",
+      "answer": "Masírované miesto sa rozochvieva krátkymi, rýchlo opakovanými pohybmi. Text uvádza chvenie dlaňou, štipkou, vidličkou, otriasanie a natriasanie či prehadzovanie brušnej steny."
+    }
+  ],
+  "p686": [
+    {
+      "id": "1",
+      "question": "Ako sa športová masáž vzťahuje ku klasickej masáži?",
+      "answer": "Je druhom klasickej masáže prispôsobeným športovcom a osobám podávajúcim náročné fyzické výkony. Využíva všetky jej základné hmaty."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré fázy športového zaťaženia sa spájajú so športovou masážou?",
+      "answer": "Aplikuje sa pred záťažou, počas záťaže a po záťaži, keď sa zameriava na regeneráciu síl."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré špecifické kontraindikácie športovej masáže uvádza text?",
+      "answer": "Vyčerpanie alebo dehydratáciu bezprostredne po výkone, bolestivý stav bez predchádzajúceho lekárskeho vyšetrenia a podanie liekov, ktoré maskujú bolesť."
+    }
+  ],
+  "p717": [
+    {
+      "id": "1",
+      "question": "Aké štyri druhy športovej masáže rozlišuje učivo podľa vzťahu k zaťaženiu?",
+      "answer": "Prípravnú (tréningovú), odstraňujúcu únavu, obnovujúcu výkon a masáž pri doliečovaní."
+    },
+    {
+      "id": "2",
+      "question": "Kedy sa používa masáž obnovujúca výkon a kedy masáž pri doliečovaní?",
+      "answer": "Obnovujúca sa aplikuje v prestávkach neskončených výkonov. Doliečovacia sa používa u športovcov po úraze a riadi ju lekár, prípadne fyzioterapeut."
+    },
+    {
+      "id": "3",
+      "question": "Aké typy prípravnej masáže uvádza text podľa účinku?",
+      "answer": "Zahrievaciu, dráždivú a tlmivú upokojujúcu."
+    }
+  ],
+  "p775": [
+    {
+      "id": "1",
+      "question": "Ako sa v športovej zostave líši poloha pri masáži dolnej končatiny spredu a zozadu?",
+      "answer": "Spredu pacient leží na chrbte s mierne ohnutými, podloženými kolenami a pätami opretými o lavicu. Pri zadnej zostave leží na bruchu s nohami cez okraj lavice."
+    },
+    {
+      "id": "2",
+      "question": "V akej polohe je pacient pri zostave chrbta a šije a pri zostave horných končatín?",
+      "answer": "Pri chrbte a šiji leží na bruchu s hornými končatinami voľne pozdĺž tela. Pri horných končatinách sedí na otáčavej stoličke alebo masážnej lavici."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré tri časti hornej končatiny nasledujú v prehľade zostavy po ošetrení ruky?",
+      "answer": "Predlaktie, rameno a plece s ramenným kĺbom."
+    }
+  ],
+  "p885": [
+    {
+      "id": "1",
+      "question": "Čo je automasáž a aké ciele pri nej učivo uvádza?",
+      "answer": "Je to sebamasáž, ktorú pacient alebo športovec vykonáva sám na sebe podľa odporúčania odborníka. Má odstrániť lokálnu únavu, znížiť bolestivosť a zregenerovať sily."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa v možnostiach automasáže líši hlava od horných končatín?",
+      "answer": "Hlava sa môže masírovať obidvoma rukami. Pri automasáži horných končatín sa používa len jedna ruka."
+    }
+  ],
+  "p897": [
+    {
+      "id": "1",
+      "question": "Ktorý nález na dolných končatinách je podľa učiva kontraindikáciou ich automasáže?",
+      "answer": "Prítomné varixy, teda kŕčové žily."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré svaly učivo spája so stuhnutím pri automasáži šije a pliec?",
+      "answer": "Strednú a hornú časť trapézového svalu (m. trapezius) a zdvíhač lopatky (m. levator scapulae)."
+    }
+  ],
+  "p937": [
+    {
+      "id": "1",
+      "question": "V akej polohe je pacient pri zostave prednej strany dolnej končatiny?",
+      "answer": "Leží na chrbte. Obnažená je iba masírovaná končatina, ktorá môže byť mierne pokrčená a podložená valcom alebo polvalcom."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré štyri kontraindikácie uvádza táto zostava?",
+      "answer": "Varixy, kožné ochorenia, artériosklerózu a celkovú vychudnutosť (kachexiu)."
+    },
+    {
+      "id": "3",
+      "question": "Kde stojí masér pri zostave prednej strany dolnej končatiny?",
+      "answer": "Pri masírovanej končatine v úrovni dolnej tretiny predkolenia."
+    }
+  ],
+  "p1067": [
+    {
+      "id": "1",
+      "question": "Ako je uložený pacient pri zostave zadnej strany dolnej končatiny?",
+      "answer": "Leží na bruchu, horné končatiny má pozdĺž tela a nohy prevísajú cez okraj stola. Obnažená je iba masírovaná končatina."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré poruchy trofiky kože uvádza učivo medzi špecifickými kontraindikáciami?",
+      "answer": "Výrazné poruchy trofiky kože pri poruchách prekrvenia alebo po rádioterapii."
+    }
+  ],
+  "p1189": [
+    {
+      "id": "1",
+      "question": "Kde stojí masér pri zostave kolena?",
+      "answer": "Pri masírovanej končatine v úrovni masírovaného kĺbu."
+    },
+    {
+      "id": "2",
+      "question": "Aký účel má podľa učiva úvodné vytretie oblasti nad kolenom?",
+      "answer": "Uvoľniť krvné a lymfatické cesty a zlepšiť odtok krvi a lymfy."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré opuchy a pooperačné stavy sú v zozname kontraindikácií?",
+      "answer": "Výrazné opuchy (lymfedém a flebedém) a akútne pooperačné stavy, napríklad pri totálnej endoprotéze kolenného kĺbu."
+    }
+  ],
+  "p1207": [
+    {
+      "id": "1",
+      "question": "Ako sú pri zostave chrbta uložené horné končatiny a nohy pacienta?",
+      "answer": "Pacient leží na bruchu, horné končatiny má pozdĺž tela a nohy prevísajú cez okraj masážnej lavice."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa líši pozdĺžny a priečny smer hmatov na chrbte?",
+      "answer": "Pozdĺžny smer vedie popri chrbtici pozdĺž svalov. Priečny vedie naprieč chrbticou v smere rebier."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré zlomeniny uvádza učivo ako kontraindikácie zostavy chrbta?",
+      "answer": "Zlomeniny rebier alebo stavcov."
+    }
+  ],
+  "p1323": [
+    {
+      "id": "1",
+      "question": "Aký anatomický rozsah uvádza učivo pri zostave krížovej oblasti?",
+      "answer": "Od siedmeho hrudného stavca (Th7) po veľké trochantery."
+    },
+    {
+      "id": "2",
+      "question": "Ktorý vertebrogénny syndróm sa uvádza v indikáciách tejto zostavy?",
+      "answer": "Lumboischiadický syndróm (LIS)."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré kožné miesta učivo prikazuje vynechať?",
+      "answer": "Výrazné materské znamienka a miesta s porušením kožného krytu, napríklad čerstvé jazvy a vyrážky."
+    }
+  ],
+  "p1348": [
+    {
+      "id": "1",
+      "question": "Ako sú pri zostave brucha uložené končatiny a aký účel má podloženie dolných končatín?",
+      "answer": "Dolné končatiny sú pokrčené v kolenách a môžu byť podložené, aby sa uvoľnili svaly brušnej steny. Horné končatiny sú voľne pozdĺž tela."
+    },
+    {
+      "id": "2",
+      "question": "Ako má podľa učiva masér reagovať, ak pacient počas masáže brucha pociťuje ťažkosti?",
+      "answer": "Sleduje pocity pacienta a pri ťažkostiach masáž preruší."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré orgány text uvádza ako príklady zväčšených orgánov medzi kontraindikáciami?",
+      "answer": "Najmä pečeň a slezinu."
+    }
+  ],
+  "p1441": [
+    {
+      "id": "1",
+      "question": "Ktoré dve polohy pacienta uvádza zostava hornej končatiny?",
+      "answer": "Ľah na chrbte a sed."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa mení poloha maséra medzi zostavou v ľahu a v sede?",
+      "answer": "Pri ľahu stojí na strane masírovanej končatiny. Pri sede sedí po boku pacienta."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré kontraindikácie zostavy hornej končatiny uvádza učivo?",
+      "answer": "Otvorené rany, akútne stavy, kachexiu, osteoporózu a edém hornej končatiny."
+    }
+  ],
+  "p1552": [
+    {
+      "id": "1",
+      "question": "Ako má pacient sedieť pri zostave šije a pliec?",
+      "answer": "Sedí na stoličke alebo masážnej lavici, hlavu má mierne predklonenú, horné končatiny uvoľnené a ruky položené na stehnách."
+    },
+    {
+      "id": "2",
+      "question": "Kde stojí masér a kde začína hmaty pri zostave šije a pliec?",
+      "answer": "Stojí za masírovaným a hmaty začína od okraja vlasatej časti hlavy pod obidvoma ušnicami."
+    }
+  ],
+  "p1623": [
+    {
+      "id": "1",
+      "question": "Kedy sa do celkovej masáže zaraďuje hrudník?",
+      "answer": "Keď je masáž hrudníka uvedená v predpise."
+    },
+    {
+      "id": "2",
+      "question": "Aké osobitné obmedzenia uvádza zostava hrudníka pre deti a pre tepanie?",
+      "answer": "U detí majú byť hmaty jemnejšie. Z tepania sa uvádza iba bubnovanie prstami."
+    },
+    {
+      "id": "3",
+      "question": "Ako učivo vysvetľuje súvis medzi emfyzémom a dýchavičnosťou?",
+      "answer": "Poškodené pľúcne komôrky sa spájajú, zmenšuje sa plocha na výmenu plynov a výsledkom je dýchavičnosť."
+    }
+  ],
+  "p1680": [
+    {
+      "id": "1",
+      "question": "Ako sa pacient pripraví na masáž tváre?",
+      "answer": "Má sa uvoľniť svalstvo tváre. Pred masážou si pacient odstráni náušnice, piercingy, make-up, kontaktné šošovky a okuliare."
+    },
+    {
+      "id": "2",
+      "question": "Ktorým základným smerom vedú hmaty masáže tváre?",
+      "answer": "Od stredu tváre do strán, na sánky a k ušniciam."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré kontraindikácie zostavy tváre uvádza učivo?",
+      "answer": "Výrazné akné, ekzémy, zápalový proces a lupienku."
+    }
+  ],
+  "p1725": [
+    {
+      "id": "1",
+      "question": "Kedy sa zostava hlavy vykonáva v rámci celkovej masáže a v akej polohe je pacient?",
+      "answer": "Zostava sa vykonáva len na predpis. Pacient sedí na stoličke."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré skupiny hmatov text pri zostave hlavy vynecháva?",
+      "answer": "Trenie, vytieranie a roztieranie."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré dva protichodné stavy krvného tlaku sa uvádzajú medzi kontraindikáciami?",
+      "answer": "Vysoký aj nízky krvný tlak."
+    }
+  ],
+  "p1754": [
+    {
+      "id": "1",
+      "question": "Ktoré dva spôsoby použitia lávových kameňov rozlišuje učivo?",
+      "answer": "Termoterapiu lávovými kameňmi a masáž lávovými kameňmi."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré tepelné vlastnosti kameňov sa využívajú pri termoterapii?",
+      "answer": "Schopnosť teplo absorbovať, udržiavať a postupne odovzdávať."
+    },
+    {
+      "id": "3",
+      "question": "Ako sa líšia malé a veľké kamene v udržaní teploty a voľbe svalových skupín?",
+      "answer": "Malé kamene rýchlejšie chladnú a používajú sa na malé svalové skupiny. Veľké dobre udržujú teplotu a používajú sa na veľké svalové skupiny."
+    }
+  ],
+  "p1783": [
+    {
+      "id": "1",
+      "question": "Ktoré subjektívne a objektívne informácie sa v texte zisťujú pred aplikáciou?",
+      "answer": "Subjektívne pocity, lokalizácia a typ bolesti a pohybové obmedzenia. Objektívne sa klient vyšetrí pohľadom a pohmatom."
+    },
+    {
+      "id": "2",
+      "question": "Čo má masér počas aplikácie sledovať a ako má s klientom komunikovať?",
+      "answer": "Má priebežne komunikovať a sledovať subjektívne pocity a reakcie klienta."
+    },
+    {
+      "id": "3",
+      "question": "Prečo učivo venuje zvýšenú pozornosť pacientom s diabetom a starším klientom?",
+      "answer": "Upozorňuje na zmenenú citlivosť. Pri starších klientoch uvádza aj riziko kolapsových stavov pri veľkých teplotných rozdieloch."
+    }
+  ],
+  "p1825": [
+    {
+      "id": "1",
+      "question": "Ako text rozlišuje priame a nepriame účinky masáže lávovými kameňmi?",
+      "answer": "Priame vyvolávajú fyzikálne a biochemické zmeny v tkanivách. Nepriame sa sprostredkúvajú nervovým a endokrinným systémom."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré príklady priamych účinkov učivo uvádza?",
+      "answer": "Zvýšené prekrvenie, lepšie vstrebávanie edémov, výpotkov a krvných výronov, zlepšenie toku lymfy a zmeny svalového tonusu."
+    }
+  ],
+  "p1845": [
+    {
+      "id": "1",
+      "question": "Ktoré skupiny kontraindikácií odlišuje kapitola o lávových kameňoch?",
+      "answer": "Celkové a lokálne kontraindikácie."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré kožné a cievne nálezy uvádza kapitola ako príklady lokálnych kontraindikácií?",
+      "answer": "Napríklad miestne hnisavé ochorenia kože, pásový opar, herpes, miesta po popálenine či poleptaní, varixy, miesta zápalu žíl a vred predkolenia."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré akútne ochorenia uvádza text medzi celkovými kontraindikáciami?",
+      "answer": "Akútne zápalové, infekčné a horúčkovité ochorenia."
+    }
+  ],
+  "p1867": [
+    {
+      "id": "1",
+      "question": "Pre ktoré časti tela uvádza učivo zostavy masáže lávovými kameňmi?",
+      "answer": "Pre chrbát, šiju a plecia, hornú končatinu, dolnú končatinu spredu a zozadu, tvár a hlavu."
+    },
+    {
+      "id": "2",
+      "question": "Na čo má masér dbať pri hygiene rúk a kontakte s pacientom?",
+      "answer": "Na hygienu rúk pred masážou aj po nej. Odloží prstene, hodinky a náramky, ostáva v kontakte s pacientom, neodbieha a netelefonuje."
+    },
+    {
+      "id": "3",
+      "question": "Aké základné vybavenie má podľa učiva miestnosť na masáž lávovými kameňmi?",
+      "answer": "Masážny stôl, dve masážne stoličky, umývadlo s teplou a studenou vodou a skrinku na bielizeň."
+    }
+  ],
+  "p2038": [
+    {
+      "id": "1",
+      "question": "Ktorý jav spôsobuje prisatie banky na pokožku?",
+      "answer": "Podtlak v banke. Učivo opisuje jeho vznik ochladením nahriateho vzduchu."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré miesta a tradície spája text s históriou bankovania?",
+      "answer": "Spomína Babylon, Egypt, gréckeho lekára Hippokrata a tradičnú čínsku medicínu, v ktorej sa používali bambusové banky."
+    }
+  ],
+  "p2048": [
+    {
+      "id": "1",
+      "question": "Na ktoré oblasti sa zameriava prehľad lokálnych účinkov bankovania?",
+      "answer": "Na kožu, svaly a kĺby."
+    },
+    {
+      "id": "2",
+      "question": "Ako text vysvetľuje lokálny pocit tepla po bankovaní?",
+      "answer": "Spája ho so zvýšeným prietokom krvi svalmi a s lokálnou hypertermiou v koži a svaloch."
+    }
+  ],
+  "p2074": [
+    {
+      "id": "1",
+      "question": "Ktoré druhy baniek rozlišuje učivo podľa materiálu a vyhotovenia?",
+      "answer": "Sklenené, bambusové, plastové s pumpou, so stlačiteľným gumeným balónikom a gumené alebo silikónové."
+    },
+    {
+      "id": "2",
+      "question": "Čo je rozhodujúce pri segmentálnej terapii a aký podnet uvádza učivo pri terapii preladením?",
+      "answer": "Pri segmentálnej terapii je rozhodujúce miesto priloženia banky. Pri terapii preladením sú podnetom extravazáty, teda tekutiny vystupujúce z krvných ciev."
+    }
+  ],
+  "p2099": [
+    {
+      "id": "1",
+      "question": "Ktoré pomenovania používa učivo pre suché, mokré a pohyblivé bankovanie?",
+      "answer": "Suché označuje ako nekrvavé, mokré ako krvavé a pohyblivé ako bankovú masáž."
+    },
+    {
+      "id": "2",
+      "question": "Aký rozdiel v sfarbení uvádza text pri slabom a strednom bankovaní?",
+      "answer": "Pri slabom nevzniká začervenanie, pri strednom sa uvádza až fialové sfarbenie."
+    }
+  ],
+  "p2133": [
+    {
+      "id": "1",
+      "question": "Ktoré príklady ochorení pohybového aparátu uvádza text medzi indikáciami bankovania?",
+      "answer": "Reumatické ochorenia, napríklad artrózu a artritídu, a ochorenia chrbtice, napríklad spondylitídu, spondylózu a lumbago."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré osobitné kontraindikácie uvádza text pri mokrom bankovaní?",
+      "answer": "Hemofíliu či krvácavosť, anemické stavy, menštruáciu a srdcovú nedostatočnosť."
+    }
+  ],
+  "p2148": [
+    {
+      "id": "1",
+      "question": "Kde sa reflexná masáž aplikuje vo vzťahu k primárnemu postihnutiu?",
+      "answer": "Na povrchu tela v miestach druhotných reflexných zmien. Nezasahuje priamo primárne postihnuté tkanivo ani vnútorný orgán."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré tri základné techniky reflexnej masáže uvádza učivo?",
+      "answer": "Väzivovú, segmentovú a periostovú."
+    },
+    {
+      "id": "3",
+      "question": "Čo označil H. Head za maximálne body?",
+      "answer": "Miesta s najväčšou kožnou citlivosťou pri ochoreniach vnútorných orgánov. Text ich spája s Headovými zónami."
+    }
+  ],
+  "p2168": [
+    {
+      "id": "1",
+      "question": "Čím sa odlišujú exteroreceptory od interoreceptorov?",
+      "answer": "Exteroreceptory zachytávajú podnety z vonkajšieho prostredia, interoreceptory z vnútorného prostredia."
+    },
+    {
+      "id": "2",
+      "question": "Vymenuj časti reflexného oblúka v poradí od podnetu k výkonnému orgánu.",
+      "answer": "Receptor, dostredivá (aferentná) dráha, centrum, odstredivá (eferentná) dráha a efektor."
+    }
+  ],
+  "p2184": [
+    {
+      "id": "1",
+      "question": "Ktoré dve časti tvoria centrálnu nervovú sústavu?",
+      "answer": "Mozog a miecha."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa líši funkcia sympatikovej a parasympatikovej časti?",
+      "answer": "Sympatiková časť sa uplatňuje pri zvýšených nárokoch, napríklad pri útoku alebo úteku. Parasympatiková pri odpočinku a regenerácii."
+    },
+    {
+      "id": "3",
+      "question": "Ktorými koreňmi prechádzajú motorické a ktorými senzitívne vlákna miechových nervov?",
+      "answer": "Motorické vlákna prednými miechovými koreňmi, senzitívne zadnými."
+    }
+  ],
+  "p2213": [
+    {
+      "id": "1",
+      "question": "Ktoré tri zložky tvoria koreňovú oblasť a ku ktorým tkanivám patria?",
+      "answer": "Dermatómy tvoria pásy na povrchu tela, myotómy sú vo svalovine a enterotómy označujú rovnaké koreňové zásobenie vnútorných orgánov."
+    },
+    {
+      "id": "2",
+      "question": "Čím sa líši viscerokutánny prejav od kutiviscerálneho?",
+      "answer": "Viscerokutánny prejav sa prenáša z vnútorného orgánu na kožu. Pri kutiviscerálnom podráždenie povrchu tela vyvolá reakciu vnútorného orgánu."
+    },
+    {
+      "id": "3",
+      "question": "Ako učivo vysvetľuje bolesť pod pravou lopatkou pri ochorení žlčníka?",
+      "answer": "Podráždenie jednej koreňovej oblasti môže vyvolať odpoveď v inej oblasti, keď obe patria do tej istej funkčnej jednotky z hľadiska inervácie."
+    }
+  ],
+  "p2238": [
+    {
+      "id": "1",
+      "question": "Čo ordinuje lekár a akú povahu má jeho predpis pre maséra?",
+      "answer": "Ordinuje aplikačnú techniku, dávkovanie, intenzitu a trvanie. Predpis je pre maséra záväzný."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa líši intenzita v povrchových Headových a hlbších Mackenzieho zónach?",
+      "answer": "V povrchovejších hyperalgických Headových zónach má byť masáž jemnejšia než v hlbších svalových Mackenzieho zónach."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré údaje masér zaznamenáva do dokumentácie?",
+      "answer": "Priebeh masáže, jej účinky a subjektívne pocity pacienta po aplikácii."
+    }
+  ],
+  "p2252": [
+    {
+      "id": "1",
+      "question": "Ako vznikajú presuny reflexov a kedy sa môžu prejaviť?",
+      "answer": "Nesprávne dávkovanie reflexnej masáže môže v dôsledku bipolárneho efektu vyvolať negatívnu odpoveď počas masáže alebo po nej v miestach reflexných zmien."
+    },
+    {
+      "id": "2",
+      "question": "Ktorý autor pomenoval tieto prejavy a aké príklady reakcií uvádza učivo?",
+      "answer": "Gläser. Učivo uvádza napríklad bolesť hlavy, závrat, pocit úzkosti až mdlobu."
+    }
+  ],
+  "p2260": [
+    {
+      "id": "1",
+      "question": "Čím sa líši aspekcia od palpácie pred reflexnou masážou?",
+      "answer": "Aspekcia je vyšetrenie pohľadom, pri ktorom sa hodnotia viditeľné zmeny. Palpácia je vyšetrenie pohmatom, pri ktorom sa hľadajú reflexné zmeny v podkoží, svalovine a na perioste."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré vlastnosti reflexnej zmeny sa hodnotia pri palpácii?",
+      "answer": "Druh, rozsah, lokalizácia a intenzita bolesti."
+    }
+  ],
+  "p2283": [
+    {
+      "id": "1",
+      "question": "Ktoré typy ochorení vnútorných orgánov uvádza všeobecné vymedzenie indikácií?",
+      "answer": "Funkčné a chronické ochorenia, pri ktorých sa nachádzajú typické reflexné zmeny v charakteristických oblastiach."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa líšia absolútne a relatívne kontraindikácie v texte?",
+      "answer": "K absolútnym patria napríklad horúčkové stavy, infekčné ochorenia, nádory a akútne zápaly. Relatívne závisia od stavu a štádia ochorenia a môžu si vyžiadať vynechanie zostavy alebo niektorých hmatov."
+    },
+    {
+      "id": "3",
+      "question": "Ktorá zostava sa podľa zoznamu relatívnych kontraindikácií vynecháva pri gravidite a menštruácii?",
+      "answer": "Panvová zostava."
+    }
+  ],
+  "p2311": [
+    {
+      "id": "1",
+      "question": "Pri akom náleze sa využíva väzivová technika a na ktoré zakončenia pôsobí?",
+      "answer": "Pri reflexných zmenách v podkožnom väzive. Dráždi nervové zakončenia v kožnom tkanive a väzive."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa prejavuje väzivová zóna pri posudzovaní pohyblivosti tkanív?",
+      "answer": "Zaniká posunlivosť povrchových vrstiev. Koža je fixovaná k podkožnému väzivu a podkožie k fascii."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré dve techniky sa podľa učiva môžu použiť samostatne alebo spolu?",
+      "answer": "Plytká väzivová technika a technika trením."
+    }
+  ],
+  "p2318": [
+    {
+      "id": "1",
+      "question": "Ako text odlišuje typicky ohraničený pocit reznutia od tupého tlaku?",
+      "answer": "Pocit reznutia sa dá dobre lokalizovať a po ukončení hmatu ustúpi. Tupý tlak je neurčitý, nedá sa presne lokalizovať a učivo ho označuje za nežiaduci."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa líšia krátkodobé iritácie od chybných reakcií? Uveď príklady.",
+      "answer": "Krátkodobá iritácia sa môže prejaviť pocitom škrabnutia alebo svrbenia. Chybné reakcie trvajú dlhšie alebo sa objavia približne jednu až dve hodiny po masáži, napríklad ako tupý tlak alebo pocit ťažkých nôh."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré príklady kožných reakcií uvádza text pri zvýšenom tkanivovom napätí?",
+      "answer": "Dermografizmus, sčervenanie (rubra) a vyblednutie (elevata). V reumatickom tkanive sa môže objaviť drobné krvácanie."
+    }
+  ],
+  "p2335": [
+    {
+      "id": "1",
+      "question": "Odkiaľ vedie úvodný postup na dorzálnej strane trupu?",
+      "answer": "Začína od sakrálnych segmentov a pokračuje kraniálnym smerom."
+    },
+    {
+      "id": "2",
+      "question": "Ako za sebou nasleduje spracovanie koreňových a periférnych častí segmentov?",
+      "answer": "Najprv sa spracuje koreňová oblasť segmentov, potom ich periférnejšie časti."
+    },
+    {
+      "id": "3",
+      "question": "Ktorá kontraindikácia sa v prehľade výslovne viaže na malú a veľkú zostavu?",
+      "answer": "Gravidita."
+    }
+  ],
+  "p2344": [
+    {
+      "id": "1",
+      "question": "Na čo slúži plytká väzivová technika pri vymiznutí pohyblivosti hlbších väzivových vrstiev?",
+      "answer": "Na uvoľnenie napätia. Učivo ju uvádza najmä u obéznych ľudí."
+    },
+    {
+      "id": "2",
+      "question": "Koľko základných hmatov a koľko nasadení tvorí zostavu?",
+      "answer": "Jeden základný hmat a päť nasadení."
+    },
+    {
+      "id": "3",
+      "question": "Prečo učivo upozorňuje na silné stláčanie pri základnom hmate?",
+      "answer": "Hmat nemá pôsobiť ako štípanie a pri silnom stláčaní môžu vzniknúť modriny."
+    }
+  ],
+  "p2380": [
+    {
+      "id": "1",
+      "question": "Na ktoré tri tkanivové vrstvy môže pôsobiť technika trením?",
+      "answer": "Na kožu, podkožie a fascie."
+    },
+    {
+      "id": "2",
+      "question": "Podľa čoho učivo rozlišuje dlhé, krátke, priamočiare a oblúkovité hmaty? Uveď príklady.",
+      "answer": "Podľa rozsahu a dráhy hmatu. Diagnostický hmat je dlhý, stromčekový krátky, hmat po okraji lopatky priamočiary a trenie medzirebrových priestorov oblúkovité."
+    }
+  ],
+  "p2401": [
+    {
+      "id": "1",
+      "question": "Medzi ktorými vrstvami má vzniknúť posun pri kožnej a podkožnej technike?",
+      "answer": "Pri kožnej technike medzi kožou a podkožným väzivom. Pri podkožnej technike medzi podkožným väzivom a svalovou fasciou."
+    },
+    {
+      "id": "2",
+      "question": "Kde sa používa fasciálna technika a prečo sa podľa učiva vykonáva pomaly?",
+      "answer": "Na okrajoch dobre hmatateľných svalov. Pomalé vykonávanie má zabrániť obrannému stiahnutiu svalov."
+    }
+  ],
+  "p2406": [
+    {
+      "id": "1",
+      "question": "V ktorých oblastiach sú reflexné zmeny pri malej a pri veľkej zostave?",
+      "answer": "Pri malej v driekovej a krížovej oblasti. Pri veľkej tiež v dolnej hrudníkovej oblasti."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré tri úkony majú malá a veľká zostava na začiatku spoločné?",
+      "answer": "Masáž v krížovej oblasti, diagnostický hmat a hmaty v panvovej oblasti."
+    },
+    {
+      "id": "3",
+      "question": "Ktorým hmatom sa končia malá aj veľká zostava?",
+      "answer": "Plošným trením, ktoré text označuje ako vyrovnávací hmat."
+    }
+  ],
+  "p2509": [
+    {
+      "id": "1",
+      "question": "Kde sa nachádzajú reflexné zmeny pri indikácii väzivovej zostavy pre chrbát?",
+      "answer": "V koži a podkožnom väzive hornej hrudníkovej oblasti a v oblasti lopatiek."
+    },
+    {
+      "id": "2",
+      "question": "Kedy môže zostava pre chrbát nadväzovať na veľkú zostavu a čím začína samostatne?",
+      "answer": "Nadviazanie závisí od miesta reflexných zmien. Samostatná chrbtová zostava začína diagnostickým hmatom."
+    }
+  ],
+  "p2558": [
+    {
+      "id": "1",
+      "question": "Ktoré štyri hmaty obsahuje prehľad zostavy šije a krku?",
+      "answer": "Lúčovitý hmat, diagnostický hmat, stromčekový hmat a priečny hmat."
+    },
+    {
+      "id": "2",
+      "question": "Ktorý hmat v zostave šije a krku učivo označuje ako slniečko?",
+      "answer": "Lúčovitý hmat."
+    }
+  ],
+  "p2616": [
+    {
+      "id": "1",
+      "question": "Čo je periost a ktorú časť kosti nepokrýva?",
+      "answer": "Periost, čiže okostica, je väzivová blana bohato zásobená cievami a nervami. Nepokrýva kĺbové plochy s vrstvičkou chrupky."
+    },
+    {
+      "id": "2",
+      "question": "Čím sa vyznačuje tlak pri periostovej technike?",
+      "answer": "Je bodový a aplikuje sa rytmicky."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré tri časti kosti uvádza učivo?",
+      "answer": "Okosticu, kostné tkanivo a kostnú dreň."
+    }
+  ],
+  "p2625": [
+    {
+      "id": "1",
+      "question": "Aký miestny účinok má podľa učiva periostová technika?",
+      "answer": "Zlepšenie výživy periostu a okolitého kostného tkaniva."
+    },
+    {
+      "id": "2",
+      "question": "Na ktoré orgány sa vzťahuje vzdialený účinok v opise periostovej techniky?",
+      "answer": "Na orgány s rovnakým nervovým zásobením ako kosť alebo jej časť, ktoré sú s ňou reflexne prepojené."
+    }
+  ],
+  "p2628": [
+    {
+      "id": "1",
+      "question": "Podľa čoho sa prispôsobuje periostová masáž počas aplikácie?",
+      "answer": "Podľa intenzity bolesti, citlivosti pacienta a jeho reakcií."
+    },
+    {
+      "id": "2",
+      "question": "Ktorý prejav pri periostovej technike podľa učiva nesmie vzniknúť?",
+      "answer": "Pri periostovej technike nesmú vzniknúť modriny."
+    }
+  ],
+  "p2636": [
+    {
+      "id": "1",
+      "question": "Má periostová technika určené zostavy a pevné poradie hmatov?",
+      "answer": "Nemá presne určené zostavy, poradie hmatov ani ich postup."
+    },
+    {
+      "id": "2",
+      "question": "Aký vzťah má podľa textu miesto masážneho zásahu k chorému tkanivu alebo orgánu?",
+      "answer": "Inervačne patrí k rovnakému segmentu ako choré tkanivo alebo orgán."
+    }
+  ],
+  "p2646": [
+    {
+      "id": "1",
+      "question": "Ktoré miesta na lebke uvádza prehľad periostovej techniky?",
+      "answer": "Hlávkový výbežok (processus mastoideus), hornú a dolnú šijovú čiaru a kosti nosa."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré orientačné miesta uvádza učivo pri lopatke?",
+      "answer": "Laterálnu časť nadplecka (acromion), laterálnu časť hrebeňa lopatky (spina scapulae) a zobákovitý výbežok (processus coracoideus)."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré miesta zaradené k oblasti kolenného kĺbu text pomenúva?",
+      "answer": "Bočnú a prístrednú hlavicu stehnovej kosti a píšťaly, hlavu ihlice a drsnatinu píšťaly."
+    }
+  ],
+  "p2714": [
+    {
+      "id": "1",
+      "question": "Ako učivo rozlišuje reumatické ochorenia medzi indikáciami a kontraindikáciami periostovej techniky?",
+      "answer": "Chronické reumatické choroby uvádza medzi indikáciami, reumatické choroby v akútnom štádiu medzi kontraindikáciami."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré kostné miesta učivo vylučuje pre pružný podklad?",
+      "answer": "Jabĺčko a kľúčnu kosť, pretože pružia a neposkytujú pevný podklad."
+    },
+    {
+      "id": "3",
+      "question": "Aký problém uvádza text pri kostiach krytých hrubou vrstvou tuku alebo svaloviny?",
+      "answer": "Pri masáži hrozí pomliaždenie tkanív, preto takéto miesta uvádza medzi vylúčenými."
+    }
+  ],
+  "p2736": [
+    {
+      "id": "1",
+      "question": "Aký podnet sa využíva pri reflexnej masáži nohy a aký je jej cieľ podľa učiva?",
+      "answer": "Pôsobenie tlaku rúk. Cieľom je obnoviť telesné funkcie, napríklad poškodené pri operácii."
+    },
+    {
+      "id": "2",
+      "question": "Ktorí lekári sa v historickom prehľade spájajú s tlakom na body chodidla a so systémom tlakových bodov?",
+      "answer": "Wang Wei je spojený s tlakom palcami na bolestivé miesta chodidiel. William Fitzgerald vypracoval systém tlakových bodov."
+    }
+  ],
+  "p2744": [
+    {
+      "id": "1",
+      "question": "Ktoré plochy nohy zahŕňa orientácia na tlakové body?",
+      "answer": "Plantárnu, dorzálnu, vonkajšiu a vnútornú plochu."
+    },
+    {
+      "id": "2",
+      "question": "Ako text rozlišuje miestne a vzdialené účinky masáže nohy?",
+      "answer": "Miestne sa prejavujú na koži, podkoží, svalstve a kostiach. Vzdialené sa podľa učiva prejavujú reflexným pôsobením na orgánoch a systémoch."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré príklady príčin únavy a bolesti nôh sa uvádzajú pri zaťažení a obuvi?",
+      "answer": "Nadmerné a jednostranné zaťaženie, nevhodná obuv a namáhavá práca."
+    }
+  ],
+  "p2776": [
+    {
+      "id": "1",
+      "question": "Ako sa líši smer hmatov na vnútornej a vonkajšej strane nohy?",
+      "answer": "Na vnútornej strane vedie od palca po pätu. Na vonkajšej od malíčka k vonkajšiemu členku."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré tri druhy pohybov uvádza učivo v základnej technike?",
+      "answer": "Prísuvnú špirálu, priamočiary posun a rytmický kruhový pohyb."
+    },
+    {
+      "id": "3",
+      "question": "Ktorým dvom údajom sa podľa učiva prispôsobuje tlak hmatov?",
+      "answer": "Veku a diagnóze pacienta."
+    }
+  ],
+  "p2793": [
+    {
+      "id": "1",
+      "question": "Kto určuje zostavu a dĺžku reflexnej masáže a o čom s ním masér komunikuje?",
+      "answer": "Určuje ich lekár. Masér s ním komunikuje o technike a spôsobe vykonávania masáže."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré okolnosti týkajúce sa pacienta sa uvádzajú pri dávkovaní masáže?",
+      "answer": "Celková reakcia, stav podráždenia organizmu, telesná stavba, vek, pohlavie, zamestnanie, prejavy a zmeny štruktúr, štádium a dĺžka ochorenia."
+    },
+    {
+      "id": "3",
+      "question": "Čo môže podľa učiva nastať pri predávkovaní masáže?",
+      "answer": "Môže sa prejaviť opačný výsledok na výkonnom orgáne. Text upozorňuje aj na možnú poruchu prekrvenia a poškodenie."
+    }
+  ],
+  "p2824": [
+    {
+      "id": "1",
+      "question": "Akú statickú a dynamickú úlohu majú podľa učiva nohy?",
+      "answer": "Sú dôležité pri držaní tela, chôdzi a ostatných pohyboch."
+    },
+    {
+      "id": "2",
+      "question": "V akom poradí sú uvedené oblasti nohy v prehľade aplikácie?",
+      "answer": "Ploska nohy, chrbát nohy, vnútorný okraj plosky a vonkajšia časť chodidla."
+    }
+  ],
+  "p2958": [
+    {
+      "id": "1",
+      "question": "V ktorom štádiu uvádza učivo poúrazové stavy a zlomeniny medzi indikáciami a kedy medzi kontraindikáciami?",
+      "answer": "Stavy po úrazoch a zlomeninách v štádiu hojenia uvádza medzi indikáciami. Akútne úrazy a zlomeniny dolných končatín sú medzi kontraindikáciami."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré kožné a infekčné problémy sú medzi kontraindikáciami reflexnej masáže nohy?",
+      "answer": "Otvorené rany, kožné ochorenia, mykózy, bakteriálne infekcie, infekčné ochorenia a čerstvé pooperačné jazvy."
+    },
+    {
+      "id": "3",
+      "question": "Akú podmienku uvádza učivo pri cukrovke?",
+      "answer": "Postup sa riadi ordináciou lekára."
+    }
+  ]
+}

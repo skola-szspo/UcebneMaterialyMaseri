@@ -1,0 +1,1459 @@
+{
+  "id": "periostova-technika",
+  "title": "Periostová technika reflexnej masáže",
+  "lessons": [
+    {
+      "id": "p2616",
+      "title": "Charakteristika periostovej techniky",
+      "shortTitle": "Charakteristika periostovej techniky",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p2616-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image120.png",
+            "alt": "Obrázok 59 Stavba kosti",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2617",
+          "kind": "text",
+          "paragraphs": [
+            "Aplikácia periostovej techniky vyžaduje dokonalé poznanie kostry a stavby kostí. Kosť sa skladá z okostice, kostného tkaniva, kostnej drene."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aplikácia periostovej techniky"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "vyžaduje dokonalé poznanie kostry a stavby kostí. Kosť sa skladá z "
+              },
+              {
+                "text": "okostice, kostného tkaniva, kostnej drene.",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2618",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 59 Stavba kosti"
+          ]
+        },
+        {
+          "id": "p2619",
+          "kind": "text",
+          "paragraphs": [
+            "Okostica – periost je väzivová blana, bohato zásobená krvnými cievami a nervami. Pokrýva celú kosť (okrem kĺbových plôch s vrstvičkou chrupky).",
+            "Periostová technika je vhodná na masáž kostí a kostných plôch. Vyznačuje sa bodovým, rytmicky aplikovaným tlakom. Pôsobíme dvojakým spôsobom:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Okostica – periost ",
+                "bold": true
+              },
+              {
+                "text": "je "
+              },
+              {
+                "text": "väzivová blana,",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "bohato zásobená krvnými cievami a nervami. Pokrýva celú kosť (okrem kĺbových plôch s vrstvičkou chrupky)."
+              }
+            ],
+            [
+              {
+                "text": "Periostová technika ",
+                "bold": true
+              },
+              {
+                "text": "je vhodná na masáž kostí a kostných plôch. Vyznačuje sa "
+              },
+              {
+                "text": "bodovým, rytmicky aplikovaným tlakom. ",
+                "bold": true
+              },
+              {
+                "text": "Pôsobíme dvojakým spôsobom:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2620-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image121.png",
+            "alt": "Obrázok 60 Periostová technika",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2621",
+          "kind": "text",
+          "items": [
+            "spôsob – proximálnym medzičlánkovým kĺbom 2., 3. prsta,",
+            "spôsob – bruškami 2., 3. prsta – pri väčšom tlaku si pomôžeme vedľajším prstom."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            }
+          ]
+        },
+        {
+          "id": "p2623",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 60 Periostová technika"
+          ]
+        },
+        {
+          "id": "p2623-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image122.png",
+            "alt": "Obrázok 61 Periostová technika bruškami prstov",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2624",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 61 Periostová technika bruškami prstov"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2625",
+      "title": "Účinky a prejavy periostovej techniky",
+      "shortTitle": "Účinky a prejavy periostovej techniky",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p2626",
+          "kind": "text",
+          "paragraphs": [
+            "Miestny – zlepšenie výživy periostu a okolitého kostného tkaniva.",
+            "Vzdialený – ovplyvnenie orgánov s rovnakým nervovým zásobením ako kosť, časť kosti – sú reflexne prepojené."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Miestny ",
+                "bold": true
+              },
+              {
+                "text": "– zlepšenie výživy periostu a okolitého kostného tkaniva."
+              }
+            ],
+            [
+              {
+                "text": "Vzdialený ",
+                "bold": true
+              },
+              {
+                "text": "– ovplyvnenie orgánov s rovnakým nervovým zásobením ako kosť, časť kosti – sú reflexne prepojené."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2628",
+      "title": "Princípy aplikácie periostovej techniky",
+      "shortTitle": "Princípy aplikácie periostovej techniky",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p2629",
+          "kind": "text",
+          "paragraphs": [
+            "Základné princípy aplikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Základné princípy aplikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2630",
+          "kind": "text",
+          "items": [
+            "masáž prispôsobujeme intenzite bolesti a citlivosti pacienta, sledujeme jeho reakcie,",
+            "po masáži vytrieme masírované miesto palcom,",
+            "tlak pôsobiaci na periost je 2 – 15 kg/cm2 – podľa vnímavosti pacienta,",
+            "začína sa miernym tlakom, ten sa stupňuje až na hranicu znesiteľnej bolesti,",
+            "so stúpajúcim tlakom sa robí pomalé krúženie, akoby sme tkanivo rozhŕňali (nie „vŕtali“ do hĺbky),",
+            "nesmú vzniknúť modriny!"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2636",
+      "title": "Masážne hmaty periostovej techniky",
+      "shortTitle": "Masážne hmaty periostovej techniky",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p2637",
+          "kind": "text",
+          "paragraphs": [
+            "Periostová technika reflexnej masáže (PTRM) nemá presne určené zostavy, poradie hmatov a ich postup.",
+            "Poloha pacienta – v ľahu, menej v sede (určuje ju masér podľa potreby), pacient nesmie byť uvoľnený, tlaku kladie odpor (nemal by uhýbať).",
+            "Poloha maséra – stojí tak, aby mohol prenášať váhu celého tela a meniť intenzitu tlaku.",
+            "Pomôcky – stolička s operadlom, lôžko s pevnou podložkou a otvorom na tvár, pevná podložka.",
+            "Trvanie masáže: 2 – 5 minút na jednom mieste, 20 – 30 minút celkovo.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Periostová technika reflexnej masáže",
+                "bold": true
+              },
+              {
+                "text": " (PTRM) nemá presne určené"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "zostavy, poradie hmatov a ich postup."
+              }
+            ],
+            [
+              {
+                "text": "Poloha pacienta ",
+                "bold": true
+              },
+              {
+                "text": "– v ľahu, menej v sede (určuje ju masér podľa potreby), pacient nesmie byť uvoľnený, tlaku kladie odpor (nemal by uhýbať)."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra ",
+                "bold": true
+              },
+              {
+                "text": "– stojí tak, aby mohol prenášať váhu celého tela a meniť intenzitu tlaku."
+              }
+            ],
+            [
+              {
+                "text": "Pomôcky ",
+                "bold": true
+              },
+              {
+                "text": "– stolička s operadlom, lôžko s pevnou podložkou a otvorom na tvár, pevná podložka."
+              }
+            ],
+            [
+              {
+                "text": "Trvanie masáže",
+                "bold": true
+              },
+              {
+                "text": ": "
+              },
+              {
+                "text": "2 – 5 minút ",
+                "bold": true
+              },
+              {
+                "text": "na jednom mieste, "
+              },
+              {
+                "text": "20 – 30 minút ",
+                "bold": true
+              },
+              {
+                "text": "celkovo."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2643",
+          "kind": "text",
+          "items": [
+            "na začiatku tvrdou palpáciou vyhľadáme RZ na perioste,",
+            "masáž aplik. na miesta s najväčšou citlivosťou až bolestivosťou (začneme periférnejšie, posúvame sa do centra),",
+            "miesto masážneho zásahu je miesto, ktoré patrí inervačne k rovnakému segmentu ako choré tkanivo (orgán)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2646",
+      "title": "Miesta aplikácie periostovej techniky",
+      "shortTitle": "Miesta aplikácie periostovej techniky",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p2646-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image123.png",
+            "alt": "Obrázok z časti Miesta aplikácie periostovej techniky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2646-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image124.png",
+            "alt": "Obrázok z časti Miesta aplikácie periostovej techniky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2647",
+          "kind": "text",
+          "paragraphs": [
+            "Lebka (cranium)",
+            "Hlávkový výbežok – Processus mastoideus",
+            "Horná a dolná šijová čiara – Linea nuchae superior, Linea nuchae inferior",
+            "Kosti nosa – Ossa nasalia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Lebka ",
+                "bold": true
+              },
+              {
+                "text": "(cranium)",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Hlávkový výbežok",
+                "bold": true
+              },
+              {
+                "text": " – Processus mastoideus"
+              }
+            ],
+            [
+              {
+                "text": "Horná a dolná šijová čiara",
+                "bold": true
+              },
+              {
+                "text": " – Linea nuchae superior, Linea nuchae inferior"
+              }
+            ],
+            [
+              {
+                "text": "Kosti nosa ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Ossa nasalia"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2651",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 62 Lebka (cranium) – mozgová/tvárová časť"
+          ]
+        },
+        {
+          "id": "p2651-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image125.png",
+            "alt": "Obrázok z časti Miesta aplikácie periostovej techniky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2652",
+          "kind": "text",
+          "paragraphs": [
+            "Stavce (vertebrae)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stavce ",
+                "bold": true
+              },
+              {
+                "text": "(vertebrae)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2653",
+          "kind": "text",
+          "items": [
+            "krčné",
+            "hrudníkové",
+            "driekové",
+            "krížová kosť – Os sacrum",
+            "priečne výbežky – Processus transversus"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2658",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 63 Chrbtica"
+          ]
+        },
+        {
+          "id": "p2659",
+          "kind": "text",
+          "paragraphs": [
+            "Krčné stavce – aplikácia je dosť bolestivá – používame bruško prsta, najlepší prístup je z ventro-laterálnej strany (s odsunutím okrajov m. trapezius), poloha: ľah na bruchu, sed s opretím hlavy (šijové sv. uvoľnené).",
+            "Hrudníkové stavce – masáž robíme medzičlánkovým kĺbom prsta, masírujeme miesto laterálne od tŕňov – miesto v rebrovom uhle, PVS v hornej časti hrudníka odsúvame laterálne a pod úrovňou lopatky smerom k chrbtici.",
+            "Driekové stavce"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Krčné stavce – ",
+                "bold": true
+              },
+              {
+                "text": "aplikácia je dosť bolestivá – používame bruško prsta, najlepší prístup je z ventro-laterálnej strany (s odsunutím okrajov m. trapezius), poloha: ľah na bruchu, sed s opretím hlavy (šijové sv. uvoľnené)."
+              }
+            ],
+            [
+              {
+                "text": "Hrudníkové stavce ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "masáž robíme medzičlánkovým kĺbom prsta, masírujeme miesto laterálne od tŕňov – miesto v rebrovom uhle, PVS v hornej časti hrudníka odsúvame laterálne a pod úrovňou lopatky smerom k chrbtici."
+              }
+            ],
+            [
+              {
+                "text": "Driekové stavce",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2662-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image126.png",
+            "alt": "Obrázok z časti Miesta aplikácie periostovej techniky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2663",
+          "kind": "text",
+          "items": [
+            "používame proximálny medzičlánkový kĺb ukazováka (ruka je v supinácii),",
+            "brucho je podložené tvrdou podložkou,",
+            "vyhľadávame bočné plôšky priečnych výbežkov (najmä L2 – L3)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2666",
+          "kind": "text",
+          "paragraphs": [
+            "Rebrá (Costae)",
+            "VII. rebro – costa VII.",
+            "XII. rebro – costa XII. (masíruje sa rovnako ako lumbálne stavce) Obrázok 64 Rebrá",
+            "Dolná končatina (Membrum inferius)",
+            "Kosti nohy – Ossa pedis",
+            "Klinovitá kosť – Os cuneiforme – vnútorná plocha",
+            "Drsnatina člnkovitej kosti – Tuberositas ossis navicularis",
+            "Päta – Calcaneus – bočné plochy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rebrá ",
+                "bold": true
+              },
+              {
+                "text": "(Costae)",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "VII. rebro ",
+                "bold": true
+              },
+              {
+                "text": "– costa VII."
+              }
+            ],
+            [
+              {
+                "text": "XII. rebro ",
+                "bold": true
+              },
+              {
+                "text": "– costa XII. (masíruje sa rovnako ako lumbálne stavce)   "
+              },
+              {
+                "text": "Obrázok 64 Rebrá",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Dolná končatina ",
+                "bold": true
+              },
+              {
+                "text": "(Membrum inferius)",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Kosti nohy ",
+                "bold": true
+              },
+              {
+                "text": "– Ossa pedis",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Klinovitá kosť ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Os cuneiforme",
+                "italic": true
+              },
+              {
+                "text": " – vnútorná plocha"
+              }
+            ],
+            [
+              {
+                "text": "Drsnatina člnkovitej kosti ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Tuberositas ossis navicularis",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Päta",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "Calcaneus",
+                "italic": true
+              },
+              {
+                "text": " – bočné plochy"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2674",
+          "kind": "text",
+          "paragraphs": [
+            "Vnútorný a vonkajší členok – Malleolus medialis et lateralis",
+            "Kosti predkolenia (Ossa cruris)",
+            "Ihlica – Fibula (pod hlavicou, v dolnej ⅓)",
+            "Píšťala – Tibia (ventro-mediálna časť)",
+            "Kolenný kĺb (Articulatio genus)",
+            "Bočná a prístredná hlavica femuru – Condylus lateralis et medialis femoris",
+            "Bočná a prístredná hlavica píšťaly – Condylus lateralis et medialis tibiae",
+            "Hlava ihlice – Capitulum fibulae"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vnútorný a vonkajší členok ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Malleolus medialis et lateralis",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Kosti predkolenia ",
+                "bold": true
+              },
+              {
+                "text": "(Ossa cruris)",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Ihlica ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Fibula",
+                "italic": true
+              },
+              {
+                "text": " (pod hlavicou, v dolnej ⅓)"
+              }
+            ],
+            [
+              {
+                "text": "Píšťala ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Tibia",
+                "italic": true
+              },
+              {
+                "text": " (ventro-mediálna časť) "
+              }
+            ],
+            [
+              {
+                "text": "Kolenný kĺb ",
+                "bold": true
+              },
+              {
+                "text": "(Articulatio genus)",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Bočná a prístredná hlavica femuru ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Condylus lateralis et medialis femoris",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Bočná a prístredná hlavica píšťaly ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Condylus lateralis et medialis tibiae",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Hlava ihlice",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "Capitulum fibulae",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2682",
+          "kind": "text",
+          "paragraphs": [
+            "Drsnatina píšťaly – Tubrositas tibiae",
+            "Panvová kosť (Os coxae)",
+            "Bedrový hrebeň – Crista iliaca"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Drsnatina píšťaly ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Tubrositas tibiae",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Panvová kosť ",
+                "bold": true
+              },
+              {
+                "text": "(Os coxae)",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Bedrový hrebeň ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Crista iliaca",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2685",
+          "kind": "text",
+          "items": [
+            "jej najdorzálnejšia časť sa masíruje rovnako ako XII. rebro",
+            "masér je otočený čelom k nohám ležiaceho pacienta",
+            "niektoré časti masírujeme iba u chudých pacientov"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2688",
+          "kind": "text",
+          "paragraphs": [
+            "Krížová kosť – Os sacrum"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Krížová kosť ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Os sacrum",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2688-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image127.png",
+            "alt": "Obrázok z časti Miesta aplikácie periostovej techniky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2689",
+          "kind": "text",
+          "items": [
+            "masírujeme všetky dorzálne a laterálne plochy"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2690",
+          "kind": "text",
+          "paragraphs": [
+            "Krížovo-bedrový kĺb – Articulatio sacroiliaca",
+            "Krídlo bedrovej kosti – Ala ossis ilii – nad kĺbovou jamou",
+            "Horné rameno lonovej kosti –Ramus superior ossis pubis",
+            "Horná končatina (Membrum superius)",
+            "Kosti ruky – Ossa manus",
+            "Záprstné kosti 1.-5. prstov z chrbtovej strany – Ossa metacarpi I.-V. dorsalis",
+            "Hrášková kosť – Os pisiforme Obrázok 65 Kosti ruky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Krížovo-bedrový kĺb",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "Articulatio sacroiliaca",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Krídlo bedrovej kosti",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "Ala ossis ilii",
+                "italic": true
+              },
+              {
+                "text": " – nad kĺbovou jamou"
+              }
+            ],
+            [
+              {
+                "text": "Horné rameno lonovej kosti ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": "Ramus superior ossis pubis",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Horná končatina ",
+                "bold": true
+              },
+              {
+                "text": "(Membrum superius",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ")",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Kosti ruky ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Ossa manus",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Záprstné kosti 1.-5. prstov z chrbtovej strany",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "Ossa metacarpi I.-V. dorsalis",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Hrášková kosť ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "Os pisiforme                         ",
+                "italic": true
+              },
+              {
+                "text": "Obrázok 65 Kosti ruky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2697",
+          "kind": "text",
+          "items": [
+            "periartikulárne kostné plochy sa masírujú len pod kĺbovou štrbinou a nad kĺbovou štrbinou"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2698",
+          "kind": "text",
+          "paragraphs": [
+            "Lakťová kosť – Ulnae"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Lakťová kosť",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "Ulnae",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2699",
+          "kind": "text",
+          "items": [
+            "dolný (distálny) koniec ulny",
+            "horný (proximálny) koniec ulny",
+            "lakťová kosť v celom rozsahu",
+            "lakťový výbežok – Olecranon ulnae"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2703",
+          "kind": "text",
+          "paragraphs": [
+            "Vretenná kosť – Radius"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vretenná kosť ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Radius",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2703-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image128.png",
+            "alt": "Obrázok z časti Miesta aplikácie periostovej techniky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2704",
+          "kind": "text",
+          "items": [
+            "distálny koniec vretennej kosti"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2705",
+          "kind": "text",
+          "paragraphs": [
+            "Ramenná kosť – Humerus"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ramenná kosť ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Humerus",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2706",
+          "kind": "text",
+          "items": [
+            "veľký a malý hrboľ ramennej kosti (Tuberculum major et minor)",
+            "v celom rozsahu od nadhlavice po drsnatinu deltového svalu (Tuberositas deltoidea)",
+            "bočná a prístredná nadhlavica (Epicondylus medialis et lateralis)"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2709",
+          "kind": "text",
+          "paragraphs": [
+            "Lopatka – Scapula"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Lopatka",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "Scapula",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2710",
+          "kind": "text",
+          "items": [
+            "nadplecok (Acromion) – laterálna časť",
+            "hrebeň lopatky (Spina scapulae) – laterálna časť",
+            "zobákovitý výbežok (Processus coracoideus)"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2713",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 66 Lopatka (scapula)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2714",
+      "title": "Indikácie a kontraindikácie periostovej techniky",
+      "shortTitle": "Indikácie a kontraindikácie periostovej techniky",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p2715",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2716",
+          "kind": "text",
+          "items": [
+            "chronické reumatické a neurologické choroby,",
+            "ochorenia srdca – aplikácia na ľavej polovici hrudníka; rebrá z dorzálnej, laterálnej a ventrálnej strany; v mieste úponu rebier, mostíka a ľavej lopatky,",
+            "ochorenia dýchacieho systému – aplikácia na stred a okraje sterna; rebrá spredu, zboku a zozadu; lopatky a časti rebier pod lopatkou,",
+            "vredová choroba žalúdka a dvanástnika – aplikácia na rebrách – na dolnej hrane pozdĺž pravého rebrového oblúka; na bočných výbežkoch stavcov; bodovanie na rebrách po stranách chrbtice,",
+            "ochorenia pečene a žlčníka – aplikácia na pravej polovici hrudníka (zadná časť rebier pri chrbtici),",
+            "poúrazové stavy,",
+            "funkčné a organické poškodenia periférnych ciev."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2723",
+          "kind": "text",
+          "paragraphs": [
+            "Kontraindikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2724",
+          "kind": "text",
+          "items": [
+            "akútne zápalové procesy,",
+            "reumatické choroby v akútnom štádiu,",
+            "miesta výstupu nervov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2727",
+          "kind": "text",
+          "paragraphs": [
+            "PTRM sa nerobí na"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "PTRM sa nerobí na",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2728",
+          "kind": "text",
+          "items": [
+            "tŕňových výbežkoch stavcov",
+            "na lebke (okrem linea nuchae, processus mastoideus a os nasale)",
+            "na jabĺčku a na kľúčnej kosti (neposkytujú pevný podklad – pružia)",
+            "na kostiach, ktoré sú kryté vysokou vrstvou tuku / svaloviny (hrozí pomliaždenie tkanív)",
+            "na kostiach, kde sa nedá pôsobiť na zvolené plochy kolmo (hrozí skĺznutie a poškodenie tkaniva)"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
