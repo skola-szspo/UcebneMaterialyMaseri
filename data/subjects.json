@@ -18,7 +18,8 @@
     {
       "id": "rrc",
       "code": "RRC",
-      "catalog": "rrc/catalog.json"
+      "catalog": "rrc/catalog.json",
+      "cover": "assets/source/rrc-image5.png"
     }
   ]
 }
