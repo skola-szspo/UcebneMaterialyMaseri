@@ -21,11 +21,15 @@
     return document.getElementById(hash.slice(1));
   }
 
-  function goTo(target, emphasize = false) {
-    if (target.matches('details')) target.open = true;
+  function focusTarget(target) {
     const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
     anchor.focus({ preventScroll: true });
-    anchor.scrollIntoView({ block: 'start' });
+    return anchor;
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    focusTarget(target).scrollIntoView({ block: 'start' });
     if (emphasize) target.setAttribute('data-found', '');
   }
 
@@ -65,6 +69,8 @@
 
   window.addEventListener('hashchange', openLinkedQuestion);
   openLinkedQuestion();
+  const initialTarget = targetFrom(location.hash);
+  if (initialTarget) focusTarget(initialTarget);
 
   let navigationFrame = null;
   let activeSection = null;
