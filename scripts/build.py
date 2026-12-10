@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from chapter_sections import prepare_section_blocks, render_chapter_sections
-from lesson_presentation import list_item_class, prepare_lessons, render_paragraph
+from lesson_presentation import list_item_class, prepare_lessons, prepare_table_captions, render_paragraph
 from library_pages import (
     breadcrumb, chapter_path, legacy_library_router, legacy_page, library_main, overview_header,
     plans_main, render_book_nav, root_prefix, subject_main, subject_path, subject_years, year_main, year_path,
@@ -175,7 +175,7 @@ def render_block(lesson_id, block, prefix, heading, lesson_title, first_block):
 
     if "table" in block:
         label_id = f"{block_id}-title" if title else block.get("sectionHeadingId", f"{lesson_id}-heading")
-        text.append(render_table(block["table"], label_id))
+        text.append(render_table(block["table"], label_id, table_id=block_id))
 
     if "timeline" in block:
         text.append('<ol class="timeline">')
@@ -410,6 +410,7 @@ def load_book(spec):
     catalog = read_data(spec["catalog"])
     directory = (DATA / spec["catalog"]).resolve().parent
     captions = read_data(spec["figurePresentation"], directory) if spec.get("figurePresentation") else None
+    table_captions = read_data(spec["tablePresentation"], directory) if spec.get("tablePresentation") else {}
     reviews = {}
     for review_file in spec.get("reviews", []):
         reviews.update(read_data(review_file, directory))
@@ -423,6 +424,7 @@ def load_book(spec):
         for number, lesson in enumerate(top, 1):
             lesson["number"] = number
         prepare_lessons(data["lessons"], captions)
+        prepare_table_captions(data["lessons"], table_captions.get(meta["id"], {}))
         if meta["kind"] == "chapter":
             prepare_section_blocks(data["lessons"])
         chapters.append((meta, data))

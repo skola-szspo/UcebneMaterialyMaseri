@@ -2,6 +2,13 @@
 .book-table { table-layout: fixed; overflow-wrap: break-word; }
 .book-table th { inline-size: auto; }
 .book-table-label { display: none; }
+.book-table-caption {
+  padding-block-end: .55rem;
+  text-align: start;
+  color: var(--navy);
+  font-weight: 750;
+}
+.book-table-missing { color: var(--subtle); font-style: italic; }
 .book-table[data-columns="2"] col:first-child { inline-size: 34%; }
 .book-table--study-plan col:nth-child(1) { inline-size: 21%; }
 .book-table--study-plan col:nth-child(2) { inline-size: 13%; }
@@ -13,6 +20,7 @@
 
 @media screen and (max-width: 46rem) {
   .book-table,
+  .book-table caption,
   .book-table thead,
   .book-table tr,
   .book-table th,
@@ -65,4 +73,56 @@
   }
   .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
   .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+
+  .book-table tbody + tbody { margin-block-start: .75rem; }
+  .book-table .book-table-program-pair {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table .book-table-program-pair tr {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+  .book-table .book-table-program-pair tr + tr { border-block-start: 1px solid var(--line); }
+  .book-table .book-table-program-pair th:first-child {
+    padding-block-end: .15rem;
+    background: transparent;
+  }
+  .book-table .book-table-program-pair td {
+    padding-block-start: 0;
+    border-block-start: 0;
+  }
+
+  .book-table .book-table-bibliography { display: block; }
+  .book-table .book-table-bibliography tr {
+    border: 0;
+    background: transparent;
+  }
+  .book-table .book-table-bibliography .book-table-source-heading {
+    border: 1px solid var(--line);
+    border-block-end: 0;
+    border-radius: .48rem .48rem 0 0;
+    background: #e5f1ee;
+  }
+  .book-table .book-table-bibliography tr:last-child {
+    display: flex;
+    flex-direction: column;
+    reading-flow: flex-visual;
+  }
+  .book-table .book-table-bibliography .book-table-source-other,
+  .book-table .book-table-bibliography .book-table-source-main {
+    border: 1px solid var(--line);
+    background: var(--white);
+  }
+  .book-table .book-table-bibliography .book-table-source-other {
+    order: -1;
+    border-radius: 0 0 .48rem .48rem;
+  }
+  .book-table .book-table-bibliography .book-table-source-main {
+    margin-block-start: .75rem;
+    border-radius: .48rem;
+  }
 }

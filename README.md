@@ -22,7 +22,7 @@ Ak potrebujete znova načítať učivo z Wordu, použite `python3 scripts/import
 
 ## Pridanie predmetu
 
-Uložte jeho katalóg a dáta do vlastného podpriečinka v `data/`. Pridajte záznam s jedinečným `id`, skratkou `code` a cestou `catalog` do `data/subjects.json`. Časti `reviews`, `glossary` a `figurePresentation` sú voliteľné. Súbory obsahu sa vyhľadávajú vzhľadom na priečinok katalógu predmetu. Heslá v samostatnom slovníku môžu pôvodnú kapitolu uviesť poľom `chapter_id`. Po zostavení pribudne predmet v knižnici, vlastné stránky ročníkov a jeho obsah vo vyhľadávaní.
+Uložte jeho katalóg a dáta do vlastného podpriečinka v `data/`. Pridajte záznam s jedinečným `id`, skratkou `code` a cestou `catalog` do `data/subjects.json`. Časti `reviews`, `glossary`, `figurePresentation` a `tablePresentation` sú voliteľné. Súbory obsahu sa vyhľadávajú vzhľadom na priečinok katalógu predmetu. Heslá v samostatnom slovníku môžu pôvodnú kapitolu uviesť poľom `chapter_id`. Po zostavení pribudne predmet v knižnici, vlastné stránky ročníkov a jeho obsah vo vyhľadávaní.
 
 ## Použitie v mobilnej aplikácii
 

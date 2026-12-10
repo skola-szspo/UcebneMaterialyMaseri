@@ -1,0 +1,16 @@
+{
+  "uvod": {
+    "odvetvia-druhy-ft": {
+      "caption": "Tabuľka 1 Odvetvia FT podľa použitých podnetov"
+    },
+    "aplikacia-kompetencie": {
+      "caption": "Tabuľka 2 Aplikácia procedúr"
+    }
+  },
+  "mechanoterapia": {
+    "p318-p352-obr1": {
+      "captionFrom": "p318-p353",
+      "alt": "Tabuľka indikácií ultrazvukovej terapie s číslami programov a označeniami priloženia ultrazvukovej hlavice."
+    }
+  }
+}

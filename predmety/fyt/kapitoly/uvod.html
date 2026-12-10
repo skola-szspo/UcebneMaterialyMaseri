@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sk" data-root="../../../" data-page="predmety/fyt/kapitoly/uvod.html" data-view="chapter" data-search-src="../../../vyhladavanie.js?v=46181ccc8d">
+<html lang="sk" data-root="../../../" data-page="predmety/fyt/kapitoly/uvod.html" data-view="chapter" data-search-src="../../../vyhladavanie.js?v=b9fd71d58f">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -19,10 +19,11 @@
   --line: #cbd9d7;
   --focus: #a63d11;
   --header-height: 4.25rem;
+  --topbar-height: calc(var(--header-height) + env(safe-area-inset-top));
   --gutter: clamp(1rem, 3.2vw, 2.5rem);
   --text-width: 46rem;
   font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
-  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+  scroll-padding-top: calc(var(--topbar-height) + 1rem);
 }
 
 *, *::after, *::before { box-sizing: border-box; }
@@ -71,6 +72,7 @@ img { max-width: 100%; }
 }
 .topbar-inner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   min-height: var(--header-height);
@@ -100,7 +102,15 @@ img { max-width: 100%; }
   letter-spacing: .04em;
 }
 .brand span { font-size: .92rem; font-weight: 650; }
-.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.topbar-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  max-width: 100%;
+  margin-inline-start: auto;
+  gap: .5rem;
+}
 .tool-button {
   display: inline-flex;
   align-items: center;
@@ -146,8 +156,8 @@ img { max-width: 100%; }
 .sidebar { min-width: 0; }
 .desktop-nav {
   position: sticky;
-  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
-  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  top: calc(var(--topbar-height) + 1.25rem);
+  max-height: calc(100dvh - var(--topbar-height) - 2.5rem);
   overflow: auto;
   padding: .25rem .25rem 1rem;
 }
@@ -194,8 +204,8 @@ img { max-width: 100%; }
   right: max(.75rem, env(safe-area-inset-right));
   left: max(.75rem, env(safe-area-inset-left));
   max-width: 27rem;
-  max-height: calc(100vh - var(--header-height) - 1rem);
-  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  max-height: calc(100vh - var(--topbar-height) - 1rem);
+  max-height: calc(100dvh - var(--topbar-height) - env(safe-area-inset-bottom) - 1rem);
   margin-left: auto;
   display: flex;
   flex-direction: column;
@@ -329,6 +339,11 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 }
 @media (max-width: 38rem) {
   .glossary dl { grid-template-columns: 1fr; }
+  .topbar-inner {
+    padding-inline: max(min(var(--gutter), 5vw), env(safe-area-inset-left))
+                    max(min(var(--gutter), 5vw), env(safe-area-inset-right));
+  }
+  .topbar-tools .tool-button { padding-inline: min(.8rem, 3vw); }
   table { font-size: .95rem; }
   th, td { padding: .52rem; }
 }
@@ -556,6 +571,13 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 .book-table { table-layout: fixed; overflow-wrap: break-word; }
 .book-table th { inline-size: auto; }
 .book-table-label { display: none; }
+.book-table-caption {
+  padding-block-end: .55rem;
+  text-align: start;
+  color: var(--navy);
+  font-weight: 750;
+}
+.book-table-missing { color: var(--subtle); font-style: italic; }
 .book-table[data-columns="2"] col:first-child { inline-size: 34%; }
 .book-table--study-plan col:nth-child(1) { inline-size: 21%; }
 .book-table--study-plan col:nth-child(2) { inline-size: 13%; }
@@ -567,6 +589,7 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 
 @media screen and (max-width: 46rem) {
   .book-table,
+  .book-table caption,
   .book-table thead,
   .book-table tr,
   .book-table th,
@@ -619,6 +642,58 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
   }
   .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
   .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+
+  .book-table tbody + tbody { margin-block-start: .75rem; }
+  .book-table .book-table-program-pair {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table .book-table-program-pair tr {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+  .book-table .book-table-program-pair tr + tr { border-block-start: 1px solid var(--line); }
+  .book-table .book-table-program-pair th:first-child {
+    padding-block-end: .15rem;
+    background: transparent;
+  }
+  .book-table .book-table-program-pair td {
+    padding-block-start: 0;
+    border-block-start: 0;
+  }
+
+  .book-table .book-table-bibliography { display: block; }
+  .book-table .book-table-bibliography tr {
+    border: 0;
+    background: transparent;
+  }
+  .book-table .book-table-bibliography .book-table-source-heading {
+    border: 1px solid var(--line);
+    border-block-end: 0;
+    border-radius: .48rem .48rem 0 0;
+    background: #e5f1ee;
+  }
+  .book-table .book-table-bibliography tr:last-child {
+    display: flex;
+    flex-direction: column;
+    reading-flow: flex-visual;
+  }
+  .book-table .book-table-bibliography .book-table-source-other,
+  .book-table .book-table-bibliography .book-table-source-main {
+    border: 1px solid var(--line);
+    background: var(--white);
+  }
+  .book-table .book-table-bibliography .book-table-source-other {
+    order: -1;
+    border-radius: 0 0 .48rem .48rem;
+  }
+  .book-table .book-table-bibliography .book-table-source-main {
+    margin-block-start: .75rem;
+    border-radius: .48rem;
+  }
 }
 .block .lesson-label {
   margin: 1.05rem 0 .4rem;
@@ -1013,7 +1088,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-definition" id="odvetvia-druhy-ft">
 <span class="kind-label">Definícia</span>
 <h4 id="odvetvia-druhy-ft-title" data-search-title tabindex="-1">Odvetvia FT podľa použitých podnetov</h4>
-<div class="book-table-wrap"><table class="book-table book-table--standard" role="table" aria-labelledby="odvetvia-druhy-ft-title" data-columns="2"><colgroup><col><col></colgroup><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Názov</th><th role="columnheader" scope="col">Popis</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Mechanoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom)</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Hydroterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba vodou</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Termoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba teplom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Elektroterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba elektrickým prúdom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Fototerapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba svetlom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Balneoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba liečivými vodami a bahnami</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Klimatoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba klimatickými faktormi</td></tr></tbody></table></div>
+<div class="book-table-wrap"><table class="book-table book-table--standard" role="table" data-columns="2"><caption class="book-table-caption">Tabuľka 1 Odvetvia FT podľa použitých podnetov</caption><colgroup><col><col></colgroup><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Názov</th><th role="columnheader" scope="col">Popis</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Mechanoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom)</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Hydroterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba vodou</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Termoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba teplom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Elektroterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba elektrickým prúdom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Fototerapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba svetlom</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Balneoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba liečivými vodami a bahnami</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Názov</span>Klimatoterapia</th><td role="cell"><span class="book-table-label" aria-hidden="true">Popis</span>liečba klimatickými faktormi</td></tr></tbody></table></div>
 </div>
 <div class="block block-text" id="odvetvia-prostriedky-ft">
 <h4 id="odvetvia-prostriedky-ft-title" data-search-title tabindex="-1">Fyzikálne liečebné prostriedky</h4>
@@ -1077,7 +1152,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <div class="block block-role" id="aplikacia-kompetencie">
 <span class="kind-label">Kompetencie a úlohy</span>
 <h4 id="aplikacia-kompetencie-title" data-search-title tabindex="-1">Aplikácia procedúr podľa profesie</h4>
-<div class="book-table-wrap"><table class="book-table book-table--standard" role="table" aria-labelledby="aplikacia-kompetencie-title" data-columns="2"><colgroup><col><col></colgroup><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Profesia</th><th role="columnheader" scope="col">Procedúry FT</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Masér</th><td role="cell"><span class="book-table-label" aria-hidden="true">Procedúry FT</span>Samostatne aplikuje procedúry klasickej masáže, balneoterapie, hydroterapie, termoterapie a fototerapie.<br>Pod vedením fyzioterapeuta vykonáva reflexnú masáž a manuálnu lymfodrenáž.<br>Neaplikuje procedúry elektroterapie.</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Sestra s rozdielovou skúškou z FT</th><td role="cell"><span class="book-table-label" aria-hidden="true">Procedúry FT</span>Aplikuje procedúry termoterapie, hydroterapie, elektroterapie, fototerapie, balneoterapie.</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Fyzioterapeut<br>Lekár s predpísanou špecializáciou</th><td role="cell" class="book-table-empty"></td></tr></tbody></table></div>
+<div class="book-table-wrap"><table class="book-table book-table--standard" role="table" data-columns="2"><caption class="book-table-caption">Tabuľka 2 Aplikácia procedúr</caption><colgroup><col><col></colgroup><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Profesia</th><th role="columnheader" scope="col">Procedúry FT</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Masér</th><td role="cell"><span class="book-table-label" aria-hidden="true">Procedúry FT</span>Samostatne aplikuje procedúry klasickej masáže, balneoterapie, hydroterapie, termoterapie a fototerapie.<br>Pod vedením fyzioterapeuta vykonáva reflexnú masáž a manuálnu lymfodrenáž.<br>Neaplikuje procedúry elektroterapie.</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Sestra s rozdielovou skúškou z FT</th><td role="cell"><span class="book-table-label" aria-hidden="true">Procedúry FT</span>Aplikuje procedúry termoterapie, hydroterapie, elektroterapie, fototerapie, balneoterapie.</td></tr><tr role="row"><th role="rowheader" scope="row"><span class="book-table-label" aria-hidden="true">Profesia</span>Fyzioterapeut<br>Lekár s predpísanou špecializáciou</th><td role="cell"><span class="book-table-label" aria-hidden="true">Procedúry FT</span><span class="book-table-missing">V zdroji nevyplnené</span></td></tr></tbody></table></div>
 </div>
 <div class="block block-definition" id="aplikacia-lege-artis">
 <span class="kind-label">Definícia</span>
@@ -1456,6 +1531,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentTopic);
   }
 
+  function measureTopbar() {
+    document.documentElement.style.setProperty('--topbar-height', topbar.offsetHeight + 'px');
+    scheduleCurrentTopic();
+  }
+
+  measureTopbar();
+  if (typeof ResizeObserver === 'function') new ResizeObserver(measureTopbar).observe(topbar);
   window.addEventListener('hashchange', syncFragment);
   window.addEventListener('scroll', scheduleCurrentTopic, { passive: true });
   window.addEventListener('resize', scheduleCurrentTopic);
