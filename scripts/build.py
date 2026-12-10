@@ -384,10 +384,6 @@ def write_page(template, page, title, main, nav, view, book=None, early_script="
         css += "\n" + template["app_info_css"]
     if view == "library":
         css += "\n" + template["library_shelf_css"]
-    brand = book["code"] if book else "SZŠ"
-    brand_text = "Učebnica" if book else "Učebnice"
-    brand_home = subject_path(book["id"]) if book else "index.html"
-    brand_label = f'{brand} {brand_text} – {book["title"]}' if book else f"{brand} {brand_text} – Knižnica"
     replacements = {
         "ROOT": prefix,
         "PAGE": escape(page),
@@ -395,10 +391,7 @@ def write_page(template, page, title, main, nav, view, book=None, early_script="
         "SUBJECT": escape(book["id"]) if book else "",
         "SEARCH_SRC": prefix + template["search_src"],
         "EARLY_SCRIPT": early_script,
-        "HOME": prefix + brand_home if page != brand_home else "#obsah",
-        "BRAND": escape(brand),
-        "BRAND_TEXT": brand_text,
-        "BRAND_LABEL": escape(brand_label),
+        "HOME": "#obsah" if page == "index.html" else prefix + "index.html",
         "MENU_TEXT": "Obsah" if view == "chapter" else "Menu",
         "TITLE": escape(f'{title} | {book["code"]}' if book else title),
         "CSS": css,
