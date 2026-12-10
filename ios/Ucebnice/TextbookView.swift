@@ -19,6 +19,11 @@ struct TextbookView: UIViewRepresentable {
             injectionTime: .atDocumentStart,
             forMainFrameOnly: true
         ))
+        configuration.userContentController.addUserScript(WKUserScript(
+            source: Self.appPresentationScript,
+            injectionTime: .atDocumentEnd,
+            forMainFrameOnly: true
+        ))
 
         let webView = WKWebView(frame: .zero, configuration: configuration)
         webView.navigationDelegate = context.coordinator
@@ -52,6 +57,26 @@ struct TextbookView: UIViewRepresentable {
             copyWorksheet: url => send({ action: 'copyWorksheet', url }),
             printWorksheet: () => send({ action: 'printWorksheet' }),
           });
+        })();
+        """
+
+    private static let appPresentationScript = """
+        (() => {
+          const page = document.documentElement;
+          const { root, view } = page.dataset;
+          const brand = document.querySelector('.topbar .brand');
+          if (location.protocol !== 'file:' || !root || !brand) return;
+
+          const stylesheet = document.createElement('link');
+          stylesheet.rel = 'stylesheet';
+          stylesheet.href = root + 'assets/ios/textbook.css';
+          document.head.append(stylesheet);
+          page.dataset.appPlatform = 'ios';
+
+          brand.href = view === 'library' ? '#obsah' : root + 'index.html';
+          brand.querySelector('strong').textContent = 'SZŠ';
+          brand.querySelector('span').textContent = 'Knižnica';
+          brand.setAttribute('aria-label', 'SZŠ Knižnica');
         })();
         """
 
