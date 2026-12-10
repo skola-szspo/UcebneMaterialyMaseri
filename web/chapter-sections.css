@@ -1,0 +1,93 @@
+.chapter-section-nav { margin-block: 1.45rem 1.75rem; }
+.chapter-section-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chapter-section-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.8rem;
+  padding: .5rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--white);
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: none;
+}
+.chapter-section-nav a:hover { background: #e4efed; }
+.chapter-section-nav a[aria-current]:not([aria-current="false"]) {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: var(--white);
+}
+
+.chapter-content-section > h2 {
+  margin: 0 0 .75rem;
+  padding-bottom: .6rem;
+  border-bottom: 1px solid var(--line);
+  font-size: clamp(1.5rem, 3.2vw, 2rem);
+}
+.section-related { margin-bottom: .65rem; }
+.chapter-content-section + .chapter-content-section { margin-top: 2.5rem; }
+.chapter-content-section[hidden] + .chapter-content-section { margin-top: 0; }
+.chapter-content-section > h2 + .chapter-topic,
+.chapter-content-section > .chapter-topic-jumps + .chapter-topic {
+  margin-top: 1.25rem;
+  padding-top: 0;
+  border-top: 0;
+}
+.chapter-topic > .lesson-heading > h3 {
+  margin: 0 0 .55rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  font-weight: 500;
+}
+.chapter-topic.sublesson > .lesson-heading { max-width: var(--text-width); }
+.chapter-topic.sublesson > .lesson-heading > h4 {
+  margin: 0 0 .55rem;
+  font-size: 1.17rem;
+}
+.chapter-topic > .lesson-heading .lesson-index { margin-bottom: .18rem; }
+[data-chapter-section] .review { margin-top: .8rem; }
+
+.chapter-topic-jumps {
+  max-width: var(--text-width);
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--white);
+}
+.chapter-topic-jumps > summary {
+  min-height: 2.8rem;
+  padding: .55rem .8rem;
+  color: var(--navy);
+  font-weight: 700;
+}
+.chapter-topic-jumps nav { padding: .25rem .75rem .65rem; }
+.chapter-topic-jumps ul { margin: 0; padding: 0; list-style: none; }
+.chapter-topic-jumps ul ul { margin-inline-start: .65rem; padding-inline-start: .55rem; border-inline-start: 1px solid var(--line); }
+.chapter-topic-jumps a {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 2.8rem;
+  padding: .3rem .28rem;
+  line-height: 1.4;
+}
+.chapter-topic-jumps .lesson-index { display: inline; margin: 0; }
+
+@media (max-width: 34rem) {
+  .chapter-section-nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chapter-section-nav a { padding-inline: .5rem; }
+}
+
+@media print {
+  .chapter-section-nav, .chapter-topic-jumps { display: none; }
+  .chapter-content-section[hidden] { display: block !important; }
+  .chapter-content-section + .chapter-content-section { margin-top: 1.8rem; }
+}

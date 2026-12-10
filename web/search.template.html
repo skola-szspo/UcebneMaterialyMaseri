@@ -7,17 +7,17 @@
       </form>
     </div>
     <label class="sr-only" for="search">Hľadaný výraz</label>
-    <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+    <input type="search" id="search" placeholder="Pojem, téma alebo otázka" autocomplete="off" enterkeyhint="search">
     <fieldset class="search-filters">
       <legend class="sr-only">Filtre vyhľadávania</legend>
+      <label class="search-filter-subject" hidden>Predmet
+        <select id="search-subject" disabled>
+          <option value="">Všetky predmety</option>
+        </select>
+      </label>
       <label class="search-filter-year">Ročník
-        <select id="search-year">
+        <select id="search-year" disabled>
           <option value="">Všetky ročníky</option>
-          <option value="1">1. ročník</option>
-          <option value="2">2. ročník</option>
-          <option value="3">3. ročník</option>
-          <option value="4">4. ročník</option>
-          <option value="0">Podklady a literatúra</option>
         </select>
       </label>
       <label class="search-filter-chapter">Kapitola

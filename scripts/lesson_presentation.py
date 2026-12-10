@@ -1,14 +1,10 @@
 """Present headings and numbered captions from the source without changing the curriculum data."""
 
-import json
 import re
 from collections import defaultdict
 from pathlib import Path
 
 
-CAPTION_IMAGES = json.loads(
-    (Path(__file__).resolve().parents[1] / "data" / "figure-presentation.json").read_text(encoding="utf-8")
-)
 CAPTION = re.compile(r"(?<!\w)Obrázok\s+([0-9]+)(?=\s|$)")
 IMAGE = re.compile(r"^image([0-9]+)[.\-]")
 SOURCE_FIELDS = (
@@ -110,7 +106,7 @@ def trim_caption_runs(runs, prefix, first_number):
     return kept
 
 
-def caption_plan(plain, runs, figures, reserved):
+def caption_plan(plain, runs, figures, reserved, caption_images):
     matches = list(CAPTION.finditer(plain))
     if not matches:
         return None
@@ -122,7 +118,7 @@ def caption_plan(plain, runs, figures, reserved):
     moves = []
     for index, match in enumerate(matches):
         number = match[1]
-        asset_numbers = CAPTION_IMAGES.get(number, [])
+        asset_numbers = caption_images.get(number, [])
         if not asset_numbers or number in reserved or any(not figures.get(asset) for asset in asset_numbers):
             return None
         end = matches[index + 1].start() if index + 1 < len(matches) else len(plain)
@@ -157,7 +153,7 @@ def relocate_caption(lesson_id, move):
     return blocks
 
 
-def move_source_captions(block, lesson_id, figures, reserved, moved):
+def move_source_captions(block, lesson_id, figures, reserved, moved, caption_images):
     relocated = []
     for field, aligned_fields in SOURCE_FIELDS:
         values = block.get(field, [])
@@ -170,7 +166,7 @@ def move_source_captions(block, lesson_id, figures, reserved, moved):
         remaining = []
         for index, original in enumerate(values):
             runs = original_runs[index] if index < len(original_runs) else []
-            plan = caption_plan(original, runs, figures, reserved)
+            plan = caption_plan(original, runs, figures, reserved, caption_images)
             if plan:
                 value, runs, moves = plan
                 for move in moves:
@@ -208,13 +204,13 @@ def mark_following_lists(blocks):
             previous_note = ""
 
 
-def prepare_lessons(lessons):
+def prepare_lessons(lessons, caption_images=None):
     """Move exact source captions to verified figures in transient build data.
 
     Preserves section IDs and old caption/figure fragments through aliases.
     Source JSON and the original teaching text are left intact.
     """
-    figures = figure_locations(lessons)
+    figures = figure_locations(lessons) if caption_images else {}
     if not figures:
         for lesson in lessons:
             mark_following_lists(lesson["blocks"])
@@ -224,7 +220,7 @@ def prepare_lessons(lessons):
     placements = {}
     for lesson in lessons:
         for block in lesson["blocks"]:
-            relocated = move_source_captions(block, lesson["id"], figures, reserved, moved)
+            relocated = move_source_captions(block, lesson["id"], figures, reserved, moved, caption_images)
             if relocated:
                 if not has_content(block):
                     relocated[0].setdefault("presentationAliases", []).append(f'{lesson["id"]}-{block["id"]}')

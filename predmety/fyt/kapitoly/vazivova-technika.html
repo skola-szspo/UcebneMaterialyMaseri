@@ -1,0 +1,2245 @@
+<!doctype html>
+<html lang="sk" data-root="../../../" data-page="predmety/fyt/kapitoly/vazivova-technika.html" data-view="chapter" data-search-src="../../../vyhladavanie.js?v=46181ccc8d">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Digitálne učebnice pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Väzivová technika reflexnej masáže | FYT</title>
+
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.nav-label {
+  margin: .55rem 0 .3rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 2.45rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.chapter-nav a.glossary-link { font-weight: 650; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-contents:not([open]) .mobile-nav { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson-heading { margin: 0 0 1.25rem; }
+.lesson-heading > h2, .lesson-heading > h3, .glossary > h2 { margin: 0 0 .55rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-book { flex: 0 0 auto; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
+.nav-home { font-weight: 750; }
+.chapter-nav .nav-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
+.chapter-nav .nav-years li { margin: 0; }
+.chapter-nav .nav-years a { justify-content: center; padding-inline: .35rem; white-space: nowrap; }
+.nav-local { display: flex; flex-direction: column; min-height: 0; }
+.nav-local .nav-review { flex: 0 0 auto; color: var(--teal); font-weight: 750; }
+.mobile-nav .nav-scroll { overflow: auto; overscroll-behavior: contain; scroll-padding-block: .35rem; }
+.mobile-nav > .nav-book:last-child { padding-bottom: 0; border-bottom: 0; }
+.mobile-nav .nav-years { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mobile-nav .nav-years a { padding-inline: .14rem; font-size: .82rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+@media (max-width: 55rem) and (max-height: 28rem) {
+  .mobile-nav { display: block; overflow: auto; overscroll-behavior: contain; }
+  .mobile-nav .nav-scroll { overflow: visible; }
+}
+
+.chapter-intro { padding: .2rem 0 1rem; border-bottom: 1px solid #9db8b3; }
+.chapter-intro h1 { margin: 0; max-width: 29ch; font-size: clamp(1.95rem, 5vw, 3.25rem); }
+.chapter-intro + .lesson { margin-top: 0; border-top: 0; }
+.chapter-intro .review-jump { margin-top: .55rem; }
+.review-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.8rem;
+  padding: .35rem .7rem;
+  border: 1px solid #a9c5be;
+  border-radius: .4rem;
+  background: #e8f1ef;
+  font-size: .9rem;
+  font-weight: 750;
+}
+.review-count {
+  min-width: 1.4rem;
+  border-radius: .75rem;
+  padding: 0 .3rem;
+  background: var(--white);
+  text-align: center;
+}
+.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson > .lesson-heading > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.block figure { margin-top: .4rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--teal); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid #a76b16;
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media print {
+  .chapter-pager { display: none; }
+}
+[data-view="library"] .layout {
+  display: block;
+  max-width: 62rem;
+}
+[data-view="library"] .sidebar,
+[data-view="library"] .mobile-contents { display: none; }
+[data-view="library"] main { margin-inline: auto; }
+.brand strong { width: auto; min-width: 2.8rem; max-width: 6rem; padding-inline: .5rem; }
+
+.crumbs { margin-bottom: .65rem; }
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .12rem .45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.crumbs li {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.crumbs li + li::before {
+  margin-inline-end: .45rem;
+  color: var(--subtle);
+  content: "/";
+}
+.crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  color: var(--teal);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.library-heading {
+  margin-bottom: 1.4rem;
+  padding-block: .2rem .8rem;
+  border-bottom: 1px solid #9db8b3;
+}
+.library-heading h1 {
+  max-width: 28ch;
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.12;
+  letter-spacing: -.025em;
+}
+.library-kicker {
+  margin-block: 0 .36rem;
+  color: var(--teal);
+  font-size: .92rem;
+  font-weight: 750;
+}
+[data-view="library"] .library-heading {
+  margin-top: .55rem;
+  padding: clamp(1.15rem, 4vw, 2.4rem);
+  border: 0;
+  border-radius: .55rem;
+  background: var(--navy);
+  color: var(--white);
+}
+[data-view="library"] .library-kicker { color: #b9e8db; }
+.library-section + .library-section { margin-top: 1.65rem; }
+.library-section h2 { margin: 0 0 .7rem; font-size: clamp(1.45rem, 4vw, 2rem); }
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .65rem;
+  max-width: var(--text-width);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+[data-view="library"] .library-grid { max-width: none; }
+.library-grid li { min-width: 0; }
+.library-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: .24rem;
+  height: 100%;
+  min-height: 3.7rem;
+  padding: .8rem 1rem;
+  border: 1px solid #bdd0cd;
+  border-left: .28rem solid #48978a;
+  border-radius: .45rem;
+  background: var(--white);
+  color: var(--navy);
+  text-decoration: none;
+}
+.library-card:hover, .year-chapters a:hover { background: #e8f4f0; }
+.library-card-title { font-weight: 750; line-height: 1.35; }
+.library-card-detail { color: var(--subtle); font-size: .9rem; }
+.library-code { color: var(--teal); font-size: .83rem; font-weight: 800; }
+.year-chapters {
+  display: grid;
+  gap: .4rem;
+  max-width: var(--text-width);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.year-chapters a {
+  display: flex;
+  align-items: baseline;
+  gap: .75rem;
+  min-height: 2.8rem;
+  padding: .6rem .8rem;
+  border: 1px solid #bdd0cd;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--navy);
+  line-height: 1.45;
+  text-decoration: none;
+}
+.year-chapter-number {
+  flex: 0 0 1.32rem;
+  color: var(--teal);
+  font-size: .88rem;
+  font-weight: 750;
+}
+.standalone-glossary { margin-top: 1rem; padding-top: 0; border-top: 0; }
+.chapter-nav .nav-category-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .22rem;
+}
+.chapter-nav .nav-category-links li { margin: 0; }
+.chapter-nav .nav-category-links a { justify-content: center; padding-inline: .2rem; }
+.chapter-nav .nav-category-links a[aria-current] {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: var(--white);
+}
+
+@media (max-width: 40rem) {
+  .library-grid--years { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .crumbs a { min-height: 2.75rem; }
+  .library-heading { padding-top: 0; }
+}
+@media print {
+  .crumbs { display: none; }
+  [data-view="library"] .library-heading { background: #fff; color: #000; }
+}
+.book-table-wrap { margin-block-start: 1rem; }
+.book-table { table-layout: fixed; overflow-wrap: break-word; }
+.book-table th { inline-size: auto; }
+.book-table-label { display: none; }
+.book-table[data-columns="2"] col:first-child { inline-size: 34%; }
+.book-table--study-plan col:nth-child(1) { inline-size: 21%; }
+.book-table--study-plan col:nth-child(2) { inline-size: 13%; }
+.book-table--study-plan col:nth-child(3) { inline-size: 31%; }
+.book-table--numbered col:first-child { inline-size: 10%; }
+.book-table--numbered col:nth-child(2) { inline-size: 50%; }
+.book-table--sources col:first-child { inline-size: 18%; }
+.book-table--sources col:nth-child(2) { inline-size: 32%; }
+
+@media screen and (max-width: 46rem) {
+  .book-table,
+  .book-table thead,
+  .book-table tr,
+  .book-table th,
+  .book-table td { display: block; }
+  .book-table { background: transparent; }
+  .book-table colgroup { display: none; }
+  .book-table tbody { display: grid; gap: .75rem; }
+
+  /* Keep the native header associations available to assistive technology. */
+  .book-table thead:not(.book-table-group-title),
+  .book-table tbody .book-table-empty {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .book-table-group-title { margin-block-end: .75rem; border-radius: .4rem; }
+  .book-table-group-title th { border-radius: inherit; }
+  .book-table tbody tr {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: .48rem;
+    background: var(--white);
+  }
+  .book-table tbody :is(th, td):not(.book-table-empty) {
+    padding: .65rem .85rem;
+    border: 0;
+  }
+  .book-table tbody th:first-child {
+    border-radius: .42rem .42rem 0 0;
+    background: #e5f1ee;
+    font-size: 1rem;
+  }
+  .book-table tbody th:only-child { border-radius: .42rem; }
+  .book-table tbody :is(th, td):not(.book-table-empty) ~ :is(th, td):not(.book-table-empty) {
+    border-block-start: 1px solid var(--line);
+  }
+  .book-table-label {
+    display: block;
+    margin-block-end: .16rem;
+    color: var(--subtle);
+    font-size: .86rem;
+    font-weight: 750;
+  }
+  .book-table--study-plan td:nth-child(2) { display: flex; align-items: baseline; gap: .45rem; }
+  .book-table--study-plan td:nth-child(2) .book-table-label { margin: 0; }
+}
+.block .lesson-label {
+  margin: 1.05rem 0 .4rem;
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 1.12rem;
+  font-weight: 750;
+  line-height: 1.4;
+}
+.block .lesson-label:first-child { margin-top: 0; }
+.block:has(> .lesson-label:last-child) { margin-bottom: .45rem; }
+.block .lesson-label > strong { font-weight: inherit; }
+
+.clinical-heading, .clinical-note, .list-note-clinical {
+  --note-ink: #75321e;
+  --note-fill: #fff3ea;
+  --note-line: #b66953;
+}
+.safety-heading, .safety-note, .list-note-safety {
+  --note-ink: #634307;
+  --note-fill: #fff6db;
+  --note-line: #a47d2c;
+}
+.block .clinical-heading, .block .safety-heading { color: var(--note-ink); }
+.block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+  padding: .62rem .82rem;
+  border-inline-start: .22rem solid var(--note-line);
+  border-radius: .2rem .38rem .38rem .2rem;
+  background-color: var(--note-fill);
+  color: var(--note-ink);
+}
+.block :is(ul, ol):is(.list-note-clinical, .list-note-safety) { padding-inline-start: 1.8rem; }
+.block :is(.word-list):is(.list-note-clinical, .list-note-safety) { padding-inline-start: .82rem; }
+.block-alert .clinical-note,
+.block-alert .list-note-clinical,
+.block-rule .safety-note,
+.block-rule .list-note-safety {
+  padding-block: 0;
+  border-inline-start: 0;
+  background: transparent;
+}
+
+.anchor-alias { display: block; height: 0; }
+.block-figure:has(img[aria-describedby]) { margin-bottom: .5rem; }
+.block-figure figcaption[id] { font-weight: 650; }
+.block-figure figcaption[id] .figure-credit { font-weight: 400; }
+.block-figure figcaption[id] .figure-open { margin-inline-start: .3rem; }
+
+@media print {
+  .block :is(.clinical-note, .safety-note, .list-note-clinical, .list-note-safety) {
+    color: #000;
+    background: transparent;
+  }
+  .block .lesson-label { break-after: avoid-page; }
+}
+.chapter-section-nav { margin-block: 1.45rem 1.75rem; }
+.chapter-section-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chapter-section-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.8rem;
+  padding: .5rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--white);
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: none;
+}
+.chapter-section-nav a:hover { background: #e4efed; }
+.chapter-section-nav a[aria-current]:not([aria-current="false"]) {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: var(--white);
+}
+
+.chapter-content-section > h2 {
+  margin: 0 0 .75rem;
+  padding-bottom: .6rem;
+  border-bottom: 1px solid var(--line);
+  font-size: clamp(1.5rem, 3.2vw, 2rem);
+}
+.section-related { margin-bottom: .65rem; }
+.chapter-content-section + .chapter-content-section { margin-top: 2.5rem; }
+.chapter-content-section[hidden] + .chapter-content-section { margin-top: 0; }
+.chapter-content-section > h2 + .chapter-topic,
+.chapter-content-section > .chapter-topic-jumps + .chapter-topic {
+  margin-top: 1.25rem;
+  padding-top: 0;
+  border-top: 0;
+}
+.chapter-topic > .lesson-heading > h3 {
+  margin: 0 0 .55rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  font-weight: 500;
+}
+.chapter-topic.sublesson > .lesson-heading { max-width: var(--text-width); }
+.chapter-topic.sublesson > .lesson-heading > h4 {
+  margin: 0 0 .55rem;
+  font-size: 1.17rem;
+}
+.chapter-topic > .lesson-heading .lesson-index { margin-bottom: .18rem; }
+[data-chapter-section] .review { margin-top: .8rem; }
+
+.chapter-topic-jumps {
+  max-width: var(--text-width);
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--white);
+}
+.chapter-topic-jumps > summary {
+  min-height: 2.8rem;
+  padding: .55rem .8rem;
+  color: var(--navy);
+  font-weight: 700;
+}
+.chapter-topic-jumps nav { padding: .25rem .75rem .65rem; }
+.chapter-topic-jumps ul { margin: 0; padding: 0; list-style: none; }
+.chapter-topic-jumps ul ul { margin-inline-start: .65rem; padding-inline-start: .55rem; border-inline-start: 1px solid var(--line); }
+.chapter-topic-jumps a {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 2.8rem;
+  padding: .3rem .28rem;
+  line-height: 1.4;
+}
+.chapter-topic-jumps .lesson-index { display: inline; margin: 0; }
+
+@media (max-width: 34rem) {
+  .chapter-section-nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chapter-section-nav a { padding-inline: .5rem; }
+}
+
+@media print {
+  .chapter-section-nav, .chapter-topic-jumps { display: none; }
+  .chapter-content-section[hidden] { display: block !important; }
+  .chapter-content-section + .chapter-content-section { margin-top: 1.8rem; }
+}
+#search-dialog {
+  --search-inset: max(.75rem, env(safe-area-inset-top), var(--search-top, 7vh));
+  width: min(45rem, calc(100% - 1.5rem));
+  max-width: 100%;
+  max-height: min(44rem, calc(var(--visual-height, 100dvh) - var(--search-inset) - max(.75rem, env(safe-area-inset-bottom))));
+  margin: var(--search-inset) auto 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search, .search-filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+#search { margin-top: .9rem; }
+.search-filters {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.65fr) minmax(0, 1.2fr);
+  gap: .55rem;
+  min-width: 0;
+  margin: .75rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.search-filters.has-subject-filter {
+  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr) minmax(0, 1.4fr) minmax(0, 1.1fr);
+}
+.search-filters label {
+  display: grid;
+  gap: .2rem;
+  min-width: 0;
+  color: var(--navy);
+  font-size: .83rem;
+  font-weight: 700;
+}
+.search-filters label[hidden] { display: none; }
+.search-filters select { font-weight: 500; text-overflow: ellipsis; }
+.search-filters select:disabled { background: var(--paper); color: var(--subtle); }
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a {
+  display: block;
+  padding: .67rem .3rem;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.search-result-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .5rem;
+  color: var(--subtle);
+  font-size: .78rem;
+  line-height: 1.4;
+}
+.search-result-meta .result-type { color: var(--teal); font-weight: 750; }
+.result-title { display: block; margin-top: .16rem; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .92rem; line-height: 1.45; }
+.search-results mark {
+  padding-inline: .04em;
+  border-radius: .16em;
+  background: #ffe4a0;
+  color: #242119;
+}
+#show-more, #retry-search { margin-top: .7rem; }
+@media (max-width: 55rem) {
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .search-filters, .search-filters.has-subject-filter { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .search-filters:not(.has-subject-filter) .search-filter-type { grid-column: span 2; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../../index.html" aria-label="Knižnica učebníc"><strong>FYT</strong><span>Učebnice</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah učebnice">
+<div class="nav-book">
+<p class="nav-label">Predmet</p>
+<a class="nav-home" href="../../../predmety/fyt/index.html">Fyzikálna terapia</a>
+<ul class="nav-years">
+<li><a href="../../../predmety/fyt/rocnik-1.html">1. ročník</a></li>
+<li><a href="../../../predmety/fyt/rocnik-2.html" aria-current="true">2. ročník</a></li>
+<li><a href="../../../predmety/fyt/rocnik-3.html">3. ročník</a></li>
+<li><a href="../../../predmety/fyt/rocnik-4.html">4. ročník</a></li>
+</ul>
+<a href="../../../predmety/fyt/slovnik.html">Slovník pojmov</a>
+</div><div class="nav-local"><p class="nav-label">V tejto kapitole</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#p2311-review" data-current-review>Otázky v aktuálnom celku</a><div class="nav-scroll"><ul><li><a href="#p2311"><span class="nav-index">10.1</span><span>Charakteristika väzivovej techniky</span></a></li><li><a href="#p2318"><span class="nav-index">10.2</span><span>Účinky vyvolané väzivovou technikou reflexnej masáže</span></a></li><li><a href="#p2335"><span class="nav-index">10.3</span><span>Základné princípy aplikácie väzivovej techniky</span></a></li><li><a href="#p2344"><span class="nav-index">10.4</span><span>Plytká väzivová technika</span></a></li><li><a href="#p2380"><span class="nav-index">10.5</span><span>Technika trením</span></a></li><li><a href="#p2401"><span class="nav-index">10.6</span><span>Kožná, podkožná a fasciálna technika</span></a></li><li><a href="#p2406"><span class="nav-index">10.7</span><span>Malá a veľká zostava</span></a></li><li><a href="#p2509"><span class="nav-index">10.8</span><span>Zostava pre chrbát</span></a></li><li><a href="#p2558"><span class="nav-index">10.9</span><span>Zostava šija a krk</span></a></li></ul></div></div>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-label="Obsah učebnice">
+<div class="nav-book">
+<p class="nav-label">Predmet</p>
+<a class="nav-home" href="../../../predmety/fyt/index.html">Fyzikálna terapia</a>
+<ul class="nav-years">
+<li><a href="../../../predmety/fyt/rocnik-1.html">1. ročník</a></li>
+<li><a href="../../../predmety/fyt/rocnik-2.html" aria-current="true">2. ročník</a></li>
+<li><a href="../../../predmety/fyt/rocnik-3.html">3. ročník</a></li>
+<li><a href="../../../predmety/fyt/rocnik-4.html">4. ročník</a></li>
+</ul>
+<a href="../../../predmety/fyt/slovnik.html">Slovník pojmov</a>
+</div><div class="nav-local"><p class="nav-label">V tejto kapitole</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#p2311-review" data-current-review>Otázky v aktuálnom celku</a><div class="nav-scroll"><ul><li><a href="#p2311"><span class="nav-index">10.1</span><span>Charakteristika väzivovej techniky</span></a></li><li><a href="#p2318"><span class="nav-index">10.2</span><span>Účinky vyvolané väzivovou technikou reflexnej masáže</span></a></li><li><a href="#p2335"><span class="nav-index">10.3</span><span>Základné princípy aplikácie väzivovej techniky</span></a></li><li><a href="#p2344"><span class="nav-index">10.4</span><span>Plytká väzivová technika</span></a></li><li><a href="#p2380"><span class="nav-index">10.5</span><span>Technika trením</span></a></li><li><a href="#p2401"><span class="nav-index">10.6</span><span>Kožná, podkožná a fasciálna technika</span></a></li><li><a href="#p2406"><span class="nav-index">10.7</span><span>Malá a veľká zostava</span></a></li><li><a href="#p2509"><span class="nav-index">10.8</span><span>Zostava pre chrbát</span></a></li><li><a href="#p2558"><span class="nav-index">10.9</span><span>Zostava šija a krk</span></a></li></ul></div></div>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="library-heading"><nav class="crumbs" aria-label="Cesta v učebnici"><ol><li><a href="../../../index.html">Učebnice</a></li><li><a href="../../../predmety/fyt/index.html">Fyzikálna terapia</a></li><li><a href="../../../predmety/fyt/rocnik-2.html">2. ročník</a></li></ol></nav><p class="library-kicker">Kapitola 10</p><h1 id="page-heading" tabindex="-1">Väzivová technika reflexnej masáže</h1></header><nav class="chapter-section-nav" aria-label="Časti kapitoly"><ul>
+<li><a data-section-link href="#vyklad">Výklad</a></li>
+<li><a data-section-link href="#postupy">Postupy</a></li>
+<li><a data-section-link href="#upozornenia">Upozornenia</a></li>
+<li><a data-section-link href="#otazky">Otázky</a></li>
+</ul></nav>
+<section class="chapter-content-section" data-chapter-section id="vyklad" aria-labelledby="vyklad-heading">
+<h2 id="vyklad-heading" data-search-title tabindex="-1">Výklad</h2>
+<details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
+<nav aria-label="Témy v tejto časti">
+<ul><li><a href="#p2311"><span class="lesson-index">10.1</span> Charakteristika väzivovej techniky</a></li><li><a href="#p2318"><span class="lesson-index">10.2</span> Účinky vyvolané väzivovou technikou reflexnej masáže</a></li><li><a href="#p2344"><span class="lesson-index">10.4</span> Plytká väzivová technika</a></li><li><a href="#p2380"><span class="lesson-index">10.5</span> Technika trením</a></li><li><a href="#p2401"><span class="lesson-index">10.6</span> Kožná, podkožná a fasciálna technika</a></li><li><a href="#p2406"><span class="lesson-index">10.7</span> Malá a veľká zostava</a></li></ul>
+</nav></details>
+<section class="lesson chapter-topic" id="p2311" aria-labelledby="p2311-heading" data-original-lesson="p2311" data-review="#p2311-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2311-heading" tabindex="-1"><span class="lesson-index">10.1</span> Charakteristika väzivovej techniky</h3><a class="review-jump" href="#p2311-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-text" id="p2311-p2312" tabindex="-1">
+<p>Väzivová technika sa používa pri výskyte <strong>reflexných zmien (RZ) </strong>v podkožnom väzive. Spočíva v <strong>dráždení nervových zakončení </strong>v kožnom tkanive a vo väzive. Autorkami techniky sú <strong>A. Dickeová </strong>a <strong>H. Teirichová-Leubeová, </strong> začali ju používať pri reumatických a interných chorobách. H. Teirichová-Leubeová skúmala výskyt a rozsah RZ v koži/podkožnom väzive a zmeny v pohyblivosti povrchových tkanivových vrstiev proti sebe. Prispela k poznaniu <strong>väzivových zón</strong>, ktoré ovplyvňujeme VTRM.</p>
+<p><strong>Väzivová zóna (VZ) </strong>je <strong>morfologická zmena. </strong>Vzniká na základe neuroreflexných procesov, na jej vzniku sa zúčastňuje VNS. Prejavuje sa <strong>zánikom pohyblivosti </strong>(posunlivosti) v povrchových vrstvách, koža je fixovaná k podkožnému väzivu, podkožie je fixované k fascii. Je potrebné odlíšiť <strong>VZ</strong> od <strong>fyziologických zmien, </strong>napr.: ochabnutá svalová hmota, množstvo podkožného tuku.</p>
+<p>Po vyšetrení VZ určíme vhodnú techniku masáže:</p>
+</div>
+<div class="block block-text" id="p2311-p2315" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> plytká väzivová technika,</li><li><span class="list-label">•</span> technika trením (prenikáme hlbšie do povrchových štruktúr),</li></ul>
+</div>
+<div class="block block-text" id="p2311-p2317" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> obidva spôsoby súčasne.</li></ul>
+</div>
+</section>
+<section class="lesson chapter-topic" id="p2318" aria-labelledby="p2318-heading" data-original-lesson="p2318" data-review="#p2318-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2318-heading" tabindex="-1"><span class="lesson-index">10.2</span> Účinky vyvolané väzivovou technikou reflexnej masáže</h3><a class="review-jump" href="#p2318-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-text" id="p2318-p2319" tabindex="-1">
+<p>Sledujeme <strong>pocity pacienta – </strong><em><strong>pocit reznutia</strong></em><strong> </strong>(vzniká pri posune prsta miestom so zvýšeným napätím). Ak sa tento <em>pocit nedá presne určiť,</em> pochádza z povrchových tkanív, ak ide o <em>pocit silného reznutia, bodnutia/pálenia,</em> vychádza z hlbšie uložených tkanivových vrstiev.</p>
+<p><strong>Pocity sú </strong>ohraničené, dobre lokalizovateľné, spontánne ustúpia, len čo sa hmat skončí. Tento pocit musí byť v oblasti <strong>VZ </strong>aspoň naznačený – <strong>jeho</strong> <strong>výskyt potvrdzuje účinok liečebného zásahu </strong>a správne nervovo-reflexné prepojenie vo vegetatívnom systéme. Tieto pocity <strong>sú</strong> <strong>žiadúce. </strong>Ak počas masáže vznikne<strong> pocit tupého tlaku – zmiešaný vnem z pocitu tlaku a reznutia – </strong><em>prejav chybného nervovo-reflexného procesu. </em>Tento pocit je neurčitý, nedá sa presne lokalizovať, pripomína tlak z cudzieho telesa/krvného výronu. Tento pocit <em><strong>nie je žiadúci. </strong></em>Pri správne aplikovanej masáži môže vzniknúť <strong>pocit nevýrazného trenia </strong>(dokazuje chýbanie reakcie vo vegetatívnom systéme). Prejavuje sa na začiatku procedúr indikovaných pri spastických ochoreniach ciev. Tento pocit <em><strong>nie je žiadúci </strong></em>(pocit tupého tlaku/ zmiešaný vnem = hmat sa nesmie viac opakovať!).</p>
+<p>Pri tejto masáži môžu vznikať okrem pocitov nepriaznivé reakcie – v povrchových tkanivách alebo vo vnútorných orgánoch – označujeme ich ako <strong>iritácie </strong>a <strong>chybné reakcie:</strong></p>
+</div>
+<div class="block block-text" id="p2318-p2322" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> krátkodobé reakcie, ktoré sa na povrchu prejavujú v podobe pocitov: škrabnutia, svrbenia, chladného prúdu vzduchu, uštipnutia hmyzom,</li><li><span class="list-label">•</span> vo vnútorných orgánoch sa manifestujú: tlkotom srdca, krátkym dychom, bolesťami brucha, tlakom v močovom mechúre.</li></ul>
+</div>
+<div class="block block-text" id="p2318-p2324" tabindex="-1">
+<p><strong>Chybné reakcie </strong>trvajú dlhšie alebo sa objavujú neskôr (cca 1 – 2 hodiny po masáži). <em><strong>Prejavy</strong></em></p>
+</div>
+<div class="block block-text" id="p2318-p2325" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> na povrchu: štípanie, pálenie, svrbenie, tupý tlak, lumbago, pocit ťažkých nôh a rúk,</li><li><span class="list-label">•</span> vo vnútorných orgánoch: angína pectoris (bolesť za sternom), bolesťami v žalúdku/ v močovom mechúre a pod.</li></ul>
+</div>
+<div class="block block-text" id="p2318-p2327" tabindex="-1">
+<p><strong>Na takéto pocity sa musí masér pacienta otvorene opýtať (+ vysvetlenie).</strong></p>
+<p><strong>Kožné reakcie </strong>sú výraznejšie v miestach so <strong>zvýšeným tkanivovým napätím</strong></p>
+</div>
+<div class="block block-text" id="p2318-p2329" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> dermografizmus,</li><li class="list-level-1"><span class="list-label">•</span> sčervenanie (rubra),</li><li class="list-level-1"><span class="list-label">•</span> vyblednutie (elevata),</li><li><span class="list-label">•</span> v reumatickom tkanive sa môže objaviť drobné krvácanie,</li><li><span class="list-label">•</span> ak sa neobjavia kožné reakcie, príčinou sú spastické cievne reakcie.</li></ul>
+</div>
+<div class="block block-text" id="p2318-p2334" tabindex="-1">
+<p>Pri tejto masáži môžu vznikať <strong>celkové vegetatívne prejavy, </strong>napr:<strong> </strong>preladenie vegetatívneho napätia na stranu sympatika – potenie na celom tele (pazucha). Asi 1 – 2 hodiny po masáži vzniká<strong> pocit silnej únavy s malátnosťou </strong>a <strong>ospalosťou, </strong>po krátkom spánku nastupuje <strong>pocit príjemného uvoľnenia </strong>a <strong>sviežosti – hlavný cieľ masáže.</strong></p>
+</div>
+</section>
+<section class="lesson chapter-topic" id="p2344" aria-labelledby="p2344-heading" data-original-lesson="p2344" data-review="#p2344-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2344-heading" tabindex="-1"><span class="lesson-index">10.4</span> Plytká väzivová technika</h3><a class="review-jump" href="#p2344-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-text" id="p2344-p2345" tabindex="-1">
+<p>Plytká väzivová technika patrí do väzivovej techniky RM. Používa sa najmä u <strong>obéznych ľudí, </strong>slúži na <strong>uvoľnenie napätia </strong>(pri vymiznutí pohyblivosti v hlbších väzivových vrstvách).</p>
+</div>
+</section>
+<section class="lesson chapter-topic" id="p2380" aria-labelledby="p2380-heading" data-original-lesson="p2380" data-review="#p2380-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2380-heading" tabindex="-1"><span class="lesson-index">10.5</span> Technika trením</h3><a class="review-jump" href="#p2380-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
+<div class="block block-text" id="p2380-p2381" tabindex="-1">
+<p>Rozlišujeme 3 základné spôsoby aplikácie, pôsobíme rozličným tlakom a sklonom prsta, pôsobíme: <em>v koži, v podkoží, na fascie.</em></p>
+</div>
+</section>
+<section class="lesson chapter-topic" id="p2401" aria-labelledby="p2401-heading" data-original-lesson="p2401" data-review="#p2401-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2401-heading" tabindex="-1"><span class="lesson-index">10.6</span> Kožná, podkožná a fasciálna technika</h3><a class="review-jump" href="#p2401-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
+<div class="block block-text" id="p2401-p2402" tabindex="-1">
+<p><strong>Techniky </strong>–<strong> </strong>kožná (kutánna), podkožná (subkutánna), fasciálna.</p>
+<p><strong>Kožná kutánna technika </strong>–<strong> </strong><em>cieľom</em> je vyvolať posun medzi kožou a podkožným väzivom. <em>Využíva sa</em> najmä u dojčiat a malých detí, u dospelých pri bolestivých stavoch. <em>Aplikuje sa</em> formou zostáv na trupe/samostatné hmaty v mieste VZ mimo trupu. Masáž sa robí slabým tlakom všetkými článkami 3. prsta (ostatné prsty sa povrchu tela tiež dotýkajú). Hmat môžeme prirovnať k vyhladeniu.</p>
+<p><strong>Podkožná technika </strong>– <em>cieľom</em> je vyvolať posun podkožného väziva oproti sv. fascii (kolmejšie postavenie prsta k povrchu tela – 60° uhol). Hmat sa robí väčšinou v krátkom rozsahu na miestach, kde sa znížila/zanikla pohyblivosť, mimo väzivových zón majú hmaty dlhý priebeh. Vytvára sa tu bohatá kožná riasa (vo VZ prejde do výrazného zvrásnenia/sa vyhladí). Pacient udáva pocit zreteľného reznutia.</p>
+<p><strong>Fasciálna technika </strong>sa použiva sa na okrajoch dobre hmatateľných svalov (m. latissimus dorsi, m. rectus abdominis). Robí sa v podobe záklesov v krátkom rozsahu. Hmat sa musí robiť pomaly, aby nenastalo obranné stiahnutie svalov. Pacient udáva pocit intenzívneho reznutia.</p>
+</div>
+</section>
+<section class="lesson chapter-topic" id="p2406" aria-labelledby="p2406-heading" data-original-lesson="p2406" data-review="#p2406-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2406-heading" tabindex="-1"><span class="lesson-index">10.7</span> Malá a veľká zostava</h3><a class="review-jump" href="#p2406-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-text" id="p2406-p2407" tabindex="-1">
+<h4 class="lesson-label"><strong>Základné zostavy väzivovej techniky</strong></h4>
+</div>
+<div class="block block-text" id="p2406-p2408" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Malá zostava</li><li><span class="list-label">•</span> Veľká zostava</li></ul>
+</div>
+</section>
+</section>
+<section class="chapter-content-section" data-chapter-section id="postupy" aria-labelledby="postupy-heading">
+<h2 id="postupy-heading" data-search-title tabindex="-1">Postupy</h2>
+<a class="review-jump section-related" href="#upozornenia">Upozornenia v kapitole</a>
+<details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
+<nav aria-label="Témy v tejto časti">
+<ul><li><a href="#p2335"><span class="lesson-index">10.3</span> Základné princípy aplikácie väzivovej techniky</a></li><li><a href="#postupy-p2344"><span class="lesson-index">10.4</span> Plytká väzivová technika</a></li><li><a href="#postupy-p2380"><span class="lesson-index">10.5</span> Technika trením</a></li><li><a href="#postupy-p2406"><span class="lesson-index">10.7</span> Malá a veľká zostava</a></li><li><a href="#p2509"><span class="lesson-index">10.8</span> Zostava pre chrbát</a></li><li><a href="#p2558"><span class="lesson-index">10.9</span> Zostava šija a krk</a></li></ul>
+</nav></details>
+<section class="lesson chapter-topic" id="p2335" aria-labelledby="p2335-heading" data-original-lesson="p2335" data-review="#p2335-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2335-heading" tabindex="-1"><span class="lesson-index">10.3</span> Základné princípy aplikácie väzivovej techniky</h3><a class="review-jump" href="#p2335-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-rule" id="p2335-p2336" tabindex="-1">
+<span class="kind-label">Pravidlo</span>
+<ul class="word-list"><li><span class="list-label">•</span> v úvode lokalizujeme výskyt RZ,</li><li><span class="list-label">•</span> začíname na dorzálnej strane trupu od sakrálnych segmentov – pokračujeme kraniálnym smerom,</li><li><span class="list-label">•</span> hmaty smerujú centrálne k chrbtici / od chrbtice k periférii,</li><li><span class="list-label">•</span> najprv prepracovávame koreňovú oblasť segmentov, potom periférnejšie časti segmentov.</li></ul>
+</div>
+</section>
+<section class="lesson chapter-topic" id="postupy-p2344" aria-labelledby="postupy-p2344-heading" data-original-lesson="p2344" data-review="#p2344-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="postupy-p2344-heading" tabindex="-1"><span class="lesson-index">10.4</span> Plytká väzivová technika</h3><a class="review-jump" href="#p2344-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-text" id="p2344-p2345-cast-2" tabindex="-1">
+<p><strong>Poloha pacienta </strong>–<strong> </strong>ľah <strong>na boku nemasírovanej strany – </strong>uvoľnená L-S oblasť<strong> </strong>chrbtice, hlava podložená vankúšom, spodná DK<strong> </strong>mierne ohnutá, horná DK<strong> </strong>vyrovnaná.</p>
+</div>
+<div class="block block-text" id="p2344-p2347" tabindex="-1">
+<p><strong>Poloha maséra </strong>–<strong> </strong>stoj/sed za chrbtom pacienta (podľa potreby).</p>
+<p><strong>Trvanie masáže </strong>– 20 minút.</p>
+</div>
+<div class="block block-figure" id="p2344-p2346-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2344-p2349" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image88.jpg" alt="Poloha pacienta na boku" loading="lazy" decoding="async"><figcaption id="obrazok-29-popis">Obrázok 29 Poloha pacienta na boku <a class="figure-open" href="../../../assets/source/image88.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 29 Poloha pacienta na boku">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2344-p2350" tabindex="-1">
+<h4 class="lesson-label"><strong>Masáž tvorí jeden základný hmat, zostavu tvorí päť nasadení</strong></h4>
+</div>
+<div class="block block-text" id="p2344-p2351" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> používa sa palec a ukazovák na obidvoch rukách,</li></ul>
+</div>
+<div class="block block-text" id="p2344-p2353" tabindex="-1">
+<p><strong>Základný hmat</strong></p>
+</div>
+<div class="block block-text" id="p2344-p2354" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> bruškami obidvoch ukazovákov (sú tesne vedľa seba), nahrnieme kožnú riasu smerom k sebe,</li><li><span class="list-label">•</span> priložíme palce podobným spôsobom oproti ukazovákom (vzdialenosť palcov od ukazovákov je daná mohutnosťou podkožia),</li><li><span class="list-label">•</span> pohyb palcov smeruje k ukazovákom, pričom posúvame kožnú riasu s podkožným väzivom a priblížime ch k ukazovákom,</li><li><span class="list-label">•</span> nahrnutú riasu uvoľníme oddialením ukazovákov, ktoré premiestnime o niekoľko milimetrov kraniálnym smerom a hmat opakujeme,</li><li><span class="list-label">•</span> ak hmat smeruje šikmo alebo v poloblúku, ukazováky ostávajú na mieste, prekladáme len palce.</li></ul>
+</div>
+<div class="block block-text" id="p2344-p2359" tabindex="-1">
+<p><strong>Smery nasadenia základného hmatu</strong></p>
+</div>
+<div class="block block-text" id="p2344-p2360" tabindex="-1">
+<p><em><strong>1. nasadenie</strong></em></p>
+</div>
+<div class="block block-text" id="p2344-p2361" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> začíname dorzálne od Trochanter major stehennej kosti</li><li><span class="list-label">•</span> 10 – 12 hmatov kraniálnym smerom až na Cristailiaca</li></ul>
+</div>
+<div class="block block-figure" id="p2344-p2359-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2344-p2363" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image89.jpg" alt="Prvé nasadenie hmatu pri plytkej väzivovej technike" loading="lazy" decoding="async"><figcaption id="obrazok-30-popis">Obrázok 30 Prvé nasadenie hmatu pri plytkej väzivovej technike <a class="figure-open" href="../../../assets/source/image89.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 30 Prvé nasadenie hmatu pri plytkej väzivovej technike">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2344-p2364" tabindex="-1">
+<p><em><strong>2. nasadenie</strong></em></p>
+</div>
+<div class="block block-text" id="p2344-p2365" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> od hrotu krížovej kosti cez jej okraj ponad SI skĺbenie až do bedrovej oblasti (16 – 18 hmatov)</li></ul>
+</div>
+<div class="block block-figure" id="p2344-p2364-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2344-p2366" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image90.jpg" alt="Druhé nasadenie hmatu pri plytkej väzivovej technike" loading="lazy" decoding="async"><figcaption id="obrazok-31-popis">Obrázok 31 Druhé nasadenie hmatu pri plytkej väzivovej technike <a class="figure-open" href="../../../assets/source/image90.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 31 Druhé nasadenie hmatu pri plytkej väzivovej technike">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2344-p2367" tabindex="-1">
+<p><em><strong>3. nasadenie</strong></em></p>
+</div>
+<div class="block block-text" id="p2344-p2368" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> nadväzuje na predošlé nasadenie</li><li><span class="list-label">•</span> pokračuje ponad okraj Latissimus dorsi až do pazuchy</li></ul>
+</div>
+<div class="block block-figure" id="p2344-p2369-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2344-p2371" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image91.jpg" alt="Tretie nasadenie hmatu pri plytkej väzivovej technike" loading="lazy" decoding="async"><figcaption id="obrazok-32-popis">Obrázok 32 Tretie nasadenie hmatu pri plytkej väzivovej technike <a class="figure-open" href="../../../assets/source/image91.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 32 Tretie nasadenie hmatu pri plytkej väzivovej technike">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2344-p2372" tabindex="-1">
+<p><em><strong>4. nasadenie</strong></em></p>
+</div>
+<div class="block block-text" id="p2344-p2373" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> prepracujeme oblasť lopatky od dolného uhla po horný okraj, (v 2 – 3 dráhach)</li></ul>
+</div>
+<div class="block block-figure" id="p2344-p2374-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2344-p2375" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image92.jpg" alt="Štvrté nasadenie hmatu pri plytkej väzivovej technike" loading="lazy" decoding="async"><figcaption id="obrazok-33-popis">Obrázok 33 Štvrté nasadenie hmatu pri plytkej väzivovej technike <a class="figure-open" href="../../../assets/source/image92.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 33 Štvrté nasadenie hmatu pri plytkej väzivovej technike">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2344-p2376" tabindex="-1">
+<p><em><strong>5. nasadenie</strong></em></p>
+</div>
+<div class="block block-text" id="p2344-p2377" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> ponad vzpriamovače trupu od krížovej kosti po dolný uhol lopatky</li></ul>
+</div>
+<div class="block block-figure" id="p2344-p2379-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2344-p2379" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image93.jpg" alt="Piate nasadenie hmatu pri plytkej väzivovej technike" loading="lazy" decoding="async"><figcaption id="obrazok-34-popis">Obrázok 34 Piate nasadenie hmatu pri plytkej väzivovej technike <a class="figure-open" href="../../../assets/source/image93.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 34 Piate nasadenie hmatu pri plytkej väzivovej technike">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+</section>
+<section class="lesson chapter-topic" id="postupy-p2380" aria-labelledby="postupy-p2380-heading" data-original-lesson="p2380" data-review="#p2380-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="postupy-p2380-heading" tabindex="-1"><span class="lesson-index">10.5</span> Technika trením</h3><a class="review-jump" href="#p2380-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
+<div class="block block-text" id="p2380-p2381-cast-2" tabindex="-1">
+<p><strong>Základný hmat – </strong><em><strong>trecí hmat</strong></em></p>
+</div>
+<div class="block block-text" id="p2380-p2383" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> robíme ho bruškom 3. prsta,</li><li><span class="list-label">•</span> jeho sklon k povrchu tela závisí od hĺbky, v ktorej má hmat pôsobiť,</li><li><span class="list-label">•</span> prst sa posúva buď v smere hmatu vpred (je tlačený), alebo špičkou vzad (je ťahaný),</li><li><span class="list-label">•</span> hmat špičkou vpred si uľahčíme ľahkou semiflexiou a ulnárnou dukciou masírujúceho prsta.</li></ul>
+</div>
+<div class="block block-text" id="p2380-p2388" tabindex="-1">
+<p><strong>Pri technike trením používame hmaty</strong></p>
+</div>
+<div class="block block-text" id="p2380-p2389" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Dlhé – diagnostický hmat, hmat pozdĺž rebrového oblúka, veľký vyrovnávajúci hmat...</li></ul>
+</div>
+<div class="block block-text" id="p2380-p2390" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Krátke – stromčekový hmat, lúčovitý hmat, vejár v L oblasti, hmat v S oblasti...</li><li><span class="list-label">•</span> Priamočiare – hmaty po okrajoch lopatky, priečny hmat...</li><li><span class="list-label">•</span> Oblúkovité – trenie medzirebr. priestorov, hmat pozdĺž rebrového oblúka.</li></ul>
+</div>
+<div class="block block-text" id="p2380-p2393" tabindex="-1">
+<p><strong>Základný hmat – </strong><em><strong>hmat zákles</strong></em><strong> </strong></p>
+</div>
+<div class="block block-text" id="p2380-p2394" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> na konci tohto hmatu sa zvyšuje tlak až do hlbokého zaborenia (na niekoľko sekúnd),</li><li><span class="list-label">•</span> používa sa pri masáži okrajov niekt. kostí (scapula) alebo okrajov niekt. svalov (m. pectoralis major, m. latissimus dorsi).</li></ul>
+</div>
+<div class="block block-text" id="p2380-p2396" tabindex="-1">
+<p><strong>Základný hmat – </strong><em><strong>ohraničujúce hmaty</strong></em></p>
+</div>
+<div class="block block-text" id="p2380-p2397" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> sú to krátke priamočiare záklesy, robia sa okolo jabĺčka, členkov, tŕňového výbežku C7.</li></ul>
+</div>
+<div class="block block-text" id="p2380-p2398" tabindex="-1">
+<p><strong>Základný hmat </strong><em><strong>– upokojenie</strong></em><strong> </strong></p>
+</div>
+<div class="block block-text" id="p2380-p2399" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> je to modifikácia základného hmatu, pri ktorom robíme mäkký ťah dlaňovou časťou ruky,</li><li><span class="list-label">•</span> používa sa na konci masáže.</li></ul>
+</div>
+</section>
+<section class="lesson chapter-topic" id="postupy-p2406" aria-labelledby="postupy-p2406-heading" data-original-lesson="p2406" data-review="#p2406-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="postupy-p2406-heading" tabindex="-1"><span class="lesson-index">10.7</span> Malá a veľká zostava</h3><a class="review-jump" href="#p2406-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-text" id="p2406-p2408-cast-2" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Zostava pre chrbát</li><li><span class="list-label">•</span> Zostava šija a krk</li><li><span class="list-label">•</span> Zostava pre oblasť axily</li></ul>
+</div>
+<div class="block block-text" id="p2406-p2413" tabindex="-1">
+<p><strong>Malá zostava </strong>(reflexné zmeny – väzivové zóny v L a S oblasti).</p>
+<p><strong>Poloha pacienta </strong>–<strong> </strong>sed na otáčavej stoličke (sedacie svalstvo prečnieva cez jej okraj), HKK dlaňovou časťou položené na stehnách.</p>
+<p><strong>Poloha maséra </strong>– sed za chrbtom pac., fixácia pac. v oblasti ramena.</p>
+<p><strong>Trvanie masáže </strong>– 15 – 20 minút.</p>
+</div>
+<div class="block block-figure" id="p2406-p2406-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2417" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image94.jpg" alt="Poloha pacienta pri väzivových technikách" loading="lazy" decoding="async"><figcaption id="obrazok-35-popis">Obrázok 35 Poloha pacienta pri väzivových technikách <a class="figure-open" href="../../../assets/source/image94.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 35 Poloha pacienta pri väzivových technikách">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2418-cast-2" tabindex="-1">
+<h4 class="lesson-label"><strong>Zostava</strong></h4>
+</div>
+<div class="block block-text" id="p2406-p2420" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">1.</span> Masáž v krížovej oblasti</li></ol>
+</div>
+<div class="block block-text" id="p2406-p2421" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">2.</span> Diagnostický hmat</li><li><span class="list-label">3.</span> Hmaty v panvovej oblasti</li><li><span class="list-label">4.</span> Stromčekový hmat (L5-L1)</li><li><span class="list-label">5.</span> Hmaty v tvare vejára</li><li><span class="list-label">6.</span> Hmat pozdĺž rebrového oblúka</li><li><span class="list-label">7.</span> Plošné trenie</li></ol>
+</div>
+<div class="block block-text" id="p2406-p2427" tabindex="-1">
+<p><strong>Masáž v krížovej oblasti </strong><em>začína</em> laterálne od bedrovej drsnatiny (tuberositas iliaca), <em>prebieha</em></p>
+<p>1. šikmo nadol k análnej ryhe,</p>
+<p>2. k tŕňu L<sub>5</sub></p>
+</div>
+<div class="block block-text" id="p2406-p2430" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> má tvar ležatého písmena V.</li></ul>
+</div>
+<div class="block block-figure" id="p2406-p2420-obr1" tabindex="-1">
+<figure><img src="../../../assets/source/image95.jpg" alt="Malá zostava – masáž v krížovej oblasti (1)" loading="lazy" decoding="async"><figcaption id="obrazok-36-popis">Obrázok 36 Malá zostava – masáž v krížovej oblasti (1) <a class="figure-open" href="../../../assets/source/image95.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 36 Malá zostava – masáž v krížovej oblasti (1)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2431" tabindex="-1">
+<p><strong>Diagnostický hmat</strong> – paravertebrálne od L<sub>5</sub> po C<sub>7</sub></p>
+</div>
+<div class="block block-figure" id="p2406-p2431-obr2" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2432" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image97.jpg" alt="Malá zostava – diagnostický hmat (2)" loading="lazy" decoding="async"><figcaption id="obrazok-37-popis">Obrázok 37 Malá zostava – diagnostický hmat (2) <a class="figure-open" href="../../../assets/source/image97.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 37 Malá zostava – diagnostický hmat (2)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2433" tabindex="-1">
+<p><strong>Hmaty v panvovej oblasti </strong>– 3 smery: </p>
+</div>
+<div class="block block-text" id="p2406-p2434" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> laterálne od L5 – po hrebeni bedrovej kosti – po predný horný tŕň bedrovej kosti (spina iliaca anterior superior SIAS),</li><li class="list-level-1"><span class="list-label">•</span> laterálne od hrotu krížovej kosti – cez sedacie svaly – po predný okraj bedrovej kostim,</li><li class="list-level-1"><span class="list-label">•</span> od análnej ryhy – po veľký chochol stehnovej kosti (trochanter major).</li></ul>
+</div>
+<div class="block block-figure" id="p2406-p2431-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2437" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image96.jpg" alt="Malá zostava – hmaty v panvovej oblasti (3)" loading="lazy" decoding="async"><figcaption id="obrazok-38-popis">Obrázok 38 Malá zostava – hmaty v panvovej oblasti (3) <a class="figure-open" href="../../../assets/source/image96.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 38 Malá zostava – hmaty v panvovej oblasti (3)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2438" tabindex="-1">
+<p><strong>Stromčekový hmat (L</strong><sub><strong>5</strong></sub><strong>-L</strong><sub><strong>1</strong></sub><strong>)</strong></p>
+</div>
+<div class="block block-text" id="p2406-p2439" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> 5 krátkych hmatov,</li></ul>
+</div>
+<div class="block block-text" id="p2406-p2440" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> smerujú od vonkajšieho okraja PVS šikmo nahor k chrbtici,</li><li><span class="list-label">•</span> končia pri tŕňových výbežkoch L stavcov.</li></ul>
+</div>
+<div class="block block-figure" id="p2406-p2439-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2442" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image98.jpg" alt="Malá zostava – stromčekový hmat (4)" loading="lazy" decoding="async"><figcaption id="obrazok-39-popis">Obrázok 39 Malá zostava – stromčekový hmat (4) <a class="figure-open" href="../../../assets/source/image98.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 39 Malá zostava – stromčekový hmat (4)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2443" tabindex="-1">
+<h4 class="lesson-label"><strong>Hmaty v tvare vejára (dolný vejár)</strong></h4>
+<p><em>Rozbiehavý – </em>hmaty začínajú v uhle medzi chrb. a hrebeňom lopaty bedrovej kosti – vejárovite sa rozbiehajú kraniálnym a laterálnym smerom.</p>
+<p><em>Zbiehavý </em>– krátke hmaty smerujú zboku a zhora do uhla, ktorý zviera chrbtica s hrebeňom lopaty bedrovej kosti.</p>
+</div>
+<div class="block block-figure" id="p2406-p2446-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2447" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image99.jpg" alt="Malá zostava – hmaty v tvare vejára – rozbiehavý/zbiehavý (5)" aria-describedby="obrazok-40-popis" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../../../assets/source/image99.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Malá zostava – hmaty v tvare vejára – rozbiehavý/zbiehavý (5)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-figure" id="p2406-p2446-obr2" tabindex="-1">
+<figure><img src="../../../assets/source/image100.jpg" alt="Malá zostava – hmaty v tvare vejára – rozbiehavý/zbiehavý (5)" loading="lazy" decoding="async"><figcaption id="obrazok-40-popis">Obrázok 40 Malá zostava – hmaty v tvare vejára – rozbiehavý/zbiehavý (5) <a class="figure-open" href="../../../assets/source/image100.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 40 Malá zostava – hmaty v tvare vejára – rozbiehavý/zbiehavý (5)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2448" tabindex="-1">
+<p><strong>Hmat pozdĺž rebrového oblúka – </strong>4 prstami v oblasti od chrbtice na prednú stranu trupu – po medioklavikulárnu čiaru a späť k chrbtici</p>
+</div>
+<div class="block block-text" id="p2406-p2449" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> hmatom sa majú uvoľniť všetky RZ (v jeho priebehu),</li><li><span class="list-label">•</span> po tomto hmate sa môžu robiť hmaty ďalších zostáv bez nebezpečenstva, že vzniknú nežiaduce reflexné prejavy,</li></ul>
+</div>
+<div class="block block-text" id="p2406-p2451" tabindex="-1">
+<p><strong>Plošné trenie </strong>– vyrovnávací hmat – <em>ním končíme zostavu </em></p>
+</div>
+<div class="block block-text" id="p2406-p2452" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> celé plochy rúk</li><li class="list-level-1"><span class="list-label">•</span> od vonkajšieho okraja kľúčnych kostí, popod nich nadol stredom sterna,</li><li class="list-level-1"><span class="list-label">•</span> po okrajoch prsných svalov, končíme na vonkajšom okraji hrudníka.</li></ul>
+</div>
+<div class="block block-text" id="p2406-p2455" tabindex="-1">
+<p>Po malej zostave môže nasledovať RM dolných končatín. Pri hmatoch neprenikáme do bohato prekrveného svalového tkaniva a k veľkým žilám. Hmaty robíme proximálnym aj distálnym smerom – <strong>tým sa odlišuje od KM a STRM.</strong></p>
+</div>
+<div class="block block-figure" id="p2406-p2448-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2456" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image101.jpg" alt="Malá zostava – hmat pozdĺž rebrového oblúka" loading="lazy" decoding="async"><figcaption id="obrazok-41-popis">Obrázok 41 Malá zostava – hmat pozdĺž rebrového oblúka <a class="figure-open" href="../../../assets/source/image101.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 41 Malá zostava – hmat pozdĺž rebrového oblúka">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2457" tabindex="-1">
+<p><strong>Veľká zostava </strong>nadväzuje na hmaty malej zostavy, (prvé 3 hmaty sa robia v rámci malej zostavy) – RZ – väzivové zóny v L a S oblasti a dolnej Th oblasti.</p>
+<p><strong>Poloha pacienta</strong> – sed na otáčavej stoličke, HKK dlaňovou časťou položené na stehnách.</p>
+<p><strong>Poloha maséra </strong>– sed za chrbtom pacienta, fixácia v oblasti ramena.</p>
+<p><strong>Trvanie masáže </strong>– 15 – 20 minút.</p>
+</div>
+<div class="block block-text" id="p2406-p2457-cast-3" tabindex="-1">
+<h4 class="lesson-label"><strong>Zostava</strong></h4>
+<p><strong> </strong>1. Masáž v krížovej oblasti</p>
+<p>2. Diagnostický hmat</p>
+</div>
+<div class="block block-text" id="p2406-p2465" tabindex="-1">
+<p>3. Hmaty v panvovej oblasti</p>
+<p> 4. Stromčekový hmat (L<sub>5</sub>-Th<sub>7</sub>)</p>
+<p>5. Hmaty v tvare vejára</p>
+</div>
+<div class="block block-text" id="p2406-p2468" tabindex="-1">
+<p>6. Hmat pozdĺž rebrového oblúka</p>
+<p>7. Trenie medzirebrových priestorov</p>
+<p>8. Plošné trenie</p>
+<p><strong>Masáž v krížovej oblasti </strong><em>začína</em> laterálne od bedrovej drsnatiny (tuberositas iliaca), <em>prebieha</em></p>
+<p>1. šikmo nadol k análnej ryhe,</p>
+<p>2. k tŕňu L<sub>5,</sub></p>
+</div>
+<div class="block block-text" id="p2406-p2474" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> má tvar ležatého písmena V.</li></ul>
+</div>
+<div class="block block-figure" id="p2406-p2467-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2475" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image102.jpg" alt="Veľká zostava – masáž v krížovej oblasti (1)" loading="lazy" decoding="async"><figcaption id="obrazok-42-popis">Obrázok 42 Veľká zostava – masáž v krížovej oblasti (1) <a class="figure-open" href="../../../assets/source/image102.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 42 Veľká zostava – masáž v krížovej oblasti (1)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2476" tabindex="-1">
+<p><strong>Diagnostický hmat </strong></p>
+</div>
+<div class="block block-text" id="p2406-p2477" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> paravertebrálne od L5 po C7</li></ul>
+</div>
+<div class="block block-figure" id="p2406-p2476-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2478" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image103.jpg" alt="Veľká zostava – diagnostický hmat (2)" loading="lazy" decoding="async"><figcaption id="obrazok-43-popis">Obrázok 43 Veľká zostava – diagnostický hmat (2) <a class="figure-open" href="../../../assets/source/image103.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 43 Veľká zostava – diagnostický hmat (2)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2479" tabindex="-1">
+<p><strong>Hmaty v panvovej oblasti </strong>–<strong> </strong>3 smery: </p>
+</div>
+<div class="block block-text" id="p2406-p2480" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> laterálne od L5 – po hrebeni bedrovej kosti – po predný horný tŕň bedrovej kosti (spina iliaca anterior superior SIAS),</li><li class="list-level-1"><span class="list-label">•</span> laterálne od hrotu krížovej kosti – cez sedacie svaly – po predný okraj bedrovej kosti,</li><li class="list-level-1"><span class="list-label">•</span> od análnej ryhy – po veľký chochol stehnovej kosti (trochanter major).</li></ul>
+</div>
+<div class="block block-figure" id="p2406-p2476-obr2" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2483" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image104.jpg" alt="Veľká zostava – hmaty v panvovej oblasti (3)" loading="lazy" decoding="async"><figcaption id="obrazok-44-popis">Obrázok 44 Veľká zostava – hmaty v panvovej oblasti (3) <a class="figure-open" href="../../../assets/source/image104.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 44 Veľká zostava – hmaty v panvovej oblasti (3)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2484" tabindex="-1">
+<p><strong>Stromčekový hmat (L</strong><sub><strong>5</strong></sub><strong>-Th</strong><sub><strong>7</strong></sub><strong>)</strong></p>
+</div>
+<div class="block block-text" id="p2406-p2485" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> krátke hmaty: od vonkajšieho okraja PVS – šikmo nahor k chrbtici</li><li><span class="list-label">•</span> po oblasť pri tŕňových výbežkoch až po Th7</li></ul>
+</div>
+<div class="block block-text" id="p2406-p2487" tabindex="-1">
+<p>(úroveň dolných uhlov lopatiek)</p>
+</div>
+<div class="block block-figure" id="p2406-p2484-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2488" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image105.jpg" alt="Veľká zostava – stromčekový hmat (4)" loading="lazy" decoding="async"><figcaption id="obrazok-45-popis">Obrázok 45 Veľká zostava – stromčekový hmat (4) <a class="figure-open" href="../../../assets/source/image105.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 45 Veľká zostava – stromčekový hmat (4)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2489" tabindex="-1">
+<h4 class="lesson-label"><strong>Hmaty v tvare vejára</strong></h4>
+</div>
+<div class="block block-text" id="p2406-p2490" tabindex="-1">
+<p><em>Rozbiehavý</em> – hmaty začínajú v uhle medzi chrbticou a hrebeňom lopaty bedrovej kosti – vejárovite sa rozbiehajú kraniálnym a laterálnym smerom.</p>
+<p><em>Zbiehavý</em> – krátke hmaty smerujú zboku a zhora do uhla, ktorý zviera chrbtica s hrebeňom lopaty bedrovej kosti.</p>
+</div>
+<div class="block block-figure" id="p2406-p2489-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2492" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image106.jpg" alt="Veľká zostava – hmaty v tvare vejára (5)" aria-describedby="obrazok-46-popis" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../../../assets/source/image106.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Veľká zostava – hmaty v tvare vejára (5)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-figure" id="p2406-p2489-obr2" tabindex="-1">
+<figure><img src="../../../assets/source/image107.jpg" alt="Veľká zostava – hmaty v tvare vejára (5)" loading="lazy" decoding="async"><figcaption id="obrazok-46-popis">Obrázok 46 Veľká zostava – hmaty v tvare vejára (5) <a class="figure-open" href="../../../assets/source/image107.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 46 Veľká zostava – hmaty v tvare vejára (5)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2493" tabindex="-1">
+<p><strong>Hmat pozdĺž rebrového oblúka </strong>– 4 prstami v oblasti od chrbtice na prednú stranu trupu – po medioklavikulárnu čiaru a späť k chrbtici.</p>
+</div>
+<div class="block block-text" id="p2406-p2494" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> hmatom sa majú uvoľniť všetky RZ (v jeho priebehu),</li><li><span class="list-label">•</span> po tomto hmate sa môžu robiť hmaty ďalších zostáv bez nebezpečenstva, že vzniknú nežiaduce reflexné prejavy.</li></ul>
+</div>
+<div class="block block-figure" id="p2406-p2491-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2496" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image108.jpg" alt="Veľká zostava – hmat pozdĺž rebrového oblúka (6)" loading="lazy" decoding="async"><figcaption id="obrazok-47-popis">Obrázok 47 Veľká zostava – hmat pozdĺž rebrového oblúka (6) <a class="figure-open" href="../../../assets/source/image108.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 47 Veľká zostava – hmat pozdĺž rebrového oblúka (6)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2497" tabindex="-1">
+<h4 class="lesson-label"><strong>Trenie medzirebrových priestorov</strong></h4>
+</div>
+<div class="block block-text" id="p2406-p2498" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vyzveme pacienta, aby sa vystrel a hlboko nadýchol (presné vyhmatanie medzirebrových priestorov),</li></ul>
+</div>
+<div class="block block-text" id="p2406-p2499" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> začíname od dolného medzirebrového priestoru</li><li><span class="list-label">•</span> postupujeme po dolný uhol lopatky (v rozsahu od zadnej axilárnej čiary o chrbticu),</li><li><span class="list-label">•</span> ak RZ sú na prednej strane trupu, hmaty začíname od prednej axilárnej čiary po chrbticu.</li></ul>
+</div>
+<div class="block block-figure" id="p2406-p2498-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2406-p2502" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image109.jpg" alt="Veľká zostava – trenie medzirebrových priestorov (7)" loading="lazy" decoding="async"><figcaption id="obrazok-48-popis">Obrázok 48 Veľká zostava – trenie medzirebrových priestorov (7) <a class="figure-open" href="../../../assets/source/image109.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 48 Veľká zostava – trenie medzirebrových priestorov (7)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2406-p2503" tabindex="-1">
+<p><strong>Plošné trenie </strong>– vyrovnávací hmat – <em>ním končíme zostavu</em> </p>
+</div>
+<div class="block block-text" id="p2406-p2504" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> celé plochy rúk:</li><li class="list-level-1"><span class="list-label">•</span> od vonkajšieho okraja kľúčnych kostí,</li><li class="list-level-1"><span class="list-label">•</span> popod nich nadol stredom sterna,</li><li class="list-level-1"><span class="list-label">•</span> po okrajoch prsných svalov,</li><li class="list-level-1"><span class="list-label">•</span> končíme na vonkajšom okraji hrudníka.</li></ul>
+</div>
+</section>
+<section class="lesson chapter-topic" id="p2509" aria-labelledby="p2509-heading" data-original-lesson="p2509" data-review="#p2509-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2509-heading" tabindex="-1"><span class="lesson-index">10.8</span> Zostava pre chrbát</h3><a class="review-jump" href="#p2509-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
+<div class="block block-text" id="p2509-p2510" tabindex="-1">
+<p><strong>Indikácia</strong>: RZ v koži a podkožnom väzive hornej Th oblasti a oblasti lopatiek.</p>
+<p><strong>Poloha pacienta</strong> – sed na otáčavej stoličke, HKK dlaňovou časťou položené na stehnách.</p>
+<p><strong>Poloha maséra</strong> – sedí za chrbtom pacienta, fixácia pacienta v oblasti ramena. <strong>Trvanie masáže</strong> – 20 minút.</p>
+<p><strong>Zostavu pre chrbát</strong> robíme <strong>samostatne</strong>, alebo <strong>nadviažeme na veľkú zostavu</strong> (to závisí od miesta výskytu RZ). Ak pri veľkej zostave vieme, že budeme robiť aj zostavu chrbta, postupuje pri stromčekovom hmate až po C<sub>7</sub>, potom pokračujeme hmatmi chrbtovej zostavy. Ak robíme zostavu pre chrbát <strong>samostatne</strong>, začíname ju <strong>diagnostickým hmatom.</strong></p>
+</div>
+<div class="block block-text" id="p2509-p2516" tabindex="-1">
+<h4 class="lesson-label"><strong>Zostava</strong></h4>
+<p><strong> </strong>1. Diagnostický hmat</p>
+<p> 2. Stromčekový hmat (Th<sub>7</sub> – C<sub>7</sub>)</p>
+<p>3. Záklesy k vertebrálnym okrajom lopatiek</p>
+<p>4. Hmaty po okrajoch lopatky</p>
+<p>5. Lopatkový vejár</p>
+<p>6. Veľký vyrovnávajúci hmat</p>
+<p>7. Plošné trenie</p>
+</div>
+<div class="block block-text" id="p2509-p2524" tabindex="-1">
+<p><strong>Diagnostický hmat</strong> – paravertebrálne od L<sub>5</sub> po C<sub>7</sub></p>
+</div>
+<div class="block block-figure" id="p2509-p2515-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2509-p2525" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image110.jpg" alt="Zostava pre chrbát – diagnostický hmat (1)" loading="lazy" decoding="async"><figcaption id="obrazok-49-popis">Obrázok 49 Zostava pre chrbát – diagnostický hmat (1) <a class="figure-open" href="../../../assets/source/image110.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 49 Zostava pre chrbát – diagnostický hmat (1)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2509-p2526" tabindex="-1">
+<p><strong>Stromčekový hmat (Th</strong><sub><strong>7</strong></sub><strong>-C</strong><sub><strong>7</strong></sub><strong>)</strong></p>
+</div>
+<div class="block block-text" id="p2509-p2527" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> krátke hmaty: od vonkajšieho okraja PVS – šikmo nahor k chrbtici,</li><li><span class="list-label">•</span> od spojnice dolných uhlov lopatiek po C7.</li></ul>
+</div>
+<div class="block block-figure" id="p2509-p2526-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2509-p2529" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image111.jpg" alt="Zostava pre chrbát – Stromčekový hmat (2)" loading="lazy" decoding="async"><figcaption id="obrazok-50-popis">Obrázok 50 Zostava pre chrbát – Stromčekový hmat (2) <a class="figure-open" href="../../../assets/source/image111.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 50 Zostava pre chrbát – Stromčekový hmat (2)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2509-p2530" tabindex="-1">
+<p><strong>Záklesy – opačne prebiehajúci stromček k vertebralnému okraju lopatiek</strong></p>
+</div>
+<div class="block block-text" id="p2509-p2531" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> záklesy v oblasti: od dolného uhla po horný uhol lopatiek,</li><li><span class="list-label">•</span> hmaty smerujú: zdola nahor od chrbtice k vertebrálnym okrajom lopatiek – tam prst zatlačíme silnejšie,</li><li><span class="list-label">•</span> prst „uviazne“ v tkanive na niekoľko sekúnd (zákles).</li></ul>
+</div>
+<div class="block block-figure" id="p2509-p2526-obr2" tabindex="-1">
+<span class="anchor-alias" id="p2509-p2534" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image112.jpg" alt="Zostava pre chrbát – záklesy (3)" loading="lazy" decoding="async"><figcaption id="obrazok-51-popis">Obrázok 51 Zostava pre chrbát – záklesy (3) <a class="figure-open" href="../../../assets/source/image112.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 51 Zostava pre chrbát – záklesy (3)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2509-p2535" tabindex="-1">
+<p><strong>Hmaty po okrajoch lopatky </strong>–<strong> </strong>tri smery: </p>
+</div>
+<div class="block block-text" id="p2509-p2536" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> od dolného uhla lopatky cez jej vertebrálny okraj do výšky horného uhla</li><li class="list-level-1"><span class="list-label">•</span> od dolného uhla lopatky cez jej axilárny okraj do oblasti nadplecku (acromion)</li><li class="list-level-1"><span class="list-label">•</span> od miesta vo výške horného uhla lopatky ponad hrebeň lopatky k nadplecku</li><li class="list-level-1"><span class="list-label">•</span> hmat robíme na pravej strane pravou rukou, na ľavej ľavou rukou (3. smer môžeme robiť aj opačnou rukou)</li></ul>
+</div>
+<div class="block block-figure" id="p2509-p2535-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2509-p2540" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image113.jpg" alt="Zostava pre chrbát – hmaty po okrajoch lopatky (4)" loading="lazy" decoding="async"><figcaption id="obrazok-52-popis">Obrázok 52 Zostava pre chrbát – hmaty po okrajoch lopatky (4) <a class="figure-open" href="../../../assets/source/image113.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 52 Zostava pre chrbát – hmaty po okrajoch lopatky (4)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2509-p2541" tabindex="-1">
+<p><strong>Lopatkový vejár</strong></p>
+</div>
+<div class="block block-text" id="p2509-p2542" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> hmaty smerujú od vertebrálneho okraja lopatky po jej zadnej ploche k nadplecku</li></ul>
+</div>
+<div class="block block-text" id="p2509-p2543" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> tri smery:</li><li class="list-level-1"><span class="list-label">•</span> od dolného uhla lopatky cez jej axilárny okraj po oblasť acromionu,</li><li class="list-level-1"><span class="list-label">•</span> stred medzi dolným uhlom a hrebeňom lopatky po oblasť acromionu,</li><li class="list-level-1"><span class="list-label">•</span> od oblasti nad hrebeňom lopatky po oblasť acromionu.</li></ul>
+</div>
+<div class="block block-figure" id="p2509-p2542-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2509-p2547" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image114.png" alt="Zostava pre chrbát – lopatkový vejár (5)" loading="lazy" decoding="async"><figcaption id="obrazok-53-popis">Obrázok 53 Zostava pre chrbát – lopatkový vejár (5) <a class="figure-open" href="../../../assets/source/image114.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 53 Zostava pre chrbát – lopatkový vejár (5)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2509-p2548" tabindex="-1">
+<p><strong>Veľký vyrovnávajúci hmat </strong>–<strong> </strong>robíme ho celou plochou ruky</p>
+</div>
+<div class="block block-text" id="p2509-p2549" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> od prednej axilárnej čiary vo výške 6. – 7. medzirebrového priestoru,</li><li><span class="list-label">•</span> poloblúkom prejdeme do stredu chrbta,</li><li><span class="list-label">•</span> pokračujeme medzi vertebrálnym okrajom lopatky a chrbtice až po C7.</li></ul>
+</div>
+<div class="block block-figure" id="p2509-p2551-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2509-p2552" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image115.jpg" alt="Zostava pre chrbát – veľký vyrovnávajúci hmat (6)" loading="lazy" decoding="async"><figcaption id="obrazok-54-popis">Obrázok 54 Zostava pre chrbát – veľký vyrovnávajúci hmat (6) <a class="figure-open" href="../../../assets/source/image115.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 54 Zostava pre chrbát – veľký vyrovnávajúci hmat (6)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2509-p2553" tabindex="-1">
+<p><strong>Plošné trenie </strong>– vyrovnávací hmat – <em>ním končíme zostavu</em> – celé plochy rúk: </p>
+</div>
+<div class="block block-text" id="p2509-p2554" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> od vonkajšieho okraja kľúčnych kostí,</li><li class="list-level-1"><span class="list-label">•</span> popod nich nadol stredom sterna,</li><li class="list-level-1"><span class="list-label">•</span> po okrajoch prsných svalov,</li><li class="list-level-1"><span class="list-label">•</span> končíme na vonkajšom okraji hrudníka.</li></ul>
+</div>
+</section>
+<section class="lesson chapter-topic" id="p2558" aria-labelledby="p2558-heading" data-original-lesson="p2558" data-review="#p2558-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="p2558-heading" tabindex="-1"><span class="lesson-index">10.9</span> Zostava šija a krk</h3><a class="review-jump" href="#p2558-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
+<div class="block block-text" id="p2558-p2559" tabindex="-1">
+<p><strong>Indikácia</strong> – RZ v oblasti šije a krku.</p>
+<p><strong>Poloha pacienta </strong>– sed na otáčavej stoličke, HKK dlaňovou časťou položené na stehnách.</p>
+<p><strong>Poloha maséra</strong>: sed za chrbtom pacienta.</p>
+<p><strong>Trvanie masáže</strong> – 15 minút.</p>
+</div>
+<div class="block block-text" id="p2558-p2559-cast-3" tabindex="-1">
+<h4 class="lesson-label"><strong>Zostava</strong></h4>
+</div>
+<div class="block block-text" id="p2558-p2565" tabindex="-1">
+<p><strong> </strong>1. Lúčovitý hmat</p>
+<p> 2. Diagnostický hmat (L<sub>5</sub> – záhlavná hrčka)</p>
+<p>3. Stromčekový hmat</p>
+<p>4. Priečny hmat</p>
+<p><strong>Lúčovitý hmat </strong>– označuje sa aj ako <em>slniečko</em> </p>
+</div>
+<div class="block block-text" id="p2558-p2570" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> robíme ho v okolí C7 (cca 2 cm od neho),</li><li><span class="list-label">•</span> krátke ťahy smerujúce k tŕňu,</li><li><span class="list-label">•</span> ukončíme ich zatlačením tesne pri výbežku + uvoľnenie.</li></ul>
+</div>
+<div class="block block-figure" id="p2558-p2564-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2558-p2573" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image116.jpg" alt="Zostava šija, krk – lúčovitý hmat (1)" loading="lazy" decoding="async"><figcaption id="obrazok-55-popis">Obrázok 55 Zostava šija, krk – lúčovitý hmat (1) <a class="figure-open" href="../../../assets/source/image116.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 55 Zostava šija, krk – lúčovitý hmat (1)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2558-p2574" tabindex="-1">
+<p><strong>Diagnostický hmat </strong>– (L<sub>5</sub> – záhlavná hrčka)</p>
+</div>
+<div class="block block-text" id="p2558-p2575" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> paravertebrálne od sakrálnych segmentov,</li><li><span class="list-label">•</span> po záhlavnú hrčku (protuberancia occipitale externa).</li></ul>
+</div>
+<div class="block block-figure" id="p2558-p2569-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2558-p2577" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image117.jpg" alt="Zostava šija, krk – diagnostický hmat (2)" loading="lazy" decoding="async"><figcaption id="obrazok-56-popis">Obrázok 56 Zostava šija, krk – diagnostický hmat (2) <a class="figure-open" href="../../../assets/source/image117.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 56 Zostava šija, krk – diagnostický hmat (2)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2558-p2578" tabindex="-1">
+<p><strong>Stromčekový hmat </strong></p>
+</div>
+<div class="block block-text" id="p2558-p2579" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> 7 krátkych ťahov ponad PVS,</li><li><span class="list-label">•</span> prvý hmat smeruje k C7,</li><li><span class="list-label">•</span> posledný hmat smeruje do stredu záhlavnej kosti.</li></ul>
+</div>
+<div class="block block-figure" id="p2558-p2578-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2558-p2582" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image118.jpg" alt="Zostava šija, krk – stromčekový hmat (3)" loading="lazy" decoding="async"><figcaption id="obrazok-57-popis">Obrázok 57 Zostava šija, krk – stromčekový hmat (3) <a class="figure-open" href="../../../assets/source/image118.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 57 Zostava šija, krk – stromčekový hmat (3)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2558-p2583" tabindex="-1">
+<p><strong>Priečny hmat</strong></p>
+</div>
+<div class="block block-text" id="p2558-p2584" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vodorovné trenie od hrčky záhlavnej kosti laterálne (v rozsahu asi 3 cm).</li></ul>
+</div>
+<div class="block block-figure" id="p2558-p2581-obr1" tabindex="-1">
+<span class="anchor-alias" id="p2558-p2586" tabindex="-1"></span>
+<figure><img src="../../../assets/source/image119.jpg" alt="Zostava šija, krk – priečny hmat (4)" loading="lazy" decoding="async"><figcaption id="obrazok-58-popis">Obrázok 58 Zostava šija, krk – priečny hmat (4) <a class="figure-open" href="../../../assets/source/image119.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 58 Zostava šija, krk – priečny hmat (4)">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2558-p2587" tabindex="-1">
+<p><strong>Zostava pre oblasť pazuchy </strong><em>(axily)</em><strong> </strong>(robí sa pomerne zriedkavo)<strong> </strong>–<strong> </strong>masáž veľmi <strong>citlivej oblasti,</strong> musí byť <strong>jemná!</strong></p>
+<p><strong>Indikácia</strong>: RZ v oblasti pazuchových lymfatických uzlín (pozor na ich zdurenie).</p>
+<p><strong>Poloha pacienta </strong>– sed na otáčavej stoličke, HK zodvihnutá a ohnutá v lakti, ruka je opretá o záhlavie.</p>
+<p><strong>Poloha maséra</strong> – sed vedľa masírovaného (čelom k nemu), HK pacienta je fixovaná v oblasti lakťa podľa potreby (ľavou/pravou rukou).</p>
+<p><strong>Trvanie masáže</strong> – 15 minút.</p>
+</div>
+<div class="block block-text" id="p2558-p2587-cast-3" tabindex="-1">
+<h4 class="lesson-label"><strong>POSTUP</strong></h4>
+<p><strong>1.</strong></p>
+</div>
+<div class="block block-text" id="p2558-p2595" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> používame 2. a 3. prst,</li><li><span class="list-label">•</span> ideme od stredu pazuchy po zadnom pazuchovom okraji nahor,</li><li><span class="list-label">•</span> spätný pohyb je bez tlaku,</li><li><span class="list-label">•</span> robíme niekoľko ťahov nad sebou.</li></ul>
+</div>
+<div class="block block-text" id="p2558-p2599" tabindex="-1">
+<p><strong>2. </strong></p>
+</div>
+<div class="block block-text" id="p2558-p2600" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> trenie od zadného pazuchového okraja po predný, tri nasadenia nad sebou.</li></ul>
+</div>
+<div class="block block-text" id="p2558-p2601" tabindex="-1">
+<p><strong>3. </strong></p>
+</div>
+<div class="block block-text" id="p2558-p2602" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> trenie po prednom pazuchovom okraji,</li><li><span class="list-label">•</span> masírujeme okraj veľkého prsného svalu (m. pectoralis major),</li><li><span class="list-label">•</span> trenie vychádza z axily a pokračuje ventrálne v troch nasadeniach nad sebou.</li></ul>
+</div>
+<div class="block block-text" id="p2558-p2605" tabindex="-1">
+<p><strong>4. </strong></p>
+</div>
+<div class="block block-text" id="p2558-p2606" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> končíme bočnými záklesmi od strednej axilárnej čiary,</li><li><span class="list-label">•</span> ideme pod široký chrbtový sval a následne pod veľký prsný sval,</li><li><span class="list-label">•</span> pracujeme v troch úrovniach nad sebou.</li></ul>
+</div>
+<div class="block block-text" id="p2558-p2609" tabindex="-1">
+<p><strong>Najčastejšie chyby pri aplikácii VTRM</strong></p>
+</div>
+<div class="block block-text" id="p2558-p2610" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pôsobíme na sval, nie na kožu, podkožie a väzivo, vyvíjame silný/slabý tlak,</li><li><span class="list-label">•</span> sklon (uhol) prsta nie je správny, uchopenie väzivovej riasy robíme nesprávnym spôsobom,</li><li><span class="list-label">•</span> vyvolávame neznesiteľnú bolesť, pálenie, pacient je pri masáži v nesprávnej polohe,</li><li><span class="list-label">•</span> nedodržiavame: predpísaný optimálny smer hmatov, postupný sled hmatov, správnu nadväznosť jednotlivých zostáv,</li><li><span class="list-label">•</span> riasu priveľmi stláčame (štípeme) a spôsobujeme modriny.</li></ul>
+</div>
+</section>
+</section>
+<section class="chapter-content-section" data-chapter-section id="upozornenia" aria-labelledby="upozornenia-heading">
+<h2 id="upozornenia-heading" data-search-title tabindex="-1">Upozornenia</h2>
+<details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
+<nav aria-label="Témy v tejto časti">
+<ul><li><a href="#upozornenia-p2335"><span class="lesson-index">10.3</span> Základné princípy aplikácie väzivovej techniky</a></li><li><a href="#upozornenia-p2344"><span class="lesson-index">10.4</span> Plytká väzivová technika</a></li><li><a href="#upozornenia-p2406"><span class="lesson-index">10.7</span> Malá a veľká zostava</a></li><li><a href="#upozornenia-p2509"><span class="lesson-index">10.8</span> Zostava pre chrbát</a></li><li><a href="#upozornenia-p2558"><span class="lesson-index">10.9</span> Zostava šija a krk</a></li></ul>
+</nav></details>
+<section class="lesson chapter-topic" id="upozornenia-p2335" aria-labelledby="upozornenia-p2335-heading" data-original-lesson="p2335" data-review="#p2335-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="upozornenia-p2335-heading" tabindex="-1"><span class="lesson-index">10.3</span> Základné princípy aplikácie väzivovej techniky</h3><a class="review-jump" href="#p2335-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-alert" id="p2335-p2340" tabindex="-1">
+<span class="kind-label">Klinické upozornenie</span>
+<p class="clinical-note"><strong>Všeobecné kontraindikácie</strong></p>
+</div>
+<div class="block block-text" id="p2335-p2341" tabindex="-1">
+<ul class="word-list list-note-clinical"><li><span class="list-label">•</span> akútne štádium ochorenia, stavy vyžadujúce pokoj na lôžku, horúčkové ochorenia, infekčné choroby,</li><li><span class="list-label">•</span> akútne zápaly tkanív a orgánov, stavy vyžadujúce chirurgický zásah, miesta, kde sa vyskytujú nádory,</li><li><span class="list-label">•</span> gravidita (malá a veľká zostava).</li></ul>
+</div>
+</section>
+<section class="lesson chapter-topic" id="upozornenia-p2344" aria-labelledby="upozornenia-p2344-heading" data-original-lesson="p2344" data-review="#p2344-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="upozornenia-p2344-heading" tabindex="-1"><span class="lesson-index">10.4</span> Plytká väzivová technika</h3><a class="review-jump" href="#p2344-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-text" id="p2344-p2351-cast-2" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> hmat nesmie pôsobiť ako štípanie, pri silnom stláčaní môžu vzniknúť modriny.</li></ul>
+</div>
+</section>
+<section class="lesson chapter-topic" id="upozornenia-p2406" aria-labelledby="upozornenia-p2406-heading" data-original-lesson="p2406" data-review="#p2406-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="upozornenia-p2406-heading" tabindex="-1"><span class="lesson-index">10.7</span> Malá a veľká zostava</h3><a class="review-jump" href="#p2406-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">3</span></a></header>
+<div class="block block-text" id="p2406-p2418" tabindex="-1">
+<p><strong>Indikácie</strong> – LIS, ochorenia kĺbov DK, cievne ochorenia na DKK, gynekologické ochorenia, ochorenia vylučovacieho systému, ochorenia tráviaceho systému (hrubé črevo).</p>
+</div>
+<div class="block block-text" id="p2406-p2457-cast-2" tabindex="-1">
+<p><strong>Indikácie</strong> – ochorenia obličiek, pečene a žlčníka, žalúdka a tenkého čreva, VAS v týchto oblastiach.</p>
+</div>
+</section>
+<section class="lesson chapter-topic" id="upozornenia-p2509" aria-labelledby="upozornenia-p2509-heading" data-original-lesson="p2509" data-review="#p2509-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="upozornenia-p2509-heading" tabindex="-1"><span class="lesson-index">10.8</span> Zostava pre chrbát</h3><a class="review-jump" href="#p2509-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
+<div class="block block-text" id="p2509-p2510-cast-2" tabindex="-1">
+<h4 class="lesson-label"><strong>Indikácie</strong></h4>
+</div>
+<div class="block block-text" id="p2509-p2515" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> CBS, VAS v Th oblasti, ochorenia dýchacieho a srdcovo-cievneho systému, choroby ciev na HKK, kĺbové ochorenia na HKK.</li></ul>
+</div>
+</section>
+<section class="lesson chapter-topic" id="upozornenia-p2558" aria-labelledby="upozornenia-p2558-heading" data-original-lesson="p2558" data-review="#p2558-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="upozornenia-p2558-heading" tabindex="-1"><span class="lesson-index">10.9</span> Zostava šija a krk</h3><a class="review-jump" href="#p2558-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
+<div class="block block-text" id="p2558-p2559-cast-2" tabindex="-1">
+<p><strong>Indikácie</strong> – CCS, cievne ochorenia na HKK, ochorenia dýchacieho systému, bolesti hlavy (aj migrenózne).</p>
+</div>
+<div class="block block-text" id="p2558-p2587-cast-2" tabindex="-1">
+<p><strong>Indikácie</strong> – ochorenia srdca (ľavá axila), dýchacieho systému, CBS, choroby ciev na HKK, ochorenia kĺbov na HKK.</p>
+</div>
+</section>
+</section>
+<section class="chapter-content-section" data-chapter-section id="otazky" aria-labelledby="otazky-heading">
+<h2 id="otazky-heading" data-search-title tabindex="-1">Otázky</h2>
+<details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
+<nav aria-label="Témy v tejto časti">
+<ul><li><a href="#otazky-p2311"><span class="lesson-index">10.1</span> Charakteristika väzivovej techniky</a></li><li><a href="#otazky-p2318"><span class="lesson-index">10.2</span> Účinky vyvolané väzivovou technikou reflexnej masáže</a></li><li><a href="#otazky-p2335"><span class="lesson-index">10.3</span> Základné princípy aplikácie väzivovej techniky</a></li><li><a href="#otazky-p2344"><span class="lesson-index">10.4</span> Plytká väzivová technika</a></li><li><a href="#otazky-p2380"><span class="lesson-index">10.5</span> Technika trením</a></li><li><a href="#otazky-p2401"><span class="lesson-index">10.6</span> Kožná, podkožná a fasciálna technika</a></li><li><a href="#otazky-p2406"><span class="lesson-index">10.7</span> Malá a veľká zostava</a></li><li><a href="#otazky-p2509"><span class="lesson-index">10.8</span> Zostava pre chrbát</a></li><li><a href="#otazky-p2558"><span class="lesson-index">10.9</span> Zostava šija a krk</a></li></ul>
+</nav></details>
+<section class="lesson chapter-topic" id="otazky-p2311" aria-labelledby="otazky-p2311-heading" data-original-lesson="p2311" data-review="#p2311-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2311-heading" tabindex="-1"><span class="lesson-index">10.1</span> Charakteristika väzivovej techniky</h3></header>
+<section class="review" id="p2311-review" aria-labelledby="p2311-review-heading">
+<h4 id="p2311-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2311-otazka-1"><summary data-search-title>Pri akom náleze sa využíva väzivová technika a na ktoré zakončenia pôsobí?</summary><div class="answer"><p>Pri reflexných zmenách v podkožnom väzive. Dráždi nervové zakončenia v kožnom tkanive a väzive.</p></div></details>
+<details class="question" id="p2311-otazka-2"><summary data-search-title>Ako sa prejavuje väzivová zóna pri posudzovaní pohyblivosti tkanív?</summary><div class="answer"><p>Zaniká posunlivosť povrchových vrstiev. Koža je fixovaná k podkožnému väzivu a podkožie k fascii.</p></div></details>
+<details class="question" id="p2311-otazka-3"><summary data-search-title>Ktoré dve techniky sa podľa učiva môžu použiť samostatne alebo spolu?</summary><div class="answer"><p>Plytká väzivová technika a technika trením.</p></div></details>
+</section>
+</section>
+<section class="lesson chapter-topic" id="otazky-p2318" aria-labelledby="otazky-p2318-heading" data-original-lesson="p2318" data-review="#p2318-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2318-heading" tabindex="-1"><span class="lesson-index">10.2</span> Účinky vyvolané väzivovou technikou reflexnej masáže</h3></header>
+<section class="review" id="p2318-review" aria-labelledby="p2318-review-heading">
+<h4 id="p2318-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2318-otazka-1"><summary data-search-title>Ako text odlišuje typicky ohraničený pocit reznutia od tupého tlaku?</summary><div class="answer"><p>Pocit reznutia sa dá dobre lokalizovať a po ukončení hmatu ustúpi. Tupý tlak je neurčitý, nedá sa presne lokalizovať a učivo ho označuje za nežiaduci.</p></div></details>
+<details class="question" id="p2318-otazka-2"><summary data-search-title>Ako sa líšia krátkodobé iritácie od chybných reakcií? Uveď príklady.</summary><div class="answer"><p>Krátkodobá iritácia sa môže prejaviť pocitom škrabnutia alebo svrbenia. Chybné reakcie trvajú dlhšie alebo sa objavia približne jednu až dve hodiny po masáži, napríklad ako tupý tlak alebo pocit ťažkých nôh.</p></div></details>
+<details class="question" id="p2318-otazka-3"><summary data-search-title>Ktoré príklady kožných reakcií uvádza text pri zvýšenom tkanivovom napätí?</summary><div class="answer"><p>Dermografizmus, sčervenanie (rubra) a vyblednutie (elevata). V reumatickom tkanive sa môže objaviť drobné krvácanie.</p></div></details>
+</section>
+</section>
+<section class="lesson chapter-topic" id="otazky-p2335" aria-labelledby="otazky-p2335-heading" data-original-lesson="p2335" data-review="#p2335-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2335-heading" tabindex="-1"><span class="lesson-index">10.3</span> Základné princípy aplikácie väzivovej techniky</h3></header>
+<section class="review" id="p2335-review" aria-labelledby="p2335-review-heading">
+<h4 id="p2335-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2335-otazka-1"><summary data-search-title>Odkiaľ vedie úvodný postup na dorzálnej strane trupu?</summary><div class="answer"><p>Začína od sakrálnych segmentov a pokračuje kraniálnym smerom.</p></div></details>
+<details class="question" id="p2335-otazka-2"><summary data-search-title>Ako za sebou nasleduje spracovanie koreňových a periférnych častí segmentov?</summary><div class="answer"><p>Najprv sa spracuje koreňová oblasť segmentov, potom ich periférnejšie časti.</p></div></details>
+<details class="question" id="p2335-otazka-3"><summary data-search-title>Ktorá kontraindikácia sa v prehľade výslovne viaže na malú a veľkú zostavu?</summary><div class="answer"><p>Gravidita.</p></div></details>
+</section>
+</section>
+<section class="lesson chapter-topic" id="otazky-p2344" aria-labelledby="otazky-p2344-heading" data-original-lesson="p2344" data-review="#p2344-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2344-heading" tabindex="-1"><span class="lesson-index">10.4</span> Plytká väzivová technika</h3></header>
+<section class="review" id="p2344-review" aria-labelledby="p2344-review-heading">
+<h4 id="p2344-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2344-otazka-1"><summary data-search-title>Na čo slúži plytká väzivová technika pri vymiznutí pohyblivosti hlbších väzivových vrstiev?</summary><div class="answer"><p>Na uvoľnenie napätia. Učivo ju uvádza najmä u obéznych ľudí.</p></div></details>
+<details class="question" id="p2344-otazka-2"><summary data-search-title>Koľko základných hmatov a koľko nasadení tvorí zostavu?</summary><div class="answer"><p>Jeden základný hmat a päť nasadení.</p></div></details>
+<details class="question" id="p2344-otazka-3"><summary data-search-title>Prečo učivo upozorňuje na silné stláčanie pri základnom hmate?</summary><div class="answer"><p>Hmat nemá pôsobiť ako štípanie a pri silnom stláčaní môžu vzniknúť modriny.</p></div></details>
+</section>
+</section>
+<section class="lesson chapter-topic" id="otazky-p2380" aria-labelledby="otazky-p2380-heading" data-original-lesson="p2380" data-review="#p2380-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2380-heading" tabindex="-1"><span class="lesson-index">10.5</span> Technika trením</h3></header>
+<section class="review" id="p2380-review" aria-labelledby="p2380-review-heading">
+<h4 id="p2380-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2380-otazka-1"><summary data-search-title>Na ktoré tri tkanivové vrstvy môže pôsobiť technika trením?</summary><div class="answer"><p>Na kožu, podkožie a fascie.</p></div></details>
+<details class="question" id="p2380-otazka-2"><summary data-search-title>Podľa čoho učivo rozlišuje dlhé, krátke, priamočiare a oblúkovité hmaty? Uveď príklady.</summary><div class="answer"><p>Podľa rozsahu a dráhy hmatu. Diagnostický hmat je dlhý, stromčekový krátky, hmat po okraji lopatky priamočiary a trenie medzirebrových priestorov oblúkovité.</p></div></details>
+</section>
+</section>
+<section class="lesson chapter-topic" id="otazky-p2401" aria-labelledby="otazky-p2401-heading" data-original-lesson="p2401" data-review="#p2401-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2401-heading" tabindex="-1"><span class="lesson-index">10.6</span> Kožná, podkožná a fasciálna technika</h3></header>
+<section class="review" id="p2401-review" aria-labelledby="p2401-review-heading">
+<h4 id="p2401-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2401-otazka-1"><summary data-search-title>Medzi ktorými vrstvami má vzniknúť posun pri kožnej a podkožnej technike?</summary><div class="answer"><p>Pri kožnej technike medzi kožou a podkožným väzivom. Pri podkožnej technike medzi podkožným väzivom a svalovou fasciou.</p></div></details>
+<details class="question" id="p2401-otazka-2"><summary data-search-title>Kde sa používa fasciálna technika a prečo sa podľa učiva vykonáva pomaly?</summary><div class="answer"><p>Na okrajoch dobre hmatateľných svalov. Pomalé vykonávanie má zabrániť obrannému stiahnutiu svalov.</p></div></details>
+</section>
+</section>
+<section class="lesson chapter-topic" id="otazky-p2406" aria-labelledby="otazky-p2406-heading" data-original-lesson="p2406" data-review="#p2406-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2406-heading" tabindex="-1"><span class="lesson-index">10.7</span> Malá a veľká zostava</h3></header>
+<section class="review" id="p2406-review" aria-labelledby="p2406-review-heading">
+<h4 id="p2406-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2406-otazka-1"><summary data-search-title>V ktorých oblastiach sú reflexné zmeny pri malej a pri veľkej zostave?</summary><div class="answer"><p>Pri malej v driekovej a krížovej oblasti. Pri veľkej tiež v dolnej hrudníkovej oblasti.</p></div></details>
+<details class="question" id="p2406-otazka-2"><summary data-search-title>Ktoré tri úkony majú malá a veľká zostava na začiatku spoločné?</summary><div class="answer"><p>Masáž v krížovej oblasti, diagnostický hmat a hmaty v panvovej oblasti.</p></div></details>
+<details class="question" id="p2406-otazka-3"><summary data-search-title>Ktorým hmatom sa končia malá aj veľká zostava?</summary><div class="answer"><p>Plošným trením, ktoré text označuje ako vyrovnávací hmat.</p></div></details>
+</section>
+</section>
+<section class="lesson chapter-topic" id="otazky-p2509" aria-labelledby="otazky-p2509-heading" data-original-lesson="p2509" data-review="#p2509-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2509-heading" tabindex="-1"><span class="lesson-index">10.8</span> Zostava pre chrbát</h3></header>
+<section class="review" id="p2509-review" aria-labelledby="p2509-review-heading">
+<h4 id="p2509-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2509-otazka-1"><summary data-search-title>Kde sa nachádzajú reflexné zmeny pri indikácii väzivovej zostavy pre chrbát?</summary><div class="answer"><p>V koži a podkožnom väzive hornej hrudníkovej oblasti a v oblasti lopatiek.</p></div></details>
+<details class="question" id="p2509-otazka-2"><summary data-search-title>Kedy môže zostava pre chrbát nadväzovať na veľkú zostavu a čím začína samostatne?</summary><div class="answer"><p>Nadviazanie závisí od miesta reflexných zmien. Samostatná chrbtová zostava začína diagnostickým hmatom.</p></div></details>
+</section>
+</section>
+<section class="lesson chapter-topic" id="otazky-p2558" aria-labelledby="otazky-p2558-heading" data-original-lesson="p2558" data-review="#p2558-review" tabindex="-1">
+<header class="lesson-heading"><h3 id="otazky-p2558-heading" tabindex="-1"><span class="lesson-index">10.9</span> Zostava šija a krk</h3></header>
+<section class="review" id="p2558-review" aria-labelledby="p2558-review-heading">
+<h4 id="p2558-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2558-otazka-1"><summary data-search-title>Ktoré štyri hmaty obsahuje prehľad zostavy šije a krku?</summary><div class="answer"><p>Lúčovitý hmat, diagnostický hmat, stromčekový hmat a priečny hmat.</p></div></details>
+<details class="question" id="p2558-otazka-2"><summary data-search-title>Ktorý hmat v zostave šije a krku učivo označuje ako slniečko?</summary><div class="answer"><p>Lúčovitý hmat.</p></div></details>
+</section>
+</section>
+</section><nav class="chapter-pager" aria-label="Prechod medzi kapitolami"><a href="../../../predmety/fyt/kapitoly/reflexna-masaz.html"><span>Predchádzajúca kapitola</span>Reflexná masáž</a><a href="../../../predmety/fyt/kapitoly/periostova-technika.html"><span>Nasledujúca kapitola</span>Periostová technika reflexnej masáže</a></nav>
+<footer class="footer"><p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p><p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p></footer>
+    </main>
+  </div>
+
+<dialog id="search-dialog" aria-labelledby="search-title">
+  <div class="search-panel">
+    <div class="search-heading">
+      <h2 id="search-title">Hľadať v učebnici</h2>
+      <form method="dialog">
+        <button type="submit" class="tool-button close-search">Zavrieť</button>
+      </form>
+    </div>
+    <label class="sr-only" for="search">Hľadaný výraz</label>
+    <input type="search" id="search" placeholder="Pojem, téma alebo otázka" autocomplete="off" enterkeyhint="search">
+    <fieldset class="search-filters">
+      <legend class="sr-only">Filtre vyhľadávania</legend>
+      <label class="search-filter-subject" hidden>Predmet
+        <select id="search-subject" disabled>
+          <option value="">Všetky predmety</option>
+        </select>
+      </label>
+      <label class="search-filter-year">Ročník
+        <select id="search-year" disabled>
+          <option value="">Všetky ročníky</option>
+        </select>
+      </label>
+      <label class="search-filter-chapter">Kapitola
+        <select id="search-chapter" disabled>
+          <option value="">Všetky kapitoly</option>
+        </select>
+      </label>
+      <label class="search-filter-type">Typ výsledku
+        <select id="search-type">
+          <option value="">Všetky typy</option>
+          <option value="text">Text učiva</option>
+          <option value="question">Otázky na zopakovanie</option>
+          <option value="term">Slovník pojmov</option>
+          <option value="table">Tabuľky</option>
+          <option value="figure">Obrázky</option>
+          <option value="heading">Názvy kapitol a častí</option>
+        </select>
+      </label>
+    </fieldset>
+    <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+    <ol class="search-results" id="search-results" aria-label="Výsledky vyhľadávania"></ol>
+    <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    <button type="button" id="retry-search" class="tool-button" hidden>Znova načítať vyhľadávanie</button>
+  </div>
+</dialog>
+  <script>
+(() => {
+  const dialog = document.querySelector('#search-dialog');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.nav-scroll a[href^="#"]')];
+  const topics = [...document.querySelectorAll('.lesson')];
+  const panels = [...document.querySelectorAll('[data-chapter-section]')];
+  const panelNav = document.querySelector('.chapter-section-nav');
+  const panelLinks = [...document.querySelectorAll('[data-section-link]')];
+  const reviewLinks = [...document.querySelectorAll('[data-current-review]')];
+  const defaultReview = reviewLinks[0]?.getAttribute('href');
+  let activePanel;
+  let activeTopic;
+  let navigationFrame = null;
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function showPanel(panel) {
+    if (!panel || panel === activePanel) return;
+    activePanel = panel;
+    for (const candidate of panels) candidate.hidden = candidate !== panel;
+    for (const link of panelLinks) {
+      if (link.hash === '#' + panel.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+    scheduleCurrentTopic();
+  }
+
+  function focusTarget(target) {
+    const anchor = target.querySelector(
+      ':scope > [data-search-title], :scope > h2, :scope > .lesson-heading > :is(h2,h3,h4)'
+    ) || target;
+    anchor.focus({ preventScroll: true });
+    return anchor;
+  }
+
+  function goTo(target, emphasize = false) {
+    showPanel(target.closest('[data-chapter-section]'));
+    if (target.matches('details.question')) target.open = true;
+    const anchor = focusTarget(target);
+    const destination = target.matches('[data-chapter-section]') && panelNav ? panelNav : anchor;
+    destination.scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+    scheduleCurrentTopic();
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function syncFragment() {
+    const target = targetFrom(location.hash);
+    showPanel(target?.closest('[data-chapter-section]') || panels[0]);
+    if (target) goTo(target);
+  }
+
+  function markCurrentTopic() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const topic of topics) {
+      if (!topic.getClientRects().length) continue;
+      const bounds = topic.getBoundingClientRect();
+      if (bounds.top > line) break;
+      if (bounds.bottom >= line) active = topic;
+    }
+    if (activeTopic === active) return;
+    activeTopic = active;
+    const topicId = active?.dataset.originalLesson || active?.id;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + topicId) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+    const href = active?.dataset.review || defaultReview;
+    for (const link of reviewLinks) {
+      if (href) link.setAttribute('href', href);
+    }
+  }
+
+  function scheduleCurrentTopic() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentTopic);
+  }
+
+  window.addEventListener('hashchange', syncFragment);
+  window.addEventListener('scroll', scheduleCurrentTopic, { passive: true });
+  window.addEventListener('resize', scheduleCurrentTopic);
+  mobileContents.addEventListener('toggle', () => {
+    if (!mobileContents.open) return;
+    markCurrentTopic();
+    const pane = mobileContents.querySelector('.nav-scroll');
+    const current = pane?.querySelector('[aria-current="location"]');
+    if (!current) return;
+    const scrollArea = pane.scrollHeight > pane.clientHeight ? pane : pane.closest('.mobile-nav');
+    const paneBounds = scrollArea.getBoundingClientRect();
+    const linkBounds = current.getBoundingClientRect();
+    if (linkBounds.top < paneBounds.top || linkBounds.bottom > paneBounds.bottom) {
+      scrollArea.scrollTop += linkBounds.top - paneBounds.top - (scrollArea.clientHeight - linkBounds.height) / 2;
+    }
+  });
+  syncFragment();
+  scheduleCurrentTopic();
+})();
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const trigger = document.querySelector('[data-open-search]');
+  if (!trigger || typeof dialog?.showModal !== 'function') return;
+
+  const queryField = dialog.querySelector('#search');
+  const filters = dialog.querySelector('.search-filters');
+  const subjectField = dialog.querySelector('#search-subject');
+  const yearField = dialog.querySelector('#search-year');
+  const chapterField = dialog.querySelector('#search-chapter');
+  const typeField = dialog.querySelector('#search-type');
+  const status = dialog.querySelector('#search-status');
+  const results = dialog.querySelector('#search-results');
+  const moreButton = dialog.querySelector('#show-more');
+  const retryButton = dialog.querySelector('#retry-search');
+  const pageSize = 20;
+  const types = {
+    chapter: 'Kapitola', lesson: 'Časť kapitoly', term: 'Pojem', text: 'Učivo',
+    question: 'Otázka na zopakovanie', table: 'Tabuľka', figure: 'Obrázok',
+  };
+  const relevance = { chapter: -5, lesson: -8, term: 11, text: 10, question: 3, table: 5, figure: 1 };
+  const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '')
+    .toLocaleLowerCase('sk').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const hasWord = (text, word) => ` ${text} `.includes(` ${word} `);
+  let subjects = [];
+  let chapters = [];
+  let entries;
+  let loadState = 'idle';
+  let matches = [];
+  let drawn = 0;
+  let pendingFrame = 0;
+
+  function setOptions(field, allLabel, options) {
+    const selection = field.value;
+    field.replaceChildren(new Option(allLabel, ''), ...options);
+    if (options.some(option => option.value === selection)) field.value = selection;
+    field.disabled = !options.length;
+  }
+
+  function chaptersInSubject() {
+    const subject = subjectField.value;
+    return chapters.filter(chapter => !subject || chapter.subjectId === subject);
+  }
+
+  function updateYearOptions() {
+    const years = new Map(chaptersInSubject().map(chapter => [chapter.year, chapter.yearLabel]));
+    const labels = [...years].sort(([yearA], [yearB]) => {
+      if (!yearA || !yearB) return Number(!yearA) - Number(!yearB);
+      return yearA - yearB;
+    });
+    setOptions(yearField, 'Všetky ročníky', labels.map(([year, label]) => new Option(label, year)));
+  }
+
+  function updateChapterOptions() {
+    const year = yearField.value;
+    const showSubject = subjects.length > 1 && !subjectField.value;
+    const options = chaptersInSubject().filter(chapter => !year || String(chapter.year) === year).map(chapter => {
+      const label = showSubject ? `${chapter.title} (${chapter.subject.code || chapter.subject.title})` : chapter.title;
+      return new Option(label, chapter.id);
+    });
+    setOptions(chapterField, 'Všetky kapitoly', options);
+  }
+
+  function loadIndex() {
+    if (entries || loadState === 'loading') return;
+    loadState = 'loading';
+    retryButton.hidden = true;
+    const script = document.createElement('script');
+    function fail() {
+      script.remove();
+      loadState = 'error';
+      render();
+    }
+    script.src = doc.dataset.searchSrc;
+    script.onerror = fail;
+    script.onload = () => {
+      const index = window.fytSearchIndex;
+      if (!Array.isArray(index?.subjects) || !Array.isArray(index?.chapters) || !Array.isArray(index?.entries)) {
+        fail();
+        return;
+      }
+      subjects = index.subjects;
+      const bySubject = new Map(subjects.map(subject => [subject.id, subject]));
+      chapters = index.chapters.map(chapter => ({ ...chapter, subject: bySubject.get(chapter.subjectId) }));
+      const byId = new Map(chapters.map(chapter => [chapter.id, chapter]));
+      entries = index.entries.map(([chapterId, id, type, title, parts, lesson, aliases, context = '']) => {
+        const titleKey = normalize(title);
+        const partKeys = parts.map(normalize);
+        const aliasKeys = aliases.map(normalize);
+        const contextTitle = title || lesson || byId.get(chapterId).title;
+        return {
+          id, type, title: contextTitle, lesson, parts, aliases, titleKey, partKeys, aliasKeys, context,
+          chapter: byId.get(chapterId),
+          key: [titleKey, ...partKeys, ...aliasKeys].join(' '),
+        };
+      });
+      delete window.fytSearchIndex;
+      script.remove();
+      loadState = 'ready';
+      const multipleSubjects = subjects.length > 1;
+      filters.classList.toggle('has-subject-filter', multipleSubjects);
+      subjectField.closest('label').hidden = !multipleSubjects;
+      setOptions(subjectField, 'Všetky predmety', subjects.map(subject => {
+        const label = subject.code ? `${subject.code} · ${subject.title}` : subject.title;
+        return new Option(label, subject.id);
+      }));
+      updateYearOptions();
+      updateChapterOptions();
+      render();
+    };
+    document.head.append(script);
+  }
+
+  function score(entry, query, words) {
+    if (!words.every(word => entry.key.includes(word))) return -1;
+    const heading = entry.type === 'chapter' || entry.type === 'lesson';
+    const weight = relevance[entry.type];
+    const exactAlias = entry.aliasKeys.includes(query);
+    const titlePhrase = hasWord(entry.titleKey, query);
+    if (entry.titleKey === query) return (heading ? 105 : 130) + weight;
+    if (exactAlias) return 124 + weight;
+
+    const fullPassage = entry.partKeys.some(key => hasWord(key, query));
+    const partialPassage = entry.partKeys.some(key => key.includes(query));
+    if (fullPassage) return (titlePhrase ? 108 : 91) + weight;
+    if (titlePhrase) return (heading ? 83 : 102) + weight;
+    if (partialPassage) return 75 + weight;
+    if (entry.titleKey.includes(query)) return (heading ? 61 : 75) + weight;
+    const bestPart = entry.partKeys.some(key => words.every(word => key.includes(word)));
+    const allTitle = words.every(word => entry.titleKey.includes(word));
+    if (bestPart || allTitle) return 58 + weight;
+    return 40 + weight;
+  }
+
+  // Keep the original display positions while matching with the same folding
+  // as the index so diacritics and punctuation don't shift highlighted text.
+  function mappedText(text) {
+    let key = '';
+    let offset = 0;
+    const intervals = [];
+    for (const char of text) {
+      const folded = normalize(char);
+      if (folded) {
+        key += folded;
+        for (let i = 0; i < folded.length; i++) intervals.push([offset, offset + char.length]);
+      } else if (/\p{M}/u.test(char) && intervals.length) {
+        intervals.at(-1)[1] = offset + char.length;
+      } else if (key && !key.endsWith(' ')) {
+        key += ' ';
+        intervals.push([offset, offset + char.length]);
+      }
+      offset += char.length;
+    }
+    return { key, intervals };
+  }
+
+  function highlight(element, text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const needles = key.includes(query) ? [query, ...words.filter(word => word !== query)] : words;
+    const ranges = [];
+    for (const needle of needles) {
+      let hit = key.indexOf(needle);
+      while (hit !== -1) {
+        ranges.push([intervals[hit][0], intervals[hit + needle.length - 1][1]]);
+        hit = key.indexOf(needle, hit + needle.length);
+      }
+    }
+    ranges.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+    const combined = [];
+    for (const range of ranges) {
+      const last = combined.at(-1);
+      if (last && last[1] >= range[0]) last[1] = Math.max(last[1], range[1]);
+      else combined.push(range);
+    }
+    let cursor = 0;
+    for (const [start, end] of combined) {
+      element.append(text.slice(cursor, start));
+      const mark = document.createElement('mark');
+      mark.textContent = text.slice(start, end);
+      element.append(mark);
+      cursor = end;
+    }
+    element.append(text.slice(cursor));
+  }
+
+  function cutSnippet(text, query, words) {
+    const { key, intervals } = mappedText(text);
+    const exact = key.indexOf(query);
+    const partial = words.map(word => key.indexOf(word)).filter(index => index >= 0);
+    const position = exact >= 0 ? exact : partial.length ? Math.min(...partial) : 0;
+    const limit = 156;
+    if (text.length <= limit) return text;
+    const startHint = Math.max(0, intervals[position][0] - 42);
+    const nextGap = text.indexOf(' ', startHint);
+    const start = startHint && nextGap >= 0 && nextGap < intervals[position][0] ? nextGap + 1 : startHint;
+    const endHint = start + limit;
+    const previousGap = text.lastIndexOf(' ', endHint);
+    const end = endHint < text.length && previousGap > endHint - 24 ? previousGap : endHint;
+    return (start ? '…' : '') + text.slice(start, end).trim() + (end < text.length ? '…' : '');
+  }
+
+  function chooseExcerpt(entry, query, words) {
+    const title = normalize(entry.title);
+    if (hasWord(title, query)) {
+      const context = entry.parts.find(part => part.length >= 45 && normalize(part) !== title) || entry.context;
+      if (context) return cutSnippet(context, query, words);
+    }
+    let selected = '';
+    let bestScore = -1;
+    for (let index = 0; index < entry.parts.length; index++) {
+      const candidate = entry.parts[index];
+      const key = entry.partKeys[index];
+      if (!key || key === title) continue;
+      const matches = words.filter(word => key.includes(word)).length;
+      const whole = words.filter(word => hasWord(key, word)).length;
+      const phrase = key.includes(query) ? 18 : 0;
+      const context = Math.min(candidate.length, 100) / 25;
+      const rating = matches * 8 + whole * 2 + phrase + context;
+      if (rating > bestScore) {
+        selected = candidate;
+        bestScore = rating;
+      }
+    }
+    const excerpt = selected.length >= 45 ? selected : entry.context || selected;
+    return excerpt ? cutSnippet(excerpt, query, words) : '';
+  }
+
+  function displayTrail(entry) {
+    const title = normalize(entry.title);
+    const { subject, yearLabel } = entry.chapter;
+    const parts = [yearLabel, entry.chapter.title, entry.lesson];
+    if (subjects.length > 1) parts.unshift(subject.code || subject.title);
+    const trail = [];
+    const included = new Set([title]);
+    for (const label of parts) {
+      const key = normalize(label);
+      if (key && !included.has(key)) {
+        included.add(key);
+        trail.push(label);
+      }
+    }
+    return trail.join(' / ');
+  }
+
+  function resultRow(entry, query, words) {
+    const row = document.createElement('li');
+    const link = document.createElement('a');
+    const page = entry.type === 'term' ? entry.chapter.subject.glossaryPage : entry.chapter.page;
+    link.href = (page === doc.dataset.page ? '' : doc.dataset.root + page) + '#' + entry.id;
+
+    const meta = document.createElement('span');
+    meta.className = 'search-result-meta';
+    const type = document.createElement('span');
+    type.className = 'result-type';
+    type.textContent = types[entry.type];
+    const trail = document.createElement('span');
+    trail.textContent = displayTrail(entry);
+    meta.append(type, trail);
+
+    const title = document.createElement('strong');
+    title.className = 'result-title';
+    highlight(title, entry.title, query, words);
+    link.append(meta, title);
+    const aliasIndex = entry.aliasKeys.findIndex(key => key.includes(query));
+    const matchingAlias = aliasIndex >= 0 && !normalize(entry.title).includes(query);
+    const excerpt = chooseExcerpt(entry, query, words);
+    if (matchingAlias || excerpt) {
+      const snippet = document.createElement('span');
+      snippet.className = 'result-snippet';
+      if (matchingAlias) {
+        snippet.append('Súvisiaci výraz: ');
+        highlight(snippet, entry.aliases[aliasIndex], query, words);
+        if (excerpt) snippet.append(' · ');
+      }
+      if (excerpt) highlight(snippet, excerpt, query, words);
+      link.append(snippet);
+    }
+    row.append(link);
+    return row;
+  }
+
+  function drawPage(query, words) {
+    const end = Math.min(drawn + pageSize, matches.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of matches.slice(drawn, end)) fragment.append(resultRow(entry, query, words));
+    results.append(fragment);
+    drawn = end;
+    moreButton.hidden = drawn === matches.length;
+    status.textContent = matches.length
+      ? `Počet výsledkov: ${matches.length}${drawn < matches.length ? ` · zobrazených ${drawn}` : ''}`
+      : 'Žiadne výsledky. Skús iný tvar slova alebo uprav filtre.';
+  }
+
+  function render() {
+    if (pendingFrame) cancelAnimationFrame(pendingFrame);
+    pendingFrame = 0;
+    drawn = 0;
+    matches = [];
+    results.replaceChildren();
+    moreButton.hidden = true;
+    retryButton.hidden = loadState !== 'error';
+    if (loadState === 'error') {
+      status.textContent = 'Vyhľadávanie sa nenačítalo.';
+      return;
+    }
+    const query = normalize(queryField.value);
+    if (query.length < 2) {
+      status.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      status.textContent = 'Načítavam vyhľadávanie…';
+      return;
+    }
+    const words = query.split(' ');
+    const subject = subjectField.value;
+    const year = yearField.value;
+    const chapter = chapterField.value;
+    const type = typeField.value;
+    for (const entry of entries) {
+      if (subject && entry.chapter.subjectId !== subject) continue;
+      if (chapter && entry.chapter.id !== chapter) continue;
+      if (year && String(entry.chapter.year) !== year) continue;
+      const group = entry.type === 'chapter' || entry.type === 'lesson' ? 'heading' : entry.type;
+      if (type && group !== type) continue;
+      const rank = score(entry, query, words);
+      if (rank >= 0) matches.push({ entry, rank });
+    }
+    matches.sort((a, b) => b.rank - a.rank);
+    drawPage(query, words);
+  }
+
+  function scheduleRender() {
+    if (!pendingFrame) pendingFrame = requestAnimationFrame(render);
+  }
+
+  function fitViewport() {
+    if (window.visualViewport) {
+      dialog.style.setProperty('--visual-height', `${window.visualViewport.height}px`);
+    }
+  }
+
+  trigger.hidden = false;
+  trigger.addEventListener('click', () => {
+    const mobileContents = document.querySelector('#mobile-contents');
+    if (mobileContents?.open) mobileContents.open = false;
+    fitViewport();
+    trigger.focus({ preventScroll: true });
+    dialog.showModal();
+    queryField.focus();
+    queryField.select();
+    loadIndex();
+    render();
+  });
+  window.visualViewport?.addEventListener('resize', fitViewport);
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !event.isComposing) {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+  retryButton.addEventListener('click', () => {
+    loadIndex();
+    queryField.focus();
+    render();
+  });
+  subjectField.addEventListener('change', () => {
+    updateYearOptions();
+    updateChapterOptions();
+    render();
+  });
+  yearField.addEventListener('change', () => {
+    updateChapterOptions();
+    render();
+  });
+  chapterField.addEventListener('change', render);
+  typeField.addEventListener('change', render);
+  queryField.addEventListener('input', event => {
+    if (!event.isComposing) scheduleRender();
+  });
+  queryField.addEventListener('compositionend', scheduleRender);
+  queryField.addEventListener('keydown', event => {
+    if (event.isComposing || (event.key !== 'Enter' && event.key !== 'ArrowDown')) return;
+    if (pendingFrame) render();
+    const first = results.querySelector('a');
+    if (!first) return;
+    event.preventDefault();
+    if (event.key === 'Enter') first.click();
+    else first.focus();
+  });
+  results.addEventListener('keydown', event => {
+    const link = event.target.closest('a');
+    if (!link || (event.key !== 'ArrowDown' && event.key !== 'ArrowUp')) return;
+    const row = link.closest('li');
+    const next = event.key === 'ArrowDown'
+      ? row.nextElementSibling?.querySelector('a')
+      : row.previousElementSibling?.querySelector('a') || queryField;
+    if (next) {
+      event.preventDefault();
+      next.focus();
+    }
+  });
+  moreButton.addEventListener('click', () => {
+    if (pendingFrame) render();
+    const firstNew = drawn;
+    const query = normalize(queryField.value);
+    drawPage(query, query.split(' '));
+    results.children[firstNew]?.querySelector('a')?.focus();
+  });
+})();
+  </script>
+</body>
+</html>
