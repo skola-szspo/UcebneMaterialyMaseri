@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="sk">
+<html lang="sk" data-root="@@ROOT@@" data-page="@@PAGE@@" data-search-src="@@SEARCH_SRC@@">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#153a48">
-  <meta name="description" content="Prvá kapitola predmetu Fyzikálna terapia pre žiakov a učiteľov odboru masér/masérka.">
+  <meta name="description" content="Digitálna učebnica fyzikálnej terapie pre žiakov a učiteľov odboru masér/masérka.">
   <title>@@TITLE@@ | FYT</title>
   <style>
 @@CSS@@
@@ -14,11 +14,11 @@
   <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#obsah"><strong>FYT</strong><span>Učebnica</span></a>
+      <a class="brand" href="@@HOME@@"><strong>FYT</strong><span>Učebnica</span></a>
       <div class="topbar-tools">
         <details id="mobile-contents" class="mobile-contents">
           <summary class="tool-button">Obsah</summary>
-          <nav class="chapter-nav mobile-nav" aria-label="Obsah kapitoly">
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
 @@NAV@@
           </nav>
         </details>
@@ -32,23 +32,12 @@
   <div class="layout">
     <aside class="sidebar">
       <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
-        <h2 id="desktop-nav-title">Obsah kapitoly</h2>
+        <h2 id="desktop-nav-title">Obsah</h2>
 @@NAV@@
       </nav>
     </aside>
     <main id="obsah" tabindex="-1">
-      <header class="cover">
-        <p class="cover-kicker">Fyzikálna terapia / Kapitola 1</p>
-        <h1>@@TITLE@@</h1>
-        <p class="cover-meta">Stredná zdravotnícka škola · odbor masér/masérka</p>
-        <a class="cover-link" href="#zaklady">Začať prvým celkom <span aria-hidden="true">↓</span></a>
-      </header>
-
-@@LESSONS@@
-      <section id="glossary" class="glossary" aria-labelledby="glossary-heading">
-        <h2 id="glossary-heading" tabindex="-1">Slovník pojmov</h2>
-@@GLOSSARY@@
-      </section>
+@@MAIN@@
       <footer class="footer">
         <p><strong>Zdroj učiva:</strong> @@SOURCE@@</p>
         <p>@@SOURCE_NOTE@@</p>
@@ -59,15 +48,16 @@
   <dialog id="search-dialog" aria-labelledby="search-title">
     <div class="search-panel">
       <div class="search-heading">
-        <h2 id="search-title">Hľadať v učive</h2>
+        <h2 id="search-title">Hľadať v učebnici</h2>
         <form method="dialog">
           <button type="submit" class="tool-button close-search">Zavrieť</button>
         </form>
       </div>
       <label class="sr-only" for="search">Hľadaný výraz</label>
-      <input type="search" id="search" placeholder="Napríklad hyperémia alebo lege artis" autocomplete="off" enterkeyhint="search">
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
       <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
       <ol class="search-results" id="search-results"></ol>
+      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
     </div>
   </dialog>
   <script>

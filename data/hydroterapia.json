@@ -1,0 +1,3634 @@
+{
+  "id": "hydroterapia",
+  "title": "Hydroterapia",
+  "lessons": [
+    {
+      "id": "p4322",
+      "title": "Charakteristika a delenie hydroterapie",
+      "shortTitle": "Charakteristika a delenie hydroterapie",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p4323",
+          "kind": "text",
+          "paragraphs": [
+            "Hydroterapia – vodoliečba – metóda fyzikálnej terapie, pri ktorej aplikujeme vodu na povrch tela. Aplikovaná voda môže mať rôznu teplotu, rôzne skupenstvo, môže využívať špeciálne chemické látky.",
+            "Využitie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hydroterapia",
+                "bold": true
+              },
+              {
+                "text": " – vodoliečba – metóda fyzikálnej terapie, pri ktorej aplikujeme vodu na povrch tela. Aplikovaná voda môže mať rôznu teplotu, rôzne skupenstvo, môže využívať špeciálne chemické látky."
+              }
+            ],
+            [
+              {
+                "text": "Využitie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4325",
+          "kind": "text",
+          "items": [
+            "udržiavanie a podpora zdravia (prevencia),",
+            "liečba ochorení a patologických stavov,",
+            "obnovovanie stratených funkcií a schopností."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4328",
+          "kind": "text",
+          "paragraphs": [
+            "Pôsobenie na organizmus"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pôsobenie na organizmus",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4329",
+          "kind": "text",
+          "items": [
+            "Mechanický podnet (hydrostatický tlak, napr. vírivý kúpeľ).",
+            "Tepelný podnet (hydroterapia je prepojená s termoterapiou).",
+            "Chemický podnet (prísady)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4332",
+          "kind": "text",
+          "paragraphs": [
+            "Pri mechanickom účinok pôsobí hydrostatický tlak, je úmerný výške vodného stĺpca a mernej hmotnosti vody, pri ponorení stúpa o 22,4 mmHg na každých 30,5 centimetra hĺbky vody (úmerne sa zvyšuje mechanický tlak na spojivové tkanivo). milimeter ortuťového stĺpca – staršia jednotka tlaku, 1 Torr = 1 mmHg = 133,322 Pa).",
+            "Hydrostatický vztlak (tlaková dóza) – špecifický účinok kúpeľa, pri ponorení človeka po krk = 1/10 hmotnosti.",
+            "Hydroterapia spojená s kineziozterapiou (pohybovou terapiou) je hydrokinezioterapia."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pri mechanickom účinok pôsobí "
+              },
+              {
+                "text": "hydrostatický tlak, ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "je úmerný výške vodného stĺpca a mernej hmotnosti vody, pri ponorení stúpa o 22,4 mmHg na každých 30,5 centimetra hĺbky vody (úmerne sa zvyšuje mechanický tlak na spojivové tkanivo). milimeter ortuťového stĺpca – staršia jednotka tlaku, 1 Torr = 1 mmHg = 133,322 Pa)."
+              }
+            ],
+            [
+              {
+                "text": "Hydrostatický vztlak (tlaková dóza) ",
+                "bold": true
+              },
+              {
+                "text": "– špecifický účinok kúpeľa, pri ponorení človeka po krk = 1/10 hmotnosti."
+              }
+            ],
+            [
+              {
+                "text": "Hydroterapia spojená s kineziozterapiou (pohybovou terapiou) je "
+              },
+              {
+                "text": "hydrokinezioterapia.",
+                "italic": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4335",
+      "title": "Malá a veľká vodoliečba",
+      "shortTitle": "Malá a veľká vodoliečba",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p4336",
+          "kind": "text",
+          "paragraphs": [
+            "Malá vodoliečba nevyžaduje osobitné úpravy v miestnosti ani technické vybavenie.",
+            "Veľká vodoliečba vyžaduje si osobitné úpravy v miestnosti a technické vybavenie. Fázy:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Malá vodoliečba ",
+                "bold": true
+              },
+              {
+                "text": "nevyžaduje osobitné úpravy v miestnosti ani technické vybavenie."
+              }
+            ],
+            [
+              {
+                "text": "Veľká vodoliečba ",
+                "bold": true
+              },
+              {
+                "text": "vyžaduje si osobitné úpravy v miestnosti a technické vybavenie. Fázy:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4338",
+          "kind": "text",
+          "items": [
+            "predhrievacia (celkový kúpeľ 38ºC – 10 minút),",
+            "iritačná (škótske streky),",
+            "relaxačná (celkový suchý zábal – 30 minút)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4341",
+      "title": "Formy hydroterapie",
+      "shortTitle": "Formy hydroterapie",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p4342",
+          "kind": "text",
+          "paragraphs": [
+            "Vodoliečebné procedúry podľa teploty"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vodoliečebné procedúry podľa teploty",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4343",
+          "kind": "text",
+          "items": [
+            "Izotermické 34 – 36ºC – indiferentná teplota vody.",
+            "Hypotermické 34 – 10ºC znižujú teplotu tela (negatívna termoterapia). Poznáme miestne a celkové aplikácie.",
+            "Hypertermické – od indiferentnej teploty po teplotu tolerancie (najvyššia teplota, ktorú pacient znesie určitý čas bez poškodenia). Zvyšujú teplotu tela (pozitívna termoterapia). Poznáme miestne a celkové aplikácie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4346",
+      "title": "Účinky hydroterapie na ľudský organizmus",
+      "shortTitle": "Účinky hydroterapie na ľudský organizmus",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p4347",
+          "kind": "text",
+          "paragraphs": [
+            "Podnet je tým väčší, čím"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podnet je tým väčší, čím",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4348",
+          "kind": "text",
+          "items": [
+            "vyšší je stupeň teplej/chladnej vody v porovnaní s indiferentnou teplotou,",
+            "väčšia je plocha aplikácie, dlhšie trvá procedúra,",
+            "vyššia je hladina vody, väčší je rozdiel medzi teplom a chladom pri striedavom kúpeli,",
+            "viac sa aplikujú podnety vo väčších dávkach (trvanie, intenzita, frekvencia),",
+            "väčšia je koncentrácia chemickej látky, väčšie je mechanické dráždenie,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4353",
+          "kind": "text",
+          "items": [
+            "záťaž na srdce je tým väčšia, čím vyššia je hladina,",
+            "vysoký pacient a pacient s vyššou hmotnosťou potrebuje v kúpeli viac vody ako nízky a s nižšou hmotnosťou,",
+            "podnet aplikovaný na ruku má vyšší účinok ako podnet aplikovaný na nohu (na ruke: vyššia hustota termoreceptorov, vyššie prekrvenie, menší objem),",
+            "tepelné podnety sa indikujú u pacientov citlivých na teplo/chlad v menšej intenzite,",
+            "pacient zvyknutý na chlad = vyššie dávky aplikácie,",
+            "akútne ochorenia – celkové/lokálne procedúry sú kontraindikované (nepríjemné pocity chladu a tepla),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4359",
+          "kind": "text",
+          "items": [
+            "pred chladovou procedúrou = predhriatie pacienta (pohyb, mechanický podnet – trenie), pri teplej procedúre sedí/leží,",
+            "procedúry s upokojujúcim účinkom – začíname teplým podnetom a teplotu postupne znižujeme,",
+            "procedúry s dráždivým účinkom – začíname teplým podnetom, ktorý vystrieda studený podnet (aplikácia je 3 – 10 krát kratšia), končíme studeným podnetom, procedúry v rámci jednej kúry striedame 1 – 5 krát,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4362",
+          "kind": "text",
+          "items": [
+            "medzi procedúrami je časový interval aspoň 48 hodín,",
+            "procedúra nemá byť tesne po jedení,",
+            "teplota vzduchu:",
+            "pri hypotermických procedúrach: 24 – 27ºC,",
+            "pri hypertermických procedúrach: 18 – 24ºC,",
+            "počas aplikácie procedúr pacienta pozorne sledujeme a pýtame sa ho na pocity."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4369",
+      "title": "Zásady bezpečnosti pri práci a ochrane zdravia pri hydroterapii",
+      "shortTitle": "Zásady bezpečnosti pri práci a ochrane zdravia pri hydroterapii",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p4370",
+          "kind": "text",
+          "paragraphs": [
+            "Metodika",
+            "Lekár ordinuje – aplikačnú techniku, dávkovanie, intenzitu, trvanie procedúry.",
+            "Masér"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Metodika",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Lekár ordinuje",
+                "bold": true
+              },
+              {
+                "text": " – aplikačnú techniku, dávkovanie, intenzitu, trvanie procedúry."
+              }
+            ],
+            [
+              {
+                "text": "Masér",
+                "bold": true
+              },
+              {
+                "text": " "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4373",
+          "kind": "text",
+          "items": [
+            "je zodpovedný za vykonanie procedúry, predpis procedúry je preňho záväzný,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4374",
+          "kind": "text",
+          "items": [
+            "zabezpečuje potrebné pomôcky, technické vybavenie, prístrojovú techniku,",
+            "pacientovi zrozumiteľne vysvetlí postup, aktivuje ho pre spoluprácu,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4376",
+          "kind": "text",
+          "items": [
+            "počas procedúry je s pacientom v nepretržitom kontakte,",
+            "pred aplikáciou: posúdi stav kože a jej zmeny (poškodenie celistvosti kožného krytu je kontraindikáciou),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4378",
+          "kind": "text",
+          "items": [
+            "sleduje lokálne/celkové účinky procedúry (pri nežiaducich reakciách informuje lekára),",
+            "informácie zaznamenáva do rehabilitačnej dokumentácie (priebeh procedúry, účinky, subjektívne pocity),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4380",
+          "kind": "text",
+          "items": [
+            "počas procedúry dodržiava hygienické predpisy, technické normy a zásady bezpečnosti práce."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4381",
+      "title": "Malá vodoliečba",
+      "shortTitle": "Malá vodoliečba",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p4382",
+          "kind": "text",
+          "paragraphs": [
+            "Aplikačná technika"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aplikačná technika",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4383",
+          "kind": "text",
+          "items": [
+            "Omývanie",
+            "Škótske striedavé omývanie",
+            "Otieranie",
+            "Kefovanie",
+            "Oviny",
+            "Zábaly",
+            "Obklady",
+            "Polievanie"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4391",
+          "kind": "text",
+          "paragraphs": [
+            "Omývanie",
+            "Používame špongiu – hubu/hubku, je namočená v teplej/studenej vode, alebo to striedame. Pacient je predhriatý a leží pod pokrývkou. Omývanie robíme dlhými ťahmi na čo najväčšej ploche (odkrývame len nevyhnutnú časť tela). Trvanie: 4 – 5 minút.",
+            "Indikácie – akútne a chronické ochorenia dýchacích ciest (horúčka, astma, bronchitída, pneumónia, pleuropneumónia), závažné srdcové zlyhávanie.",
+            "Vodou s teplotou 14 – 26°C omývame"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Omývanie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Používame "
+              },
+              {
+                "text": "špongiu – hubu/hubku",
+                "bold": true
+              },
+              {
+                "text": ","
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "je namočená v teplej/studenej vode, alebo to striedame. Pacient je predhriatý a leží pod pokrývkou. Omývanie robíme "
+              },
+              {
+                "text": "dlhými ťahmi",
+                "bold": true
+              },
+              {
+                "text": " na čo najväčšej ploche (odkrývame len nevyhnutnú časť tela). Trvanie: "
+              },
+              {
+                "text": "4 – 5 minút.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – akútne a chronické ochorenia dýchacích ciest (horúčka, astma, bronchitída, pneumónia, pleuropneumónia), závažné srdcové zlyhávanie."
+              }
+            ],
+            [
+              {
+                "text": "Vodou s teplotou 14 – 26°C"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "omývame"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4395",
+          "kind": "text",
+          "items": [
+            "najprv tvár a krk, pokračujeme hornú končatinu od prstov k ramenu a po vnútornej strane k dlani,",
+            "prejdeme na bočné plochy hrudníka a brucha (4 – 6 dlhých ťahov),",
+            "postup opakujeme na druhej hornej končatine,",
+            "dolnú končatinu začíname na chrbte nohy,",
+            "pokračujeme k bedrovému kĺbu a vrátime sa cez ingvinálnu oblasť smerom dole,",
+            "postup opakujeme na druhej dolnej končatine."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4401",
+          "kind": "text",
+          "paragraphs": [
+            "Škótske striedavé omývanie",
+            "Striedavé omývanie teplou a studenou vodou začíname končatinami s teplou vodou (42 – 48°C), pokračujeme trupom 2 – 4 minúty. Rovnako postupujeme pri omývaní studenou vodou (10 – 16°C) – trvá 30 sekúnd, pacienta vytrieme dosucha.",
+            "Indikácie – poruchy termoregulácie (chronicky studené akrálne časti), neurocirkulačná asténia, hypertyreóza, horúčka (3 – 10 krát 30 minút).",
+            "Otieranie",
+            "Tepelný podnet doplňuje mechanický účinok otierania (6 – 18ºC)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Škótske striedavé omývanie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Striedavé omývanie teplou a studenou vodou",
+                "bold": true
+              },
+              {
+                "text": " začíname končatinami s teplou vodou (42 – 48°C), pokračujeme trupom 2 – 4 minúty. Rovnako postupujeme pri omývaní studenou vodou (10 – 16°C) – trvá 30 sekúnd, pacienta vytrieme dosucha."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – poruchy termoregulácie (chronicky studené akrálne časti), neurocirkulačná asténia, hypertyreóza, horúčka (3 – 10 krát 30 minút)."
+              }
+            ],
+            [
+              {
+                "text": "Otieranie",
+                "bold": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p4406",
+          "kind": "text",
+          "items": [
+            "Čiastočné: namočený a vyžmýkaný uterák priložíme na miesto aplikácie (končatina, brucho, hrudník) – pretierame telo rýchlymi pohybmi cca. 15 sekúnd. Suchým drsným uterákom vytrieme dočervena.",
+            "Celkové: pacienta predhrejeme a namočenou vyžmýkanou plachtou ovinieme trup i ramenné kĺby. Cez mokrú plachtu pretrieme rýchlymi pohybmi celé telo – suchým uterákom vyutierame dosucha. Procedúra končí celkovým suchým zábalom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4408",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – horúčky, srdcová dekompenzácia.",
+            "Kefovanie",
+            "Kefovanie nadväzuje na iné hydroterapeutické procedúry alebo je ich súčasťou (sauna). Môže byť mokré (ponorenie kefy do horúcej vody), suché a pod tečúcou vodou. Je to forma aplikácie mechanického podnetu: koža sa prekrvuje, klesá svalový tonus a uvoľňujú sa vazoaktívne látky.",
+            "Kefy – najvhodnejšie sú z prírodného materiálu s primeranou tvrdosťou.",
+            "Pozor na citlivé miesta – nad kosťami, oblasť bradaviek, kŕčové žily.",
+            "Aplikácia – začíname vždy od prstov a pokračujeme proximálnym smerom. V okolí pupka v smere hodinových ručičiek. Procedúra končí studeným omýtím, vytretím dosucha a ošetrením kože krémom/olejom.",
+            "Indikácie – funkčné poruchy krvného obehu, ochorenie kože, periférne lokalizovaný reumatizmus. Procedúra si vyžaduje opatrnosť pri hypertyreóze, nervovej podráždenosti, precitlivenosti na histamín a pri poruchách spánku.",
+            "Oviny, zábaly, obklady"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – horúčky, srdcová dekompenzácia."
+              }
+            ],
+            [
+              {
+                "text": "Kefovanie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Kefovanie nadväzuje na iné hydroterapeutické procedúry alebo je ich súčasťou (sauna). Môže byť mokré (ponorenie kefy do horúcej vody), suché a pod tečúcou vodou. Je to forma aplikácie mechanického podnetu: "
+              },
+              {
+                "text": "koža sa prekrvuje, klesá svalový tonus a uvoľňujú sa vazoaktívne látky.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Kefy ",
+                "bold": true
+              },
+              {
+                "text": "– najvhodnejšie sú z prírodného materiálu s primeranou tvrdosťou."
+              }
+            ],
+            [
+              {
+                "text": "Pozor na citlivé miesta ",
+                "bold": true
+              },
+              {
+                "text": "– nad kosťami, oblasť bradaviek, kŕčové žily."
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": " – začíname vždy od prstov a pokračujeme proximálnym smerom. V okolí pupka v smere hodinových ručičiek. Procedúra končí studeným omýtím, vytretím dosucha a ošetrením kože krémom/olejom."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – funkčné poruchy krvného obehu, ochorenie kože, periférne lokalizovaný reumatizmus. Procedúra si vyžaduje opatrnosť pri hypertyreóze, nervovej podráždenosti, precitlivenosti na histamín a pri poruchách spánku."
+              }
+            ],
+            [
+              {
+                "text": "Oviny, zábaly, obklady",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4416",
+          "kind": "text",
+          "paragraphs": [
+            "Ich účinky vyvolávajú v organizme reakciu, ktorá má tri fázy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ich "
+              },
+              {
+                "text": "účinky",
+                "bold": true
+              },
+              {
+                "text": " vyvolávajú v organizme reakciu, ktorá má tri fázy"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4417",
+          "kind": "text",
+          "items": [
+            "Termonegatívna: trvá 5 – 10 minút a charakterizuje ju vazokonstrikcia.",
+            "Indiferentná: trvá 30 – 40 minút a charakterizuje ju zohriatie vnútornej vrstvy na teplotu tela tým, že sa zadržuje teplo.",
+            "Termopozitívna: trvá 90 – 120 minút a charakterizuje ju prehriatie organizmu, vazodilatácia v koži a produkcia potu."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p4420",
+          "kind": "text",
+          "paragraphs": [
+            "Skladajú sa z troch vrstiev"
+          ]
+        },
+        {
+          "id": "p4421",
+          "kind": "text",
+          "items": [
+            "Vnútorná (hlboká) vrstva prilieha priamo na telo a tvorí ju vlhká látka (ľan – podľa Preissnitza/bavlna – podľa Kneippa).",
+            "Stredná vrstva je po obvode o 2 – 3 centimetre väčšia ako vnútorná vrstva a zabraňuje zvlhnutiu vonkajšej vrstvy (Preissnitz-guma, plast,mikrotén, Kneipp-suchá bavlnená látka).",
+            "Vonkajšia vrstva je tvorená vlnenou dekou (má rovnaké rozmery ako vnútorná vrstva)."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p4424",
+          "kind": "text",
+          "paragraphs": [
+            "Oviny, zábaly, obklady môžu byť trojaké"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Oviny, zábaly, obklady",
+                "bold": true
+              },
+              {
+                "text": " môžu byť trojaké"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4425",
+          "kind": "text",
+          "items": [
+            "Chladivé procedúry (odoberajúce teplo): 20 minút, opakuje sa 3 krát a viac.",
+            "Procedúry zadržujúce teplo – jedna hodina, pri celkových zábaloch končíme pri objavení sa potu na čele pacienta. Indikácie: neurózy, poruchy spánku, chronické zápaly, angina pectoris.",
+            "Zaparovacie procedúry – aplikácia trvá 90 – 120 minút. Indikácie – pri vírusových ochoreniach, musí nastať zahriatie organizmu, ak nenastane, podávame horúci nápoj, po skončení utrieme pacienta vlhkým uterákom a necháme ho ešte jednu hodinu ležať."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p4428",
+          "kind": "text",
+          "paragraphs": [
+            "Oviny",
+            "Oviny podľa Priessnitza a Kneippa majú 3 – 4 vrstvy látky – prikladajú na telo kruhovo (cirkulárne). Vo vnútornej, poslednej vrstve aplikujeme vlhké, chladné a menej často teplé podnety. Vnútorná vrstva má rozličnú veľkosť a pokrýva menej ako 50 % povrchu tela.",
+            "Indikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Oviny",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Oviny podľa "
+              },
+              {
+                "text": "Priessnitza",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "Kneippa",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " majú 3 – 4 vrstvy látky – prikladajú na telo kruhovo (cirkulárne). Vo vnútornej, poslednej vrstve aplikujeme vlhké, chladné a menej často teplé podnety. Vnútorná vrstva má rozličnú veľkosť a pokrýva menej ako 50 % povrchu tela."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4431",
+          "kind": "text",
+          "items": [
+            "Ovin krku: 2 krát ovinutá vnútorná vrstva – ochorenia krku, chrapot, angína s teplotou.",
+            "Ovin hrudníka: od podpazušia po dolný okraj rebier – bronchitída, pleuritída, pneumónia, chrípka, horúčka.",
+            "Krížový ovin: od pravého podpazušia, cez prsia k pravému ramenu, ďalej cez chrbát k pravému podpazušiu a potom horizontálne cez prsia do ľavého podpazušia, cez chrbát k pravému ramenu a šikmo cez prsia k ľavému podpazušiu.",
+            "Ovin nohy: látka v tvare trojuholníka, pacient sa na ňu postaví, preložíme ju cez chrbát nohy, obtočíme na členkami a zaviažeme – lokálne zápaly a reumatické ťažkosti.",
+            "Ovin lýtok: od členkov po oblasť nad kolenom.",
+            "Ovin dolných končatín: od prstov po ingvínu – lokálny zápal žíl a lymfatických ciev, reumatické ťažkosti, klaudikačné bolesti, nespavosť, horúčka.",
+            "Ovin horných končatín: od prstov po rameno – angina pectoris (! nikdy studené), ostatné indikácie ako pri dolných končatinách.",
+            "Ovin bedier: od dolného okraja rebier do polovice stehien. Studený ovin: funkčné poruchy tráviaceho systému, subakútny a chronický zápal orgánov brucha a panvy. Teplý ovin: meteorizmus, kolika, poruchy menštruácie, chronický zápal pečene a obličiek."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4439",
+          "kind": "text",
+          "paragraphs": [
+            "Zábaly",
+            "Zábaly majú rovnakú stavbu ako oviny. Pokrývajú viac ako 50 % tela.",
+            "Pri mokrom zábale je pacient zabalený do tenkého vlhkého a studeného uteráka a suchej prikrývky. Nastáva ochladenie tela, vazokonstrikcia kože a zblednutie s následnou vazodilatáciou (klesá zvýšený tlak krvi). Postupne sa teplota celého tela vyrovnáva a pacient má pocit tepla, neskôr sa začne potiť. Pôsobením mokrého zábalu sa uvoľňuje priečne pruhované a hladké svalstvo.",
+            "Pri suchom zábale dávame na povrch tela najprv suchú plachtu a na ňu vlnenú prikrývku.",
+            "Podľa indikovanej teploty môže byť zábal:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zábaly",
+                "bold": true
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Pri "
+              },
+              {
+                "text": "mokrom zábale ",
+                "bold": true
+              },
+              {
+                "text": "je pacient zabalený do tenkého vlhkého a studeného uteráka a suchej prikrývky. Nastáva ochladenie tela, vazokonstrikcia kože a zblednutie s následnou vazodilatáciou (klesá zvýšený tlak krvi). Postupne sa teplota celého tela vyrovnáva a pacient má pocit tepla, neskôr sa začne potiť. Pôsobením mokrého zábalu sa uvoľňuje priečne pruhované a hladké svalstvo."
+              }
+            ],
+            [
+              {
+                "text": "Pri "
+              },
+              {
+                "text": "suchom zábale ",
+                "bold": true
+              },
+              {
+                "text": "dávame na povrch tela najprv suchú plachtu a na ňu vlnenú prikrývku. "
+              }
+            ],
+            [
+              {
+                "text": "Podľa "
+              },
+              {
+                "text": "indikovanej teploty ",
+                "bold": true
+              },
+              {
+                "text": "môže byť zábal:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4444",
+          "kind": "text",
+          "items": [
+            "studený (12 – 16°C)",
+            "horúci (40 – 45°C)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4447",
+          "kind": "text",
+          "paragraphs": [
+            "Obklady",
+            "Obklady majú rovnakú stavbu ako oviny. Vrstvy prikladáme cirkulárne, okrem vnútornej (vlhkej) vrstvy, ktorou aplikujeme studený (12 – 16°C) / teplý (40 – 45°C) podnet na menšiu časť tela. Obklad meníme každých 10 – 15 minút. Namiesto studeného obkladu môžeme použiť: gumené vaky s ľadom (pod nich dáme uterák, aplikačné miesto nesmie omodrieť, aplikácia trvá maximálne jednu hodinu).",
+            "Teplé obklady robíme prikladaním termoforov, elektrických podušiek a teplých prikrývok, 10 – 30 minút, termofory sa musia podložiť uterákom.",
+            "Dráždivý obklad"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obklady",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Obklady majú rovnakú stavbu ako oviny. Vrstvy prikladáme cirkulárne, okrem vnútornej (vlhkej) vrstvy, ktorou aplikujeme studený (12 – 16°C) / teplý (40 – 45°C) podnet na menšiu časť tela. Obklad meníme každých 10 – 15 minút. Namiesto "
+              },
+              {
+                "text": "studeného obkladu ",
+                "bold": true
+              },
+              {
+                "text": "môžeme použiť: gumené vaky s ľadom (pod nich dáme uterák, aplikačné miesto nesmie omodrieť, aplikácia trvá maximálne jednu hodinu)."
+              }
+            ],
+            [
+              {
+                "text": "Teplé obklady ",
+                "bold": true
+              },
+              {
+                "text": "robíme prikladaním termoforov, elektrických podušiek a teplých prikrývok, 10 – 30 minút, termofory sa musia podložiť uterákom."
+              }
+            ],
+            [
+              {
+                "text": "Dráždivý obklad",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4451",
+          "kind": "text",
+          "items": [
+            "Vzniká priložením vyžmýkaného studeného uteráka na telo a jeho prekrytím suchým uterákom.",
+            "Aplikácia 1 – 2 hodiny, aplikujeme na krk, hrudník, chrbát, brucho, lýtko.",
+            "V koži vyvoláva vazodilatáciu a jej sparenie, koža sa prekrví, zvýši sa metabolizmus tkanív a zlepší sa vstrebávanie zápalov. Čím je voda chladnejšia, tým je účinok silnejší."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4454",
+          "kind": "text",
+          "paragraphs": [
+            "Kompresy (rúšky): obklady zložené z jednej alebo dvoch vrstiev"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kompresy",
+                "bold": true
+              },
+              {
+                "text": " (rúšky): obklady zložené z jednej alebo dvoch vrstiev"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4455",
+          "kind": "text",
+          "items": [
+            "vnútorná vrstva je studená alebo horúca – vytvorená z viac ráz preloženej látky,",
+            "vrstvy majú menšie rozmery ako pri ostatných technikách."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4457",
+          "kind": "text",
+          "paragraphs": [
+            "Polievanie",
+            "Súvislý vodný tok (prúd), ktorý dopadá na povrch tela bez striekania. Účinok je tepelný a mechanický."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Polievanie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Súvislý vodný tok ",
+                "bold": true
+              },
+              {
+                "text": "(prúd), ktorý dopadá na povrch tela bez striekania. Účinok je tepelný a mechanický. "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4459",
+          "kind": "text",
+          "items": [
+            "Aplikuje sa voda nižšej teploty, ktorú pacient znesie 8/10 – 24°C.",
+            "Hadicu držíme pod 45° uhlom vo vzdialenosti 5 – 10 centimetrov od povrchu kože.",
+            "Dávkovanie je individuálne, najdlhšie dve minúty.",
+            "Začína sa od prstov proximálnym smerom po vonkajšej strane končatiny a naspäť po vnútornej strane končatiny smerom k prstom. Na chrbte po laterálnej ploche smerom nahor a naspäť popri chrbtici smerom dolu.",
+            "Procedúru ukončíme pri zblednutí akrálnych častí, namodralom sfarbení kože.",
+            "Po procedúre sa pacient osuší a ľahne si na predhriate lôžko."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4465",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – poruchy prekrvenia horných a dolných končatín, funkčné svalové poruchy horných a dolných končatín, parestézie, väčšie svalové napätie a poruchy periférnej cirkulácie krvi.",
+            "Studené polievanie predkolenia – pacient stojí, začíname zozadu od päty po vonkajšej strane predkolenia. Späť ideme po vnútornej strane od zákolennej jamy po pätu. Najprv jednu, potom druhú končatinu. Polievanie spredu robíme tým istým spôsobom.",
+            "Polievanie predkolenia so striedavým tepelným podnetom – robí sa podobne ako studené polievanie. Začíname teplým polievaním a končíme studeným. Indikácie – chronicky studené nohy, poruchy prekrvenia dolných končatín, kŕče v lýtkach.",
+            "Studené polievanie DKK – robíme ho zozadu v stoji. Začíname od päty po vonkajšej strane predkolenia a stehna po horný okraj panvy. Späť ideme po vnútornej strane stehna a predkolenia k päte. Najprv jednu, potom druhú končatinu. Pacient sa otočí a procedúru zopakujeme spredu. V závere striedavo polievame stupaj pravej a ľavej nohy. Indikácie – poruchy prekrvenia dolných končatín a orgánov malej panvy, kŕče dolných končatín, hypotenzia.",
+            "Polievanie DKK so striedavým tepelným podnetom – robí sa podobne ako studené polievanie. Začíname teplým polievaním a končíme studeným. Indikácie – funkčné svalové poruchy dolných končatín, parestézie, poruchy prekrvenia dolných končatín a orgánov malej panvy, chabé obrny dolných končatín.",
+            "Studené dolné polievanie – robíme ho zozadu v stoji. Začíname: vpravo od päty – vonkajšia strana dolnej končatiny, rupu – po pravú lopatku. Späť ideme popri chrbtici vpravo smerom dolu po vnútornej strane končatiny k päte. Rovnaký postup je na ľavej strane. Pacient sa otočí a polievanie robíme spredu. Začíname od pravého malíčka po vonkajšiu stranu dolnej končatiny po dolné rebrá. Späť idme okolo pupka (3 – 6 krát kruhy v smere hodinových ručičiek) a po vnútornej strane končatiny. To isté na ľavej strane. V závere pacient striedavo dvíha pravú a ľavú nohu a polejeme mu stupaje.",
+            "Dolné polievanie so striedavým tepelným podnetom – robíme ho podobne ako studené polievanie. Začíname teplým polievaním a končíme studeným. Indikácie – obstipácia, meteorizmus, pokračovanie kúry po polievaní dolných končatín.",
+            "Studené polievanie hornej končatiny – začíname ho na chrbte pravej ruky po vonkajšej strane hornej končatiny k ramenu. Späť ideme po vnútornej strane. To isté robíme na ľavej strane. Pri polievaní oboch horných končatín je pacient vo vani predklonený. Pri polievaní jednej hornej končatiny pacient sedí bokom k vani a končatinu preloží cez okraj vane. Indikácie – poruchy prekrvenia horných končatín, hypotenzia, bolesti hlavy, katar horných dýchacích ciest (nahromadenie hlienu v dýchacích cestách/dutinách)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– poruchy prekrvenia horných a dolných končatín, funkčné svalové poruchy horných a dolných končatín, parestézie, väčšie svalové napätie a poruchy periférnej cirkulácie krvi."
+              }
+            ],
+            [
+              {
+                "text": "Studené polievanie predkolenia ",
+                "bold": true
+              },
+              {
+                "text": "– pacient stojí, začíname zozadu od päty po vonkajšej strane predkolenia. Späť ideme po vnútornej strane od zákolennej jamy po pätu. Najprv jednu, potom druhú končatinu. Polievanie spredu robíme tým istým spôsobom."
+              }
+            ],
+            [
+              {
+                "text": "Polievanie predkolenia so striedavým tepelným podnetom ",
+                "bold": true
+              },
+              {
+                "text": "– robí sa podobne ako studené polievanie. Začíname teplým polievaním a končíme studeným. "
+              },
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– chronicky studené nohy, poruchy prekrvenia dolných končatín, kŕče v lýtkach. "
+              }
+            ],
+            [
+              {
+                "text": "Studené polievanie DKK ",
+                "bold": true
+              },
+              {
+                "text": "– robíme ho zozadu v stoji. Začíname od päty po vonkajšej strane predkolenia a stehna po horný okraj panvy. Späť ideme po vnútornej strane stehna a predkolenia k päte. Najprv jednu, potom druhú končatinu. Pacient sa otočí a procedúru zopakujeme spredu. V závere striedavo polievame stupaj pravej a ľavej nohy. "
+              },
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – poruchy prekrvenia dolných končatín a orgánov malej panvy, kŕče dolných končatín, hypotenzia."
+              }
+            ],
+            [
+              {
+                "text": "Polievanie DKK so striedavým tepelným podnetom ",
+                "bold": true
+              },
+              {
+                "text": "– robí sa podobne ako studené polievanie. Začíname teplým polievaním a končíme studeným. "
+              },
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – funkčné svalové poruchy dolných končatín, parestézie, poruchy prekrvenia dolných končatín a orgánov malej panvy, chabé obrny dolných končatín."
+              }
+            ],
+            [
+              {
+                "text": "Studené dolné polievanie ",
+                "bold": true
+              },
+              {
+                "text": "– robíme ho zozadu v stoji. Začíname: vpravo od päty – vonkajšia strana dolnej končatiny, rupu – po pravú lopatku. Späť ideme popri chrbtici vpravo smerom dolu po vnútornej strane končatiny k päte. Rovnaký postup je na ľavej strane. Pacient sa otočí a polievanie robíme spredu. Začíname od pravého malíčka po  vonkajšiu stranu dolnej končatiny po dolné rebrá. Späť idme okolo pupka (3 – 6 krát kruhy v smere hodinových ručičiek) a po vnútornej strane končatiny. To isté na ľavej strane. V závere pacient striedavo dvíha pravú a ľavú nohu a polejeme mu stupaje."
+              }
+            ],
+            [
+              {
+                "text": "Dolné polievanie so striedavým tepelným podnetom ",
+                "bold": true
+              },
+              {
+                "text": "– robíme ho podobne ako studené polievanie. Začíname teplým polievaním a končíme studeným. "
+              },
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – obstipácia, meteorizmus, pokračovanie kúry po polievaní dolných končatín."
+              }
+            ],
+            [
+              {
+                "text": "Studené polievanie hornej končatiny ",
+                "bold": true
+              },
+              {
+                "text": "– začíname ho na chrbte pravej ruky po vonkajšej strane hornej končatiny k ramenu. Späť ideme po vnútornej strane. To isté robíme na ľavej strane. Pri polievaní oboch horných končatín je pacient vo vani predklonený. Pri polievaní jednej hornej končatiny pacient sedí bokom k vani a končatinu preloží cez okraj vane. "
+              },
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– poruchy prekrvenia horných končatín, hypotenzia, bolesti hlavy, katar horných dýchacích ciest (nahromadenie hlienu v dýchacích cestách/dutinách)."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4473",
+          "kind": "text",
+          "paragraphs": [
+            "Horúce polievanie HK – postupujeme podobne ako pri studenom polievaní. Indikácie – angina pectoris, funkčné svalové poruchy horných končatín.",
+            "Studené horné polievanie – pacient je predklonený nad okraj vane. Začíname od chrbta pravej ruky po vonkajšej strane na rameno – na hrudník – prsné svaly 3 krát v tvare ležatej osmičky a priečne ťahy 3 krát po celom hrudníku od kľúčnej kosti k podpazušiu. Po vonkajšej strane hrudníka prejdeme k dolným pravým rebrám a popri chrbtici sa vraciame späť. Vo výške Th7 prejdeme na ľavú stranu – popri chrbtici nadol k dolným rebrám vľavo po vonkajšej strane hrudníka k ľavej lopatke – prejdeme na ľavú lopatku a po vnútornej strane pravej hornej končatiny sa dostaneme k ruke. Indikácie: katar horných dýchacích ciest, astma bronchiale, celková relaxácia.",
+            "Studené celkové polievanie – kombinácia horného a dolného polievania. Indikácie – celková relaxácia, tonizácia svalstva.",
+            "Celková polievanie so striedavým tepelným podnetom – robíme ho ako studené polievanie. Začíname teplým polievaním (30 sekúnd, 38 – 42ºC). Končíme studeným polievaním (niekoľko sekúnd). Indikácie – stáza v malom krvnom obehu, chronická obštrukčná choroba pľúc, podpora cirkulácie krvi v obehu, zvýšenie pružnosti ciev."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Horúce polievanie HK ",
+                "bold": true
+              },
+              {
+                "text": "– postupujeme podobne ako pri studenom polievaní. "
+              },
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– angina pectoris, funkčné svalové poruchy horných končatín."
+              }
+            ],
+            [
+              {
+                "text": "Studené horné polievanie ",
+                "bold": true
+              },
+              {
+                "text": "– pacient je predklonený nad okraj vane. Začíname od chrbta pravej ruky po vonkajšej strane na rameno – na hrudník – prsné svaly 3 krát v tvare ležatej osmičky a priečne ťahy 3 krát po celom hrudníku od kľúčnej kosti k podpazušiu. Po vonkajšej strane hrudníka prejdeme k dolným pravým rebrám a popri chrbtici sa vraciame späť. Vo výške Th"
+              },
+              {
+                "text": "7",
+                "script": "subscript"
+              },
+              {
+                "text": " prejdeme na ľavú stranu – popri chrbtici nadol k dolným rebrám vľavo po vonkajšej strane hrudníka k ľavej lopatke – prejdeme na ľavú lopatku a po vnútornej strane pravej hornej končatiny sa dostaneme k ruke. "
+              },
+              {
+                "text": "Indikácie:",
+                "bold": true
+              },
+              {
+                "text": " katar horných dýchacích ciest, astma bronchiale, celková relaxácia."
+              }
+            ],
+            [
+              {
+                "text": "Studené celkové polievanie ",
+                "bold": true
+              },
+              {
+                "text": "– kombinácia horného a dolného polievania. "
+              },
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – celková relaxácia, tonizácia svalstva."
+              }
+            ],
+            [
+              {
+                "text": "Celková polievanie so striedavým tepelným podnetom ",
+                "bold": true
+              },
+              {
+                "text": "– robíme ho ako studené polievanie. Začíname teplým polievaním (30 sekúnd, 38 – 42ºC). Končíme studeným polievaním (niekoľko sekúnd). "
+              },
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – stáza v malom krvnom obehu, chronická obštrukčná choroba pľúc, podpora cirkulácie krvi v obehu, zvýšenie pružnosti ciev."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4477",
+      "title": "Kneippova hydroterapia",
+      "shortTitle": "Kneippova hydroterapia",
+      "level": 2,
+      "number": 7,
+      "blocks": [
+        {
+          "id": "p4478",
+          "kind": "text",
+          "paragraphs": [
+            "Kneipp – študent teológie, ochorel na pľúcnu tuberkulózu, liečil sa sám studenou vodou. Svoje skúsenosti spolu s lekárom prepracovali do uceleného liečebného systému. Mal päť základných terapeutických prístupov: režimová liečba, dietoterapia, pohybová liečba, fytoterapia a vodoliečba. Pri jeho terapii sa stretávame často s procedúrami na báze studenej vody. Procedúry rozdelil podľa sily podnetu na"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kneipp ",
+                "bold": true
+              },
+              {
+                "text": "– študent teológie, ochorel na pľúcnu tuberkulózu, liečil sa sám studenou vodou. Svoje skúsenosti spolu s lekárom prepracovali do uceleného liečebného systému. Mal päť základných terapeutických prístupov: režimová liečba, dietoterapia, pohybová liečba, fytoterapia a vodoliečba. Pri jeho terapii sa stretávame často s procedúrami na báze "
+              },
+              {
+                "text": "studenej vody. ",
+                "bold": true
+              },
+              {
+                "text": "Procedúry rozdelil podľa sily podnetu na "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4479",
+          "kind": "text",
+          "items": [
+            "slabé podnety: čiastkové otieranie/kúpele/striedavé kúpele/malé polevy,",
+            "stredne silné podnety: celotelové otieranie, šliapanie vody, polovičný studený kúpeľ, striedavé polevy,",
+            "silné podnety: studené polevy, horúci krížový polev, horúce streky, celotelový kúpeľ so studeným polevom a striedavý sedací kúpeľ."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4482",
+          "kind": "text",
+          "paragraphs": [
+            "Najznámejšou procedúrou z Kneippovej hydroterapie sú polevy: studené 8 – 16ºC, temperované 16 – 20ºC, horúce 40 – 42 ºC, striedavé (studené, horúce). Po poleve nechával pokožku samovoľne uschnúť. Najčastejšie polevy: kolenných kĺbov, členkových kĺbov, dolných končatín, šije, bedrovej oblasti, horných končatín a hrudníka. Doba trvania: studené: niekoľko sekúnd – 3 minúty, horúce: po výrazné sčervenanie kože a striedavé – striedanie po 6 – 8 sekundách.",
+            "Oviny – ovinie sa troj-vrstvový obklad po celom obvode časti tela (hrdlo, koleno, členok, hrudník).",
+            "Obklady – je plocho položený na časť tela.",
+            "Zábaly – zabalíme viac než polovicu plochy tela",
+            "Do Kneippovej vodoliečby patrí chôdza po rose, v studenom brode, zábaly v sparenom sene, končatinové/polovičné/celkové kúpele s prísadami.",
+            "„Toľko tepla, koľko je potrebné, toľko chladu, koľko je možné.“",
+            "Kneipp"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Najznámejšou procedúrou z Kneippovej hydroterapie sú "
+              },
+              {
+                "text": "polevy",
+                "bold": true
+              },
+              {
+                "text": ": "
+              },
+              {
+                "text": "studené 8 – 16ºC, temperované 16 – 20ºC, horúce 40 – 42 ºC, striedavé (studené, horúce).",
+                "italic": true
+              },
+              {
+                "text": " Po poleve nechával pokožku samovoľne "
+              },
+              {
+                "text": "uschnúť. ",
+                "bold": true
+              },
+              {
+                "text": "Najčastejšie polevy:",
+                "italic": true
+              },
+              {
+                "text": " kolenných kĺbov, členkových kĺbov, dolných končatín, šije, bedrovej oblasti, horných končatín a hrudníka. "
+              },
+              {
+                "text": "Doba trvania",
+                "bold": true
+              },
+              {
+                "text": ": studené: "
+              },
+              {
+                "text": "niekoľko sekúnd – 3 minúty",
+                "bold": true
+              },
+              {
+                "text": ", horúce: po výrazné "
+              },
+              {
+                "text": "sčervenanie",
+                "bold": true
+              },
+              {
+                "text": " kože a striedavé – "
+              },
+              {
+                "text": "striedanie po 6 – 8 sekundách.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Oviny ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ovinie sa troj-vrstvový obklad po celom obvode časti tela (hrdlo, koleno, členok, hrudník)."
+              }
+            ],
+            [
+              {
+                "text": "Obklady ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "je plocho položený na časť tela."
+              }
+            ],
+            [
+              {
+                "text": "Zábaly ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "zabalíme viac než polovicu plochy tela"
+              }
+            ],
+            [
+              {
+                "text": "Do Kneippovej vodoliečby patrí ",
+                "bold": true
+              },
+              {
+                "text": "chôdza po rose, v studenom brode, zábaly v sparenom sene, končatinové/polovičné/celkové kúpele s prísadami."
+              }
+            ],
+            [
+              {
+                "text": "„Toľko tepla, koľko je potrebné, toľko chladu, koľko je možné.“",
+                "italic": true
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4489",
+      "title": "Veľká vodoliečba",
+      "shortTitle": "Veľká vodoliečba",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p4490",
+          "kind": "text",
+          "paragraphs": [
+            "Aplikačná technika"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aplikačná technika",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4491",
+          "kind": "text",
+          "items": [
+            "Sprchy",
+            "Streky",
+            "Perličkový kúpeľ",
+            "Podvodná masáž",
+            "Hubbardov kúpeľ",
+            "Vírivý kúpeľ",
+            "Hypotermické, izotermické, hypertermické a striedavé kúpele",
+            "Prísadový kúpeľ"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4499",
+          "kind": "text",
+          "paragraphs": [
+            "Sprchy – hydromasážna procedúra, pri ktorej sa využíva sa tepelný a mechanický účinok vody. Sprchy – podľa teploty – studené, teplé, striedavé a zostupné. Sprchy podľa dopadu kvapiek vody – celkové a sedacie.",
+            "Studená sprcha – teplota 24 – 28ºC. Aplikácia maximálne jedna minúta. Indikácie –horúčky, ukončenie zložitých vodoliečebných procedúr, súčasť sauny.",
+            "Teplá sprcha – teplota 38 – 44ºC. Aplikácia 2 – 5 minút. Indikácie: predhriatie pred chladnou procedúrou.",
+            "Zostupná sprcha – teplota sa postupne znižuje z 40ºC na 30ºC. Indikácie – hypertenzia.",
+            "Striedavé sprchy – teplota a aplikácia sa neodlišujú od škótskych strekov, prúd vody je slabší.",
+            "Celková sprcha – kvapky dopadajú na telo zhora i zo strán.",
+            "Sedacia sprcha – kvapky prichádzajú zospodu.",
+            "Streky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Sprchy ",
+                "bold": true
+              },
+              {
+                "text": "– hydromasážna procedúra, pri ktorej sa využíva sa "
+              },
+              {
+                "text": "tepelný",
+                "bold": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "mechanický",
+                "bold": true
+              },
+              {
+                "text": " účinok vody. Sprchy – "
+              },
+              {
+                "text": "podľa teploty",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "studené, teplé, striedavé a zostupné.",
+                "italic": true
+              },
+              {
+                "text": " Sprchy "
+              },
+              {
+                "text": "podľa dopadu kvapiek vody",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "– celkové a sedacie.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Studená sprcha ",
+                "bold": true
+              },
+              {
+                "text": "– teplota "
+              },
+              {
+                "text": "24 – 28ºC. ",
+                "bold": true
+              },
+              {
+                "text": "Aplikácia maximálne jedna minúta. "
+              },
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "–horúčky, ukončenie zložitých vodoliečebných procedúr, súčasť sauny."
+              }
+            ],
+            [
+              {
+                "text": "Teplá sprcha ",
+                "bold": true
+              },
+              {
+                "text": "– teplota "
+              },
+              {
+                "text": "38 – 44ºC",
+                "bold": true
+              },
+              {
+                "text": ". Aplikácia 2 – 5 minút. "
+              },
+              {
+                "text": "Indikácie:",
+                "bold": true
+              },
+              {
+                "text": " predhriatie pred chladnou procedúrou."
+              }
+            ],
+            [
+              {
+                "text": "Zostupná sprcha ",
+                "bold": true
+              },
+              {
+                "text": "– teplota"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "sa postupne znižuje "
+              },
+              {
+                "text": "z 40ºC na 30ºC. Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – hypertenzia."
+              }
+            ],
+            [
+              {
+                "text": "Striedavé sprchy",
+                "bold": true
+              },
+              {
+                "text": " – teplota a aplikácia sa neodlišujú od škótskych strekov, prúd vody je slabší."
+              }
+            ],
+            [
+              {
+                "text": "Celková sprcha ",
+                "bold": true
+              },
+              {
+                "text": "– kvapky dopadajú na telo zhora i zo strán."
+              }
+            ],
+            [
+              {
+                "text": "Sedacia sprcha ",
+                "bold": true
+              },
+              {
+                "text": "– kvapky prichádzajú zospodu."
+              }
+            ],
+            [
+              {
+                "text": "Streky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4507",
+          "kind": "text",
+          "paragraphs": [
+            "Voda strieka na telo pod rozličným tlakom (priemer násadca 0,5 – 2 centimetrov). Vlastnosti vodného prúdu môžeme meniť priložením ukazováka na násadec (sploštenie), alebo rýchlymi pohybmi zápästia – „šľahanie“ (prehĺbenie masážneho efektu). Aplikácia – zo vzdialenosti 3 – 5 metrov, na celé telo/časti tela.",
+            "Streky – chladnou a studenou vodou, teplou a horúcou vodou, striedavé a parné.",
+            "Ďalšie streky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Voda "
+              },
+              {
+                "text": "strieka",
+                "bold": true
+              },
+              {
+                "text": " na telo pod "
+              },
+              {
+                "text": "rozličným tlakom ",
+                "bold": true
+              },
+              {
+                "text": "(priemer násadca 0,5 – 2 centimetrov). "
+              },
+              {
+                "text": "Vlastnosti vodného prúdu ",
+                "bold": true
+              },
+              {
+                "text": "môžeme meniť priložením ukazováka na násadec (sploštenie), alebo rýchlymi pohybmi zápästia – „šľahanie“ (prehĺbenie masážneho efektu). "
+              },
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": " – zo vzdialenosti 3 – 5 metrov, na celé telo/časti tela."
+              }
+            ],
+            [
+              {
+                "text": "Streky",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "chladnou a studenou vodou, teplou a horúcou vodou, striedavé a parné.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Ďalšie streky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4510",
+          "kind": "text",
+          "items": [
+            "studené streky nôh a lýtok,",
+            "streky nôh a lýtok so striedavým tepelným podnetom,",
+            "studené streky dolných končatín,",
+            "streky dolných končatín so striedavým tepelným podnetom,",
+            "studené streky zadnej časti tela,",
+            "streky zadnej časti tela so striedavým tepelným podnetom,",
+            "teplé streky zadnej časti tela,",
+            "celkové streky so striedavým tepelným podnetom,"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            },
+            {
+              "level": 0,
+              "label": "6."
+            },
+            {
+              "level": 0,
+              "label": "7."
+            },
+            {
+              "level": 0,
+              "label": "8."
+            }
+          ]
+        },
+        {
+          "id": "p4518",
+          "kind": "text",
+          "items": [
+            "parný strek."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "9."
+            }
+          ]
+        },
+        {
+          "id": "p4519",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – funkčné poruchy prekrvenia v oblasti dolných končatín (horných končatín), artrózy (gonartróza, koxartróza), preťaženie svalov, chronické kĺbové bolesti, lumbago, lumbalgie, ischialgie, Bechterevova choroba, osteochondróza, kontraktúry, hypertónia.",
+            "Kontraindikácie – varixy a zápal žíl (prípadne oslabíme prúd), srdcové a obehové zlyhávanie, závažné choroby kardiovaskulárneho systému (závažná hypertenzia).",
+            "Škótske streky – celkové streky so striedavým tepelným podnetom. Striedanie hypertermického a hypotermického podnetu. Procedúra pôsobí stimulačne. Pôsobíme prúdom vody z trysky z tzv. katedry pod tlakom približne 3 atmosfér zo vzdialenosti minimálne 3 metre"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– funkčné poruchy prekrvenia v oblasti dolných končatín (horných končatín), artrózy (gonartróza, koxartróza), preťaženie svalov, chronické kĺbové bolesti, lumbago, lumbalgie, ischialgie, Bechterevova choroba, osteochondróza, kontraktúry, hypertónia."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – varixy a zápal žíl (prípadne oslabíme prúd), srdcové a obehové zlyhávanie, závažné choroby kardiovaskulárneho systému (závažná hypertenzia)."
+              }
+            ],
+            [
+              {
+                "text": "Škótske streky – celkové streky so striedavým tepelným podnetom. ",
+                "bold": true
+              },
+              {
+                "text": "Striedanie "
+              },
+              {
+                "text": "hypertermického",
+                "bold": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "hypotermického",
+                "bold": true
+              },
+              {
+                "text": " podnetu. Procedúra pôsobí "
+              },
+              {
+                "text": "stimulačne. ",
+                "bold": true
+              },
+              {
+                "text": "Pôsobíme prúdom vody z trysky z tzv. katedry pod tlakom približne "
+              },
+              {
+                "text": "3 atmosfér ",
+                "bold": true
+              },
+              {
+                "text": "zo vzdialenosti minimálne "
+              },
+              {
+                "text": "3 metre",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4522",
+          "kind": "text",
+          "items": [
+            "1. hypertermický podnet s teplotou 38 – 420C = 30 sekúnd,",
+            "2. hypotermický podnet s teplotou 15 – 180C = 5 – 10 sekúnd."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4524",
+          "kind": "text",
+          "paragraphs": [
+            "Čím je teplotný rozdiel väčší, tým je procedúra dráždivejšia. Výsledkom aplikácie je vznik intenzívneho erytému a pocitu teplej kože.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Čím je teplotný rozdiel väčší, tým je procedúra dráždivejšia. Výsledkom aplikácie je vznik intenzívneho "
+              },
+              {
+                "text": "erytému",
+                "bold": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "pocitu teplej kože.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4526",
+          "kind": "text",
+          "items": [
+            "začíname zozadu, postupujeme od chodidiel cez dolné končatiny na oblasť gluteálneho svalstva, na trup a horné končatiny, pokračujeme na prednú a bočnú plochu tela,",
+            "na bruchu postupujeme v smere peristaltiky hrubého čreva (vynechávame oblasť prsníkov a genitálií), opakujeme 4 – 6 krát."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4528",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – hormonálne a vegetatívne funkčné pouchy, oslabenie odolnosti.",
+            "Kontraindikácie – hypertenzia (vyššie stupne), závažnejšie srdcové a cievne ochorenia, neurasténie."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – hormonálne a vegetatívne funkčné pouchy, oslabenie odolnosti."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – hypertenzia (vyššie stupne), závažnejšie srdcové a cievne ochorenia, neurasténie."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4530",
+      "title": "Podvodná masáž",
+      "shortTitle": "Podvodná masáž",
+      "level": 2,
+      "number": 9,
+      "blocks": [
+        {
+          "id": "p4531",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž pod vodou – subakválna masáž. Robí sa pri teplote vody 35-37ºC. Používa sa masážna hadica – vzdialenosť od tela 10 – 15 centimetrov. Uhol dopadu je 30 – 70º, tlak vody je 0,2 – 0,4 Mpa. Ovplyvniť intenzitu tlaku môžeme zmenou vzdialenosti trysky od tela a zmenou uhla dopadu. Smer masážnych hmatov je podobný ako pri klasickej masáži. Kontraindikované časti tela sú oblasť hlavy, srdca a prsníkov.",
+            "Hubbardov kúpeľ – masáž celého tela pod vodou vo vani v tvare motýľa („Habbardov tank“).",
+            "Aplikácia – krúživé pohyby od periférie proximálnym smerom, späť sa vraciame mimo tela. Brucho: v smere priebehu hrubého čreva (peristaltiky), chrbát a hrudník: ležaté osmičky.",
+            "Indikácie – poúrazové stavy, artrózy, myalgie, morbus Bechterev, opuchy, chronická žilová nedostatočnosť, spastické a chabé obrny, chronická zápcha.",
+            "Kontraindikácie – obehová dekompenzácia, horúčky, akútna hlboká tromboflebitída, nádory kože a podkožia, gravidita, varixy, stavy po tromboflebitídach."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž "
+              },
+              {
+                "text": "pod vodou",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "subakválna ",
+                "bold": true
+              },
+              {
+                "text": "masáž. Robí sa pri teplote vody "
+              },
+              {
+                "text": "35-37ºC.",
+                "bold": true
+              },
+              {
+                "text": " Používa sa masážna hadica – vzdialenosť od tela "
+              },
+              {
+                "text": "10 – 15 centimetrov.",
+                "bold": true
+              },
+              {
+                "text": " Uhol dopadu je "
+              },
+              {
+                "text": "30 – 70º, ",
+                "bold": true
+              },
+              {
+                "text": "tlak vody je "
+              },
+              {
+                "text": "0,2 – 0,4 Mpa.",
+                "bold": true
+              },
+              {
+                "text": " Ovplyvniť intenzitu tlaku môžeme zmenou vzdialenosti trysky od tela a zmenou uhla dopadu. Smer masážnych hmatov je podobný ako pri klasickej masáži. Kontraindikované časti tela sú oblasť hlavy, srdca a prsníkov."
+              }
+            ],
+            [
+              {
+                "text": "Hubbardov kúpeľ ",
+                "bold": true
+              },
+              {
+                "text": "– masáž celého tela pod vodou vo "
+              },
+              {
+                "text": "vani v tvare motýľa ",
+                "bold": true
+              },
+              {
+                "text": "(„Habbardov tank“)."
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "krúživé pohyby ",
+                "bold": true
+              },
+              {
+                "text": "od periférie "
+              },
+              {
+                "text": "proximálnym",
+                "bold": true
+              },
+              {
+                "text": " smerom, späť sa vraciame mimo tela. Brucho: v smere priebehu hrubého čreva (peristaltiky), chrbát a hrudník: "
+              },
+              {
+                "text": "ležaté osmičky.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – poúrazové stavy, artrózy, myalgie, morbus Bechterev, opuchy, chronická žilová nedostatočnosť, spastické a chabé obrny, chronická zápcha."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – obehová dekompenzácia, horúčky, akútna hlboká tromboflebitída, nádory kože a podkožia, gravidita, varixy, stavy po tromboflebitídach."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4536",
+      "title": "Vírivé kúpele",
+      "shortTitle": "Vírivé kúpele",
+      "level": 2,
+      "number": 10,
+      "blocks": [
+        {
+          "id": "p4537",
+          "kind": "text",
+          "paragraphs": [
+            "Vírenie vody zabezpečuje elektrické čerpadlo – turbína (nasávanie čerpadlom – tryskami prechádza späť). Uplatňuje sa tu tepelný podnet a jemná masáž víriacou vodou. Trvanie 15 – 20 minút.",
+            "Lokálny – aplikuje sa na horné a dolné/horné končatiny v osobitne tvarovaných vaničkách s izotermickou vodou.",
+            "Celkový – aplikuje sa na celé telo v Hubbardovom kúpeli. Teplota vody môže byť aj mierne hypertermická 36 – 38ºC.",
+            "Indikácie sú rovnaké ako pri podvodnej masáži – stavy po operáciách a úrazoch pohybového systému, svalové atrofie, periférne parézy, trofické zmeny na končatinách.",
+            "Striedavý šliapací kúpeľ",
+            "Striedanie hypertermického a hypotermického podnetu. Pacient je aktívny, prešľapuje vo vaničkách: 1. vanička: teplota vody 40 – 460C = trvanie 1 – 2 minúty (prešliapavanie). 2. vanička: teplota vody 10 – 160C = trvanie cca 30 sekúnd (trenie nohy o nohu). Výmenu niekoľkokrát opakuje (6 – 10 krát). Začíname teplým podnetom a končíme studeným a vytretím dosucha.",
+            "Indikácie – bolesti hlavy, migrenózne stavy, vegetatívna dystónia, chladné akrálne časti (poruchy perifernej cirkulácie), poúrazové stavy v oblasti členka a nohy, angiopatie I. stupňa.",
+            "Jódový kúpeľ"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vírenie vody zabezpečuje "
+              },
+              {
+                "text": "elektrické čerpadlo – turbína ",
+                "bold": true
+              },
+              {
+                "text": "(nasávanie čerpadlom – tryskami prechádza späť). Uplatňuje sa tu "
+              },
+              {
+                "text": "tepelný podnet ",
+                "bold": true
+              },
+              {
+                "text": "a jemná "
+              },
+              {
+                "text": "masáž víriacou vodou.",
+                "bold": true
+              },
+              {
+                "text": " Trvanie"
+              },
+              {
+                "text": " 15 – 20 minút.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Lokálny",
+                "bold": true
+              },
+              {
+                "text": " – aplikuje sa na horné a dolné/horné končatiny v osobitne tvarovaných vaničkách s izotermickou vodou."
+              }
+            ],
+            [
+              {
+                "text": "Celkový ",
+                "bold": true
+              },
+              {
+                "text": "– aplikuje sa na celé telo v Hubbardovom kúpeli. Teplota vody môže byť aj mierne hypertermická 36 – 38ºC."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "sú rovnaké ako pri podvodnej masáži – stavy po operáciách a úrazoch pohybového systému, svalové atrofie, periférne parézy, trofické zmeny na končatinách."
+              }
+            ],
+            [
+              {
+                "text": "Striedavý šliapací kúpeľ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Striedanie"
+              },
+              {
+                "text": " hypertermického ",
+                "bold": true
+              },
+              {
+                "text": "a "
+              },
+              {
+                "text": "hypotermického ",
+                "bold": true
+              },
+              {
+                "text": "podnetu. Pacient je aktívny, prešľapuje vo vaničkách: 1. vanička: teplota vody 40 – 46"
+              },
+              {
+                "text": "0",
+                "script": "superscript"
+              },
+              {
+                "text": "C = trvanie 1 – 2 minúty (prešliapavanie). 2. vanička: teplota vody 10 – 16"
+              },
+              {
+                "text": "0",
+                "script": "superscript"
+              },
+              {
+                "text": "C = trvanie cca 30 sekúnd (trenie nohy o nohu). Výmenu niekoľkokrát opakuje (6 – 10 krát). Začíname teplým podnetom a končíme studeným a vytretím dosucha."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – bolesti hlavy, migrenózne stavy, vegetatívna dystónia, chladné akrálne časti (poruchy perifernej cirkulácie), poúrazové stavy v oblasti členka a nohy, angiopatie I. stupňa."
+              }
+            ],
+            [
+              {
+                "text": "Jódový kúpeľ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4545",
+          "kind": "text",
+          "paragraphs": [
+            "Pripravuje sa z prírodnej jódovej vody (kúpele Číž), alebo umelo v podobe jódovej vody ako prísadový kúpeľ. Kožou sa resorbuje len elementárny jód, preto sa musí uvoľniť z jodidov chlórovaním vody.",
+            "Vodný kúpeľ – celotelový/čiastkový.",
+            "Príprava pomôcok – masér pripraví vodný kúpeľ s teplotou okolo 37ºC a 15 g jodidu draselného (KJ) a 7,5 g benzénchlóramínu a osušky, uteráky, plachty a deky na relaxačnú fázu.",
+            "POSTUP – pred procedúrou sa pacient osprchuje a vymočí, trvanie kúpeľa je 20 – 30 minút. Po skončení sa aplikuje suchý zábal.",
+            "Indikácie – hypertenzia I. a II. stupňa, tuberkulóza kostí a kĺbov, artérioskleróza, chronická bronchytída, ochorenia svalstva.",
+            "Kontraindikácie – pecitlivenosť na jód, manifestná hypertyreóza, akútna forma ischemickej choroby srdca, hypertenzia IV. stupňa.",
+            "Soľný kúpeľ",
+            "Príprava roztoku 1 – 4 % (niekedy až 6 %) kuchynská soľ, soľ do kúpeľa, teplota vody 35 – 37 (38) ºC, trvanie 15 – 20 (30) minút. Frekvencia denne, prípadne 3 krát do týždňa, kúra 10 – 18 procedúr. Po skončení sa pacient nesprchuje/neutiera, odpočíva minimálne 30 minút."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pripravuje sa",
+                "bold": true
+              },
+              {
+                "text": " z prírodnej jódovej vody (kúpele Číž), alebo umelo v podobe jódovej vody ako prísadový kúpeľ. Kožou sa resorbuje len elementárny jód, preto sa musí uvoľniť z jodidov chlórovaním vody."
+              }
+            ],
+            [
+              {
+                "text": "Vodný kúpeľ",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "celotelový/čiastkový",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Príprava pomôcok",
+                "bold": true
+              },
+              {
+                "text": " – masér pripraví vodný kúpeľ s teplotou okolo 37ºC a "
+              },
+              {
+                "text": "15 g jodidu draselného ",
+                "bold": true
+              },
+              {
+                "text": "(KJ) a 7,5 g benzénchlóramínu a osušky, uteráky, plachty a deky na relaxačnú fázu."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP ",
+                "bold": true
+              },
+              {
+                "text": "– pred procedúrou sa pacient osprchuje a vymočí, trvanie kúpeľa je "
+              },
+              {
+                "text": "20 – 30 minút.",
+                "bold": true
+              },
+              {
+                "text": " Po skončení sa aplikuje "
+              },
+              {
+                "text": "suchý zábal.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– hypertenzia I. a II. stupňa, tuberkulóza kostí a kĺbov, artérioskleróza, chronická bronchytída, ochorenia svalstva."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – pecitlivenosť na jód, manifestná hypertyreóza, akútna forma ischemickej choroby srdca, hypertenzia IV. stupňa."
+              }
+            ],
+            [
+              {
+                "text": "Soľný kúpeľ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Príprava roztoku",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "1 – 4 % ",
+                "bold": true
+              },
+              {
+                "text": "(niekedy až 6 %) kuchynská soľ, soľ do kúpeľa, teplota vody "
+              },
+              {
+                "text": "35 – 37 (38) ºC, ",
+                "bold": true
+              },
+              {
+                "text": "trvanie "
+              },
+              {
+                "text": "15 – 20 (30) minút.",
+                "bold": true
+              },
+              {
+                "text": " Frekvencia "
+              },
+              {
+                "text": "denne,",
+                "bold": true
+              },
+              {
+                "text": " prípadne "
+              },
+              {
+                "text": "3",
+                "bold": true
+              },
+              {
+                "text": " krát"
+              },
+              {
+                "text": " do týždňa, ",
+                "bold": true
+              },
+              {
+                "text": "kúra "
+              },
+              {
+                "text": "10 – 18 procedúr.",
+                "bold": true
+              },
+              {
+                "text": " Po skončení sa pacient nesprchuje/neutiera, odpočíva minimálne 30 minút."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4553",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky – zlepšenie prekrvenia, vyvolanie vegatatívnych reakcií (normalizácia vegetatívneho tonusu), pokles nervovej dráždivosti. Resorpcia Cl a Na, zvýšenie obranyschopnosti a zníženie hypersenzitivity na chlad a alergény.",
+            "Indikácie – kožné choroby (neurodermitis).",
+            "Hauffeho končatinový kúpeľ",
+            "Pripravuje sa vo vaničkách s indiferentnou teplotou vody. dve vaničky na horné končatiny a dve na dolné končatiny s prívodom teplej a studenej vody. Trup a neponorené časti prekryjeme prestieradlom a vlnenou dekou. V priebehu 5 – 10 minút sa postupne zvyšuje teplota na 42 – 45°C. Frekvencia každý deň, kúra 14 kúpeľov (dva týždne). Trvanie kúpeľa 30 minút (na konci sa má pacient potiť), po skončení nasleduje celkový suchý zábal.",
+            "Účinky – rozšírenie ciev (končatiny a vnútorné orgány).",
+            "Indikácie – bolesti nôh a rúk, stavy po infarkte myokardu, hypertenzia, bolesti hlavy, zápalové zmeny na končatinových nervoch, zápal močového mechúra.",
+            "Hypotermické, izotermické, hypertermické a striedavé kúpele",
+            "Hypotermický kúpeľ – pri aplikácii nastáva najprv vazokonstrikcia v povrchových vrstvách kože a vazodilatácia ciev vo svaloch a vnútorných orgánoch. Pri ďalšom pôsobení sa rozťahujú aj cievy kože. Po skončení aplikácie nastáva reaktívna hyperémia (organizmus vyrovnáva tepelný deficit). Maximálna vazodilatácia nastáva 20 – 40 minút po skončení procedúry, pacient má červenú pokožku a príjemný pocit tepla. Cieľom je zvýšiť odolnosť organizmu a zmierniť bolesti."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "– zlepšenie prekrvenia, vyvolanie vegatatívnych reakcií (normalizácia vegetatívneho tonusu), pokles nervovej dráždivosti. Resorpcia Cl a Na, zvýšenie obranyschopnosti a zníženie hypersenzitivity na chlad a alergény."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– kožné choroby (neurodermitis)."
+              }
+            ],
+            [
+              {
+                "text": "Hauffeho končatinový kúpeľ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Pripravuje sa vo vaničkách s indiferentnou teplotou vody. dve vaničky na horné končatiny a dve na dolné končatiny s prívodom teplej a studenej vody. Trup a neponorené časti prekryjeme prestieradlom a vlnenou dekou. V priebehu "
+              },
+              {
+                "text": "5 – 10 minút ",
+                "bold": true
+              },
+              {
+                "text": "sa postupne zvyšuje teplota na "
+              },
+              {
+                "text": "42 – 45°C",
+                "bold": true
+              },
+              {
+                "text": ". Frekvencia"
+              },
+              {
+                "text": " každý deň, ",
+                "bold": true
+              },
+              {
+                "text": "kúra "
+              },
+              {
+                "text": "14 kúpeľov ",
+                "bold": true
+              },
+              {
+                "text": "(dva týždne). Trvanie kúpeľa "
+              },
+              {
+                "text": "30 minút ",
+                "bold": true
+              },
+              {
+                "text": "(na konci sa má pacient potiť), po skončení nasleduje celkový suchý zábal."
+              }
+            ],
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "– rozšírenie ciev (končatiny a vnútorné orgány)."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – bolesti nôh a rúk, stavy po infarkte myokardu, hypertenzia, bolesti hlavy, zápalové zmeny na končatinových nervoch, zápal močového mechúra. "
+              }
+            ],
+            [
+              {
+                "text": "Hypotermické, izotermické, hypertermické a striedavé kúpele",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Hypotermický kúpeľ ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pri aplikácii nastáva najprv "
+              },
+              {
+                "text": "vazokonstrikcia",
+                "bold": true
+              },
+              {
+                "text": " v povrchových vrstvách kože a "
+              },
+              {
+                "text": "vazodilatácia",
+                "bold": true
+              },
+              {
+                "text": " ciev vo svaloch a vnútorných orgánoch. Pri ďalšom pôsobení sa rozťahujú aj cievy kože. Po skončení aplikácie nastáva "
+              },
+              {
+                "text": "reaktívna hyperémia ",
+                "bold": true
+              },
+              {
+                "text": "(organizmus vyrovnáva tepelný deficit). Maximálna vazodilatácia nastáva 20 – 40 minút po skončení procedúry, pacient má "
+              },
+              {
+                "text": "červenú pokožku ",
+                "bold": true
+              },
+              {
+                "text": "a "
+              },
+              {
+                "text": "príjemný pocit tepla.",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "Cieľom",
+                "bold": true
+              },
+              {
+                "text": " je zvýšiť odolnosť organizmu a zmierniť bolesti."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4561",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky – zvýšenie krvného tlaku a srdcovej frekvencie, zvýšenie svalovej dráždivosti pri periférnych parézach a svalového tonusu pri spastických stavoch. Spomalenie vedenia vzruchov nervovými vláknami, spomalenie metabolizmu. Zmiernenie edémov v akútnej fáze úrazu, akútnych zápalov a bolesti (analgetický účinok).",
+            "Hypertermický kúpeľ – pri aplikácii nastáva krátkodobá vazokonstrikcia ciev kože, ktorú rýchlo vystrieda vazodilatácia. Ak je aplikácia pomalá, hneď vzniká vazodilatácia ciev vo svaloch a vnútorných orgánoch a hyperémia, to sa využíva pri liečbe porúch periférneho prekrvenia. Pri lokálnom kúpeli, zahrievaní jednej končatiny sa prekrvuje aj druhá končatiny, teplo sa odvádza do chladnejších miest (vyrovnávanie tepelného deficitu). Pri aplikácii na určitý dermatóm (s reflexnou zmenou) nastáva prekrvenie v príslušnom segmente.",
+            "Účinky – pokles krvného tlaku pri stúpajúcej teplote vody, zvýšenie krvného tlaku pri horúcich kúpeľoch (nie pri hypertenzii). Zrýchlenie srdcovej frekvencie (nie pri ischemickej chorobe srdca), zrýchlenie metabolizmu. Uvoľnenie svalov (myorelaxačný účinok) a kŕčov (spazmolytický účinok). Zmiernenie bolesti pri kolikách (analgetický účinok), zlepšenie cirkulácie krvi, zníženie svalového tonusu, zníženie svalovej dráždivosti a zlepšenie odovzdávania kyslíka tkanivám.",
+            "Striedavé kúpele"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "– zvýšenie krvného tlaku a srdcovej frekvencie, zvýšenie svalovej dráždivosti pri periférnych parézach a svalového tonusu pri spastických stavoch. Spomalenie vedenia vzruchov nervovými vláknami, spomalenie metabolizmu. Zmiernenie edémov v akútnej fáze úrazu, akútnych zápalov a bolesti (analgetický účinok)."
+              }
+            ],
+            [
+              {
+                "text": "Hypertermický kúpeľ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– pri aplikácii nastáva krátkodobá "
+              },
+              {
+                "text": "vazokonstrikcia",
+                "bold": true
+              },
+              {
+                "text": " ciev kože, ktorú rýchlo vystrieda "
+              },
+              {
+                "text": "vazodilatácia. ",
+                "bold": true
+              },
+              {
+                "text": "Ak je aplikácia pomalá, hneď vzniká vazodilatácia ciev vo svaloch a vnútorných orgánoch a hyperémia, to sa využíva pri liečbe "
+              },
+              {
+                "text": "porúch periférneho prekrvenia.",
+                "bold": true
+              },
+              {
+                "text": " Pri lokálnom kúpeli, zahrievaní jednej končatiny sa prekrvuje aj druhá končatiny, teplo sa odvádza do chladnejších miest ("
+              },
+              {
+                "text": "vyrovnávanie tepelného deficitu",
+                "bold": true
+              },
+              {
+                "text": "). Pri aplikácii na určitý "
+              },
+              {
+                "text": "dermatóm",
+                "bold": true
+              },
+              {
+                "text": " (s reflexnou zmenou) nastáva prekrvenie v príslušnom segmente."
+              }
+            ],
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "– pokles krvného tlaku pri stúpajúcej teplote vody, zvýšenie krvného tlaku pri horúcich kúpeľoch (nie pri hypertenzii). Zrýchlenie srdcovej frekvencie (nie pri ischemickej chorobe srdca), zrýchlenie metabolizmu. Uvoľnenie svalov (myorelaxačný účinok) a kŕčov (spazmolytický účinok). Zmiernenie bolesti pri kolikách (analgetický účinok), zlepšenie cirkulácie krvi, zníženie svalového tonusu, zníženie svalovej dráždivosti a zlepšenie odovzdávania kyslíka tkanivám."
+              }
+            ],
+            [
+              {
+                "text": "Striedavé kúpele",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4565",
+          "kind": "text",
+          "items": [
+            "kúpeľ so striedavým tepelným podnetom,",
+            "čiastočne studený/teplý kúpeľ, čiastočne zostupný/vzostupný kúpeľ, čiastočne striedavý kúpeľ,",
+            "sedací studený/teplý kúpeľ,",
+            "polovičný studený kúpeľ, zostupný kúpeľ, horúci kúpeľ, vzostupný kúpeľ."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4569",
+          "kind": "text",
+          "paragraphs": [
+            "Bazénový kúpeľ",
+            "Zrkadlisko",
+            "Bazén s umelým dnom naplnený prírodnou termálnou sírnou minerálnou vodou s teplotou 38°C. Môže tam priamo vyvierať termálny prameň. Pacient je ponorený do výšky ramien, trvanie kúpeľa 10 – 20 minút, končí sa celkovým suchým zábalom. Účinok je relaxačný, ukľudňujúci (znižuje tlak a tepovú frekvenciu).",
+            "Bahnisko",
+            "Bazénový kúpeľ, kde do prírodného dna tvoreného 10 – 30 centimetrov hrubou vrstvou bahna prenikajú prírodné vývery termálnej minerálnej vody (Piešťany – sírne bahno). Hladina siaha do výšky 50 – 90 centimetrov nad vrstvou bahna, pacient v kúpeli stojí, prechádza sa, alebo sedí, trvanie kúpeľa je 5 – 8 až 10 minút, končí sa celkovým suchým zábalom."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Bazénový kúpeľ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Zrkadlisko",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Bazén s umelým dnom naplnený prírodnou termálnou sírnou minerálnou vodou s teplotou 38°C. Môže tam priamo vyvierať termálny prameň. Pacient je ponorený do výšky ramien, trvanie kúpeľa 10 – 20 minút, končí sa celkovým suchým zábalom. "
+              },
+              {
+                "text": "Účinok",
+                "bold": true
+              },
+              {
+                "text": " je relaxačný, ukľudňujúci (znižuje tlak a tepovú frekvenciu)."
+              }
+            ],
+            [
+              {
+                "text": "Bahnisko",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Bazénový kúpeľ, kde do prírodného dna tvoreného 10 – 30 centimetrov hrubou vrstvou bahna prenikajú prírodné vývery termálnej minerálnej vody (Piešťany – sírne bahno). Hladina siaha do výšky 50 – 90 centimetrov nad vrstvou bahna, pacient v kúpeli stojí, prechádza sa, alebo sedí, trvanie kúpeľa je "
+              },
+              {
+                "text": "5 – 8 až 10 minút, ",
+                "bold": true
+              },
+              {
+                "text": "končí sa celkovým suchým zábalom."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4575",
+      "title": "Perličkový kúpeľ",
+      "shortTitle": "Perličkový kúpeľ",
+      "level": 2,
+      "number": 11,
+      "blocks": [
+        {
+          "id": "p4576",
+          "kind": "text",
+          "paragraphs": [
+            "Teplota vody je 37ºC. Trvanie procedúry je 10 – 20 minút. Do kúpeľa je vložený perličkový rošt z plastu, ktorý spôsobuje perlenie. Do roštu sa privádza stlačený vzduch (kompresorom). Pri tlaku 0,15 MPa je spotreba vzduchu 70 litrov/minútu. Masáž pôsobí na celý povrch tela. Procedúru môžeme obohatiť pridaním éterického oleja (aktívna inhalácia).",
+            "Indikácie – ochorenia pohybového aparátu, reumatizmus, chronické zápaly orgánov malej panvy, choroby srdca a ciev, angina pectoris, hypertenzia, nervové, kožné a psychiatrické ochorenia (kompenzované), nespavosť.",
+            "Kontraindikácie – čerstvý infarkt myokardu, dekompenzácia v krvnom obehu, zápal osrdcovníka (perikardu), ťažká artérioskleróza, neuróza, epilepsia, tuberkulóza, horúčka."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Teplota vody je "
+              },
+              {
+                "text": "37ºC. ",
+                "bold": true
+              },
+              {
+                "text": "Trvanie procedúry je "
+              },
+              {
+                "text": "10 – 20 minút.",
+                "bold": true
+              },
+              {
+                "text": " Do kúpeľa je vložený "
+              },
+              {
+                "text": "perličkový rošt",
+                "bold": true
+              },
+              {
+                "text": " z plastu, ktorý spôsobuje perlenie. Do roštu sa privádza "
+              },
+              {
+                "text": "stlačený vzduch ",
+                "bold": true
+              },
+              {
+                "text": "(kompresorom). Pri tlaku "
+              },
+              {
+                "text": "0,15 MPa ",
+                "bold": true
+              },
+              {
+                "text": "je spotreba vzduchu"
+              },
+              {
+                "text": " 70 litrov/minútu.",
+                "bold": true
+              },
+              {
+                "text": " Masáž pôsobí na celý povrch tela. Procedúru môžeme obohatiť pridaním éterického oleja (aktívna inhalácia)."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– ochorenia pohybového aparátu, reumatizmus, chronické zápaly orgánov malej panvy, choroby srdca a ciev, angina pectoris, hypertenzia, nervové, kožné a psychiatrické ochorenia (kompenzované), nespavosť."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – čerstvý infarkt myokardu, dekompenzácia v krvnom obehu, zápal osrdcovníka (perikardu), ťažká artérioskleróza, neuróza, epilepsia, tuberkulóza, horúčka."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4579",
+      "title": "Uhličitý kúpeľ",
+      "shortTitle": "Uhličitý kúpeľ",
+      "level": 2,
+      "number": 12,
+      "blocks": [
+        {
+          "id": "p4580",
+          "kind": "text",
+          "paragraphs": [
+            "Oxid uhličitý – CO2 má špecifické a priame účinky na kapíláry a receptory.",
+            "Aplikácia – vodný kúpeľ (celotelový/čiastkový), plynný kúpeľ (celotelový/čiastkový).",
+            "Optimálny liečebný účinok závisí od"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Oxid uhličitý – CO"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "má špecifické a priame účinky na kapíláry a receptory."
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "vodný kúpeľ",
+                "italic": true
+              },
+              {
+                "text": " (celotelový/čiastkový), "
+              },
+              {
+                "text": "plynný kúpeľ",
+                "italic": true
+              },
+              {
+                "text": " (celotelový/čiastkový)."
+              }
+            ],
+            [
+              {
+                "text": "Optimálny liečebný účinok závisí od",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4583",
+          "kind": "text",
+          "items": [
+            "koncentrácie CO2 = prahová dávka je 400 mg CO2/liter, účinok sa zvyšuje až do 1 400 mg CO2/liter (vyššia dávka nemá terapeutické opodstatnenie),",
+            "aplikačnej teploty 33 – 35ºC (nad 37ºC vyprcháva),",
+            "veľkosti aplikačnej plochy,",
+            "trvania aplikácie minimálne 20 minút, optimálne 30 minút,",
+            "celkového počtu aplikácií,",
+            "frekvencie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4589",
+          "kind": "text",
+          "paragraphs": [
+            "Vodný uhličitý kúpeľ sa pripravuje z prírodnej uhličitej vody (napr. Sliač, Brusno, Vyšné Ružbachy, Bardejovské kúpele) alebo umelo miešaním studenej vody v saturátore s CO2. Po presýtení sa napúšťa do vane naplnenej obyčajnou teplou vodou. Pri práci treba dodržiavať bezpečnostné predpisy, CO2 je ťažší ako vzduch a hromadí sa nad vodnou hladinou.",
+            "Plynný uhličitý kúpeľ – pred procedúrou má byť pokožka zvlhčená, od nej závisí resorpcia CO2."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vodný uhličitý kúpeľ ",
+                "bold": true
+              },
+              {
+                "text": "sa pripravuje z prírodnej uhličitej vody"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(napr. Sliač, Brusno, Vyšné Ružbachy, Bardejovské kúpele) alebo umelo miešaním studenej vody v saturátore s CO"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": ". Po presýtení sa napúšťa do vane naplnenej obyčajnou teplou vodou. Pri práci treba dodržiavať "
+              },
+              {
+                "text": "bezpečnostné predpisy",
+                "bold": true
+              },
+              {
+                "text": ", CO"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": " je ťažší ako vzduch a hromadí sa nad vodnou hladinou."
+              }
+            ],
+            [
+              {
+                "text": "Plynný uhličitý kúpeľ ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pred procedúrou má byť pokožka zvlhčená, od nej závisí resorpcia CO"
+              },
+              {
+                "text": "2.",
+                "script": "subscript"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4591",
+          "kind": "text",
+          "items": [
+            "celotelový – aplikuje sa v uzavretých vaniach, otvor pre hlavu je utesnený,",
+            "čiastkový – aplikuje sa v uzavretých polyetylénových vreckách, sklenených valcoch na končatiny alebo v plynnom bazéne, kde CO2 siaha do výšky 50 – 60 centimetrov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4593",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava pomôcok – masér pripraví vodný kúpeľ s teplotou, ktorú indikuje lekár a kontroluje ju počas procedúry. Ďalej pripraví osušky, uteráky, plachty a deky na relaxačnú fázu.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava pomôcok ",
+                "bold": true
+              },
+              {
+                "text": "– masér pripraví vodný kúpeľ s teplotou, ktorú indikuje lekár a kontroluje ju počas procedúry. Ďalej pripraví osušky, uteráky, plachty a deky na relaxačnú fázu."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4595",
+          "kind": "text",
+          "items": [
+            "pred procedúrou sa pacient osprchuje a vymočí (CO2 má vplyv na diurézu),",
+            "do kúpeľa si sadá opatrne, aby nezvíril vodu a CO2 nevyprchal predčasne,",
+            "vaňu prekryjeme nepriedušnou plachtou až po krk,",
+            "CO2 sa usadzuje na koži v podobe plynných bubliniek a vzniká masívna vazodilatácia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4599",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – schemická choroba srdca a končatín, algodystrofický syndróm (Sudeckova choroba), esenciálna, sklerotická a klimakterická hypertenzia, angina pectoris, všetky kožné defekty spojené so zlou výživou kože (napr. dekubity, trofické vredy na dolných končatinách).",
+            "Kontraindikácie – všeobecné kontraindikácie kúpeľa, sklon ku kolapsom, ťažká hypertenzia, čerstvý akútny infarkt myokardu, vrodené srdcové chyby ťažkého stupňa."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – schemická choroba srdca a končatín, algodystrofický syndróm (Sudeckova choroba), esenciálna, sklerotická a klimakterická hypertenzia, angina pectoris, všetky kožné defekty spojené so zlou výživou kože (napr. dekubity, trofické vredy na dolných končatinách)."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – všeobecné kontraindikácie kúpeľa, sklon ku kolapsom, ťažká hypertenzia, čerstvý akútny infarkt myokardu, vrodené srdcové chyby ťažkého stupňa. "
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4601",
+      "title": "Prísadové kúpele",
+      "shortTitle": "Prísadové kúpele",
+      "level": 2,
+      "number": 13,
+      "blocks": [
+        {
+          "id": "p4602",
+          "kind": "text",
+          "paragraphs": [
+            "Kúpele s rastlinnými prísadami",
+            "Rastlinné extrakty obsahujú látky rozpustené vo vode (napr. bielkoviny, triesloviny, kyseliny), ktoré vznikajú zo suroviny (rastliny – koreň, list, kvet) po odstránení éterických olejov. Éterické oleje nie sú pravé oleje, ale olejové látky rôzneho chemického zloženia, ktoré sú z rastlín získavané počas priemyselného spracovania pri príprave rastlinných extraktov. Aplikácia vychádza z celkových teplých kúpeľov.",
+            "Indikácie – (sedatívny a relaxačný účinok) – kožné choroby, choroby dýchacích ciest.",
+            "Prísady"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kúpele s rastlinnými prísadami",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Rastlinné extrakty",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " obsahujú látky rozpustené vo vode (napr. bielkoviny, triesloviny, kyseliny), ktoré vznikajú zo suroviny (rastliny – koreň, list, kvet) po odstránení éterických olejov. "
+              },
+              {
+                "text": "Éterické oleje",
+                "bold": true
+              },
+              {
+                "text": " nie sú pravé oleje, ale olejové látky rôzneho chemického zloženia, ktoré sú z rastlín získavané počas priemyselného spracovania pri príprave rastlinných extraktov. Aplikácia vychádza z celkových teplých kúpeľov."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – (sedatívny a relaxačný účinok) – kožné choroby, choroby dýchacích ciest."
+              }
+            ],
+            [
+              {
+                "text": "Prísady",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4606",
+          "kind": "text",
+          "items": [
+            "priemyselne vyrábané prípravky,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4607",
+          "kind": "text",
+          "items": [
+            "smrekové ihličie a kôra, dubová kôra, seno, slama, pšeničné otruby,",
+            "harmanček, rozmarín, tymián, praslička, levanduľa, medovka."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4609",
+          "kind": "text",
+          "paragraphs": [
+            "Citrón tonizuje, vyvoláva aktivitu. Levanduľa pôsobí upokojujúco. Ihličie osviežuje a škorica ovplyvňuje bolesť.",
+            "Prísadový kúpeľ – do kúpeľa sa pridávajú rastlinné prísady: ihličnaté, horčičné, harmančekové a otrubové oleje a extrakty a plyny a minerály: síra, jód, oxid uhličitý, soľ.",
+            "Sírny kúpeľ – pripravuje sa z prírodnej sírnej vody (Smrdáky, Piešťany, Dudince, Trenčianske Teplice), alebo umelo v podobe sírnej vody s prísadou sulfiridu Solfatanu (na trhu je viac priemyselne vyrábaných prípravkov).",
+            "Vodný kúpeľ – celotelový/čiastkový.",
+            "Príprava pomôcok – masér pripraví vodný kúpeľ s teplotou 36 – 40ºC (teplotu opätovne kontroluje), 100 gramov Solfatanu na jednu vaňu a osušky, uteráky, plachty a deky na relaxačnú fázu.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Citrón",
+                "bold": true
+              },
+              {
+                "text": " tonizuje, vyvoláva aktivitu. "
+              },
+              {
+                "text": "Levanduľa",
+                "bold": true
+              },
+              {
+                "text": " pôsobí upokojujúco. "
+              },
+              {
+                "text": "Ihličie",
+                "bold": true
+              },
+              {
+                "text": " osviežuje a "
+              },
+              {
+                "text": "škorica",
+                "bold": true
+              },
+              {
+                "text": " ovplyvňuje bolesť. "
+              }
+            ],
+            [
+              {
+                "text": "Prísadový kúpeľ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – do kúpeľa sa pridávajú "
+              },
+              {
+                "text": "rastlinné prísady",
+                "bold": true
+              },
+              {
+                "text": ": ihličnaté, horčičné, harmančekové a otrubové oleje a extrakty a "
+              },
+              {
+                "text": "plyny a minerály",
+                "bold": true
+              },
+              {
+                "text": ": síra, jód, oxid uhličitý, soľ."
+              }
+            ],
+            [
+              {
+                "text": "Sírny kúpeľ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – pripravuje sa z prírodnej sírnej vody"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(Smrdáky, Piešťany, Dudince, Trenčianske Teplice), alebo umelo v podobe sírnej vody s prísadou sulfiridu Solfatanu (na trhu je viac priemyselne vyrábaných prípravkov)."
+              }
+            ],
+            [
+              {
+                "text": "Vodný kúpeľ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "celotelový/čiastkový.",
+                "italic": true
+              },
+              {
+                "text": " "
+              }
+            ],
+            [
+              {
+                "text": "Príprava pomôcok",
+                "bold": true
+              },
+              {
+                "text": " – masér pripraví vodný kúpeľ s teplotou 36 – 40ºC (teplotu opätovne kontroluje), 100 gramov Solfatanu na jednu vaňu a osušky, uteráky, plachty a deky na relaxačnú fázu."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4615",
+          "kind": "text",
+          "items": [
+            "pred procedúrou sa pacient osprchuje a vymočí,",
+            "trvanie kúpeľa je 20 – 30 minút, po skončení sa aplikuje suchý zábal,",
+            "pacient sa aspoň po dve hodiny po procedúre nesprchuje pre resorpciu síry kožou."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4618",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – subakútne a chronické kĺbové zápalové procesy, degeneratívne ochorenia, deformácie chrbtice, ochorenia svalstva, stavy po úrazoch a operáciách na kostiach a kĺboch, chronické zápaly dýchacích ciest, kožné ochorenia (psoriáza, seborrea).",
+            "Kontraindikácie – všeobecné kontraindikácie celkového a čiastkového kúpeľa."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– subakútne a chronické kĺbové zápalové procesy, degeneratívne ochorenia, deformácie chrbtice, ochorenia svalstva, stavy po úrazoch a operáciách na kostiach a kĺboch, chronické zápaly dýchacích ciest, kožné ochorenia (psoriáza, seborrea)."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – všeobecné kontraindikácie celkového a čiastkového kúpeľa."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

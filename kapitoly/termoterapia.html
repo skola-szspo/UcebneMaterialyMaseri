@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="sk" data-root="../" data-page="kapitoly/termoterapia.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Digitálna učebnica fyzikálnej terapie pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Termoterapia | FYT</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.chapter-nav h2 {
+  margin: .55rem 0 .65rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 1.7rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.cover {
+  padding: clamp(1.45rem, 5vw, 3.1rem);
+  border-top: 6px solid #7dd8be;
+  border-radius: .62rem;
+  background: var(--navy);
+  color: var(--white);
+}
+.cover-kicker { margin: 0 0 .72rem; color: #b9e8db; font-size: .95rem; font-weight: 650; }
+.cover h1 { margin: 0; max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4.2rem); letter-spacing: -.035em; line-height: 1.06; }
+.cover-meta { margin: 1rem 0 .7rem; color: #daf1eb; font-size: .98rem; }
+.cover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: #d7ffe9;
+  font-weight: 700;
+}
+.cover-link:focus-visible { outline-color: #96eed1; }
+
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+#search-dialog {
+  max-width: 100%;
+  width: min(39rem, calc(100% - 1.5rem));
+  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
+  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search {
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  padding: .58rem .75rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+}
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
+.result-title { display: block; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .cover-link, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .cover { padding: 0 0 1rem; border: 0; background: none; color: #000; }
+  .cover-kicker, .cover-meta { color: #000; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+
+.catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
+.catalog h2 { margin: 0 0 .85rem; }
+.year-nav ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.15rem; padding: 0; list-style: none; }
+.year-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .3rem .7rem;
+  border: 1px solid #acc7c2;
+  border-radius: .4rem;
+  background: #e5f1ee;
+  font-weight: 700;
+}
+.year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
+.year-section h3 { margin: 0 0 .45rem; }
+.catalog-links { margin: 0; padding: 0; list-style: none; }
+.catalog-links li + li { border-top: 1px solid var(--line); }
+.catalog-links a {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .53rem .15rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.catalog-number {
+  flex: 0 0 1.3rem;
+  color: var(--subtle);
+  font-size: .85rem;
+  text-align: center;
+}
+.catalog .supplements { max-width: var(--text-width); }
+.intro-chapter {
+  margin-top: 3rem;
+  padding: .85rem 0 1rem;
+  border-block: 1px solid #9db8b3;
+}
+.intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
+.intro-chapter h2 { margin: 0; }
+.chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.block figure { margin-top: .4rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--teal); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.wide-table { min-width: 35rem; table-layout: auto; }
+.wide-table th { width: auto; }
+.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+#show-more { margin-top: .75rem; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid #a76b16;
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media (max-width: 40rem) {
+  .year-grid { grid-template-columns: 1fr; }
+  .table-hint { display: block; }
+}
+@media print {
+  .catalog, .chapter-pager, .table-hint { display: none; }
+  .wide-table { min-width: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html"><strong>FYT</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p4114"><span class="nav-index">16.1</span><span>Podstata termoregulácie</span></a></li><li><a href="#p4125"><span class="nav-index">16.2</span><span>Mechanizmy odovzdávania tepla medzi organizmom a prostredím</span></a></li><li><a href="#p4199"><span class="nav-index">16.3</span><span>Pozitívna termoterapia</span></a></li><li><a href="#p4283"><span class="nav-index">16.4</span><span>Negatívna termoterapia</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
+        <h2 id="desktop-nav-title">Obsah</h2>
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p4114"><span class="nav-index">16.1</span><span>Podstata termoregulácie</span></a></li><li><a href="#p4125"><span class="nav-index">16.2</span><span>Mechanizmy odovzdávania tepla medzi organizmom a prostredím</span></a></li><li><a href="#p4199"><span class="nav-index">16.3</span><span>Pozitívna termoterapia</span></a></li><li><a href="#p4283"><span class="nav-index">16.4</span><span>Negatívna termoterapia</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="cover"><p class="cover-kicker">3. ročník / Kapitola 16</p><h1>Termoterapia</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
+<section class="lesson" id="p4114" aria-labelledby="p4114-heading">
+<h2 id="p4114-heading" tabindex="-1"><span class="lesson-index">16.1</span> Podstata termoregulácie</h2>
+<div class="block block-text" id="p4114-p4115" tabindex="-1">
+<p><strong>Teplo </strong>je fyzikálna forma kinetickej energie, môže sa meniť na iné formy energie. Prívod tepla – ohriatie = prísun energie. Základnou jednotku je joule (J).</p>
+<p><strong>Chlad</strong> je fyziologický pojem, ktorý sa nedá vymedziť ako fyzikálna veličina.</p>
+<p><strong>Indiferentný (izotermický) tepelný bod </strong>je taká teplota látky, ktorú nevnímame ako teplú/studenú.</p>
+<p><strong>Pocit tepla závisí od</strong> teploty látky a vodivosti látky.</p>
+<p><strong>Človek</strong> pociťuje ako indiferentnú teplotu pri vode 34-36<strong>°</strong>C a pri vzduchu – vonkajšie okolie 24-29<strong>°</strong>C.</p>
+<p><strong>Tvorba tepla sa zabezpečuje sa mechanizmami</strong></p>
+</div>
+<div class="block block-text" id="p4114-p4121" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Neustála premena energie v bunkách – hlavný zdroj tepla u človeka.</li><li><span class="list-label">•</span> Pohyb tela – svalová práca.</li><li><span class="list-label">•</span> Chladová triaška – svalová aktivita s viditeľným chvením – výrazný deficit teploty.</li><li><span class="list-label">•</span> Zvýšenie metabolizmu v tukovom tkanive – u novorodencov.</li></ul>
+</div>
+<section class="review" aria-labelledby="p4114-review">
+<h3 id="p4114-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4114-otazka-1"><summary data-search-title>Čo označuje indiferentný tepelný bod?</summary><div class="answer"><p>Teplotu látky, ktorú človek nevníma ako teplú ani studenú.</p></div></details>
+<details class="question" id="p4114-otazka-2"><summary data-search-title>Ktorý mechanizmus tvorby tepla je u človeka hlavným zdrojom a ktoré ďalšie sa uvádzajú?</summary><div class="answer"><p>Hlavným zdrojom je neustála premena energie v bunkách. Ďalšími sú svalová práca, chladová triaška a u novorodencov zvýšenie metabolizmu v tukovom tkanive.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4125" aria-labelledby="p4125-heading">
+<h2 id="p4125-heading" tabindex="-1"><span class="lesson-index">16.2</span> Mechanizmy odovzdávania tepla medzi organizmom a prostredím</h2>
+<div class="block block-text" id="p4125-p4126" tabindex="-1">
+<p>Výmena tepla medzi ľudským telom a prostredím sa uskutočňuje procesmi:</p>
+</div>
+<div class="block block-text" id="p4125-p4127" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> VEDENIE – kondukcia</li><li><span class="list-label">•</span> PRÚDENIE – konvekcia</li><li><span class="list-label">•</span> VYŽAROVANIE – sálanie – radiácia</li><li><span class="list-label">•</span> VYPAROVANIE – evaporácia</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4131" tabindex="-1">
+<p><strong>Telesné jadro </strong>tvoria ho vnútorné orgány brušnej dutiny, hrudníkovej dutiny a lebky. Má konštantnú teplotu, ktorá nezávislá od vonkajšieho prostredia.</p>
+<p><strong>Telesný obal</strong> tvorí ho koža, podkožné tkanivá a koncové (akrálne) časti končatín. Má nekonštantnú teplotu, ktorá závisí od teploty vonkajšieho prostredia. Podlieha kontrole termoregulačného centra. Má úlohu tepelného izolátora medzi telesným jadrom a vonkajším okolím. Sú v ňom uložené termoreceptory. Z telesného jadra prechádza tepelná energia do povrchových vrstiev kože kondukciou a konvekciou (prúdením krvi). Radiácia teploty predstavuje cca 60 %. Evaporácia kožou a pľúcami cca 25 % celkovej straty teploty. Potenie človeka nastáva pri vonkajšej teplote 28 – 29<strong>°</strong>C. Pot a potné žľazy – prekročená miera prirodzeného odparovania z povrchu tela. Stráca sa veľké množstvo teploty a telo sa fyziologicky ochladzuje.</p>
+<p><strong>Termoregulácia </strong>slúži na udržanie telesnej teploty tela v takom rozmedzí, pri ktorom môžu prebiehať biochemické a iné procesy potrebné na fungovanie organizmu. Rovnováha medzi tvorbou a výdajom energie z tela – udržanie normálnej telesnej teploty (faktor homeostázy vnútorného prostredia).</p>
+<p><strong>Fyziologická teplota meraná</strong></p>
+</div>
+<div class="block block-text" id="p4125-p4135" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> v ústach 35 – 37,5°C,</li><li><span class="list-label">•</span> v rekte o 0,3 – 0,5°C vyššia ako v ústach,</li><li><span class="list-label">•</span> v podpazuší o 0,5°C nižšia ako v ústach.</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4138" tabindex="-1">
+<p><strong>Zdravý človek</strong> znesie určitý čas zmeny vonkajšej teploty okolia od <strong>-50 do +100°C</strong>. V jadre toleruje teplotný rozdiel <strong>len 4°C.</strong></p>
+<p><strong>Riadiacie centrum tregulácie </strong>– jadrá v <strong>hypotalame z</strong>abezpečujú fyziologickú teplotu telesného jadra.</p>
+<p><strong>Termoreceptory</strong> vysielajú informácie o teplote do riadiaceho centra.</p>
+</div>
+<div class="block block-text" id="p4125-p4141" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Krauseho telieska: reagujú na chlad, sú v koži a slizniciach.</li><li><span class="list-label">•</span> Ruffiniho telieska: reagujú na prehriatie, sú v hypotalamovom jadre.</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4143" tabindex="-1">
+<p><strong>Centrum termoregulácie</strong> vyhodnotenie informácií a spúšťanie výkonných mechanizmov termoregulácie.</p>
+</div>
+<div class="block block-text" id="p4125-p4144" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Termoregulačné správanie – vyzlečenie sa.</li><li><span class="list-label">•</span> Metabolická termoregulácia – svalová aktivita, triaška.</li><li><span class="list-label">•</span> Vazomotroická termoregulácia – zmena lúmenu ciev.</li><li><span class="list-label">•</span> Motorická termoregulácia – potenie, vyparovanie.</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4148" tabindex="-1">
+<p><strong>Tepelné podnety pôsobia na organizmus</strong></p>
+</div>
+<div class="block block-text" id="p4125-p4149" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Priamo: spôsobujú fyzikálne a biochemické zmeny v tkanivách.</li><li><span class="list-label">•</span> Nepriamo: sú sprostredkované nervovým a endokrinným systémom.</li><li><span class="list-label">•</span> Iné účinky: placebo efekt.</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4152" tabindex="-1">
+<p><strong>Hlavný význam:</strong> nepriame účinky (zmena prekrvenia jednotlivých orgánov). Platí tzv. <strong>Dasterovo – Moratovo pravidlo </strong>reakcie ciev jednotlivých orgánov na tepelný podnet: <em>„cievy vnútorných orgánov reagujú opačne ako cievy kože“</em>. Celková pozitívna termoterapia sa prejaví <strong>rozšírením (vazodilatáciou) ciev </strong>v koži a <strong>zúžením (vazokonstrikciou) </strong>ciev vo vnútorných orgánoch a svaloch.</p>
+<p><strong>Nepriame účinky lokálnej aplikácie tepelných procedúr</strong></p>
+</div>
+<div class="block block-text" id="p4125-p4155" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Konsenzuálne reakcie: súhlasné. Zahriatie akrálnych častí jednej konč. spôsobí postupné zahriatie akrálnych častí ostatných končatín.</li><li><span class="list-label">•</span> Kultiviscerálne reakcie (z kože na orgán): pozitívny tepelný podnet aplikovaný na určitú oblasť pokožky vyvolá reflexnú reakciu v podobe zvýšeného prekrvenia vnútorného orgánu.</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4157" tabindex="-1">
+<p><strong>Účinky pozitívnej termoterapie</strong></p>
+</div>
+<div class="block block-text" id="p4125-p4158" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Vazomotorika ciev (cievny systém): aplikácia horúceho podnetu = prechodné zúženie ciev, potom ho strieda vazodilatácia ciev.</li><li><span class="list-label">•</span> Myorelaxačný a spazmolitický účinok.</li><li><span class="list-label">•</span> Trofický účinok: zlepšenie výživy.</li><li><span class="list-label">•</span> Resorbčný účinok: zlepšuje látkovú výmenu.</li><li><span class="list-label">•</span> Analgetický účinok – zmiernenie bolesti, uvoľnenie svalstva, prekrvenie, zásobovanie kyslíkom a živinami).</li><li><span class="list-label">•</span> Imunobiologický účinok.</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4163-pozn5" tabindex="-1">
+<p>(Poznámka 5 v zdroji: Napr : pri zvýšenej telesnej teplote o 1 ° C = zrýchlenie srdcovej činnosti o 12-20 úderov za minútu. Systolický tlak krvi stúpa pri kúpeľoch nad 40 ° C a pri teplote vonkajšieho prostredia nad 50 ° C. Teplo zvyšuje dychovú frekvenciu, zvýšenie teploty o 1 ° C zvýši frekvenciu o 5-6 dychov.)</p>
+</div>
+<div class="block block-text" id="p4125-p4164" tabindex="-1">
+<p><strong>Účinky negatívnej termoterapie</strong></p>
+</div>
+<div class="block block-text" id="p4125-p4165" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Vazodilatácia (roztiahnutie ciev): najprv sa zužujú (vazokonstrikcia), potom rozširujú.</li><li><span class="list-label">•</span> Po skončení vzniká reaktívna hyperémia: prekrvenie.</li><li><span class="list-label">•</span> Chladový erytém.</li><li><span class="list-label">•</span> Analgetický účinok – spomalenie vedenia vzruchov nervovými vláknami a zníženie dráždivosti receptorov.</li><li><span class="list-label">•</span> Tlmenie aktivity zápalu/zmenšenie opuchu – spomalenie, resp. zníženie metabolizmu v podchladených tkanivách.</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4169-pozn6" tabindex="-1">
+<p>(Poznámka 6 v zdroji: Napr : v kúpeli sa zvyšuje systolický a diastolický tlak krvi. Reflexne sa spomaľuje činnosť srdca a prehlbuje sa dýchanie.)</p>
+</div>
+<div class="block block-rule" id="p4125-p4170" tabindex="-1">
+<span class="kind-label">Pravidlo</span>
+<p><strong>Základné princípy aplikácie termoterapie</strong></p>
+<p><em><strong>Reakcia organizmu na tepelné podnety závisí od </strong></em>východiskovej teploty, intenzity podnetu, plochy vystavenej pôsobeniu podnetu, trvania podnetu.</p>
+<p><em><strong>Reaktivitu organizmu ovplyvňuje </strong></em>typ vyššej nervovej sústavy, aktuálny zdravotný stav, vek, lieky.</p>
+<p><em><strong>Pri aplikácii termoprocedúr </strong></em>sa vyžaduje maximálna pozornosť, individuálny prístup, subjektívne pocity.</p>
+<p><strong>Všeobecné kontraindikácie termoterpie</strong> – poruchy cirkulácie krvi, znížená citlivosť na teplo a bolesť, deti (nedostatočne vyvinutá termoregulácia), starší ľudia (znížená tolerancia tepelných podnetov – kardivaskulárne a respiračné zmeny).</p>
+<p><strong>Termoterapia – liečba teplom</strong>, metóda fyzikálnej terapie, pri ktorej na organizmus pôsobia <strong>termické podnety.</strong></p>
+<p><strong>Využitie</strong></p>
+</div>
+<div class="block block-text" id="p4125-p4177" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> udržiavanie a podpora zdravia (prevencia),</li><li><span class="list-label">•</span> liečba ochorení a patologických stavov,</li><li><span class="list-label">•</span> obnova stratených funkcií a schopností (prinavrátenie zdravia).</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4180" tabindex="-1">
+<p><strong>História</strong></p>
+<p>Aplikácia termoterapie patrí medzi najstaršie formy terapie fyzikálnymi podnetmi – v Praveku využívali teplo a chlad na zníženie bolesti). Sú zachované písomné správy od starých Egypťanov, Číňanov, Indov z obdobia niekoľkých tisícročí p.n.l., kde využívali teplo na liečebné účely.</p>
+<p><strong>Rozdelenie termoterapie</strong></p>
+<p><em><strong>Podľa použitej teploty</strong></em></p>
+</div>
+<div class="block block-text" id="p4125-p4184" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Pozitívna: do organizmu teplo privádzame.</li><li><span class="list-label">•</span> Negatívna: z organizmu teplo odvádzame.</li><li><span class="list-label">•</span> Procedúry s indiferentnou teplotou (hranica medzi pozitívnou a negatívnou).</li><li><span class="list-label">•</span> Procedúry so vzostupnou alebo zostupnou teplotou od indiferentnej teploty (postupné zvyšovanie/znižovanie).</li><li><span class="list-label">•</span> Striedavé procedúry: strieda sa hypertermický a hypotermický podnet v rámci aplikácie jednej procedúry.</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4189" tabindex="-1">
+<p><em><strong>Podľa rozsahu aplikácie</strong></em></p>
+</div>
+<div class="block block-text" id="p4125-p4190" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> celková,</li><li><span class="list-label">•</span> lokálna (čiastočná).</li></ul>
+</div>
+<div class="block block-text" id="p4125-p4192" tabindex="-1">
+<p><strong>Nosič tepelného podnetu – látka </strong>(pevná, tekutá, plynná).</p>
+<p><strong>Podľa toho rozlilišujeme procedúry s využitím </strong>vody, vzduchu, plynu, parafínu a peloidov.</p>
+<p><strong>Metodika termoterapie</strong></p>
+<p><em><strong>Lekár</strong></em> ordinuje aplikačnú techniku, dávkovanie, intenzitu a dĺžku pôsobenia procedúry.</p>
+<p><em><strong>Masér</strong></em> je zodpovedný za vykonanie procedúry. Predpis je preňho záväzný. Udržiava <strong>nepretržitý kontakt </strong>s pacientom. Posúdi <strong>stav kože </strong>(poškodenie celistvosti kožného krytu je kontraindikácia). <strong>Pozná</strong> lokálne a celkové účinky a nežiadúce reakcie. Priebeh <strong>zaznamenáva</strong> do rehabilitačnej dokumentácie. <strong>Dodržiava</strong> hygienické predpisy, technické normy a zásady bezpečnosti práce. <strong>Zabezpečuje</strong> prípravu pomôcok a prístrojového vybavenia.</p>
+<p><strong>Príprava pacienta</strong> – pacient má právo <strong>spolurozhodovať</strong> o postupe pri procedúre. Procedúru mu vysvetlíme, opíšeme, prípadne ukážeme. Dôležitá je motivácia a spolupráca pacienta, komunikácia, profesionálne vystupovanie, empatia a odbúranie obavy.</p>
+</div>
+<section class="review" aria-labelledby="p4125-review">
+<h3 id="p4125-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4125-otazka-1"><summary data-search-title>Akými štyrmi procesmi si telo vymieňa teplo s prostredím?</summary><div class="answer"><p>Vedením (kondukcia), prúdením (konvekcia), vyžarovaním (radiácia) a vyparovaním (evaporácia).</p></div></details>
+<details class="question" id="p4125-otazka-2"><summary data-search-title>V čom sa líši telesné jadro a telesný obal z hľadiska teploty?</summary><div class="answer"><p>Jadro tvoria vnútorné orgány a má konštantnú teplotu. Obal tvoria koža, podkožie a koncové časti končatín, jeho teplota závisí od vonkajšieho prostredia.</p></div></details>
+<details class="question" id="p4125-otazka-3"><summary data-search-title>Aký je účel termoregulácie?</summary><div class="answer"><p>Udržať telesnú teplotu v rozmedzí potrebnom na fungovanie organizmu, prostredníctvom rovnováhy medzi tvorbou a výdajom tepla.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4199" aria-labelledby="p4199-heading">
+<h2 id="p4199-heading" tabindex="-1"><span class="lesson-index">16.3</span> Pozitívna termoterapia</h2>
+<div class="block block-text" id="p4199-p4200" tabindex="-1">
+<p>Aplikačná teplota sa pohybuje v rozmedzí indiferentného tepelného bodu a bodu tolerancie tepla.</p>
+<p><strong>Indiferentný tepelný bod</strong> – pre vzduch je 24 – 29<strong>°</strong>C a pre vodu 34 – 36 <strong>°</strong>C. </p>
+<p><strong>Bod tolerancie tepla</strong> je vo vodnom prostredí 42<strong>°</strong>C, pre lokálny kúpeľ 46<strong>°</strong>C, pre vzduch: 100 – 130<strong>°</strong>C, pri parafínových procedúrach 60<strong>°</strong>C a pri aplikácii peloidov 48<strong>°</strong>C. </p>
+<p><strong>Aplikačné techniky</strong> – podľa rozsahu aplikovanej procedúry máme celkové a lokálne. Aplikovať ich môžeme s použitím <em>vody, vzduchu, peloidu, parafínu a kompresu.</em></p>
+<p><strong>Účinky pozitívnej termoterapie </strong>– <em><strong>pri hypertermii sa</strong></em></p>
+</div>
+<div class="block block-text" id="p4199-p4205" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> zrýchľuje látková výmena a imunitné reakcie, stimuluje endokrinný systém, znižuje svalový tonus,</li><li><span class="list-label">•</span> zvyšuje elastickosť väzivových tkanív, stúpa spotreba kyslíka (o 10 – 20 %), zvyšuje vylučovanie potu,</li><li><span class="list-label">•</span> zvyšuje frekvencia srdca (100 – 120/min), zvyšuje minimálny objem srdca (o 100 – 200 %).</li></ul>
+</div>
+<div class="block block-text" id="p4199-p4208" tabindex="-1">
+<p><strong>CELKOVÁ pozitívnna termoterapia </strong></p>
+</div>
+<div class="block block-text" id="p4199-p4209" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vodný kúpeľ: celkový vodný kúpeľ,</li><li><span class="list-label">•</span> peloidný kúpeľ, peloidný zábal,</li><li><span class="list-label">•</span> sauna, parný kúpeľ.</li></ul>
+</div>
+<div class="block block-text" id="p4199-p4212" tabindex="-1">
+<p><strong>LOKÁLNA pozitívna termoterapia</strong></p>
+</div>
+<div class="block block-text" id="p4199-p4213" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> parafínový obklad, zábal,</li><li><span class="list-label">•</span> peloidný obklad, zábal,</li><li><span class="list-label">•</span> parapeloidný obklad, zábal,</li><li><span class="list-label">•</span> Hauffeho kúpeľ.</li></ul>
+</div>
+<div class="block block-text" id="p4199-p4217" tabindex="-1">
+<p><em><strong>Vodný kúpeľ – celkový vodný kúpeľ</strong></em><strong> </strong>– aplikuje sa vo vani a v bazéne.</p>
+</div>
+<div class="block block-text" id="p4199-p4218" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">a)</span> izotermický (indiferentný): teplota vody je 34 – 36°C (pri príprave 36 – 37°C). Pôsobí upokojujúco a trvá 20 – 30 minút.</li><li><span class="list-label">b)</span> teplý: teplota vody je 36 – 38°C. Nastáva relaxácia priečne pruhovaných svalov (pri svalových kontraktúrach, príprava pred klasickou masážou a kinezioterapiou). Trvá 10 – 20 minút.</li><li><span class="list-label">c)</span> vzostupne hypertermický (so stúpajúcou teplotou): teplota na začiatku je 35°C, potom sa zvyšuje o 1°C každých 5 minút, až po teplotu 38 – 42°C. Trvanie je 30 minút. Účinkom je zvýšenie obranyschopnosti organizmu, podpora potenia a uvoľnenie spazmov pri kolikách. Indikácie sú chronické zápalové ochorenia, chronický kĺbový reumatizmus v pokojovom štádiu a polimyelitída.</li></ol>
+</div>
+<div class="block block-text" id="p4199-p4221" tabindex="-1">
+<p><strong>Príprava pomôcok </strong>– optimálna teplota a vlhkosť (70 % relatívnej vlhkosti) v miestnosti s teplotou 23 – 25<strong>°</strong>C, pri hypertermickej procedúre 18 – 24<strong>°</strong>C. Teplotu masér opakovane kontroluje. Masér pripraví: osušky, uteráky, plachty, deky na relaxačnú fázu – suchý zábal na lôžku 30 minút.</p>
+<p><strong>Príprava pacienta</strong> – minimálne jednu hodinu po konzumácii jedla (pri väčšej dávke 2 – 3 hodiny) v tráviacom systéme vzniká hyperémia a počas aplikácie procedúry hrozí kolaps. Pred procedúrou pacienta vyzveme, aby sa vymočil a vyprázdnil. Pacient vstupuje do vany nahý, do bazéna po osprchovaní.</p>
+<p><strong>Pracovný postup</strong> – pri hypertermickom kúpeli meriame pacientovi každých 5 minút telesnú teplotu v ústach pod jazykom (maximálne 38 – 39,5°C) a pulzovú frekvenciu na krčnej tepne (max. 120 – 160/minútu). Pri subjektívne nepriaznivých pocitoch ochladzujeme vodu, vynárame časti tela, ochladzujeme tvár, šiju-krk a oblasť srdca. Pri probléme okamžité prerušenie procedúry s rýchlym postavením sa vo vani (rýchla vertikalizácia) nie je správne, môže nastať kolaps. Preto vypúšťame horúcu vodu a pripúšťame studenú. Na konci procedúry je suchý zábal, ktorý trvá 30 minút.</p>
+<p><em><strong>Peloidný kúpeľ, peloidný zábal</strong></em></p>
+<p><em>Peloidy </em>– kašoviny sú prírodné látky vznikajúce pri geologických procesoch. Patria k prírodným liečivým zdrojom. </p>
+<p><strong>Terapeutický účinok</strong> je založený na opakovaných hypertermiách. Z fyzikálneho hľadiska majú peloidy horšiu tepelnú vodivosť ako voda, teplo odovzdávajú pomalšie, majú vyššiu tepelnú toleranciu, ale nižšiu tepelnú kapacitu na jednotku objemu.</p>
+<p><strong>Celkovy peloidný kúpeľ</strong> aplikuje sa v špeciálnych vaniach s teplotou peloidu 45-46<strong>°</strong>C. Aplikácia trvá maximálne 20 minút. Teplota telesného jadra sa zvýši cca o 2<strong>°</strong>C.</p>
+<p><strong>Celkový peloidný zábal</strong> – teplota je 38 – 48<strong>°</strong>C, trvanie procedúry 20 – 30 minút. Teplota telesného jadra sa zvýši o 0,5<strong>°</strong>C.</p>
+</div>
+<div class="block block-text" id="p4199-p4229" tabindex="-1">
+<p><strong>Príprava pomôcok</strong> – osušky, uteráky, peloidný zábal s tromi vrstvami: vlnená deka, plachta z nepremokavého materiálu (igelit) a bavlnené prestieradlo.</p>
+<p><strong>Pracovný postup</strong> – do vane vstupuje pacient pomaly (pre zníženie začiatočnej tepelnej záťaže), leží pokojne, bez pohybu (aby sa nenarušila obalová vrstva peloidu). Pri peloidnom zábale pred aplikáciou rozprestrieme na lôžko vlnenú deku, na ňu položíme nepremokavé prestieradlo a na vrch bavlnenú plachtu, na ňu nanesieme v hrúbke asi tri centimetre teplú peloidovú kašu s teplotou 38-46<strong>°</strong>C. Pacient si na pripravené lôžko ľahne a nanesieme tenkú vrstvu peloidovej kaše (končatiny, brucho, hrudník). Po skončení nasleduje relaxačná fáza formou suchého zábalu, ktorý trvá 30 minút.</p>
+<p><em><strong>Sauna, parný kúpeľ</strong></em></p>
+<p>Saunovanie je celkový <strong>hypertermický kúpeľ horúcim vzduchom </strong>s teplotou <strong>60 – 100°C</strong>, pri relatívnej vlhkosti <strong>5 až15 %</strong>. Po ňom nasleduje <strong>ochladenie tela. S</strong>triedanie tepelných podnetov sa <strong>cyklicky opakuje 2 – 3 krát, </strong>končí sa relaxačnou fázou.</p>
+<p><strong>Saunovanie</strong> prebieha v špeciálnom komplexe. Tvoria ho šatne, sprchy, toalety, vlastná sauna – potiareň, miestnosť na ochladzovanie a relaxačná miestnosť.</p>
+<p><strong>Vlastná sauna – potiareň </strong>má teplotu <strong>60 – 110°C. </strong>Podľa výškovej úrovne je teplota nižšia pri podlahe <strong>40°C </strong>a vyššia pod stropom <strong>110°C.</strong> Je obložená drevom, sú v nej drevené roštové ležadlá (v medzerách roštu prúdi horúci vzduch) väčšinou v 3 výškových úrovniach. Vyhrievacie teleso obložené kameňmi sa polieva 0,5 litrom vody, aby sa prudko zvýšila vlhkosť vzduchu, vzniká <strong>parný náraz. </strong>Ten<strong> </strong>zabráni odparovaniu potu s ochladzovaním a teplota tela sa zvyšuje.</p>
+<p><strong>Miestnosť na ochladzovanie</strong> môže byť bazén. Kaďa, sprcha, vonkajší priestor s chladným vzduchom.</p>
+<p><strong>Relaxačná miestnosť </strong>pozostáva z ležadiel, na ktorých sú deky.</p>
+</div>
+<div class="block block-text" id="p4199-p4237" tabindex="-1">
+<p><strong>Saunovanie </strong>má preventívny účinok, slúži na posilnenie antistresogénnych mechanizmov a podporu obranných mechanizmov, regeneráciu a relaxáciu.</p>
+<p><strong>Druhy sáun – </strong>suchá – Fínska, parná, infrasauna, Bio-sauna.</p>
+<p><strong>Fázy saunovania</strong></p>
+<p><em>Vyhrievacia fáza –</em><strong> </strong>zvyšuje teplotu jadra o <strong>1°C za 10 minút. </strong>Odparuje sa pot z tela Evaporáciou a tým sa organizmus ochladzuje. Je to príjemná fáza, dobre tolerovaná, najväčšia záťaž pre organizmus je pri prudkom ochladení.</p>
+<p><strong>Indikácie</strong></p>
+</div>
+<div class="block block-text" id="p4199-p4242" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> chronické zápaly dýchacích ciest, chronické reumatické ochorenia, funkčné cirkulačné poruchy,</li><li><span class="list-label">•</span> psychosomatické dysfunkčné stavy, klimakterické ťažkosti.</li></ul>
+</div>
+<div class="block block-text" id="p4199-p4244" tabindex="-1">
+<p><strong>Príprava pomôcok</strong> – masér zabezpečuje optimálnu teplotu, vlhkosť. Dodržiava hygienické a bezpečnostné štandardy. Pripraví: bavlnené prestieradla, osušky, uteráky, deky (na relaxačnú fázu procedúry), pomôcky na zvýšenie prekrvenia kože (najlepšie z prírodného materiálu): brezové metličky, kefy a žinky z morskej trávy.</p>
+<p><strong>Pracovný postup</strong> – do sauny vstupuje pacient nahý. Najprv si sadne/ľahne na 1. výškovú úroveň.</p>
+<p><em>1. Predhrievacia fáza</em> – ak ju zvláda, presunie sa na vyššie položené ležadlo (zvýši sa teplota a relatívna vlhkosť je nižšia). Stimulácia prekrvenia kože: šlahanie, kefovanie, masáž mechanickými pomôckami. Parný náraz vzniká po poliatí horúcich kameňov vodou, zvýši sa vlhkosť vzduchu v saune a zabráni sa ochladzovaniu tela odparovaním potu. Trvanie je 10 – 15 minút (po pocit neznesiteľného tepla, inak môže nastať kolaps). </p>
+<p><strong>Príprava pacienta </strong>– vysvetlenie postupu a významu jednotlivých fáz saunovania. Do sauny vstupuje 1 – 2 hodiny po jedení. Je dôležité dopĺňanie tekutín: stolová voda, minerálka, nesladený ovocný čaj, džús. Pred vstupom do sauny sa pacient vymočí, osprchuje a dosucha poutiera.</p>
+<p><em>2. Ochladzovacia fáza</em> prebieha v osobitnej miestnosti. Ochladzovanie pomocou polievania, sprchy (kúpeľ chladnou vodou/vzduchom). Nasleduje vyutieranie dosucha a cyklus pokračuje.</p>
+<p><em>3. Relaxačná fáza </em>prebieha v relaxačnej miestnosti s teplotou 22 – 24°C. Pacient odpočíva na ležadle, je zabalený v prestieradle a prikrytý dekou. Táto fáza trvá 20 – 30 minút.</p>
+<p><strong>Kontraindikácie </strong>– všetky akútne stavy a dekompenzácia chronických ochorení, srdcové zlyhávanie, celková artérioskleróza, hypertenzia, krvácavé ochorenia a stavy, malígne nádory, infekčné choroby (chrípka), aktívna tuberkulóza, epilepsia, gravidita, kachexia, vek nad 60 – 70 rokov.</p>
+<p><em><strong>Parný kúpeľ</strong></em></p>
+</div>
+<div class="block block-text" id="p4199-p4252" tabindex="-1">
+<p>Procedúra so <strong>striedaním tepelných podnetov. </strong>Organizmus sa ohrieva horúcim vzduchom nasýteným vodnou parou pri teplote <strong>40 – 50°C. J</strong>e tu zhoršené ochladzovanie organizmu evaporáciou, pot sa z tela neodparuje, ale steká po tele a stúpa telesná teplota jadra. Obľúbené sú Rímske a Turecké kúpele: kombinácia teplo-vzdušného kúpeľa s parným kúpeľom, ochladením organizmu a masážou.</p>
+<p><strong>Lokálna pozitívna termoterapia – </strong><em><strong>parafínový, peloidný, parapeloidný obklad a zábal, Hauffeho kúpeľ.</strong></em></p>
+<p><strong>Účinky</strong></p>
+</div>
+<div class="block block-text" id="p4199-p4255" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> zvýšenie prekrvenia (hyperémia je menej výdatná, menej intenzívne potenie),</li><li><span class="list-label">•</span> uvoľnenie priečne pruhovaného svalstva a reflexne aj hladkého svalstva vnútorných orgánov = spazmolytický účinok,</li><li><span class="list-label">•</span> rýchlejšie vstrebávanie výpotkov tkanív – resorpčný účinok,</li><li><span class="list-label">•</span> zmäkčenie a uvoľnenie väzivových štruktúr,</li><li><span class="list-label">•</span> zníženie dráždivosti receptorov bolesti – analgetický účinok.</li></ul>
+</div>
+<div class="block block-text" id="p4199-p4260" tabindex="-1">
+<p><em><strong>Parafín</strong></em> – zmes tuhých uhľovodíkov, ktorý sa získava pri odparafínovaní minerálnych olejov. Bod topenia je 52 – 55<strong>°</strong>C. Má má nízku tepelnú vodivosť, teplo preniká do tkanív pomaly. Organizmus toleruje pri aplikácii teplotu 60<strong>°</strong>C. Na kožu sa môže aplikovať tvrdý biely parafín v tekutej forme 55 – 60<strong>°</strong>C:</p>
+</div>
+<div class="block block-text" id="p4199-p4261" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> priamym ponorením,</li><li><span class="list-label">•</span> opakovaným namáčaním,</li><li><span class="list-label">•</span> nanášaním štetcom,</li><li><span class="list-label">•</span> prikladaním parafínových plástov.</li></ul>
+</div>
+<div class="block block-text" id="p4199-p4265" tabindex="-1">
+<p><strong>Príprava pomôcok</strong> – masér roztopí parafín vo vaničke špeciálneho prístroja, pridá doňho parafínový olej 5 – 10 % (zabráni vytrhovaniu chĺpkov z pokožky).</p>
+<p><strong>Pracovný postup </strong>– aplikujeme na drobné kĺby končatín opakovaným krátkym ponáraním do vaničky, alebo nanášaním štetcom. Prikladáme rúška nasiaknuté parafínom, alebo prikladáme parafínové plásty (nalejeme 5 – 10 milimetrov do kovovej/silikónovej formy). Lokálne ho môžeme naniesť aj pomocou špeciálnej pištole. Trvanie procedúry 15 – 20 minút, séria má 10 – 20 procedúr. Po aplikácii miesto aplikácie prekryjeme bavlneným uterákom. Odpočinok trvá 20 – 30 minút.</p>
+<p><strong>Príprava pomôcok </strong>– masér opakovane zohne aktivátor vo vrecúšku, spustí sa chemický proces a zvýši sa teplota. Po procedúre vychladne, povaríme ho 10 – 20 minút vo vodnom kúpeli.</p>
+<p><strong>Paralingo</strong> – zmes čistého parafínu a rozmletého brezového dreva.</p>
+<p><strong>Parafango</strong> – zmes čistého parafínu a bahna s obsahom minerálnych látok = zlúčeniny železa, uhličitany, vápnik, síra. Parafango „Battaglia“ je parfín a bahno sopečných jazier na severe Talianska.</p>
+<p><em><strong>Peloidy </strong></em>–<strong> </strong>prírodné kašoviny, majú menšiu tepelnú vodivosť. Tolerančnú teplotu majú nižšiu ako voda.</p>
+<p><strong>Pracovný postup</strong>: aplikácia formou zábalovej zmesi. Trvanie procedúry je 15-30 minút. Zábal s teplotou 38 – 48<strong>°</strong>C má vrstvu hrubú 5 centimetrov a aplikuje sa  priamo na obnažený povrch tela.</p>
+<p><strong>Kompresy</strong> – pomôcky na aplikáciu lokálnej pozitívnej termoterapie. Napríklad priemyselne vyrábaný <em>Lavatherm</em> (absahuje nátriumacetát). Veľkosť vrecúška môže byť 7x12, 13x23, 20x20, 15x46 a 23x47 centimetrov. Teplota je 54<strong>°</strong>C. </p>
+</div>
+<div class="block block-text" id="p4199-p4273" tabindex="-1">
+<p><em><strong>Hauffeho-schweningerov kúpeľ</strong></em></p>
+<p>Kúpeľ vo vode so vzostupnou teplotou od 37 – 40 <strong>°</strong>C aplikovaný na všetky končatiny. Je vhodný na prehriatie celého tela, účinok sa prejavuje na akrálnych častiach končatín.</p>
+<p><strong>Indikácie</strong> – angina pectoris, chronické reumatoidné ochorenia, funkčné a organické poruchy prekrvenia dolných končatín.</p>
+<p><strong>Kontraindikácie</strong> – porušený kožný kryt v mieste aplikácie (akéhokoľvek pôvodu), poruchy vnímania pocitov tepla a bolesti.</p>
+<p><strong>Príprava pacienta</strong> – pred aplikáciou nesmie byť pacient podchladený a nemá mať pocit zimy. Pokožka pred  plikáciou musí byť úplne suchá (inak hrozí poškodenie - oparenie).</p>
+<p><strong>Pracovný postup</strong> – pacient si sadne do pripraveného kúpeľa s indiferentnou teplotou vody a ponorí všetky končatiny. Trup a neponorené končatiny prekryjeme prestieradlom, alebo dekou. V priebehu 5-10 minút zvyšujeme teplotu vody na 37 – 42 <strong>°</strong>C. Trvanie procedúry je 30 – 40 minút. Po kúpeli pacienta osušíme, prikryjeme a nasleduje 20 – 30 minútový odpočinok.</p>
+<p><em>Príklad: hypertermický kúpeľ</em></p>
+<p>Pri subjektívne nepriaznivých pocitoch:</p>
+</div>
+<div class="block block-text" id="p4199-p4281" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> ochladenie vody, vynorenie častí tela, ochladenie tváre, šije, krku a oblasti srdca,</li><li><span class="list-label">•</span> pri probléme – okamžité prerušenie procedúry s rýchlym postavením sa vo vani (rýchla vertikalizácia) nie je správne. Môže nastať kolaps. Je vhodné vypúšťanie horúcej vody a pripúšťanie studenej.</li></ul>
+</div>
+<section class="review" aria-labelledby="p4199-review">
+<h3 id="p4199-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4199-otazka-1"><summary data-search-title>Medzi ktorými bodmi leží aplikačná teplota pozitívnej termoterapie?</summary><div class="answer"><p>Medzi indiferentným tepelným bodom a bodom tolerancie tepla.</p></div></details>
+<details class="question" id="p4199-otazka-2"><summary data-search-title>Ako sa pozitívna termoterapia člení podľa rozsahu a akými médiami sa môže aplikovať?</summary><div class="answer"><p>Na celkovú a lokálnu. Používa sa voda, vzduch, peloid, parafín a kompres.</p></div></details>
+<details class="question" id="p4199-otazka-3"><summary data-search-title>Ako sa podľa učiva pri hypertermii mení svalový tonus, pružnosť väziva a potenie?</summary><div class="answer"><p>Svalový tonus sa znižuje, pružnosť väzivových tkanív sa zvyšuje a zvyšuje sa vylučovanie potu.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4283" aria-labelledby="p4283-heading">
+<h2 id="p4283-heading" tabindex="-1"><span class="lesson-index">16.4</span> Negatívna termoterapia</h2>
+<div class="block block-text" id="p4283-p4284" tabindex="-1">
+<p>Negatívna termoterapia sa používala už v <strong>staroveku</strong> pre analgetický účinok liečby chladom. <strong>Hippokrates</strong>, <strong>Galenos</strong>, <strong>Celsus</strong> – liečili prikladaním studených a ľadových <strong>obkladov.</strong> <strong>Curie (18. storočie)</strong> používal studené kúpele pri horúčkovitých ochoreniach na zníženie telesnej teploty. <strong>Priessnitz a Kneipp (19. storočie)</strong>: terapia s využitím účinkov studenej vody (Preissnitzove obklady, Kneippova hydroterapia). <strong>Faye a Smith</strong>: terapia bolesti pri nádorových ochoreniach (prikladanie vaku s ľadom) na oblasť brucha. </p>
+<p>V roku 1979 použil japonský lekár Yamouchi procedúru s teplotou mínus 175 <sup>0</sup>C prostredníctvom tekutého dusíka pri ochoreniach kĺbov a chrbtice. V Európe ju rozšíril a zdokonalil <strong>R.</strong> <strong>Fricke</strong> z reumatologickej kliniky. Okrem lokálnej kryoterapie začal aplikovať aj celkovú kryoterapiu v špeciálnych chladiacich boxoch – kryokomorách (1985).</p>
+<p><strong>Kryoterapia </strong>–<strong> </strong>liečba chladom. Využíva procedúry negatatívnej termoterapie s teplotou 0<sup>o</sup>C a menej. Z organizmu <strong>odoberá</strong> tepelnú energiu. Reakcie organizmu závisia od toho, ako rýchlo, ako dlho a z akej veľkej plochy teplo odoberáme. <strong>Aplikácia </strong>– celková a lokálna.</p>
+<p><strong>Terapia vyvoláva</strong></p>
+</div>
+<div class="block block-text" id="p4283-p4288" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> relatívnu vazodilatáciu, analgéziu, tlmí zápal, podporuje imunologické procesy,</li><li><span class="list-label">•</span> ovplyvňuje hormonálny systém, pomáha uvoľňovať endorfíny,</li><li><span class="list-label">•</span> chlad spomaľuje vodivosť v nervovej sústave,</li><li><span class="list-label">•</span> stimuluje hypofýzu a nadobličky.</li></ul>
+</div>
+<div class="block block-text" id="p4283-p4292" tabindex="-1">
+<p><strong>Celková negatívna kryoterapia </strong>– aplikačná technika <strong>celková kryoterapia.</strong></p>
+<p><strong>Lokálna negatívna termoterapia</strong></p>
+</div>
+<div class="block block-text" id="p4283-p4294" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Aplikačná technika odoberania tepelnej energie vedením (kondukciou).</li><li><span class="list-label">•</span> Aplikačná technika odoberania tepelnej E prúdením (konvekciou).</li><li><span class="list-label">•</span> Aplikačná technika odoberania tepelnej E vyparovaním (evaporáciou).</li></ul>
+</div>
+<div class="block block-text" id="p4283-p4297" tabindex="-1">
+<p><strong>Celková negatívna termoterapia </strong>sa aplikuje sa v chladovom boxe – <strong>kryokomore</strong>. Je to systém dýz s aplikácia studenej vzduchovej hmloviny. V predsieni je teplota od mínus 20 do mínus 50<sup>o</sup>C a doba trvania je 1 – 2 minúty. V hlavnej komore je terapeutická teplota – 180<sup>o</sup>C a doba trvania 2 – 3 minúty, maximálne 4 minúty). Dávkovanie a presný postup predpisuje lekár. Indikuje sa 1 – 2 krát denne s troj hodinovým odstupom. </p>
+<p><strong>Príprava pomôcok </strong>– teplota v miestnosti pred aplikáciu 24 – 27<sup>o</sup>C, bavlnené prestieradlo, osušky, vlnená deka a ochranné rúško na tvár. </p>
+<p><strong>Príprava pacienta</strong> – najmenej 1 – 2 hodiny by pacient nemal jesť, nesmie byť podchladený. Pred aplikáciou sa odporúča celkové predhriatie celého tela, teplý kúpeľ/sprcha. Pacient je vymočený, obuje si zatvorenú obuv, oblečie odev (bavlnená bielizeň, rukavice, rúško na tvár – ochrana dýchacích ciest). Pozornosť sa kladie na akrálne časti tváre (nos, brada ušnice). Po sknočení je dôležitá intenzívna aktívna pohybová terapia – <strong>kinezioterapia.</strong></p>
+<p><strong>Indikácie</strong> – chronické zápalové ochorenia kĺbov, reumatické ochorenia mäkkých tkanív.</p>
+<p><strong>Kontraindikácie</strong> – poruchy srdcového rytmu, zlyhávanie srdca, periférneho prekrvenia, poruchy citlivosti, výrazné oslabenie organizmu, kachexia, alergia na chlad.</p>
+<p><strong>Lokálna (parciálna) negatívna termoterapia</strong></p>
+<p><em><strong>Podľa použitého fyzikálneho mechanizmu straty tepla poznáme</strong></em></p>
+<p><strong>1.</strong> ochladzovanie tkanív <em>kondukciou – vedením</em></p>
+</div>
+<div class="block block-text" id="p4283-p4305" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> ľad, ľadové kryštály (v uteráku), ľadové kocky: terapia s teplotou cca 0,5°C , čas cca 5 – 7 minút,</li><li><span class="list-label">•</span> tečúca studená voda, ľadová drť,</li><li><span class="list-label">•</span> ľadové kompresy: pripravené zmrazením textílie (froté materiál) predtým napustenej soľným roztokom (1 kg kuchynskej soli do päť litrov vody). Teplota od mínus 5 do mínus 15°C, pri teplote mínus 5°C je čas 2 – 3 minúty a pri komprese s teplotou mínus 10°C je čas cca jedna minúta.</li></ul>
+</div>
+<div class="block block-text" id="p4283-p4308" tabindex="-1">
+<p><strong>Chemické kompresy</strong> – termochymické, priemyselne vyrábané pomôcky vo forme sáčku/manžety (pozitívna termoterapia = lavatherm). Teplota je od mínus 6 do mínus 20<strong>°</strong>C, aplikácia trvá 20 – 30 minút bez chladového poškodenia tkanív. Chemickú reakciu v obale kompresu naštartujeme viacnásobným zalomením/prehnutím indikátora.</p>
+<p><strong>2.</strong> ochladzovanie tkanív <em>konvekciou – prúdením</em></p>
+</div>
+<div class="block block-text" id="p4283-p4310" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> studený suchý vzduch – z prístrojového zariadenia s teplotou od mínus 30°C do mínus 40°C, aplikácia trvá 1 – 5 minút.</li><li><span class="list-label">•</span> tekutý dusík premenený do plynného stavu – teplota je od mínus 160°C do mínus 180°C. Je to prírodný produkt bez zápachu a nemá vedľajšie účinky. Aplikácia trvá 1 – 4 minúty. Príprava pomôcok – nastavenie prístrojovej techniky. Pracovný postup – suchý vzduch/dusík v plynnom stave aplikujeme na obnažený suchý povrch. Plyn sa aplikuje cez dýzu krúživým pohybom vo vzdialenosti 15 centimetrov. Po procedúre pacientova pokožka nesmie byť bledá/namodraná s pocitom zimy, má byť sčervenaná.</li></ul>
+</div>
+<div class="block block-text" id="p4283-p4312" tabindex="-1">
+<p><strong>3.</strong> ochladzovanie tkanív <em>evaporáciou – vyparovaním</em></p>
+</div>
+<div class="block block-text" id="p4283-p4313" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> na telo sa aplikujú prchavé látky: etylchlorid (kelén), metylchlorid, fluórometán, chlorofluorometán. Pri aplikácii hrozí poškodenie chladom (sú to výbušné a horľavé látky). Aplikačnú techniku indikuje a aplikuje lekár.</li></ul>
+</div>
+<div class="block block-text" id="p4283-p4315" tabindex="-1">
+<p><strong>Pracovný postup </strong>– aplikujeme na suchú neporušenú pokožku. Na aplikačné miesto vždy vložíme medzi pokožku a pomôcku suchý bavlnený uterák, ktorý ochráni povrchové štruktúry pred poškodením chladom. Ľadová masáž sa robí miernym tlakom, 5 – 10 minút na ploche cca 25 cm<sup>2</sup>. Masáž ľadovou kockou striedanie aj s technikou klasickej a reflexnej masáže.</p>
+<p><strong>Indikácie</strong> – akútne úrazy a zápaly pohybového systému, poúrazové stavy pohybového systému, chronické reumatické ochorenia pohybového systému (Reumatoidná artritída), reflexné svalové zmeny, centrálna spzasticita, atrofia z inaktivity.</p>
+<p><strong>Kontraindikácie</strong> – arteriálne poruchy prekrvenia (ischemická choroba srdca dolných končatín), poruchy citlivosti, alergia na chlad, angina pectoris, hypertyreóza, celkové výrazné oslabenie organizmu, kachexia, anémia.</p>
+<p><em>Príklad: kryosáčok</em></p>
+<p>Na aplikačné miesto vždy vložíme medzi pokožku a pomôcku suchý bavlnený uterák. ktorý ochráni povrchové štruktúry pred poškodením chladom.</p>
+</div>
+<section class="review" aria-labelledby="p4283-review">
+<h3 id="p4283-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4283-otazka-1"><summary data-search-title>Čo znamená kryoterapia a ako sa delí podľa rozsahu?</summary><div class="answer"><p>Liečbu chladom, pri ktorej sa odoberá tepelná energia z organizmu. Môže byť celková a lokálna.</p></div></details>
+<details class="question" id="p4283-otazka-2"><summary data-search-title>Od čoho závisí reakcia organizmu na odoberanie tepla?</summary><div class="answer"><p>Od rýchlosti a trvania odoberania tepla a od veľkosti plochy, z ktorej sa teplo odoberá.</p></div></details>
+<details class="question" id="p4283-otazka-3"><summary data-search-title>Aký účinok má chlad podľa učiva na vodivosť nervovej sústavy?</summary><div class="answer"><p>Spomaľuje ju.</p></div></details>
+</section>
+</section>
+<nav class="chapter-pager" aria-label="Prechod medzi kapitolami"><a href="../kapitoly/manualna-lymfodrenaz.html"><span>Predchádzajúca kapitola</span>Manuálna lymfodrenáž</a><a href="../kapitoly/hydroterapia.html"><span>Nasledujúca kapitola</span>Hydroterapia</a></nav>
+      <footer class="footer">
+        <p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p>
+        <p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="search-panel">
+      <div class="search-heading">
+        <h2 id="search-title">Hľadať v učebnici</h2>
+        <form method="dialog">
+          <button type="submit" class="tool-button close-search">Zavrieť</button>
+        </form>
+      </div>
+      <label class="sr-only" for="search">Hľadaný výraz</label>
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+      <ol class="search-results" id="search-results"></ol>
+      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    </div>
+  </dialog>
+  <script>
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const searchButton = document.querySelector('[data-open-search]');
+  const searchInput = document.querySelector('#search');
+  const searchStatus = document.querySelector('#search-status');
+  const searchResults = document.querySelector('#search-results');
+  const showMore = document.querySelector('#show-more');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
+  const normalize = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('sk')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    anchor.focus({ preventScroll: true });
+    anchor.scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function openLinkedQuestion() {
+    const target = targetFrom(location.hash);
+    if (!target?.matches('details')) return;
+    target.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  window.addEventListener('hashchange', openLinkedQuestion);
+  openLinkedQuestion();
+
+  let navigationFrame = null;
+  let activeSection = null;
+
+  function markCurrentSection() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > line) break;
+      active = section;
+    }
+    if (activeSection === active) return;
+    activeSection = active;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleCurrentSection() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentSection);
+  }
+
+  window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+  window.addEventListener('resize', scheduleCurrentSection);
+  scheduleCurrentSection();
+
+  if (typeof dialog.showModal !== 'function') return;
+
+  const pageSize = 24;
+  let entries;
+  let loading = false;
+  let searchError = false;
+  let lastQuery = undefined;
+  let hits = [];
+  let drawn = 0;
+
+  function loadSearch() {
+    if (entries || loading) return;
+    loading = true;
+    searchError = false;
+    const indexScript = document.createElement('script');
+    function fail() {
+      loading = false;
+      searchError = true;
+      indexScript.remove();
+      renderSearch();
+    }
+    indexScript.src = doc.dataset.searchSrc;
+    indexScript.onerror = fail;
+    indexScript.onload = () => {
+      if (!Array.isArray(window.fytSearchIndex)) {
+        fail();
+        return;
+      }
+      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
+        page, id, title, text, kind, context,
+        titleKey: normalize(title),
+        textKey: normalize(title + ' ' + text + ' ' + aliases),
+      }));
+      delete window.fytSearchIndex;
+      loading = false;
+      renderSearch();
+    };
+    document.head.append(indexScript);
+  }
+
+  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+
+  function rank(entry, query, words) {
+    if (!words.every(word => entry.textKey.includes(word))) return -1;
+    const weight = kindWeights[entry.kind];
+    if (entry.kind !== 'passage') {
+      if (entry.titleKey === query) return 40 + weight;
+      if (entry.titleKey.startsWith(query)) return 30 + weight;
+      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
+    }
+    if (entry.textKey.includes(query)) return 10 + weight;
+    return weight;
+  }
+
+  function excerpt(text, query) {
+    const key = normalize(text);
+    const exact = key.indexOf(query);
+    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
+    const start = Math.max(0, hit - 34);
+    const end = Math.min(text.length, start + 140);
+    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+
+  function drawNextPage(query) {
+    const end = Math.min(drawn + pageSize, hits.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of hits.slice(drawn, end)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
+      link.href = path + '#' + entry.id;
+      const type = document.createElement('span');
+      type.className = 'result-type';
+      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
+      const title = document.createElement('strong');
+      title.className = 'result-title';
+      title.textContent = entry.title;
+      link.append(type, title);
+      if (entry.text) {
+        const snippet = document.createElement('span');
+        snippet.className = 'result-snippet';
+        snippet.textContent = excerpt(entry.text, query);
+        link.append(snippet);
+      }
+      row.append(link);
+      fragment.append(row);
+    }
+    searchResults.append(fragment);
+    drawn = end;
+    showMore.hidden = drawn === hits.length;
+    searchStatus.textContent = hits.length
+      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
+      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+  }
+
+  function renderSearch() {
+    const query = normalize(searchInput.value);
+    if (lastQuery === query) return;
+    searchResults.replaceChildren();
+    showMore.hidden = true;
+    drawn = 0;
+    if (query.length < 2) {
+      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      searchStatus.textContent = searchError
+        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
+        : 'Načítavam vyhľadávanie…';
+      return;
+    }
+    lastQuery = query;
+    const words = query.split(' ');
+    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
+      .filter(hit => hit.rank >= 0)
+      .sort((a, b) => b.rank - a.rank);
+    drawNextPage(query);
+  }
+
+  function updateSearchViewport() {
+    const viewport = window.visualViewport;
+    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
+  }
+
+  searchButton.hidden = false;
+  searchButton.addEventListener('click', () => {
+    mobileContents.open = false;
+    updateSearchViewport();
+    dialog.showModal();
+    searchInput.focus();
+    searchInput.select();
+    loadSearch();
+    renderSearch();
+  });
+  window.visualViewport?.addEventListener('resize', updateSearchViewport);
+  searchInput.addEventListener('input', () => {
+    lastQuery = undefined;
+    renderSearch();
+  });
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      searchResults.querySelector('a')?.click();
+    }
+  });
+  showMore.addEventListener('click', () => {
+    const previouslyDrawn = drawn;
+    drawNextPage(lastQuery);
+    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+})();
+  </script>
+</body>
+</html>

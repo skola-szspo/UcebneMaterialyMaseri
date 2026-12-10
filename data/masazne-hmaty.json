@@ -1,0 +1,679 @@
+{
+  "id": "masazne-hmaty",
+  "title": "Jednotlivé masážne hmaty klasickej masáže",
+  "lessons": [
+    {
+      "id": "p599",
+      "title": "Charakteristika masážnych hmatov klasickej masáže. Mechanizmus pôsobenia hmatov – trenie, vytieranie, roztieranie, hnetenie, tepanie, chvenie, modifikované hmaty",
+      "shortTitle": "Charakteristika masážnych hmatov klasickej masáže. Mechanizmus pôsobenia hmatov – trenie, vytieranie, roztieranie, hnetenie, tepanie, chvenie, modifikované hmaty",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p600",
+          "kind": "text",
+          "paragraphs": [
+            "Základné hmaty klasickej masáže",
+            "Trenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Základné hmaty klasickej masáže",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Trenie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p602",
+          "kind": "text",
+          "items": [
+            "plošný, povrchovo pôsobiaci hmat,",
+            "spracovanie povrchových vrstiev kože (prekrví sa a sčervenie),",
+            "tzv. mechanické predhriatie + nanášanie masážneho prostriedku, ťahy sú dlhé, neprerušované,",
+            "ruka pôsobí malým tlakom, postupne sa zvyšuje a na konci opäť oslabuje,",
+            "tlak sa stupňuje vždy len v základnom smere masáže, späť sa ruka vracia bez pôsobenia tlaku,",
+            "tlak ruky sa podľa potreby znižuje aj pri prechádzaní cez bolestivé/zapálené miesta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p608",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa rozsahu masírovanej plochy trenie robíme"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa rozsahu masírovanej plochy trenie robíme",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p609",
+          "kind": "text",
+          "items": [
+            "celou plochou ruky – dlaňou a prstami,",
+            "jednou / obidvoma rukami,",
+            "súčasne / striedavo na veľkých plochách,",
+            "dlaňou,",
+            "jednou / obidvoma súčasne,",
+            "striedavo na malých plochách,",
+            "bruškami prstov na malých plochách,",
+            "bruškom palca,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p617",
+          "kind": "text",
+          "items": [
+            "jedným / obidvoma súčasne,",
+            "striedavo na malých plochách."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p619",
+          "kind": "text",
+          "paragraphs": [
+            "Napr. Trenie celou plochou ruky – pracovný postup",
+            "Trenie na chrbte.",
+            "Trenie na DK zozadu.",
+            "Trenie na DK spredu.",
+            "Trenie HK.",
+            "Vytieranie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Napr.",
+                "italic": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "Trenie celou plochou ruky",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – pracovný postup"
+              }
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              {
+                "text": "Vytieranie ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p625",
+          "kind": "text",
+          "items": [
+            "podobá sa treniu, aplikuje sa však silnejším tlakom – zasahuje viac do hĺbky,",
+            "používa sa na premasírovanie svalov, šliach, medzikostných a medzisval. Priestorov,",
+            "hmaty sú pozdĺžne / oblúkovité, kratšie ako pri trení a robia sa v dlhých ťahoch."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p628",
+          "kind": "text",
+          "paragraphs": [
+            "Vytieranie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vytieranie",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p629",
+          "kind": "text",
+          "items": [
+            "celou dlaňou,",
+            "pätkou dlane,",
+            "jazdcovým hmatom,",
+            "hánkami prstov,",
+            "vidličkou,",
+            "bruškom palca a ukazováka,",
+            "palcami,",
+            "bruškami prstov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p637",
+          "kind": "text",
+          "paragraphs": [
+            "Roztieranie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Roztieranie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p638",
+          "kind": "text",
+          "items": [
+            "robí sa prevažne koncovými časťami palcov a prstov,",
+            "tlak preniká hlboko do tkanív a pôsobí na podkožné tkanivo, svaly, šľachy, ich úpony, kĺby a kĺbové puzdrá,",
+            "odstraňujú sa chorobné výpotky a usadeniny,",
+            "špirálovými / krúživými pohybmi spracúvame malé oblasti,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p642",
+          "kind": "text",
+          "paragraphs": [
+            "Roztieranie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Roztieranie",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p643",
+          "kind": "text",
+          "items": [
+            "bruškami prstov,",
+            "3 – 4 prsty jednej ruky,",
+            "forsírovaný (zosilnený) spôsob tlakom druhej ruky,",
+            "palcami,",
+            "hánkou,",
+            "pätkou dlane."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p649",
+          "kind": "text",
+          "paragraphs": [
+            "Hnetenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hnetenie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p650",
+          "kind": "text",
+          "items": [
+            "najvýdatnejší úkon KM,",
+            "cieľ je premasírovať hlbšie uložené tkanivá – podkožie, svaly.",
+            "spôsob závisí od veľkosti a tvaru masírovanej časti tela."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p654",
+          "kind": "text",
+          "paragraphs": [
+            "Hnetenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hnetenie",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p655",
+          "kind": "text",
+          "items": [
+            "vlnovité,",
+            "krúživé,",
+            "prerušovaný stisk,",
+            "preváľanie – váľanie,",
+            "pretláčanie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p660",
+          "kind": "text",
+          "paragraphs": [
+            "Tepanie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tepanie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p661",
+          "kind": "text",
+          "items": [
+            "je rytmický nárazový výkon,",
+            "podľa sily dopadu pôsobí na všetky tkanivá až po okosticu,",
+            "má tonizačný účinok (zvyšujúci napätie) hlavne na svaly,",
+            "väčšinou sa robí striedavým rytmickým úderom obidvoch rúk,",
+            "pri bolestivých stavoch a upokojujúcej masáži sa tepanie vynecháva."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p666",
+          "kind": "text",
+          "paragraphs": [
+            "Tepanie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tepanie",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p667",
+          "kind": "text",
+          "items": [
+            "hrsťou,",
+            "dlaňou,",
+            "vejárovité,",
+            "päsťou natvrdo/namäkko,",
+            "s pridŕžaním,",
+            "sekanie,",
+            "štipkou,",
+            "šklbanie,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p675",
+          "kind": "text",
+          "items": [
+            "zmetanie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p676",
+          "kind": "text",
+          "paragraphs": [
+            "Chvenie (vibrácia)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Chvenie (vibrácia)",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p677",
+          "kind": "text",
+          "items": [
+            "masírované miesto rozochvievame krátkym a rýchlym pohybom = opakujeme niekoľkokrát za sebou,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p678",
+          "kind": "text",
+          "paragraphs": [
+            "Chvenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Chvenie",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p679",
+          "kind": "text",
+          "items": [
+            "dlaňou,",
+            "štipkou (hruškou),",
+            "vidličkou,",
+            "otriasanie a natriasanie,",
+            "prehadzovanie brušnej steny."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

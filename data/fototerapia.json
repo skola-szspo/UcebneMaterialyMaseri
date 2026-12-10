@@ -1,0 +1,1455 @@
+{
+  "id": "fototerapia",
+  "title": "Fototerapia",
+  "lessons": [
+    {
+      "id": "p4875",
+      "title": "Definícia fototerapie a jej rozdelenie",
+      "shortTitle": "Definícia fototerapie a jej rozdelenie",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p4876",
+          "kind": "text",
+          "paragraphs": [
+            "Fototerapia – liečba svetlom. Na organizmus pôsobí elektromagnetické žiarenie v rozsahu viditeľnej a neviditeľnej časti spektra.",
+            "Využitie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Fototerapia – liečba svetlom."
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Na organizmus pôsobí elektromagnetické žiarenie v rozsahu viditeľnej a neviditeľnej časti spektra."
+              }
+            ],
+            [
+              {
+                "text": "Využitie ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4878",
+          "kind": "text",
+          "items": [
+            "udržiavanie a podpora zdravia (prevencia ochorení),",
+            "liečba ochorení a patologických stavov,",
+            "obnovenie stratených funkcií a schopností (prinavrátenie zdravia)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4881",
+          "kind": "text",
+          "paragraphs": [
+            "História",
+            "Dr. Finsen v roku 1890 ako prvý popísal účinky slnečného žiarenia. Zistilo sa, že toto žiarenie dokáže zničiť mikroorganizmy (odhalenie baktericídneho účinku). Rollier a Hudschinski využívali slnečné svetlo pri liečbe ochorenia z nedostatku vitamínu D (rachitída, krivica). Windaus v roku 1910 dokázal, že vitamín D sa tvorí v organizme vplyvom ultrafialového žiarenia.",
+            "Pri procedúrach fototerapie sa používa",
+            "Nepolarizované svetlo sa šíri priamočiaro na všetky strany v elektromagnetických vlnách. Každý lúč kmitá všetkými smermi okolo svojej osi.",
+            "Polarizované svetlo – lúč kmitá len v jednej rovine. Môže byť polarizovaný odrazom na zrkadliacej ploche/polarizátormi. Z dopadajúcich lúčov prepúšťajú iba časť.",
+            "Druhy žiarenia podľa vlnovej dĺžky pri procedúrach s nepolarizovaným svetlom:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "História",
+                "bold": true
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Pri procedúrach fototerapie sa používa",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Nepolarizované svetlo ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "sa šíri priamočiaro na všetky strany v elektromagnetických vlnách. Každý lúč kmitá všetkými smermi okolo svojej osi."
+              }
+            ],
+            [
+              {
+                "text": "Polarizované svetlo",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – lúč kmitá len v jednej rovine. Môže byť polarizovaný odrazom na zrkadliacej ploche/polarizátormi. Z dopadajúcich lúčov prepúšťajú iba časť."
+              }
+            ],
+            [
+              {
+                "text": "Druhy žiarenia podľa vlnovej dĺžky ",
+                "bold": true
+              },
+              {
+                "text": "pri procedúrach s nepolarizovaným svetlom:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4887",
+          "kind": "text",
+          "items": [
+            "Ultrafialové žiarenie.",
+            "Viditeľné svetlo (nepolarizované).",
+            "Infračervené žiarenie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4890",
+          "kind": "text",
+          "paragraphs": [
+            "Procedúry podľa rozsahu aplikácie – celková, lokálna, políčková."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Procedúry podľa rozsahu aplikácie ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "celková, lokálna, políčková",
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4891",
+      "title": "Fyzikálna podstata fototerapie. Základné pojmy a jednotky fototerapie. Rozdelenie optického spektra",
+      "shortTitle": "Fyzikálna podstata fototerapie. Základné pojmy a jednotky fototerapie. Rozdelenie optického spektra",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p4892",
+          "kind": "text",
+          "paragraphs": [
+            "Svetlo je elektromagnetické vlnenie. Žiarenie s vlnovou dĺžkou v rozmedzí 400 – 800 nm."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Svetlo",
+                "bold": true
+              },
+              {
+                "text": " je elektromagnetické vlnenie. Žiarenie s vlnovou dĺžkou v rozmedzí 400 – 800 nm."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4892-pozn7",
+          "kind": "text",
+          "paragraphs": [
+            "(Poznámka 7 v zdroji: nanometer (značka nm) je fyzikálna jednotka dĺžky v metrickej sústave. Vyjadruje aj vlnovú dĺžku v oblasti viditeľného svetla)"
+          ]
+        },
+        {
+          "id": "p4893",
+          "kind": "text",
+          "paragraphs": [
+            "Žiarenie je usporiadaný pohyb častíc svetla, tzv. fotónov (energetické kvantum svetelného žiarenia).",
+            "Vlnová dĺžka charakterizuje polohu žiarenia v celkovom spektre elektromagnetického žiarenia.",
+            "Vo fyzike sa svetelné žiarenie delí podľa vlnovej dĺžky na:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Žiarenie",
+                "bold": true
+              },
+              {
+                "text": " je usporiadaný pohyb častíc svetla, tzv. fotónov (energetické kvantum svetelného žiarenia)."
+              }
+            ],
+            [
+              {
+                "text": "Vlnová dĺžka",
+                "bold": true
+              },
+              {
+                "text": " charakterizuje polohu žiarenia v celkovom spektre elektromagnetického žiarenia."
+              }
+            ],
+            [
+              {
+                "text": "Vo fyzike sa svetelné žiarenie delí podľa vlnovej dĺžky na:",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4896",
+          "kind": "text",
+          "items": [
+            "ultrafialové žiarenie: do 400 nm,",
+            "viditeľné svetlo: 400 – 760 nm,",
+            "infračervené žiarenie: nad 760 nm."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4899",
+          "kind": "text",
+          "paragraphs": [
+            "Energia fotónov sa zvyšuje so znižovaním vlnovej dĺžky.",
+            "Intenzita žiarenia je určená množstvom energie dopadajúcej kolmo v smere lúčov na jednotku plochy (W/cm2).",
+            "Intenzita sa znižuje so vzdialenosťou od zdroja podľa kvadratického zákona (neplatí pri laserovom lúči)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Energia fotónov sa zvyšuje so znižovaním vlnovej dĺžky.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Intenzita žiarenia ",
+                "bold": true
+              },
+              {
+                "text": "je určená množstvom energie dopadajúcej kolmo v smere lúčov na jednotku plochy "
+              },
+              {
+                "text": "(W/cm",
+                "bold": true
+              },
+              {
+                "text": "2",
+                "bold": true,
+                "script": "superscript"
+              },
+              {
+                "text": ").",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Intenzita ",
+                "bold": true
+              },
+              {
+                "text": "sa znižuje so vzdialenosťou od zdroja podľa kvadratického zákona "
+              },
+              {
+                "text": "(neplatí pri laserovom lúči).",
+                "bold": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4902",
+      "title": "UV žiarenie",
+      "shortTitle": "UV žiarenie",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p4903",
+          "kind": "text",
+          "items": [
+            "kratšia vlnová dĺžka (pod 400 nm),",
+            "vyššia energia fotónov ako viditeľné svetlo a infračervené,",
+            "vyvoláva zmeny predovšetkým v povrchových vrstvách kože,",
+            "pásma: UV A, B, C,",
+            "začína sa na hranici vnímavosti oka (fialová farba) a hraničí s RTG žiarením (180 – 290 nm)"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4908",
+          "kind": "text",
+          "paragraphs": [
+            "UV A (vlnová dĺžka 400 – 315 nm) = dlhovlnné pásmo,",
+            "UV B (315 – 280 nm) = strednovlnné pásmo,",
+            "UV C (280 – 180 nm) = krátkovlnné pásmo.",
+            "Biologické účinky sa prejavujú vonkajšími zmenami/reakciami vnútri orgánov, najvýraznejšie biologické účinky má UV B žiarenie – erytém, pigmentácia, tvorba vitamínu D, zvýšenie svalovej výkonnosti, hojenie rán.",
+            "Erytém – v priebehu 1-3 hodín, maximum dosahuje po 24 hodinách, stráca sa o 1 – 2 dni, prejavuje sa len na ožarovanom mieste, je ostro ohraničený a je to zápalová reakcia pokožky a podkožia.",
+            "Pigmentácia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "UV A (vlnová dĺžka 400 – 315 nm) = "
+              },
+              {
+                "text": "dlhovlnné pásmo,",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "UV B (315 – 280 nm) = "
+              },
+              {
+                "text": "strednovlnné pásmo,",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "UV C (280 – 180 nm) = "
+              },
+              {
+                "text": "krátkovlnné pásmo.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Biologické účinky ",
+                "bold": true
+              },
+              {
+                "text": "sa prejavujú vonkajšími zmenami/reakciami vnútri orgánov, najvýraznejšie biologické účinky má UV B žiarenie – "
+              },
+              {
+                "text": "erytém, pigmentácia, tvorba vitamínu D, zvýšenie svalovej výkonnosti, hojenie rán.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Erytém ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "v priebehu 1-3 hodín, maximum dosahuje po 24 hodinách, stráca sa o 1 – 2 dni, prejavuje sa len na ožarovanom mieste, je ostro ohraničený a je to zápalová reakcia pokožky a podkožia."
+              }
+            ],
+            [
+              {
+                "text": "Pigmentácia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4914",
+          "kind": "text",
+          "items": [
+            "Nepriama: vytvára sa po erytéme a červenohnedé sfarbenie pokožky dosahuje maximum po 3 – 4 dňoch (tvorba nového melanínu).",
+            "Priama: prejavuje sa bezprostredne, bez predchádzajúceho erytému (stmavnutie existujúceho malanínu), má význam pri ochrane pred UV A žiarením, ktoré preniká do pokožky hlbšie ako B a C."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4916",
+          "kind": "text",
+          "paragraphs": [
+            "Tvorba vitamínu D – premena sterolových prekurzorov po ožiarení kože vlnovými dĺžkami do 300 nm (antirachitický účinok).",
+            "Zvýšenie svalovej výkonnosti je podmienené zvýšenou tvorbou glykogénu a kyseliny mliečnej.",
+            "Hojenie rán, popálenín a hnisavých ochorení kože – baktericídny účinok.",
+            "UV žiarenie do 320 nm (najmä pásmo UV B) môže vyvolať aj rast nádorových buniek = karcinogénny účinok!",
+            "Zdroje UV žiarenia",
+            "Prirodzený zdroj: slnko (Helioterapia – Klimatoterapia)",
+            "Umelý zdroj"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tvorba vitamínu D",
+                "bold": true
+              },
+              {
+                "text": " – premena sterolových prekurzorov po ožiarení kože vlnovými dĺžkami do 300 nm (antirachitický účinok)."
+              }
+            ],
+            [
+              {
+                "text": "Zvýšenie svalovej výkonnosti ",
+                "bold": true
+              },
+              {
+                "text": "je podmienené zvýšenou tvorbou glykogénu a kyseliny mliečnej."
+              }
+            ],
+            [
+              {
+                "text": "Hojenie rán, popálenín a hnisavých ochorení kože ",
+                "bold": true
+              },
+              {
+                "text": "– baktericídny účinok."
+              }
+            ],
+            [
+              {
+                "text": "UV žiarenie do 320 nm (najmä pásmo UV B) môže vyvolať aj rast nádorových buniek = karcinogénny účinok!",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Zdroje UV žiarenia",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Prirodzený zdroj: ",
+                "italic": true
+              },
+              {
+                "text": "slnko (Helioterapia – Klimatoterapia)"
+              }
+            ],
+            [
+              {
+                "text": "Umelý zdroj ",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4923",
+          "kind": "text",
+          "items": [
+            "ortuťová vysokotlaková výbojka: umelé horské slnko, zdroj žiarenia: volfrámové elektródy,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4924",
+          "kind": "text",
+          "items": [
+            "ortuťová nízkotlaková výbojka: pracuje na podobnom princípe, ale má nižší radiačný výkon, vlnová dĺžka 253,7 nm, využíva sa ako zdroj bakteriocídneho žiarenia,",
+            "kromayerova lampa: strednotlaková výbojka chladená vodou s nízkym výkonom, liečba kožných ochorení, lokálne žiarenia vychádza kremenným okienkom (prikladá sa tesne na kožu),",
+            "flourešcenčné žiarivky: využívajú sa v soláriách, v balneoterapii, na kozmetické a relaxačné účely."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4927",
+          "kind": "text",
+          "paragraphs": [
+            "PED – pri určovaní dávok žiarenia sa používa jednotka prahová erytémová dávka – PED. Udáva čas ožiarenia potrebný na vyvolanie erytému. Stanovuje sa pomocou mechanických clôn, ktoré odkrývajú v štyroch polminútových intervaloch počas žiarenia. Políčko s najslabším erytémom po 24 hodinách udáva hodnotu PED.",
+            "Aplikácia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "PED",
+                "bold": true
+              },
+              {
+                "text": " – pri určovaní dávok žiarenia sa používa jednotka prahová erytémová dávka – PED. "
+              },
+              {
+                "text": "Udáva čas ožiarenia potrebný na vyvolanie erytému.",
+                "bold": true
+              },
+              {
+                "text": " Stanovuje sa pomocou mechanických clôn, ktoré odkrývajú v štyroch polminútových intervaloch počas žiarenia. Políčko s najslabším erytémom po 24 hodinách udáva hodnotu PED."
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4929",
+          "kind": "text",
+          "items": [
+            "2 – 3 krát týždenne, celkovo 10 krát (po vymiznutí erytému z predzádzajúcej aplikácie),",
+            "kúra: odstup najmenej dvoch mesiacov,",
+            "celková: vzdialenosť jeden meter od zdroja,",
+            "lokálna: vzdialenosť 0,5 metra od zdroja."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4933",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava pomôcok – pred procedúrou nechať žiarič 5 minút nahriať, aby dosiahol plný výkon (opakovaným zapaľovaním sa žiariče rýchlejšie opotrebujú), pomôcky na ochranu očí (špeciálne tmavé okuliare), bavlnené prestieradlá a merač času.",
+            "Príprava pacienta – pacientovi vysvetlíme nevyhnutnosť chrániť si oči, bavlneným prestieradlom chránime ostatné časti tela.",
+            "Indikácie UV žiarenia – rachitída, osteomalácia, osteoporóza, hojene rán, dekubitov, vredov, kožné ochorenia: psoriáza, ekzémy, dermatomykózy, mimopľúcna tuberkulóza, lumbago, artralgie, neuralgie (bolesť neurologického pôvodu).",
+            "Kontraindikácie UV žiarenia – akútne infekčné ochorenia, horúčky, akútne kožné ochorenia, fotodermatózy, závažná srdcová nedostatočnosť, pľúcna tuberkulóza, hypertyreóza, nádorové ochorenia, cytostatická liečba a rádioterapia, vredová choroba žalúdka a dvanástnika.",
+            "Nepolarizované svetlo – denné svetlo je slnečné žiarenie spolu s rozptýleným svetlom.",
+            "Helioterapia: liečba slnečným žiarením s využitím jeho prirodzených účinkov. Patrí do klimatoterapie.",
+            "Procedúra: vysokohorské prostredie:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava pomôcok – ",
+                "bold": true
+              },
+              {
+                "text": "pred procedúrou nechať žiarič 5 minút nahriať, aby dosiahol plný výkon (opakovaným zapaľovaním sa žiariče rýchlejšie opotrebujú), pomôcky na ochranu očí (špeciálne tmavé okuliare), bavlnené prestieradlá a merač času. "
+              }
+            ],
+            [
+              {
+                "text": "Príprava pacienta – ",
+                "bold": true
+              },
+              {
+                "text": "pacientovi vysvetlíme nevyhnutnosť chrániť si oči, bavlneným prestieradlom chránime ostatné časti tela."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie UV žiarenia",
+                "bold": true
+              },
+              {
+                "text": " – rachitída, osteomalácia, osteoporóza, hojene rán, dekubitov, vredov, kožné ochorenia: psoriáza, ekzémy, dermatomykózy, mimopľúcna tuberkulóza, lumbago, artralgie, neuralgie (bolesť neurologického pôvodu)."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie UV žiarenia",
+                "bold": true
+              },
+              {
+                "text": " – akútne infekčné ochorenia, horúčky, akútne kožné ochorenia, fotodermatózy, závažná srdcová nedostatočnosť, pľúcna tuberkulóza, hypertyreóza, nádorové ochorenia, cytostatická liečba a rádioterapia, vredová choroba žalúdka a dvanástnika."
+              }
+            ],
+            [
+              {
+                "text": "Nepolarizované svetlo – denné svetlo ",
+                "bold": true
+              },
+              {
+                "text": "je slnečné žiarenie spolu s rozptýleným svetlom. "
+              }
+            ],
+            [
+              {
+                "text": "Helioterapia: ",
+                "bold": true
+              },
+              {
+                "text": "liečba slnečným žiarením s využitím jeho prirodzených účinkov. Patrí do klimatoterapie."
+              }
+            ],
+            [
+              {
+                "text": "Procedúra: ",
+                "bold": true
+              },
+              {
+                "text": "vysokohorské prostredie:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4940",
+          "kind": "text",
+          "items": [
+            "s nižšou absorbciou, menším rozptylom žiarenia, s menšou tepelnou záťažou infračerveným žiarením."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4941",
+          "kind": "text",
+          "paragraphs": [
+            "Zloženie spektra na zemskom povrchu pri kolmom dopade slnečných lúčov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zloženie spektra ",
+                "bold": true
+              },
+              {
+                "text": "na zemskom povrchu pri kolmom dopade slnečných lúčov"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4942",
+          "kind": "text",
+          "items": [
+            "UV B: 0,35 %,",
+            "UV A: 5,9 %,",
+            "viditeľné nepolarizované svetlo: 53,9 %,",
+            "IR A: 30,8 %,",
+            "IR B: 10,8 %."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4947",
+          "kind": "text",
+          "paragraphs": [
+            "Zloženie spektra sa mení v závislosti od výšky slnka na obzore v rámci denného času, ročného obdobia, zemepisného pásma."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zloženie spektra",
+                "bold": true
+              },
+              {
+                "text": " sa mení v závislosti od výšky slnka na obzore v rámci denného času, ročného obdobia, zemepisného pásma."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4948",
+      "title": "IR žiarenie",
+      "shortTitle": "IR žiarenie",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p4949",
+          "kind": "text",
+          "paragraphs": [
+            "Vlnová dĺžka v rozpätí 760 – 100 000 nm. Energia fotónov je nízka. Hraničí s červenou zložkou viditeľného svetla a oblasťou veľmi krátkych vĺn. Po absorbcii v tkanivách sa využíva jeho tepelný účinok – prehrievanie tkanív.",
+            "Pásma IR"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vlnová dĺžka v rozpätí "
+              },
+              {
+                "text": "760 – 100 000 nm. ",
+                "bold": true
+              },
+              {
+                "text": "Energia fotónov je nízka. Hraničí s červenou zložkou viditeľného svetla a oblasťou veľmi krátkych vĺn. Po absorbcii v tkanivách sa využíva jeho "
+              },
+              {
+                "text": "tepelný účinok ",
+                "bold": true
+              },
+              {
+                "text": "– prehrievanie tkanív."
+              }
+            ],
+            [
+              {
+                "text": "Pásma IR",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4951",
+          "kind": "text",
+          "items": [
+            "krátkovlnné: IR A, vlnová dĺžka 760 – 1 400 nm, pásmo prenikavej radiácie,",
+            "strednovlnné: IR B, vlnová dĺžka 1 400 – 3 000 nm,",
+            "ihovlnné: IR C, vlnová dĺžka nad 3 000 nm."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4954",
+          "kind": "text",
+          "paragraphs": [
+            "Biologicé účinky IR – erytém"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Biologicé účinky IR – erytém ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4955",
+          "kind": "text",
+          "items": [
+            "tepelný,",
+            "škvrnitý – nepresne ohraničený, stráca sa do dvoch hodín,žiarenie preniká do tkanív až pod kožné štruktúry,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4957",
+          "kind": "text",
+          "items": [
+            "vazodilatáčný,",
+            "spazmolytický,",
+            "analgetický,",
+            "stimulujúci – posilňuje obranné mechanizmy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4961",
+          "kind": "text",
+          "paragraphs": [
+            "Umelé zdroje IR žiarenia – vysokožeravé žiarovky (solux), žiarovkové zdroje, teplota vlákna: okolo 2 200 – 3 000ºC.",
+            "Trvanie aplikácie 10 – 15 minút (prípadne 30 minút).",
+            "Frekvencia – niekoľkokrát za deň.",
+            "Celkový počet ožiarení: nepresahuje 20 – 30 aplikácií.",
+            "Príprava pomôcok – IR žiariče netreba zahrievať (po zapnutí sú hneď pripravené), pomôcky na ochranu očí, prístrojová technika sa nastavuje podľa predpísanej aplikácie: výška zdroja a vzdialenosť.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Umelé zdroje IR žiarenia ",
+                "bold": true
+              },
+              {
+                "text": "– vysokožeravé žiarovky (solux), žiarovkové zdroje, teplota vlákna: okolo 2 200 – 3 000ºC."
+              }
+            ],
+            [
+              {
+                "text": "Trvanie aplikácie ",
+                "bold": true
+              },
+              {
+                "text": "10 – 15 minút (prípadne 30 minút)."
+              }
+            ],
+            [
+              {
+                "text": "Frekvencia ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "niekoľkokrát za deň."
+              }
+            ],
+            [
+              {
+                "text": "Celkový počet ožiarení: ",
+                "bold": true
+              },
+              {
+                "text": "nepresahuje 20 – 30 aplikácií."
+              }
+            ],
+            [
+              {
+                "text": "Príprava pomôcok – ",
+                "bold": true
+              },
+              {
+                "text": "IR žiariče "
+              },
+              {
+                "text": "netreba zahrievať",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(po zapnutí sú hneď pripravené), pomôcky na ochranu očí, prístrojová technika sa nastavuje podľa predpísanej aplikácie: výška zdroja a vzdialenosť."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4967",
+          "kind": "text",
+          "items": [
+            "pacient sedí/leží vo vzdialenosti 50 centimetrov od zdroja žiarenia,",
+            "lúče dopadajú kolmo na povrch ošetrovanej časti tela (je obnažená),",
+            "pri lokálnej aplikácii tváre si pacient chráni oči špeciálnymi okuliarmi,",
+            "pacient má pocit príjemného tepla, nikdy nie pálenia!"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4971",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – chronické bolestivé syndrómy pohybového systému, spazmy hladkého svalstva, chronické sinusitídy a bronchitídy.",
+            "Kontraindikácie – zvýšená telesná teplota, závažnejšia hypertenzia, zlyhávanie srdca, poruchy citlivosti."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – chronické bolestivé syndrómy pohybového systému, spazmy hladkého svalstva, chronické sinusitídy a bronchitídy."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "zvýšená telesná teplota, závažnejšia hypertenzia, zlyhávanie srdca, poruchy citlivosti."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4973",
+      "title": "Princípy a zásady fototerapeutických procedúr",
+      "shortTitle": "Princípy a zásady fototerapeutických procedúr",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p4974",
+          "kind": "text",
+          "paragraphs": [
+            "Základné princípy aplikácie fototerapie",
+            "Fyziologické a biologické účinky fototerapie závisia od"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Základné princípy aplikácie fototerapie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Fyziologické a biologické účinky fototerapie závisia od ",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4976",
+          "kind": "text",
+          "items": [
+            "energie fotónov,",
+            "intenzity žiarenia a expozície (čas ožiarenia),",
+            "absorpčnej schopnosti tkanív (množstvo pohlteného žiarenia),",
+            "individuálnej reaktivity organizmu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4980",
+          "kind": "text",
+          "paragraphs": [
+            "Citlivosť organizmu na fototerapiu sa mení podľa"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Citlivosť organizmu na fototerapiu sa mení podľa",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4981",
+          "kind": "text",
+          "items": [
+            "veku, pigmentácie, ročného obdobia ( zvýšená citlivosť v zimných mesiacoch),",
+            "časti tela vystavených žiareniu (proximálne časti končatiny sú citlivejšie ako distálne; dorzálna oblasť je citlivejšia ako ventrálna),",
+            "hrúbky zrohovatenej vrstvy (chráni pred UV B, UV C žiarením),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4984",
+          "kind": "text",
+          "paragraphs": [
+            "Počas a po skončení aplikácie procedúr treba reakcie a subjektívne pocity pacienta pozorne sledovať.",
+            "Účinky"
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Účinky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4986",
+          "kind": "text",
+          "items": [
+            "erytém, pigmentácia, tvorba vitamínu D, zvýšenie svalovej výkonnosti,",
+            "protizápalový účinok, hojenie rán,",
+            "tepelný, spazmolytický a analgetický účinok,",
+            "stimulujúci (biostimulačný) účinok, fotochemický účinok, protiedematózny účinok."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4990",
+      "title": "Druhy fototerapie",
+      "shortTitle": "Druhy fototerapie",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p4991",
+          "kind": "text",
+          "paragraphs": [
+            "Laseroterapiu aplikuje lekár/fyzioterapeut.",
+            "Laser – prístroj, ktorý uvoľňuje energiu vo forme úzkeho zväzku elektromagnetického žiarenia.",
+            "Vlastnosti"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Laseroterapiu ",
+                "bold": true
+              },
+              {
+                "text": "aplikuje lekár/fyzioterapeut."
+              }
+            ],
+            [
+              {
+                "text": "Laser",
+                "bold": true
+              },
+              {
+                "text": " – prístroj, ktorý uvoľňuje energiu vo forme úzkeho zväzku elektromagnetického žiarenia. "
+              }
+            ],
+            [
+              {
+                "text": "Vlastnosti",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p4994",
+          "kind": "text",
+          "items": [
+            "vlnenie len v jednej rovine, jedna vlnová dĺžka,",
+            "svetlo kmitá v jednej fáze,",
+            "svetlo má malú rozbiehavosť, nerozptyľuje sa,",
+            "laserový lúč má vysokú energiu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p4998",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky – termický, fotochemický, analgetický, protizápalový, protiedematózny, biostimulačný. Ovplyvňuje biochemické reakcie v bunkách a tkanivách organizmu.",
+            "Aplikačná technika – statická – bodová a dynamická – plošná. Treba dodržiavať bezpečnostné opatrenia – odstupňované normy podľa zariadenia prístrojovej techniky – bezpečnostná trieda."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "termický, fotochemický, analgetický, protizápalový, protiedematózny, biostimulačný. Ovplyvňuje biochemické reakcie v bunkách a tkanivách organizmu."
+              }
+            ],
+            [
+              {
+                "text": "Aplikačná technika",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "statická",
+                "italic": true
+              },
+              {
+                "text": " – bodová a "
+              },
+              {
+                "text": "dynamická",
+                "italic": true
+              },
+              {
+                "text": " – plošná. Treba dodržiavať bezpečnostné opatrenia – odstupňované normy podľa zariadenia prístrojovej techniky – bezpečnostná trieda. "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5000",
+          "kind": "text",
+          "items": [
+            "práca s L 1 triedy = nie sú potrebné osobitné opatrenia a úpravy prostredia,",
+            "ďalšie triedy L = špeciálne ochranné okuliare, dodržiavanie opatrení výrobcu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5002",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – preležaniny (dekubity), vredy, popáleniny, jazvy, chronické ekzémy, poúrazové stavy, bolestivé poruchy pohybového systému.",
+            "Kontraindikácie – ožiarenie očí, štítnej žľazy, semeníkov, rastových zón, horúčkovité ochorenia, zhubné nádory, gravidita, epilepsia.",
+            "Prirodzeným zdrojom polarizovaného svetla je mesiac (najmä vo fáze splnu). Biolampa vyvíja umelé polarizované svetlo. Na rozdiel od laseru nie je monochromatické (len jedna vlnová dĺžka) a ani koherentné (svetlo kmitá len v jednej fáze). Tým sa znižuje riziko poškodenia pacienta. Prístrojová technika je cenovo prístupnejšia ako pri laseroterapii.",
+            "Účinky, indikácie a kontraindikácie sú rovnaké ako pri laseroterapii.",
+            "Aplikácia – políčkovou metódou – trvanie: 5 minút, opakovanie: denne niekoľkokrát, liečebná kúra: v priebehu niekoľkých týždňov až mesiacov.",
+            "Pracovný postup"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "preležaniny (dekubity), vredy, popáleniny, jazvy, chronické ekzémy, poúrazové stavy, bolestivé poruchy pohybového systému."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – ožiarenie očí, štítnej žľazy, semeníkov, rastových zón, horúčkovité ochorenia, zhubné nádory, gravidita, epilepsia."
+              }
+            ],
+            [
+              {
+                "text": "Prirodzeným zdrojom polarizovaného svetla je mesiac (najmä vo fáze splnu). "
+              },
+              {
+                "text": "Biolampa ",
+                "bold": true
+              },
+              {
+                "text": "vyvíja umelé polarizované svetlo. Na rozdiel od laseru nie je monochromatické (len jedna vlnová dĺžka) a ani koherentné (svetlo kmitá len v jednej fáze). Tým sa znižuje  riziko poškodenia pacienta. Prístrojová technika je cenovo prístupnejšia ako pri laseroterapii."
+              }
+            ],
+            [
+              {
+                "text": "Účinky, indikácie a kontraindikácie ",
+                "bold": true
+              },
+              {
+                "text": "sú rovnaké ako pri laseroterapii."
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "políčkovou metódou",
+                "italic": true
+              },
+              {
+                "text": " – trvanie: 5 minút, opakovanie: denne niekoľkokrát, liečebná kúra: v priebehu niekoľkých týždňov až mesiacov."
+              }
+            ],
+            [
+              {
+                "text": "Pracovný postup",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5009",
+          "kind": "text",
+          "items": [
+            "Lokálne žiarenie: políčková metóda, vzdialenosť 3 – 5centimetrov od odkrytého povrchu tela na každé políčko s veľkosťou 25 cm2,",
+            "Celková aplikácia: zdroj žiarenia od povrchu tela pacienta je jeden meter."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

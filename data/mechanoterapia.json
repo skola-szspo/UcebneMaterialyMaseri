@@ -1,0 +1,2492 @@
+{
+  "id": "mechanoterapia",
+  "title": "Mechanoterapia",
+  "lessons": [
+    {
+      "id": "p215",
+      "title": "Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii",
+      "shortTitle": "Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p216",
+          "kind": "text",
+          "paragraphs": [
+            "Mechanoterapia je fyzikálna terapia aplikujúca mechanickú energiu pôsobením mechanických síl. Princíp spočíva v pôsobení mechanickej energie na ľudský organizmus na makroskopickej alebo mikroskopickej úrovni. Mechanoterapia využíva pôsobenie statických a dynamických síl na ľudský organizmus, je vhodným doplnkom ostatných rehabilitačných postupov. Formu, druh, trvanie terapie určuje lekár.",
+            "Mechanoterapia môže byť ručná, prístrojová, ultrasonoterapia (ultrazvuková).",
+            "Využitie mechanickej energie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Mechanoterapia",
+                "bold": true
+              },
+              {
+                "text": " je fyzikálna terapia aplikujúca mechanickú energiu pôsobením mechanických síl. Princíp spočíva v pôsobení mechanickej energie na ľudský organizmus na makroskopickej alebo mikroskopickej úrovni. Mechanoterapia využíva pôsobenie statických a dynamických síl na ľudský organizmus, je vhodným doplnkom ostatných rehabilitačných postupov. Formu, druh, trvanie terapie určuje lekár. "
+              }
+            ],
+            [
+              {
+                "text": "Mechanoterapia môže byť "
+              },
+              {
+                "text": "ručná, prístrojová, ultrasonoterapia (ultrazvuková).",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Využitie mechanickej energie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p219",
+          "kind": "text",
+          "items": [
+            "Trakcia (prístrojová/mechanická).",
+            "Kompresná terapia.",
+            "Vákuová terapia.",
+            "Vákuum kompresívna terapia.",
+            "Ultrasonoterapia (USG).",
+            "Terapia rázovou vlnou."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p225",
+          "kind": "text",
+          "paragraphs": [
+            "Liečebné procedúry zahŕňajú"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Liečebné procedúry",
+                "bold": true
+              },
+              {
+                "text": " zahŕňajú"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p226",
+          "kind": "text",
+          "items": [
+            "terapeutické masáže,",
+            "bodové aplikácie,",
+            "extenzie,",
+            "trakcie,",
+            "manipulácie,",
+            "pasívne pohyby,",
+            "polohovanie kĺbov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p233",
+      "title": "Indikácie a kontraindikácie mechanoterapie",
+      "shortTitle": "Indikácie a kontraindikácie mechanoterapie",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p234",
+          "kind": "text",
+          "paragraphs": [
+            "Mechanoterapia je vhodná na liečbu lokálnej a prenesenej bolesti pohybového systému, úponových bolestí, kĺbových zápalových zmien, degeneratívnych kĺbových porúch, natrhnutia šliach a kĺbových puzdier. Zlepšuje kĺbovú pohyblivosť (zväčšuje rozsah pohyblivosti v kĺbe), uvoľneňuje štruktúry (svaly).",
+            "vzájomnú koordináciu pohybov",
+            "Indikácie – skrátenie mäkkých tkanív, stuhnutosť kĺbov, zhoršená pohyblivosť pacienta (blokády), napätie v organizme (telesné / duševné).",
+            "Kontraindikácie – akútne zápalové ochorenia, horúčkovité stavy, výrazná telesná slabosť, hnisavé, plesňové ochorenia kože, krvácavé choroby, varixy, gravidita, menštruácia, osteoporóza, aplikácia tesne po jedení.",
+            "Rozdelenie, aplikačné techniky mechanoterapie",
+            "1. Vákuová terapia.",
+            "2. Vákuum kompresívna terapia.",
+            "3. Terapia rázovou vlnou."
+          ],
+          "paragraphRuns": [
+            [],
+            [],
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– skrátenie mäkkých tkanív, stuhnutosť kĺbov, zhoršená pohyblivosť pacienta (blokády), napätie v organizme (telesné / duševné). "
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – akútne zápalové ochorenia, horúčkovité stavy, výrazná telesná slabosť, hnisavé, plesňové ochorenia kože, krvácavé choroby, varixy, gravidita, menštruácia, osteoporóza, aplikácia tesne po jedení."
+              }
+            ],
+            [
+              {
+                "text": "Rozdelenie, aplikačné techniky mechanoterapie",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "id": "p242",
+          "kind": "text",
+          "paragraphs": [
+            "4. Trakcie.",
+            "5. Polohovanie.",
+            "6. Ultrazvuková terapia."
+          ]
+        },
+        {
+          "id": "p244-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image7-crop-19678-6001-3491-5332.jpg",
+            "alt": "Bankovanie",
+            "caption": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "p245",
+      "title": "Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia",
+      "shortTitle": "Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p246",
+          "kind": "text",
+          "paragraphs": [
+            "Vákuová terapia je liečba s regulovaným podtlakom (s použitím sacieho zariadenia). Podľa intenzity vákua sa do pracovného priestoru vťahuje: koža, podkožie a povrchové fascie, pri reflexných zmenách aj hlbšie vrstvy (svaly)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vákuová terapia ",
+                "bold": true
+              },
+              {
+                "text": "je liečba s regulovaným podtlakom"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(s použitím sacieho zariadenia). Podľa intenzity vákua sa do pracovného priestoru vťahuje: koža, podkožie a povrchové fascie, pri reflexných zmenách aj hlbšie vrstvy (svaly). "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p246-pozn4",
+          "kind": "text",
+          "paragraphs": [
+            "(Poznámka 4 v zdroji: Vákuová terapia sa používa stovky rokov – s tarovekí lekári zapálili oheň vo vnútri pohára a ten položili na kožu pacienta – oheň rýchlo spotreboval všetok vzduch a vytvoril vákuum na koži .)"
+          ]
+        },
+        {
+          "id": "p247",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 4 Vákuová terapia"
+          ]
+        },
+        {
+          "id": "p248",
+          "kind": "caption",
+          "paragraphs": [
+            "(Zdroj: Vákuová masáž – bankovanie. In https://www.masazebb.sk/sluzby/vakuova-masaz-bankovanie/)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "(Zdroj: Vákuová masáž – bankovanie. In https://www.masazebb.sk/sluzby/vakuova-masaz-bankovanie/)",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p249",
+          "kind": "text",
+          "paragraphs": [
+            "Aplikácia terapie môže spôsobiť začervenanie, hematómy, lokalizovaný opuch (pomerne rýchlo zmizne).",
+            "Spôsob aplikácie – vákuová jednotka, bankovanie.",
+            "Využitie – zlepšenie prietoku krvi do určitých častí tela, celulitída, liečba rán, jaziev, skrátenie doby hojenia a zníženie rizika infekcie pri poraneniach.",
+            "Skrášľovacie účinky – vyčistí pleť, zmierni akné, vyhladí vrásky, spevní ochabnutú kožu, zregeneruje jazvy a strie, redukuje prebytočný tuk, uvoľní napnuté svalstvo a má anticelulitídne účinky."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aplikácia terapie môže spôsobiť",
+                "bold": true
+              },
+              {
+                "text": " začervenanie, hematómy, lokalizovaný opuch (pomerne rýchlo zmizne)."
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Využitie",
+                "bold": true
+              },
+              {
+                "text": " – zlepšenie prietoku krvi do určitých častí tela, celulitída, liečba rán, jaziev, skrátenie doby hojenia a zníženie rizika infekcie pri poraneniach."
+              }
+            ],
+            [
+              {
+                "text": "Skrášľovacie účinky",
+                "bold": true
+              },
+              {
+                "text": " – vyčistí pleť, zmierni akné, vyhladí vrásky, spevní ochabnutú kožu, zregeneruje jazvy a strie, redukuje prebytočný tuk, uvoľní napnuté svalstvo a má anticelulitídne účinky. "
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p254",
+      "title": "Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia",
+      "shortTitle": "Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p255",
+          "kind": "text",
+          "paragraphs": [
+            "Vákuum kompresívna terapia je liečba, ktorá využíva striedanie pretlaku a podtlaku v aplikačnom valci (prístroj). Terapia sa nachádza sa na rozhraní elektroterapie a mechanoterapie."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vákuum kompresívna terapia ",
+                "bold": true
+              },
+              {
+                "text": "je"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "liečba, ktorá využíva striedanie pretlaku a podtlaku v aplikačnom valci (prístroj). Terapia sa nachádza sa na rozhraní elektroterapie a mechanoterapie."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p255-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image8.png",
+            "alt": "EMBITRON Professional Seminar Held in Karlovy Vary :: EMBITRON",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p256",
+          "kind": "text",
+          "paragraphs": [
+            "Princíp – postihnutá končatina je pomocou nafukovacej manžety vzduchotesne upevnená v priehľadnom pracovnom valci prístroja, v ktorom sa v nastaviteľných časových intervaloch strieda pretlak a podtlak. Odporúča a dávkovať asi 10 krát. Dĺžka aplikácie – približne 30 minút na jednu končatinu.",
+            "Využitie – zlepšuje prekrvenie končatín, metabolizmus, trofiku, odtok lymfy, obnovuje krvné zásobenie, odstraňuje nežiadúce metabolity."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Princíp ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "postihnutá končatina je pomocou nafukovacej manžety vzduchotesne upevnená v priehľadnom pracovnom valci prístroja, v ktorom sa v nastaviteľných časových intervaloch strieda pretlak a podtlak. Odporúča a dávkovať asi 10 krát. Dĺžka aplikácie – približne 30 minút na jednu končatinu."
+              }
+            ],
+            [
+              {
+                "text": "Využitie",
+                "bold": true
+              },
+              {
+                "text": " – zlepšuje prekrvenie končatín, metabolizmus, trofiku, odtok lymfy, obnovuje krvné zásobenie, odstraňuje nežiadúce metabolity."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p258",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 5 Vákuum kompresívna terapia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obrázok 5 Vákuum kompresívna terapia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p259",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie",
+            "Poruchy ciev"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Poruchy ciev",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p261",
+          "kind": "text",
+          "items": [
+            "arterioskleróza, diabetická angiopatia, sklerodermia, dermatomyozitída, reumatická artritída."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p262",
+          "kind": "text",
+          "paragraphs": [
+            "Funkčné poruchy tepien"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Funkčné poruchy tepien",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p263",
+          "kind": "text",
+          "items": [
+            "Raynaudov syndróm, Dystrofický syndróm,",
+            "omrzliny, posttraumatické stavy so zhoršenou cirkuláciou, poruchy žilového a lymfatického odtoku,",
+            "vredy s nešpecifickým bakteriálnym nálezom,",
+            "podporná terapia kožných defektov, prevencia po zhojených vredoch predkolenia,",
+            "podpora hemodynamických pomerov, zlepšenie hojenia pri chirurgických zákrokoch,",
+            "kozmetické dôvody."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p269",
+          "kind": "text",
+          "paragraphs": [
+            "Kontraindikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p270",
+          "kind": "text",
+          "items": [
+            "žilové trombózy, žilové embólie, aneuryzmy na končatine, edémy kardialného pôvodu,",
+            "krvácavé stavy, otvorené krvácajúce zranenia, lokálne hnisavé infekcie, gangréna,",
+            "lokálne zhubné nádory."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p273",
+      "title": "Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou",
+      "shortTitle": "Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p274",
+          "kind": "text",
+          "paragraphs": [
+            "Terapia rázovou vlnou – liečebná metóda využívajúca mechanickú tlakovú – šokovú vlnu. Pri aplikácii sa využívajú pneumaticky tvorené, balistické vlny s voliteľnou nárazovou frekvenciou 5 – 10 Hz, s nastaviteľnou úrovňou energie. Poznáme viac priemerov aplikačných hlavíc.",
+            "Účinky – fyzikálny (narušenie kalciových depozitov), biologický – metabolický (zvýšenie základnej aktivity buniek), analgetický.",
+            "Možnosti aplikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Terapia rázovou vlnou",
+                "bold": true
+              },
+              {
+                "text": " – liečebná metóda využívajúca mechanickú tlakovú – šokovú vlnu. Pri aplikácii sa využívajú pneumaticky tvorené, balistické vlny s voliteľnou nárazovou frekvenciou 5 – 10 Hz, s nastaviteľnou úrovňou energie. Poznáme viac priemerov aplikačných hlavíc."
+              }
+            ],
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "fyzikálny",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(narušenie kalciových depozitov), "
+              },
+              {
+                "text": "biologický ",
+                "italic": true
+              },
+              {
+                "text": "– ",
+                "bold": true
+              },
+              {
+                "text": "metabolický (zvýšenie základnej aktivity buniek), "
+              },
+              {
+                "text": "analgetický.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Možnosti aplikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p277",
+          "kind": "text",
+          "items": [
+            "plošné – v mäkkých tkanivách, v blízkosti kostných štruktúr,",
+            "priestorovo ohraničené – trigger pointy, tender pointy,",
+            "bodové – akupunktúrne body."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p280",
+          "kind": "text",
+          "paragraphs": [
+            "Dávkovanie",
+            "1 aplikácia – čas: cca 15 minút (podľa diagnózy), frekvencia – akútny prípad: prestávka medzi aplikáciami 3 – 7 dní, chronické ochorenia pohybového aparátu: 7 – 14 dní. Počet aplikácií: 3 – 7 (závisí od trvania ochorenia).",
+            "Všeobecné indikácie – akútne a chronické ochoreniach pohybového aparátu – tenisový a golfový lakeť, ochorenia ramenného kĺbu, poškodenia Achillovej šľachy, pätná ostroha, bolesti v krčnej a krížovej oblasti chrbtice.",
+            "Konkrétne indikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Dávkovanie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "1 aplikácia – ",
+                "bold": true
+              },
+              {
+                "text": "čas",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ":",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "cca 15 minút (podľa diagnózy), "
+              },
+              {
+                "text": "frekvencia – ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "akútny prípad:",
+                "italic": true
+              },
+              {
+                "text": " prestávka medzi aplikáciami 3 – 7 dní, "
+              },
+              {
+                "text": "chronické ochorenia pohybového aparátu:",
+                "italic": true
+              },
+              {
+                "text": " 7 – 14 dní. "
+              },
+              {
+                "text": "Počet aplikácií:",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " 3 – 7 (závisí od trvania ochorenia). "
+              }
+            ],
+            [
+              {
+                "text": "Všeobecné indikácie – ",
+                "bold": true
+              },
+              {
+                "text": "akútne a chronické ochoreniach pohybového aparátu ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– tenisový a golfový lakeť, ochorenia ramenného kĺbu, poškodenia Achillovej šľachy, pätná ostroha, bolesti v krčnej a krížovej oblasti chrbtice."
+              }
+            ],
+            [
+              {
+                "text": "Konkrétne indikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p284",
+          "kind": "text",
+          "items": [
+            "ochorenia úponov šliach, väzov a fascií – tenisový, golfový lakeť, zápal Achillovej šlachy, plantárna fascitída, skokanské koleno, bolestivé trieslo,",
+            "myofasciálne bolestivé syndrómy,",
+            "kostné výrastky – pätová ostroha, vbočený palec, kladivkovité prsty,",
+            "ochorenia ramenného kĺbu a svalových spojení ramena – zamrznuté rameno, postihnutie rotátorovej manžety ramena,",
+            "ochorenia chrbtice,",
+            "ochorenia kolenného a bedrového kĺbu,",
+            "pseudoartritídy – pakĺby,",
+            "nehojace sa zlomeniny,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p292",
+          "kind": "text",
+          "items": [
+            "akupunktúrne body."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p293",
+          "kind": "text",
+          "paragraphs": [
+            "Ďalšie využitie terapie je v extetickej medicíne – liposukcia, celulitída, jazvy, strie. Z medicínskeho hľadiska je vhodné použiť túto liečbu ako metódu prvej voľby:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ďalšie využitie ",
+                "bold": true
+              },
+              {
+                "text": "terapie je v extetickej medicíne"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– liposukcia, celulitída, jazvy, strie. Z medicínskeho hľadiska je vhodné použiť túto liečbu ako metódu prvej voľby:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p294",
+          "kind": "text",
+          "items": [
+            "zanedbateľné vedľajšie nežiaduce účinky, vysoké percento účinnosti: 80 – 90 %,",
+            "komfort pre pacienta, bezbolestná liečba, bez nutnosti znehybnenia liečenej končatiny,",
+            "možnosť zátaže a športovej aktivity behom liečby, v mnohých prípadoch odvrátenie operácie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p297",
+          "kind": "text",
+          "paragraphs": [
+            "Kontraindikácie – poruchy zrážania krvi, užívanie antikoagulantov, trombóza, nádorové ochorenia, tehotenstvo, deti v období rastu, polyneuropatia v prípade diabetes mellitus, akútne zápaly/hnisavé ložiská v cieľovej oblasti, liečba kortikoidmi v období 6 týždňov pred aplikáciou."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – poruchy zrážania krvi, užívanie antikoagulantov, trombóza, nádorové ochorenia, tehotenstvo, deti v období rastu, polyneuropatia v prípade diabetes mellitus, akútne zápaly/hnisavé ložiská v cieľovej oblasti, liečba kortikoidmi v období 6 týždňov pred aplikáciou."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p298",
+      "title": "Základná charakteristika vybraných procedúr mechanoterapie – trakcie",
+      "shortTitle": "Základná charakteristika vybraných procedúr mechanoterapie – trakcie",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p299",
+          "kind": "text",
+          "paragraphs": [
+            "Pasívne procedúry, pri ktorých mechanická sila spôsobí:"
+          ]
+        },
+        {
+          "id": "p300",
+          "kind": "text",
+          "items": [
+            "centrifugálny ťah v ose končatiny = EXTENZIA (používa sa ako konzervatívna liečba v ortopédii a traumatológii)",
+            "centrifugálny ťah chrbtice či koreňového kĺbu = TRAKCIA"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p302",
+          "kind": "text",
+          "paragraphs": [
+            "Pojem trakcia v"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pojem trakcia v",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p303",
+          "kind": "text",
+          "items": [
+            "technike – ťah, záberová vlastnosť (trakcia pneumatiky), spôsob pohonu pohonnej (ťažnej) jednotky dopravných prostriedkov,",
+            "geológii – zložka napätia ktoréhokoľvek smeru,",
+            "zdravotníctve – pôsobenie ťahu na poddajné tkanivá pohybového systému – väzy, svaly, šľachy, kĺbové puzdra."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p306",
+          "kind": "text",
+          "paragraphs": [
+            "Cieľom je uvoľniť skrátené a tuhé svaly okolo chrbtice, vzdialiť jednotlivé kostenné segmenty voči sebe.",
+            "Ťah môže byť vyvolaný druhou osobou – terapeutom, tiažou inej časti tela, závažím, elektromotorom. Prístrojové trakcie a extenzie sa vykonávajú pomocou závažia, lanka, kladky, zariadenia pre fixáciu ťahom za telový segment. Do tejto skupiny patrí aj redresné polohovanie – použitie ťahu za segment v ose pohybu proximálneho kĺbu pre zväčšenie alebo udržanie rozsahu pohybu. Stála sila závažia pôsobí na páku segmentu."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Cieľom ",
+                "bold": true
+              },
+              {
+                "text": "je "
+              },
+              {
+                "text": "uvoľniť",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " skrátené a tuhé svaly okolo chrbtice, "
+              },
+              {
+                "text": "vzdialiť",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " jednotlivé kostenné segmenty voči sebe."
+              }
+            ],
+            [
+              {
+                "text": "Ťah môže byť vyvolaný ",
+                "bold": true
+              },
+              {
+                "text": "druhou osobou – terapeutom, tiažou inej časti tela, závažím, elektromotorom. "
+              },
+              {
+                "text": "Prístrojové trakcie a extenzie",
+                "bold": true
+              },
+              {
+                "text": " sa vykonávajú pomocou závažia, lanka, kladky, zariadenia pre fixáciu ťahom za telový segment. Do tejto skupiny patrí aj "
+              },
+              {
+                "text": "redresné polohovanie",
+                "italic": true
+              },
+              {
+                "text": " – použitie ťahu za segment v ose pohybu proximálneho kĺbu pre zväčšenie alebo udržanie rozsahu pohybu. Stála sila závažia pôsobí na páku segmentu."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p307-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image9-crop-2480-0-11045-0.jpg",
+            "alt": "Termálne Kúpele Trenčianske Teplice: Oficiálna stránka: Liečebná rehabilitácia",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p308",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa zdroja sily sú trakcie prístrojové a manuálne.",
+            "Podľa priebehu – kontinuálne alebo intermitentné."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa zdroja sily",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "sú trakcie "
+              },
+              {
+                "text": "prístrojové",
+                "italic": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "manuálne. ",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Podľa priebehu",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – ",
+                "bold": true
+              },
+              {
+                "text": "kontinuálne",
+                "italic": true
+              },
+              {
+                "text": " alebo "
+              },
+              {
+                "text": "intermitentné. ",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p310",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 6 Trakcia"
+          ]
+        },
+        {
+          "id": "p311",
+          "kind": "text",
+          "paragraphs": [
+            "Využitie – ochorenia krčnej, hrudnej, driekovej chrbtice, poruchy bedrového a ramenného kĺbu.",
+            "Indikácie – bolestivá blokáda v segmente, bolestivé synndrómy, lumboischiadický syndróm (LIS), statické preťaženie chrbtice a kĺbov, nervové útlaky.",
+            "Kontraindikácie – pozitívny trakčný test (zhoršenie problémov), sklon k ortostatickým kolapsom, neurovegetatívne dystónie, hypertenzia II. a III stupňa, neschopnosť pacienta dokonale relaxovať."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Využitie ",
+                "bold": true
+              },
+              {
+                "text": "– ochorenia krčnej, hrudnej, driekovej chrbtice, poruchy bedrového a ramenného kĺbu."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – bolestivá blokáda v segmente, bolestivé synndrómy, lumboischiadický syndróm (LIS), statické preťaženie chrbtice a kĺbov, nervové útlaky."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pozitívny trakčný test (zhoršenie problémov), sklon k ortostatickým kolapsom, neurovegetatívne dystónie, hypertenzia II. a III stupňa, neschopnosť pacienta dokonale relaxovať."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p314",
+      "title": "Základná charakteristika vybraných procedúr mechanoterapie – polohovanie",
+      "shortTitle": "Základná charakteristika vybraných procedúr mechanoterapie – polohovanie",
+      "level": 2,
+      "number": 7,
+      "blocks": [
+        {
+          "id": "p315",
+          "kind": "text",
+          "paragraphs": [
+            "Polohovanie je uloženie chorého alebo časti jeho tela do optimálnej polohy. Dôvodom je prevencia, úľava od bolesti, terapia. Do mechanoterapie patrí polohovanie terapeutické.",
+            "Rozdelenie – antalgické (úľavové), preventívne, korekčné, redresné (použitie ťahu za segment v ose pohybu proximálneho kĺbu – stála sila závažia pôsobiaca na páku segmentu).",
+            "Terapeutické polohovanie – pasívnym ťahom / tlakom na susedné pohybové segmenty sa snažíme natiahnuť mäkké štruktúry (obmedzujúce normálny rozsah pohybu v kĺbe). K polohovaniu používame špeciálne lehátko a popruhy. Dĺžka aplikácie je približne 10 – 20 minút. Prekročenie miery tolerancie – vznik, zhoršenie bolestivosti, zvýšenie svalového tonusu. Procedúru ordinuje lekár – vykonáva ju fyzioterapeut."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Polohovanie je uloženie chorého alebo časti jeho tela do optimálnej polohy. Dôvodom je prevencia, úľava od bolesti, terapia. Do mechanoterapie patrí polohovanie "
+              },
+              {
+                "text": "terapeutické.",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Rozdelenie ",
+                "bold": true
+              },
+              {
+                "text": "– antalgické (úľavové), preventívne, korekčné, redresné (použitie ťahu za segment v ose pohybu proximálneho kĺbu – stála sila závažia pôsobiaca na páku segmentu)."
+              }
+            ],
+            [
+              {
+                "text": "Terapeutické polohovanie ",
+                "bold": true
+              },
+              {
+                "text": "– pasívnym "
+              },
+              {
+                "text": "ťahom / tlakom ",
+                "bold": true
+              },
+              {
+                "text": "na susedné pohybové segmenty sa snažíme "
+              },
+              {
+                "text": "natiahnuť mäkké štruktúry ",
+                "bold": true
+              },
+              {
+                "text": "(obmedzujúce normálny rozsah pohybu v kĺbe). K polohovaniu používame špeciálne lehátko a popruhy. Dĺžka aplikácie je približne "
+              },
+              {
+                "text": "10 – 20 minút. ",
+                "bold": true
+              },
+              {
+                "text": "Prekročenie "
+              },
+              {
+                "text": "miery tolerancie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – vznik, zhoršenie bolestivosti, zvýšenie svalového tonusu. Procedúru ordinuje lekár"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– vykonáva ju fyzioterapeut."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p317-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image10.jpg",
+            "alt": "Ultrasound Warms Neck or Back Muscles for Active Physical Therapy",
+            "caption": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "p318",
+      "title": "Ultrazvuk",
+      "shortTitle": "Ultrazvuk",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p319",
+          "kind": "text",
+          "paragraphs": [
+            "Terapia ultrazvukom je liečba, ktorá využíva konverziu (premenu) elektrickej energie (vysokofrekvenčného prúdu) na energiu ultrazvuku (mechanická a tepelná)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Terapia ultrazvukom ",
+                "bold": true
+              },
+              {
+                "text": "je liečba, ktorá využíva "
+              },
+              {
+                "text": "konverziu ",
+                "bold": true
+              },
+              {
+                "text": "(premenu) "
+              },
+              {
+                "text": "elektrickej energie ",
+                "bold": true
+              },
+              {
+                "text": "(vysokofrekvenčného prúdu) "
+              },
+              {
+                "text": "na energiu ultrazvuku ",
+                "bold": true
+              },
+              {
+                "text": "(mechanická a tepelná)."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p320",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 7 Aplikácia ultrazvuku / USG prístroj"
+          ]
+        },
+        {
+          "id": "p321",
+          "kind": "text",
+          "paragraphs": [
+            "Mechanizmus účinku – miesto aplikácie: rozkmitanie všetkých atómov, molekúl až buniek = mikromasáž, súčasne sa tkanivo v kĺbe zohrieva. Prístroj generuje UZ vlny, ktoré prenikajú hlboko do tkanív. Tkanivo premení mechanickú energiu na energiu tepelnú, dochádza tak k lokálnemu zvýšeniu teploty hlboko uložených tkanív. Liečba využíva mechanické vlastnosti zvukových vĺn s vysokou frekvenciou (napr. 800 000 Hz a 2 400 000 Hz a ich mix). Účinky sa realizujú cez mikromasáž tkanív, termický efekt, hyperémiu, prevažne medzi tkanivami tuk – sval, sval – kosť."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Mechanizmus účinku",
+                "bold": true
+              },
+              {
+                "text": " – miesto aplikácie: rozkmitanie všetkých atómov, molekúl až buniek = mikromasáž, súčasne sa tkanivo v kĺbe zohrieva. Prístroj "
+              },
+              {
+                "text": "generuje UZ vlny",
+                "bold": true
+              },
+              {
+                "text": ", ktoré prenikajú hlboko do tkanív. Tkanivo "
+              },
+              {
+                "text": "premení mechanickú energiu na energiu tepelnú",
+                "bold": true
+              },
+              {
+                "text": ", dochádza tak k lokálnemu zvýšeniu teploty hlboko uložených tkanív. Liečba využíva mechanické vlastnosti zvukových vĺn s "
+              },
+              {
+                "text": "vysokou frekvenciou",
+                "bold": true
+              },
+              {
+                "text": " (napr. 800 000 Hz a 2 400 000 Hz a ich mix). "
+              },
+              {
+                "text": "Účinky",
+                "bold": true
+              },
+              {
+                "text": " sa realizujú cez mikromasáž tkanív, termický efekt, hyperémiu, prevažne "
+              },
+              {
+                "text": "medzi tkanivami ",
+                "bold": true
+              },
+              {
+                "text": "tuk – sval, sval – kosť."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p321-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image11-crop-4582-3653-11123-5783.jpg",
+            "alt": "EMS PHYSIO Primo Therasonic 460 dual frequency unit (mains only) – HCE Ghana Limited",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p322",
+          "kind": "text",
+          "paragraphs": [
+            "USG sa aplikuje sa použitím malej kovovej hlavice. Používajú sa kontaktné médiá – vodivé gély, ktoré slúžia na zlepšenie kontaktu pokožky s prístrojom a pre efektívny prenos UZ (gel, parafínový olej, voda). Terapiu aplikuje fyzioterapeut krúživými pohybmi, priamo na postihnuté miesto.",
+            "Výhody liečby – nebolestivosť, ošetrenie väčšej plochy, schopnosť prieniku do tkaniva až do hĺbky štyroch cm.",
+            "Účinky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "USG ",
+                "bold": true
+              },
+              {
+                "text": "sa aplikuje sa použitím malej "
+              },
+              {
+                "text": "kovovej hlavice.",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Používajú sa "
+              },
+              {
+                "text": "kontaktné médiá",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– vodivé gély, ktoré slúžia na zlepšenie kontaktu pokožky s prístrojom a pre efektívny prenos UZ (gel, parafínový olej, voda). Terapiu aplikuje fyzioterapeut "
+              },
+              {
+                "text": "krúživými pohybmi",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ",",
+                "italic": true
+              },
+              {
+                "text": " priamo na postihnuté miesto."
+              }
+            ],
+            [
+              {
+                "text": "Výhody liečby ",
+                "bold": true
+              },
+              {
+                "text": "– nebolestivosť, ošetrenie väčšej plochy, schopnosť prieniku do tkaniva až do hĺbky štyroch cm."
+              }
+            ],
+            [
+              {
+                "text": "Účinky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p325",
+          "kind": "text",
+          "items": [
+            "analgetický efekt,",
+            "disperzný účinok,",
+            "resorbčný,",
+            "termický,",
+            "myorelaxačný,",
+            "mikromasáž tkanív,",
+            "zlepšuje krvný obeh, metabolizmus a napätie svalstva,",
+            "zlepšuje vstrebávanie opuchov a hematómov,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p333",
+          "kind": "text",
+          "items": [
+            "urýchľuje regeneráciu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p334",
+          "kind": "text",
+          "paragraphs": [
+            "Formy aplikácie – priama a subaquálna aplikácia.",
+            "Indikácie (je potrebný lekársky predpis) – myalgia, lumbago, artrózy, artritídy, opuchy kĺbov, Bechterevova choroba, terapia poúrazových bolestí (luxácia kĺbu, tenisový lakeť), vredy predkolenia, jazvy.",
+            "Ďalšie využitie – urýchlenie hojenia zlomenín, v plastickej chirurgii (odstraňovanie tukového tkaniva), spájanie fragmentov kostí syntetickým spojivom (použitie ultrazvuku skracuje dobu tuhnutia v dôsledku lokálneho pôsobenia vyššej teploty), odstraňovanie aterosklerotických plátov v cievach, terapia nádorov prostaty, výkony na vaječníkoch.",
+            "Kontraindikácie – čerstvé krvácanie, hematómy, menštruácia (vazodilatácia), varixy, čerstvé zlomeniny, gravidita, stav po totálnej endoprotéze, kardiostimulátor, v oblasti štítnej žľazy a hlavy, aplikácia v oblasti rastových zón u detí a dorastu, v oblasti srdca a parenchymových orgánov, po operáciách chrbtice, kde miecha nie je krytá kostným obalom, nad nervami s kostnými výrastkami blízko povrchu.",
+            "Dôvodom neúspechu terapie može byť nekvalitný prístroj, ktorý neposkytuje terapeutovi informáciu o 100 % kontakte hlavice s tkanivom, nesprávna indikácia, spôsob podania alebo dávkovanie. UZ sa nesmie podávať priamo na kostené výčnelky: členky, lakeť a pod. Najlepšie výsledky sa dosahujú pri ošetrení plochy max 8x8 cm.",
+            "Použitie a výhody"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Formy aplikácie – priama",
+                "bold": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "subaquálna",
+                "bold": true
+              },
+              {
+                "text": " aplikácia."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " (je potrebný lekársky predpis) – myalgia, lumbago, artrózy, artritídy, opuchy kĺbov, Bechterevova choroba, terapia poúrazových bolestí (luxácia kĺbu, tenisový lakeť), vredy predkolenia, jazvy."
+              }
+            ],
+            [
+              {
+                "text": "Ďalšie využitie",
+                "bold": true
+              },
+              {
+                "text": " – urýchlenie hojenia zlomenín, v plastickej chirurgii (odstraňovanie tukového tkaniva), spájanie fragmentov kostí syntetickým spojivom (použitie ultrazvuku skracuje dobu tuhnutia v dôsledku lokálneho pôsobenia vyššej teploty), odstraňovanie aterosklerotických plátov v cievach, terapia nádorov prostaty, výkony na vaječníkoch."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – čerstvé krvácanie, hematómy,"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "menštruácia (vazodilatácia), varixy, čerstvé zlomeniny, gravidita, stav po totálnej endoprotéze, kardiostimulátor, v oblasti štítnej žľazy a hlavy, aplikácia v oblasti rastových zón u detí a dorastu, v oblasti srdca a parenchymových orgánov, po operáciách chrbtice, kde miecha nie je krytá kostným obalom, nad nervami s kostnými výrastkami blízko povrchu."
+              }
+            ],
+            [
+              {
+                "text": "Dôvodom neúspechu terapie može byť ",
+                "bold": true
+              },
+              {
+                "text": "nekvalitný prístroj, ktorý neposkytuje terapeutovi informáciu o 100 % kontakte hlavice s tkanivom, nesprávna indikácia, spôsob podania alebo dávkovanie. UZ sa nesmie podávať priamo na kostené výčnelky: členky, lakeť a pod. Najlepšie výsledky sa dosahujú pri ošetrení plochy max 8x8 cm."
+              }
+            ],
+            [
+              {
+                "text": "Použitie a výhody",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p340",
+          "kind": "text",
+          "items": [
+            "UZ vlny pri prechode na kožu cez ošetrujúcu hlavicu vyvolávajú vibrácie okolitého tkaniva obsahujúce kolagén,",
+            "teplo môže pomôcť pri redukcii bolesti a svalových spazmov a môže zároveň urýchliť proces liečenia,",
+            "dávka sa môže líšiť intenzitou alebo frekvenciou UZ vĺn – pri nižšej frekvencii prenikajú vlny hlbšie do tkaniva,",
+            "naopak, vyššia frekvencia sa používa na ošetrenie poranení bližšie pod povrchom kože."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p344",
+          "kind": "text",
+          "paragraphs": [
+            "Výhody USG – zvyšujú prietok krvi v ošetrovanej oblasti a tým sa zrýchľuje proces liečenia, zmierňujú opuchy, ktoré sú hlavným zdrojom bolesti, UZ terapia znižuje čas liečby istých druhov poranení mäkkého tkaniva.",
+            "Dávkovanie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Výhody USG ",
+                "bold": true
+              },
+              {
+                "text": "– zvyšujú prietok krvi v ošetrovanej oblasti a tým sa zrýchľuje proces liečenia, zmierňujú opuchy, ktoré sú hlavným zdrojom bolesti, UZ terapia znižuje čas liečby istých druhov poranení mäkkého tkaniva."
+              }
+            ],
+            [
+              {
+                "text": "Dávkovanie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p346",
+          "kind": "text",
+          "items": [
+            "čím akútnejší je chorobný proces, tým nižšia intenzita, kratší čas aplikácie a intervaly aplikácie, liečbu môžeme opakovať pri akútnych poraneniach 1-2 krát denne, pri chronickej bolesti menej častejšie,",
+            "intenzita: 0,5 – 2 W/cm2, čas aplikácie: 1 – 30 minút, terapeutická séria: 6 – 15 aplikácií (podľa štádia ochorenia)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p347-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image12-crop-0-0-0-44046.png",
+            "alt": "Obrázok z časti Ultrazvuk",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p348",
+          "kind": "text",
+          "paragraphs": [
+            "Ďalšie informácie – UZ"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ďalšie informácie – UZ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p349",
+          "kind": "text",
+          "items": [
+            "podporuje obnovenie tkaniva v postihnutej oblasti, čím urýchľuje čas potrebný na rozloženie zápalového procesu,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p349-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image13-crop-0-18855-0-18523.jpg",
+            "alt": "Gymna ultrasound therapy device Pulson 100 buy online | Sport-Tec",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p350",
+          "kind": "text",
+          "items": [
+            "môže stimulovať produkciu väčšieho množstva kolagénu mäkkého tkaniva, v šľachách, väzivách,",
+            "USG zlepšuje rozpínavosť zrelého kolagénu, a môže tak mať pozitívny vplyv na jazvy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p352-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image14-crop-1454-1114-1576-1604.png",
+            "alt": "Obrázok z časti Ultrazvuk",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p352-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image15-crop-8272-58644-18949-1061.png",
+            "alt": "Obrázok z časti Ultrazvuk",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p353",
+          "kind": "caption",
+          "paragraphs": [
+            "Tabuľka 3 Indikácia ultrazvukovej terapie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p354",
+      "title": "Podstata a význam masáže",
+      "shortTitle": "Podstata a význam masáže",
+      "level": 2,
+      "number": 9,
+      "blocks": [
+        {
+          "id": "p355",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž – massó (gr.) – stláčať, hnietiť, massein (gr.) – stláčať, mačkať, hnietiť. Pri masáži na organizmus pôsobia mechanické podnety. Patrí medzi najstaršie liečebné prostriedky, je to činnosť, pri ktorej pôsobíme rukami na povrch tela (manuálna masáž). Masáž by mala byť súčasťou komplexnej liečby. Liečebnú masáž majú vykonávať v praxi maséri podľa technických a metodických zásad."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "massó",
+                "italic": true
+              },
+              {
+                "text": " (gr.) –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "stláčať, hnietiť, "
+              },
+              {
+                "text": "massein",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(gr.) – stláčať, mačkať, hnietiť. Pri masáži na organizmus pôsobia mechanické podnety. Patrí medzi najstaršie liečebné prostriedky, je to činnosť, pri ktorej pôsobíme rukami na povrch tela (manuálna masáž). Masáž by mala byť súčasťou komplexnej liečby. Liečebnú masáž majú vykonávať v praxi maséri podľa technických a metodických zásad."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p357",
+      "title": "Druhy liečebných masáží",
+      "shortTitle": "Druhy liečebných masáží",
+      "level": 2,
+      "number": 10,
+      "blocks": [
+        {
+          "id": "p358",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa spôsobu aplikácie mechanických podnetov – masáž – manuálna, prístrojová, kombinovaná.",
+            "Podľa liečebných účinkov manuálnej masáže – masáž – klasická, reflexná a manuálna lymfodrenáž.",
+            "Podľa rozsahu aplikácie – masáž – lokálna, celková.",
+            "Klasická masáž (KM) – sústava masážnych hmatov, ktoré vykonáva masér na tele pacienta (koži, podkožných fasciách a svaloch).",
+            "Zostavy KM"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa spôsobu aplikácie mechanických podnetov",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – masáž ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "manuálna, prístrojová, kombinovaná."
+              }
+            ],
+            [
+              {
+                "text": "Podľa liečebných účinkov manuálnej masáže",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – masáž ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "klasická, reflexná a manuálna lymfodrenáž."
+              }
+            ],
+            [
+              {
+                "text": "Podľa rozsahu aplikácie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – masáž ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "lokálna, celková. "
+              }
+            ],
+            [
+              {
+                "text": "Klasická masáž (KM) ",
+                "bold": true
+              },
+              {
+                "text": "– sústava masážnych hmatov, ktoré vykonáva masér na tele pacienta (koži, podkožných fasciách a svaloch)."
+              }
+            ],
+            [
+              {
+                "text": "Zostavy KM",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p363",
+          "kind": "text",
+          "items": [
+            "brucho, hrudník, chrbát,",
+            "DK predná/zadná strana, HK,",
+            "hlava, šija a plecia, tvár,",
+            "krížová oblasť, koleno."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p367",
+          "kind": "text",
+          "paragraphs": [
+            "Reflexná masáž (RM) – manuálny liečebný zásah na povrchu tela, aplikuje sa v miestach druhotných zmien reflexne vyvolaných ochorení. Miestom zásahu nie je primárne postihnuté tkanivo alebo vnútorný orgán.",
+            "Základné techniky RM – technika – väzivová, segmentová, periostová.",
+            "Reflexná terapia – liečebné zásahy, ktoré ovplyvňujú chorobné procesy prostredníctvom nervových spojov.",
+            "Metódy reflexnej terapie – reflexná masáž, akupunktúra, akupresúra, niektoré druhy elektroterapie.",
+            "Manuálna lymfodrenáž (ML) – špeciálna hmatová technika zameraná na lymfatický systém. Hhmaty sa vykonávajú na koži a v podkoží, majú kruhový a špirálový charakter a pomalú frekvenciu. Lymfa sa transportuje do veľkých zberných ciev a ďalej do angulus venosus, kde lymfatický systém vyúsťuje do krvného riečiska.",
+            "Historický vývoj masáže – dôkazy existencie masáže v minulosti",
+            "Starovek"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reflexná masáž (RM) ",
+                "bold": true
+              },
+              {
+                "text": "– manuálny liečebný zásah"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "na povrchu tela, aplikuje sa v miestach druhotných zmien reflexne vyvolaných ochorení. Miestom zásahu "
+              },
+              {
+                "text": "nie je",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "primárne postihnuté tkanivo alebo vnútorný orgán."
+              }
+            ],
+            [
+              {
+                "text": "Základné techniky RM",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "technika ",
+                "bold": true
+              },
+              {
+                "text": "– väzivová, segmentová, periostová."
+              }
+            ],
+            [
+              {
+                "text": "Reflexná terapia ",
+                "bold": true
+              },
+              {
+                "text": "– liečebné zásahy, ktoré ovplyvňujú chorobné procesy prostredníctvom "
+              },
+              {
+                "text": "nervových spojov.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Metódy",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "reflexnej terapie",
+                "bold": true
+              },
+              {
+                "text": " – reflexná masáž, akupunktúra, akupresúra, niektoré druhy elektroterapie."
+              }
+            ],
+            [
+              {
+                "text": "Manuálna lymfodrenáž (ML) ",
+                "bold": true
+              },
+              {
+                "text": "– špeciálna hmatová technika"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "zameraná na lymfatický systém. Hhmaty sa vykonávajú na koži a v podkoží, majú kruhový a špirálový charakter a pomalú frekvenciu. "
+              },
+              {
+                "text": "Lymfa",
+                "italic": true
+              },
+              {
+                "text": " sa transportuje do veľkých zberných ciev a ďalej do angulus venosus, kde lymfatický systém vyúsťuje do krvného riečiska."
+              }
+            ],
+            [
+              {
+                "text": "Historický vývoj masáže – dôkazy existencie masáže v minulosti",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Starovek",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p374",
+          "kind": "text",
+          "items": [
+            "písomné správy z čínskeho kánonu N e i Tching Son Wen, z obdobia asi 3700 rokov pred n. l. a z Konfuciových kníh z 5. storočia pred n. l., masáž sa pokladala za liečebný prostriedok a využívala sa pri liečbe s cvičeniami,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p375",
+          "kind": "text",
+          "items": [
+            "v indických vedách sa podrobne hovorí o liečebnej telesnej výchove (LTV) a masáži (spojenie s božstvami),",
+            "Číne, Indii, Japonsku a Kórei sa masáž pokladala za súčasť dennej hygieny (využívali ju najširšie vrstvy obyvateľstva). Spájali ju s účinnkami slnka, vzduchu, vody a s druhmi telesných cvičení (najmä s dýchacími cvičeniami),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p377",
+          "kind": "text",
+          "items": [
+            "u Asýrčanov, Babylončanov, Peržanov a Egypťanov bola masáž dobre známa,",
+            "mesto Ninive – palác kráľa Sancheriba – alabastrová váza s vyobrazením masáže,",
+            "Krauseov papyrus znázorňuje výjavy z masáže egyptských vojakov,",
+            "Ebersov papyrus – najstaršou pamiatkou (cca z roku 5000 pred n. l) = zmienka o masáži,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p381",
+          "kind": "text",
+          "items": [
+            "Egypťania používali rozličné voňavé masti a oleje (prvé masážne prostriedky),",
+            "od nich prebrali masáž Židia, zaoberali sa ňou najmä kňazi – zahalili ju do rúcha náboženských obradov, plnila liečebné poslanie,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p383",
+          "kind": "text",
+          "items": [
+            "z Egypta sa rozšírila masáž do Grécka. Gréci venovali veľkú pozornosť starostlivosti o telo, masáž využívali pri telesných cvičeniach a telesnej výchove, masérsku techniku ovládali najširšie vrstvy obyvateľstva,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p384",
+          "kind": "text",
+          "items": [
+            "Rím, Galenos (131-201 n. l.) zdôrazňoval význam cvičenia a masáže pre zdravie, masáž spájali s kúpeľmi (bohatšie vrstvy), chudobnejší využívali sebamasáž, automasáž využívali rímski vojaci (veliteľov masírovali otroci)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p385",
+          "kind": "text",
+          "paragraphs": [
+            "Stredovek"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stredovek",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p386",
+          "kind": "text",
+          "items": [
+            "vplyv kresťanstva – úpadok prírodných vied, medicíny, starostlivosť o telo sa pokladala za hriešnu,",
+            "Arabi naďalej rozvíjali prírodné vedy, medicínu i celkovú starostlivosť o telo,",
+            "v knihách Avicennu sa masáž opisuje ako prostriedok starostlivosti o zdravie a telesný stav človeka."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p389",
+          "kind": "text",
+          "paragraphs": [
+            "Novovek"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Novovek",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p390",
+          "kind": "text",
+          "items": [
+            "oživenie masáže – S. Champié knihy o telesnom pohybe, pokoji a masáži,",
+            "H. Mercurialis zozbieral poznatky o masáži a pohybovej aktivite a vydal dielo De arte gymnastica,",
+            "propagátori masáže boli v 18. storočí Nemci Hoffmann a Fuller a Francúz Tissot."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p393",
+          "kind": "text",
+          "paragraphs": [
+            "Moderné obdobie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Moderné obdobie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p394",
+          "kind": "text",
+          "items": [
+            "masáže – od 19. storočia, masáž sa považuje za všeobecný zdravotný prostriedok,",
+            "Per Henri Ling autor prvej techniky masáže = založil v Štokholme v roku 1813 Ústredný ústav pre gymnastiku,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p396",
+          "kind": "text",
+          "items": [
+            "masérska škola I. Z. Zabludovského: rozvoj masáže (pôsobil v Petrohrade, neskôr v Berlíne),",
+            "rozpracoval otázky metodiky masáže a jej fyziologické účinky na organizmus,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p398",
+          "kind": "text",
+          "items": [
+            "V. Chlumský: prvá publikácia o masáži v bývalom ČSR Učebnice o masáži (Praha, 1906),",
+            "E. Cmunt – Príručka masáže lázeňských úkonú a pedikúry,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p400",
+          "kind": "text",
+          "items": [
+            "po druhej svetovej vojne = oživenie liečebnej masáže (v kúpeľoch), neskôr aj športovej masáže,",
+            "K. Žaloudek, r. 1975: učebnica pre zdravotnícke školy Masáž (určená na výučbu masérov)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p402",
+      "title": "Účinky liečebnej masáže na telo",
+      "shortTitle": "Účinky liečebnej masáže na telo",
+      "level": 2,
+      "number": 11,
+      "blocks": [
+        {
+          "id": "p403",
+          "kind": "text",
+          "paragraphs": [
+            "1. Priame – vyvolávajú fyzikálne a biochemické zmeny v tkanivách.",
+            "2. nepriame – sprostredkované nervovým a endokrinným systémom.",
+            "Priame účinky sa prejavujú zmenami"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "1. Priame ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "vyvolávajú fyzikálne a biochemické zmeny v tkanivách."
+              }
+            ],
+            [
+              {
+                "text": "2. nepriame ",
+                "bold": true
+              },
+              {
+                "text": "– sprostredkované nervovým a endokrinným systémom."
+              }
+            ],
+            [
+              {
+                "text": "Priame účinky ",
+                "bold": true
+              },
+              {
+                "text": "sa prejavujú zmenami"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p406",
+          "kind": "text",
+          "items": [
+            "zvýšenie prekrvenia, zlepšenie vstrebávania edémov, výpotkov a krvných výronov,",
+            "zrýchlenie odstraňovania látok vyvolávajúcich únavu, zlepšenie výživy,",
+            "zlepšenie toku miazgy (lymfy), zlepšenie svalovej činnosti,",
+            "zvýšenie / zníženie svalového tonusu (správnou voľbou hmatov),",
+            "rozrušenie zrastov v tkanivách (hmaty s hĺbkovým účinkom),",
+            "zvýšenie sekrécie potných žliaz, normalizácia napätia kože."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p412",
+          "kind": "text",
+          "paragraphs": [
+            "Výsledkom týchto zmien je zlepšenie činnosti tkanív, zníženie bolestivosti a zlepšenie výživy svalov (dráždením svalovo – nervových zakončení – proprioreceptorov).",
+            "Nepriame účinky sa prejavujú zmenami"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Výsledkom",
+                "bold": true
+              },
+              {
+                "text": " týchto zmien je zlepšenie činnosti tkanív, zníženie bolestivosti a zlepšenie výživy svalov (dráždením svalovo – nervových zakončení – proprioreceptorov)."
+              }
+            ],
+            [
+              {
+                "text": "Nepriame účinky",
+                "bold": true
+              },
+              {
+                "text": " sa prejavujú zmenami"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p414",
+          "kind": "text",
+          "items": [
+            "zlepšenie prietoku krvi na periférii na základe miestneho účinku,",
+            "urýchlenie toku žilovej krvi (pozit. účinok na činnosť srdca),",
+            "zvýšenie prekrvenia telových orgánov (napr. obličky – stúpa tvorba moču),",
+            "zlepšenie výmeny CO2 a O2."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p418",
+          "kind": "text",
+          "paragraphs": [
+            "Celkové účinky masáže"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Celkové účinky masáže",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p419",
+          "kind": "text",
+          "items": [
+            "dráždenie nervových zakončení a vznik biologicky aktívnych látok (amínov) v priebehu masáže,",
+            "zmena vegetatívnej rovnováhy a zrýchlenie látkovej premeny,",
+            "zmena činnosti žliaz s vnútornou sekréciou."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p422",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž má celkový upokojujúci i povzbudzujúci účinok (podlá zvolenej techniky) na telesnú výkonnosť, ovplyvňuje stav CNS, ktorý spätne pôsobí na periférne orgány a ich funkciu."
+          ]
+        }
+      ]
+    }
+  ]
+}

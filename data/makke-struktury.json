@@ -1,0 +1,880 @@
+{
+  "id": "makke-struktury",
+  "title": "Ošetrenie mäkkých štruktúr pohybového aparátu",
+  "lessons": [
+    {
+      "id": "p2989",
+      "title": "Charakteristika mäkkých štruktúr pohybového aparátu",
+      "shortTitle": "Charakteristika mäkkých štruktúr pohybového aparátu",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p2990",
+          "kind": "text",
+          "paragraphs": [
+            "Ošetrenie mäkkých štruktúr zahŕňa súbor hmatov a techník, ktoré sa využívajú na uvoľnenie mäkkých tkanív a odstránenie reflexných zmien. Aplikáciou techník na mäkkých štruktúrach ovplyvňujeme zmeny v pohyblivosti jednotlivých vrstiev tkanív proti sebe alebo ich zvýšené napätie.",
+            "Za mäkké tkanivá považujeme: kožu, podkožie, fascie, svaly a periost. Zmeny pohyblivosti nastávajú na základe neuroreflexných, viscerokutánnych, visceromotorických procesov. Pri technike využívame tzv. fenomén topenia („release“). Mäkké tkanivá, hlavne hlbšie vrstvy vo svaloch a fasciách majú veľmi úzky vzťah k pohybovej sústave, ako k anatómii, tak i k funkcii.",
+            "Zmeny mäkkých tkanív bývajú označované, ako reflexné zmeny t. j. ako sekundárne vo vzťahu k poruchám kĺbovým a svalovým. Nebýva tomu tak vždy a preto je možné povedať, že reflexné zmeny vznikajú na základe nociceptívnej aferentácie, ako pri funkčných vertebrogénnych poruchách, poruchách svalového aparátu, pri ochoreniach vnútorných orgánov alebo postihnutím niektorej štruktúry segmentu.",
+            "Reflexné zmeny",
+            "HAZ – hyperalgetická kožná zóna – oblasť kože, ktorá má pri dotyku zvýšenú citlivosť, bolestivosť, zvýšené trenie, potivosťou, začervenanie. Pacient udáva subjektívne nepríjemný pálčivý pocit alebo štipľavú bolesť. Reflexnú zmenu kože a podkožia vyšetrujeme najčastejšie kožnou riasou podľa Kiblera. Ak sú koža a podkožie reflexne zmenené, kožná riasa sa ťažko tvorí, je hrubšia, horšie sa posúva proti spodine. Pri veľkom presiaknutí sa niekedy kožná riasa nedá utvoriť, na povrchu je „reliéf pomarančovej kôry“. Hyperalgická (hyperalgetická) kožná riasa môže byť len v jednom segmente alebo je plurisegmentálna.",
+            "Svalové spazmy",
+            "Reflexné zmeny na svalovom tkanive sa prejavujú prevažne svalovým spazmom, ktorý je charakterizovaný zvýšeným napätím pokojového svalového tonusu a jeho palpačnou bolestivosťou. Svalový spazmus vedie i k spomaleniu krvného obehu, k venóznej stáze a tým i k ischemickým prejavom v svale, čo bolesť provokuje a zhoršuje. Svalový spazmus môže byť lokálny alebo môže postihovať i väčšie svalové skupiny.",
+            "Trigger point (TrP, spúšťový bod)."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Za mäkké tkanivá považujeme: kožu, podkožie, fascie, svaly a periost. Zmeny pohyblivosti nastávajú na základe neuroreflexných, viscerokutánnych, visceromotorických procesov. Pri technike využívame tzv"
+              },
+              {
+                "text": ". fenomén topenia ",
+                "bold": true
+              },
+              {
+                "text": "(„release“). Mäkké tkanivá, hlavne hlbšie vrstvy vo svaloch a fasciách majú veľmi úzky vzťah k pohybovej sústave, ako k anatómii, tak i k funkcii. "
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Reflexné zmeny",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "HAZ – hyperalgetická kožná zóna ",
+                "bold": true
+              },
+              {
+                "text": "– oblasť kože, ktorá má pri dotyku zvýšenú citlivosť, bolestivosť, zvýšené trenie, potivosťou, začervenanie. Pacient udáva subjektívne nepríjemný pálčivý pocit alebo štipľavú bolesť. Reflexnú zmenu kože a podkožia vyšetrujeme najčastejšie kožnou riasou podľa "
+              },
+              {
+                "text": "Kiblera.",
+                "italic": true
+              },
+              {
+                "text": " Ak sú koža a podkožie reflexne zmenené, kožná riasa sa ťažko tvorí, je hrubšia, horšie sa posúva proti spodine. Pri veľkom presiaknutí sa niekedy kožná riasa nedá utvoriť, na povrchu je "
+              },
+              {
+                "text": "„reliéf pomarančovej kôry“.",
+                "italic": true
+              },
+              {
+                "text": " Hyperalgická (hyperalgetická) kožná riasa môže byť len v jednom segmente alebo je plurisegmentálna."
+              }
+            ],
+            [
+              {
+                "text": "Svalové spazmy",
+                "bold": true
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Trigger point ",
+                "bold": true
+              },
+              {
+                "text": "(TrP, spúšťový bod). "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2998",
+          "kind": "text",
+          "paragraphs": [
+            "Spúšťovými bodmi sú bolestivé miesta, ktoré keď palpujeme vyvoláme nielen bolesť v mieste palpácie i bolesť, ktorá vyžaruje do okolia, niekedy do vzdialeného od miesta palpácie. Pri palpácii, pod prstami dôjde k svalovému zášklbu.",
+            "Tender point – bolestivý bod, ktorý nachádzame na začiatku a úpone šľachy (nie v svale).",
+            "Bolestivé body na okostici – najčastejšie sa vyskytujú v mieste úponov šliach a väzov v súvislosti so svalmi, v ktorých sa nachádzajú TrP. Nálezom je zmenená posunlivosť subperiostálneho tkaniva s patologickou bariérou.",
+            "Obmedzená pohyblivosť pohybového segmentu chrbtice (blokády)."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Tender point ",
+                "bold": true
+              },
+              {
+                "text": "– bolestivý bod, ktorý nachádzame na začiatku a úpone šľachy (nie v svale)."
+              }
+            ],
+            [
+              {
+                "text": "Bolestivé body na okostici ",
+                "bold": true
+              },
+              {
+                "text": "– najčastejšie sa vyskytujú v mieste úponov šliach a väzov v súvislosti so svalmi, v ktorých sa nachádzajú TrP. Nálezom je zmenená posunlivosť subperiostálneho tkaniva s patologickou bariérou."
+              }
+            ],
+            [
+              {
+                "text": "Obmedzená pohyblivosť ",
+                "bold": true
+              },
+              {
+                "text": "pohybového segmentu chrbtice (blokády)."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3002",
+      "title": "Vyšetrenie mäkkých štruktúr pohybového aparátu",
+      "shortTitle": "Vyšetrenie mäkkých štruktúr pohybového aparátu",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p3003",
+          "kind": "text",
+          "paragraphs": [
+            "Vyšetrenie mäkkých štruktúr",
+            "Fyzikálne vyšetrenie je základným postupom pri vyšetrení pacienta. Pri vyšetrení mäkkých štruktúr využívame vyšetrenie pohľadom – aspekciou a pohmatom – palpáciou.",
+            "Aspekcia – vyšetrenie pacienta pohľadom spočíva v starostlivom zhodnotení všetkých zrakom viditeľných zmien. Pre kvalitnú aspekciu je nutné vykonávať ju za správnych podmienok – vhodná poloha pre pacienta i maséra a dostatočné osvetlenie neskresľujúce farby. Pri vyšetrení kože aspekciou hodnotíme sfarbenie kože (žltá, červená...), lesk, potenie, suchosť, šupinatosť, napätie. Pri opuchoch je koža napätá a viac sa leskne. Všímane si dermografizmus, charakter kožných adnex a cievnu kresbu. Pozornosť venujeme anatomickému profilu povrchu tela, zmenám zakrivenia chrbtice, svalové atrofie, vyvýšené alebo vtiahnuté miesta a jazvy, pri ktorých pátrame aj po ich pôvode.",
+            "Palpácia – pre úspešné prevedenie palpačného vyšetrenia sú samozrejmosťou teplé a suché ruky a ostrihané nechty, pretože popri hmatovom vneme sa hodnotia aj reakcie pacienta – reakcia na studenú ruku alebo rypnutie nechtom potom môže byť chybne vyhodnotené ako bolestivá palpácia. Palpáciou hodnotíme fyziologické pomery, zmeny napätia a štrukturálne zmeny na nasledovných tkanivách: koža, podkožie, fascia, bruško svalu, šľachy, prechod svalu a šľachy, burzy, cievy, nervy, ligamentá, kostné štruktúry a kĺbové štrbiny.",
+            "Vyšetrovanie palpáciou je zložitý dej vyžadujúci dlhoročnú skúsenosť terapeuta, značné znalosti z funkčnej anatómie a priestorové videnie. Zisťujeme teplotu kože, vlhkosť, hladkosť, drsnosť, potenie, napätie, konzistenciu, zvýšenie rezistencie v jednotlivých tkanivách, turgor kože a podkožia (pri jeho znížení nachádzame mäkký opuch, pri dlhšie trvajúcom náleze sa mení v tuhý edém), adhézie, „drhnutie“, cítime vzájomnú posunlivosť tkanív proti sebe, vyhľadávame tzv. bariéry medzi jednotlivými vrstvami. Porovnávame vždy pravú a ľavú stranu. Palpáciou zisťujeme aj abnormality svalovej alebo kostnej hmoty, pulzáciu a zväčšenie lymfatických uzlín. Pri kontakte s povrchom tela rukou vyvoláme špecifickú reakciu, dochádza tak k interakcii s pacientom, ktorú využijeme diagnosticky aj terapeuticky.",
+            "Cieľom palpačnej diagnostiky je identifikovať a definovať úroveň dysfunkcie. Palpačný vnem je založený na registrácii odporu palpovaných tkanív. Každé tkanivo vykazuje špecifický odpor voči palpácii. Charakter odporu je daný elasticitou resp. tuhosťou palpovaného tkaniva. Nekontraktilné štruktúry (kosť, kapsula, ligamentá, menisky) vykazujú tuhý charakter odporu, kým kontraktilné štruktúry (koža, podkožie, sval, fascia) sú charakterizované pružným elastickým odporom.",
+            "Palpačným vyšetrením identifikujeme abnormality tkanív rôzneho druhu a pokúšame sa reprodukovať symptómy pacienta. Myofasciálne štruktúry palpujeme po vrstvách, od povrchových k hlbšie uloženým. Hodnotíme pohyblivosť kože, posun voči hlbším štruktúram v rôznych smeroch, adhézie, jazvy a dermografiu kože. Palpáciu prevádzame končekmi prstov, ktoré sú najvnímavejšie, pri palpácii väčších plôch (chrbát, stehno, rameno) používame palmárnu časť ruky a vykonávame posun rôznymi smermi, pričom vnímame voľnosť resp. obmedzenie pohyblivosti. Počas palpácie pôsobíme dvoma základnými spôsobmi:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vyšetrenie mäkkých štruktúr",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Fyzikálne vyšetrenie je základným postupom pri vyšetrení pacienta. Pri vyšetrení mäkkých štruktúr využívame vyšetrenie pohľadom – "
+              },
+              {
+                "text": "aspekciou ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "a pohmatom – "
+              },
+              {
+                "text": "palpáciou",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Aspekcia ",
+                "bold": true
+              },
+              {
+                "text": "– vyšetrenie pacienta pohľadom spočíva v starostlivom zhodnotení všetkých zrakom viditeľných zmien. Pre kvalitnú aspekciu je nutné vykonávať ju za správnych podmienok – vhodná poloha pre pacienta i maséra a dostatočné osvetlenie neskresľujúce farby. Pri vyšetrení kože aspekciou hodnotíme sfarbenie kože (žltá, červená...), lesk, potenie, suchosť, šupinatosť, napätie. Pri opuchoch je koža napätá a viac sa leskne. Všímane si dermografizmus, charakter kožných adnex a cievnu kresbu. Pozornosť venujeme anatomickému profilu povrchu tela, zmenám zakrivenia chrbtice, svalové atrofie, vyvýšené alebo vtiahnuté miesta a jazvy, pri ktorých pátrame aj po ich pôvode."
+              }
+            ],
+            [
+              {
+                "text": "Palpácia ",
+                "bold": true
+              },
+              {
+                "text": "– pre úspešné prevedenie palpačného vyšetrenia sú samozrejmosťou teplé a suché ruky a ostrihané nechty, pretože popri hmatovom vneme sa hodnotia aj reakcie pacienta – reakcia na studenú ruku alebo rypnutie nechtom potom môže byť chybne vyhodnotené ako bolestivá palpácia. Palpáciou hodnotíme fyziologické pomery, zmeny napätia a štrukturálne zmeny na nasledovných tkanivách: koža, podkožie, fascia, bruško svalu, šľachy, prechod svalu a šľachy, burzy, cievy, nervy, ligamentá, kostné štruktúry a kĺbové štrbiny."
+              }
+            ],
+            [],
+            [
+              {
+                "text": "Cieľom",
+                "bold": true
+              },
+              {
+                "text": " palpačnej diagnostiky je identifikovať a definovať úroveň dysfunkcie. Palpačný vnem je založený na registrácii odporu palpovaných tkanív. Každé tkanivo vykazuje špecifický odpor voči palpácii. Charakter odporu je daný elasticitou resp. tuhosťou palpovaného tkaniva. Nekontraktilné štruktúry (kosť, kapsula, ligamentá, menisky) vykazujú tuhý charakter odporu, kým kontraktilné štruktúry (koža, podkožie, sval, fascia) sú charakterizované pružným elastickým odporom. "
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p3010",
+          "kind": "text",
+          "items": [
+            "kompresiou – aplikujeme ju v kolmejších smeroch voči palpovanému povrchu,",
+            "posunom – aplikujeme ho paralelne resp. šikmo s palpovaným povrchom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3012",
+      "title": "Aplikačná technika ošetrenia mäkkých štruktúr pohybového aparátu. Zostavy a miesta aplikácie pri ošetrení mäkkých štruktúr pohybového aparátu",
+      "shortTitle": "Aplikačná technika ošetrenia mäkkých štruktúr pohybového aparátu. Zostavy a miesta aplikácie pri ošetrení mäkkých štruktúr pohybového aparátu",
+      "level": 2,
+      "number": 3,
+      "blocks": []
+    },
+    {
+      "id": "p3013",
+      "title": "Diagnostika a terapia kože",
+      "shortTitle": "Diagnostika a terapia kože",
+      "level": 4,
+      "number": 4,
+      "parentId": "p3012",
+      "blocks": [
+        {
+          "id": "p3014",
+          "kind": "text",
+          "paragraphs": [
+            "Na povrchových vrstvách kože vyšetrujeme HAZ metódou kožného trenia (skin drag). Pre diagnostiku kožného povrchu používame jemné kožné trenie, tam kde narazíme na bariéru (odpor, poprípade, kde je koža vlhšia), minimálnou silou po krátkej latencií počkáme na uvoľnenie (fenomén topenia). Takto pokračujeme do rôznych smerov a zmenením tlaku a sklonu ruky aj do hlbších vrstiev (podkožie, fascia).",
+            "Vyšetrenie HAZ paravertebrálne (skin drag) – pacient leží na bruchu, my stojíme vedľa lôžka, bruškami prstov oboch rúk prechádzame paravertebrálne smerom kaudálnym a zisťujeme na koži odpor. V mieste HAZ cítime odpor na koži a akoby brzdenie plynulého pohybu. Na takomto mieste potom vyšetrujeme posunlivosť kože ako i hlbších mäkkých štruktúr (zvýšením intenzity tlaku) do rôznych smerov. Prsty a dlane oboch rúk potom prikladáme v mieste zistenej patologickej bariéry, ťahom v protismere (alebo rovnakým smerom) urobíme predpätie a vyčkáme niekoľko sekúnd až pocítime jemné postupné uvoľnenie. Postupne uvoľňujeme aj hlbšie vrstvy v mieste HAZ.",
+            "Vyšetrenie pretiahnuteľnosti, pružnosti kože – v mieste HAZ sa nachádza menšia pretiahnuteľnosť.",
+            "Pretiahnutie kože – ruky položíme tak, že palce, ktoré sú pokiaľ možno paralelne, vymedzujú vyšetrovanú (ošetrovanú) oblasť, ostatné prsty a dlane sú tiež v kontakte s pokožkou. Mierne zvýšime tlak dlaní a viac palcov tak, aby sme zabránili kĺzaniu rúk po koži. Ťahom rúk od seba minimálnou silou preťahujeme ohraničenú oblasť kože, po dosiahnutí predpätia (prvý zvýšený odpor tkaniva) sa ruky zastavia a potom rýchlo a zľahka vyššou silou zapružíme v rovnakom smere ako pri pretiahnutí kože do predpätia. Fyziologickú bariéru vnímame ako elasticky pružnú. HAZ je charakterizovaná vyšším odporom, ktorý koža kladie proti pretiahnutiu. Koža je mäkké tkanivo, takže nikdy nemôžeme nájsť doslovne tvrdú bariéru, ale posudzujeme mieru elasticity. Pre správne prevedenie techniky, je nutné (tam kde je to možné) vyšetriť symetricky oblasť na opačnej strane. Menšiu oblasť kože vyšetrujeme pretiahnutím iba pomocou prstov.",
+            "Terapia – pretiahnutie kože – kožný okrsok možno uchopiť podľa jeho veľkosti medzi prsty, špičkami prstov alebo i medzi ulnárnou hranou prekrížených dlaní. Technika je zhodná ako u vyšetrenia, ale po dosiahnutí prvej bariéry, toto predpätie len držíme a čakáme na tzv. fenomén topenia, kedy môžeme vnímať zväčšovanie elasticity kože (ruky sa nepatrne od seba vzďaľujú). Nezvyšujeme silu ťahu! Čas terapie je daný dobou kedy zmienený fenomén cítime, obvykle sa jedná o dobu do 60 sekúnd. Po terapii by sme mali vykonať kontrolné vyšetrenie, ktorým si overíme zmenu elasticity. Tieto postupy platia i pre ostatné techniky mäkkých tkanív."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Na povrchových vrstvách kože vyšetrujeme HAZ metódou "
+              },
+              {
+                "text": "kožného trenia ",
+                "bold": true
+              },
+              {
+                "text": "(skin drag). Pre diagnostiku kožného povrchu používame jemné kožné trenie, tam kde narazíme na bariéru (odpor, poprípade, kde je koža vlhšia), minimálnou silou po krátkej latencií počkáme na uvoľnenie (fenomén topenia). Takto pokračujeme do rôznych smerov a zmenením tlaku a sklonu ruky aj do hlbších vrstiev (podkožie, fascia)."
+              }
+            ],
+            [
+              {
+                "text": "Vyšetrenie HAZ paravertebrálne ",
+                "bold": true
+              },
+              {
+                "text": "(skin drag) – pacient leží na bruchu, my stojíme vedľa lôžka, bruškami prstov oboch rúk prechádzame paravertebrálne smerom kaudálnym a zisťujeme na koži odpor. V mieste HAZ cítime odpor na koži a akoby brzdenie plynulého pohybu. Na takomto mieste potom vyšetrujeme posunlivosť kože ako i hlbších mäkkých štruktúr (zvýšením intenzity tlaku) do rôznych smerov. Prsty a dlane oboch rúk potom prikladáme v mieste zistenej patologickej bariéry, ťahom v protismere (alebo rovnakým smerom) urobíme predpätie a vyčkáme niekoľko sekúnd až pocítime jemné postupné uvoľnenie. Postupne uvoľňujeme aj hlbšie vrstvy v mieste HAZ."
+              }
+            ],
+            [
+              {
+                "text": "Vyšetrenie pretiahnuteľnosti, pružnosti kože ",
+                "bold": true
+              },
+              {
+                "text": "– v mieste HAZ sa nachádza menšia pretiahnuteľnosť."
+              }
+            ],
+            [
+              {
+                "text": "Pretiahnutie kože ",
+                "bold": true
+              },
+              {
+                "text": "– ruky položíme tak, že palce, ktoré sú pokiaľ možno paralelne, vymedzujú vyšetrovanú (ošetrovanú) oblasť, ostatné prsty a dlane sú tiež v kontakte s pokožkou. Mierne zvýšime tlak dlaní a viac palcov tak, aby sme zabránili kĺzaniu rúk po koži. Ťahom rúk od seba minimálnou silou preťahujeme ohraničenú oblasť kože, po dosiahnutí predpätia (prvý zvýšený odpor tkaniva) sa ruky zastavia a potom rýchlo a zľahka vyššou silou zapružíme v rovnakom smere ako pri pretiahnutí kože do predpätia. Fyziologickú bariéru vnímame ako elasticky pružnú. HAZ je charakterizovaná vyšším odporom, ktorý koža kladie proti pretiahnutiu. Koža je mäkké tkanivo, takže nikdy nemôžeme nájsť doslovne tvrdú bariéru, ale posudzujeme mieru elasticity. Pre správne prevedenie techniky, je nutné (tam kde je to možné) vyšetriť symetricky oblasť na opačnej strane. Menšiu oblasť kože vyšetrujeme pretiahnutím iba pomocou prstov."
+              }
+            ],
+            [
+              {
+                "text": "Terapia – pretiahnutie kože ",
+                "bold": true
+              },
+              {
+                "text": "– kožný okrsok možno uchopiť podľa jeho veľkosti medzi prsty, špičkami prstov alebo i medzi ulnárnou hranou prekrížených dlaní. Technika je zhodná ako u vyšetrenia, ale po dosiahnutí prvej bariéry, toto predpätie len držíme a čakáme na tzv. fenomén topenia, kedy môžeme vnímať zväčšovanie elasticity kože (ruky sa nepatrne od seba vzďaľujú). Nezvyšujeme silu ťahu! Čas terapie je daný dobou kedy zmienený fenomén cítime, obvykle sa jedná o dobu do 60 sekúnd. Po terapii by sme mali vykonať kontrolné vyšetrenie, ktorým si overíme zmenu elasticity. Tieto postupy platia i pre ostatné techniky mäkkých tkanív."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3019",
+      "title": "Diagnostika a terapia podkožia",
+      "shortTitle": "Diagnostika a terapia podkožia",
+      "level": 4,
+      "number": 5,
+      "parentId": "p3012",
+      "blocks": [
+        {
+          "id": "p3020",
+          "kind": "text",
+          "paragraphs": [
+            "Pre vyšetrenie a terapiu podkožia využívame tiež hmaty ako pri koži (pôsobíme však väčším tlakom). Pri vyšetrení podkožných tkanív používame:"
+          ]
+        },
+        {
+          "id": "p3021",
+          "kind": "text",
+          "items": [
+            "Hmat podľa Leubeovej – Dickeovej – vykonávame v oblasti paravertebrálneho svalstva. Začína sa v oblasti L5 a končí v oblasti C7. Na pravej strane PV svalstva robíme hmat bruškami 3. a 4. prsta pravej ruky, ktoré smerujú do strany, pričom ukazovák je mierne abdukovaný a prechádza ponad chrbticu. Na ľavej strane pracujeme bruškami 2. a 3. prsta pravej ruky, 4 prst je mierne abdukovaný a prechádza ponad chrbticu. Cieľom hmatu je posúvať kožnú riasu kraniálnym smerom. V mieste reflexnej zmeny sa nedá ďalej posúvať, prsty sa zastavia a riasa rozpadne do mnohých plochých vrások. Prstami cítime odpor tkaniva. Pacient má pocit pichania až rezania, pálenia a bolesti rôznej intenzity. V mieste reflexnej zmeny zotrváme, kým sa neuvoľní podkožie od spodiny. Ak sa uvoľní, opäť posúvame riasu kože nahor a keď sa neuvoľní, cez zmenu zmiernime tlak s posunom a až tak pokračujeme nahor.",
+            "Kiblerova riasa – hmat robíme bruškami obidvoch palcov a bruškami 2. a 3. prsta, resp. 2. – 5. prsta v oblasti PV. Priložením brušiek obidvoch palcov v úrovni driekovej chrbtice (L5) a tlakom na kožu vytvoríme kožnú riasu a ostatné prsty nahŕňajú riasu na palce. Tým sa riasa prehmatáva a vyhľadávajú sa zatvrdnuté miesta rôznej veľkosti. Hmat vykonávame najprv na obidvoch stranách paravertebrálneho svalstva kraniálnym smerom a potom od chrbtice laterálne a smerom k chrbtici mediálne. V mieste reflexnej zmeny sa riasa nedá ďalej posúvať, prstami cítime odpor tkaniva, dochádza k zdvojeniu riasy. Pri terapii postupujeme obdobným spôsobom ako pri predchádzajúcom hmate.",
+            "Pretiahnutie podkožnej riasy („štipcový hmat“) – riasu získame uchopením tkaniva medzi palcom a ukazovákom oboch rúk, a to tak, že riasu nestláčame, ale preťahujeme. Ťahom o veľmi malej sile dosahujeme predpätie a po krátkej latencii dochádza k fenoménu uvoľnenia a tým i normálnej bariéry.",
+            "Pretiahnutie podkožnej riasy (palcami, prstami). Pri terapii ošetrujeme miesta zvýšenej rezistencie tak, že utvoríme medzi svojimi prstami kožnú riasu v tvare podkovy „C“ nebo v tvare „S“ a po dosiahnutí bariéry čakáme na fenomén topenia. Dôležité je riasu preťahovať minimálnou silou až do dosiahnutia bariéry.",
+            "Pôsobenie tlakom – pokiaľ nie je možné utvárať riasu, osvedčuje sa iba tlak (presúra) – veľmi jemný, len do dosiahnutia bariéry, t.j. keď zisťujeme prvý jemný tkanivový odpor. Po krátkej latencii cítime, ako sa prst vnára do tkaniva až po dosiahnutie normálnej bariéry.",
+            "Pôsobenie tlakom (presúra)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3028",
+      "title": "Diagnostika a terapia svalov",
+      "shortTitle": "Diagnostika a terapia svalov",
+      "level": 4,
+      "number": 6,
+      "parentId": "p3012",
+      "blocks": [
+        {
+          "id": "p3029",
+          "kind": "text",
+          "paragraphs": [
+            "Zmeny vo svaloch vyhľadávame väčším tlakom ako na koži a v podkoží. Na povrch tela položíme dlaň ruky s flektovanými prstami a do svalov prenikáme pozvoľným tlakom. Predchádzame tak podráždeniu a obrannému napínaniu svalov. Na miestach reflexných zmien môže mať sval zvýšené napätie, ktoré hmatáme ako jeho odpor oproti prstom. Vo svalstve často nachádzame menšie, či väčšie zatvrdnuté miesta (myogelózy, TrP)."
+          ]
+        },
+        {
+          "id": "p3030",
+          "kind": "text",
+          "items": [
+            "Pretiahnutie riasy vo svalstve – technika je rovnaká ako u podkožnej riasy. Táto technika je obzvlášť účinná u skrátených povrchových svalov, ktoré možno riasiť. Ide napr. o m. trapezius, m. pectoralis – riasime medzi prstami, ak ide o ischiokrurálne svaly alebo adduktory, riasime medzi dlaňami. Technika pretiahnutie riasy na paravertebrálnych svaloch.",
+            "Pôsobenie tlakom – technika opísaná pri podkožnej riase. Veľmi dobre pôsobí na relaxáciu povrchovo uložených svalov, osvedčuje sa na vzpriamovačoch trupu, m. gluteus maximus. Dobre sa tiež uplatňuje jemné stlačenie medzi palcom a ukazovákom ako u m. trapezius a kývačov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3032",
+          "kind": "text",
+          "paragraphs": [
+            "Ďalšie varianty ošetrenia svalov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ďalšie varianty ošetrenia svalov",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3033",
+          "kind": "text",
+          "items": [
+            "Vytretie trapézového svalu smerom mediokraniálnym",
+            "Vytretie trapézového svalu smerom laterálnym",
+            "Vytretie trapézového svalu „esíčkami“",
+            "Vyšetrenie spúšťových bodov (TrP) vo svaloch"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3037",
+          "kind": "text",
+          "paragraphs": [
+            "Terapia TrP",
+            "Používame presúru (bodový tlak). Príslušný TrP pritlačíme prstom, dlaňou, pôsobíme kolmo na ošetrovanú oblasť po dobu 30 sekúnd, niekedy aj niekoľkých minút, kým nedôjde k postupnému uvoľneniu (fenomén topenia). Postup sa môže párkrát po sebe zopakovať. Ošetrovanie spúšťových bodov býva bolestivé, no postupne dôjde k úľave, bolesti sa zmenšujú. Po ukončení terapie je dôležité sval jemne natiahnuť a aplikovať teplo. Bruškami prstov jemne vnikáme do svalu až cítime odpor tkaniva (sme pred bariérou), po krátkej chvíli cítime ako sa tkanivo akoby roztápalo, náš prst vniká akoby do hlbších štruktúr. Pacient pri terapii nesmie pociťovať bolesť. Keď máme pocit, že nám chýba odpor vyvinieme väčší tlak.",
+            "Hlboké fascie – vyšetrenie a liečba",
+            "Základná vlastnosť, ktorú u fascií vyšetrujeme je posunlivosť jednotlivých vrstiev tkanív proti sebe. Dlaňami a prstami (alebo len prstami) vytvoríme tlak na vyšetrovanú oblasť (čím hlbšie štruktúry chceme vyšetriť, tým väčší tlak použijeme) a posúvame tkanivá po povrchu tela. Pohybujeme rukou do predpätia, potom zapružíme. Pri terapii držíme v predpätí, čakáme na fenomén uvoľnenia. Takto normalizujeme posunlivosť a pretiahnuteľnosť hlbokých fascií. Porucha posunlivosti v oblasti hlbokých fascií býva charakteristická najmä v chronickom štádiu ochorení."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Terapia TrP",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Používame "
+              },
+              {
+                "text": "presúru ",
+                "bold": true
+              },
+              {
+                "text": "(bodový tlak). Príslušný TrP pritlačíme prstom, dlaňou, pôsobíme kolmo na ošetrovanú oblasť po dobu 30 sekúnd, niekedy aj niekoľkých minút, kým nedôjde k postupnému uvoľneniu (fenomén topenia). Postup sa môže párkrát po sebe zopakovať. Ošetrovanie spúšťových bodov býva bolestivé, no postupne dôjde k úľave, bolesti sa zmenšujú. Po ukončení terapie je dôležité sval jemne natiahnuť a aplikovať teplo. Bruškami prstov jemne vnikáme do svalu až cítime odpor tkaniva (sme pred bariérou), po krátkej chvíli cítime ako sa tkanivo akoby roztápalo, náš prst vniká akoby do hlbších štruktúr. Pacient pri terapii nesmie pociťovať bolesť. Keď máme pocit, že nám chýba odpor vyvinieme väčší tlak."
+              }
+            ],
+            [
+              {
+                "text": "Hlboké fascie – vyšetrenie a liečba",
+                "bold": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p3041",
+          "kind": "text",
+          "items": [
+            "Uvoľnenie fascie v oblasti hornej hrudnej chrbtice – dlaňami pôsobíme smerom kaudálnym.",
+            "Uvoľnenie fascie v oblasti strednej hrudnej chrbtice – priložené dlane pôsobia v protismere – kraniokaudálne.",
+            "Uvoľňovanie lumbodorzálnej fascie – posun (pretiahnutie) fascií v lumbosakrálnej oblasti smerom kaudálnym – pacient leží na bruchu s hlavou otočenou k nám, s hornou končatinou maximálne vzpaženou a natiahnutými prstami. Chodidlo rovnostrannej nohy sa opiera o koniec stola tak, že tlačí chrbtom nohy do dorzálnej flexie. Jednou rukou fixujeme mäkké tkanivá vo výške lopatky, druhou vyvíjame ľahký tlak na sedacie svaly kaudálnym smerom do predpätia. Vyzveme pacienta, aby pomaly vydychoval, behom výdychu sa odpor zväčšuje. Nasleduje pomalý hlboký nádych, za ktorého dochádza k uvoľneniu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3045",
+          "kind": "text",
+          "paragraphs": [
+            "Manéver opakujeme 2 – 3 krát. Pri nedostatočnej relaxácii sa osvedčuje, keď chorý zakašle. Po liečbe sa presvedčíme, či sme dosiahli symetrického nálezu na oboch stranách. Spravidla pozorujeme, že koža pod našou dlaňou ľahko sčervenie."
+          ]
+        },
+        {
+          "id": "p3046",
+          "kind": "text",
+          "items": [
+            "Posun (pretiahnutie) fascií na chrbte smerom kraniálnym – pacient zaujíma rovnakú polohu ako pri predchádzajúcej technike. Jednou rukou však fixujeme mäkké časti v bedrovej krajine a dlaňou druhej ruky vyvíjame tlak v oblasti lopatky kraniálnym smerom. Pacienta vyzveme, aby sa pomaly nadychoval. Počas nádychu sa odpor zvyšuje, po zadržaní dychu vydychuje a počas výdychu tu dochádza k fenoménu uvoľnenia.",
+            "Uvoľňovanie fascie v oblasti krčnej chrbtice – pacient leží na bruchu a čelo má opreté. Stojíme vedľa pacienta, obe ruky priložíme na oblasť krčnej chrbtice a smerom dorzálnym urobíme predpätie (štipec), potom po krátkej latencii dochádza k uvoľneniu.",
+            "Uvoľňovanie fascie v oblasti krčnej chrbtice – riasou.",
+            "Uvoľňovanie fascie v oblasti CTH prechodu v sede – obidve ruky prikladáme na horný trapéz a v protismere urobíme predpätie, po krátkej latencií dochádza k spontánnemu uvoľneniu.",
+            "Rotačná technika liečenia fascií v cervikálnej oblasti – vyšetrujeme pomocou otáčavého pohybu našej ruky okolo osy pacientovho krku. Stojíme za ním, jednou rukou obopneme šiju a rotačným pohybom proti palcu a potom proti prstom dosahujeme predpätie a zisťujeme rozsah pohybu i odpory. Patologickú bariéru normalizujeme obvyklým spôsobom. Voľnou rukou mu fixujeme hlavu. Pre presnejšiu lokalizáciu výšky patologickej bariéry je výhodné vyšetrovať proti palcu, no ak chceme mobilizovať čo najširší úsek, je výhodnejšie postupovať proti prstom (striedať ruky). Patologická bariéra mäkkých častí na krku býva nezriedka v chronickom štádiu vlastnou príčinou obmedzenej pohyblivosti krčnej chrbtice!",
+            "Uvoľňovanie fascie laterálnej strany hrudníka – pacient sedí na posteli a urobí úklon so vzpaženou hornou končatinou. Keď chceme uvoľniť fasciu v oblasti laterálnej strany hrudníka, upravíme si jeho polohu tak, aby sme dlaňou priloženou na laterálnej strane hrudníka pôsobili smerom kraniálnym, druhou rukou si zafixujeme cez extendovaný lakeť panvu, urobíme úklon trupom pacienta a potom ho vyzveme, aby prehĺbene dýchal. Dlaň položená na hrudníku pôsobí stále kraniálnym smerom.",
+            "Pretiahnutie fascií okolo hrudníka – v ľahu na chrbte uvoľňujeme hlavne pohyblivosť mäkkých tkanív okolo hrudníka a to najčastejšie smerom latero – mediálnym, kde zisťujeme zvýšené odpory. V smere v ktorom sme zistili zvýšený odpor, dosahujeme predpätie počas nádychu a uvoľnenie počas pomalého výdychu. Je zvlášť dôležitá u bolestí v hornej časti hrudníka a hodí sa výborne pre autoterapiu.",
+            "Fascie skalpu – galea aponeurotica (skalp) – nezriedka býva príčinou bolestí hlavy, závratov v súvislosti s CCS, mandibulo – kraniálnym syndrómom. Pacient sedí na stoličke, terapeut stojí vedľa pacienta a jednou rukou fixuje jeho hlavu. Druhou rukou sa končekmi prstov dostane skrze vlasy na kožu a vyšetruje posun skalpu proti lebke. Začína na prechode šije a vlasatej časti hlavy a postupuje po celej hlave. Terapia sa prevádza obdobným spôsobom, čakaním v predpätí na fenomén uvoľnenia. Alternatívnou technikou je v mieste poruchy uchopenie vlasov až u korienkov a zovretie ruky v päsť (tým dôjde k miernemu odtiahnutiu kože). Ťah za vlasy smeruje v smere bariéry. Terapia: technika čakanie v predpätí. Chybou je, ak prsty terapeuta kĺžu po vlasoch, terapeut ťahá pacienta bolestivo za vlasy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3054",
+      "title": "Ošetrenie jaziev",
+      "shortTitle": "Ošetrenie jaziev",
+      "level": 4,
+      "number": 7,
+      "parentId": "p3012",
+      "blocks": [
+        {
+          "id": "p3055",
+          "kind": "text",
+          "paragraphs": [
+            "I. štádium – jazva so stehmi (prípadne len časť stehov), so zápalovým prejavom, s opuchom, hematómom → negat. termoterapiu (nie na obnaženú časť, ale cez látku), polohovanie, lymfodrenážny tejp,",
+            "II. štádium – jazva so stehmi (prípadne len časť stehov), bez zápalových prejavov, bez opuchu → biolampa, jemná masáž (bruškami prstov a palcom/palcami) smerom k jazve,",
+            "III. štádium – jazva bez stehov (jazva je zrastená) → masáž cez jazvu (bruškami prstov a palcom), riasu i cez jazvu („C“, „S“) na uvolnenie kože a podkožia,",
+            "IV. štádium – jazva staršia (1rok a viac) → intenzívna masáž cez jazvu (bruškami prstov a palcom), riasu i cez jazvu („C“, „S“), vhodná aplikácia všetkých procedúr.",
+            "Stav klienta je nutné individuálne posúdiť a podľa toho aplikovať vhodné procedúry (nie paušálne všetko)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "I. štádium ",
+                "bold": true
+              },
+              {
+                "text": "– jazva so stehmi (prípadne len časť stehov), so zápalovým prejavom, s opuchom, hematómom → negat. termoterapiu (nie na obnaženú časť, ale cez látku), polohovanie, lymfodrenážny tejp,"
+              }
+            ],
+            [
+              {
+                "text": "II. štádium ",
+                "bold": true
+              },
+              {
+                "text": "– jazva so stehmi (prípadne len časť stehov), bez zápalových prejavov, bez opuchu → biolampa, jemná masáž (bruškami prstov a palcom/palcami) smerom "
+              },
+              {
+                "text": "k jazve,",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "III. štádium",
+                "bold": true
+              },
+              {
+                "text": " – jazva bez stehov (jazva je zrastená) "
+              },
+              {
+                "text": "→ ",
+                "italic": true
+              },
+              {
+                "text": "masáž cez jazvu (bruškami prstov a palcom), riasu i cez jazvu („C“, „S“) na uvolnenie kože a podkožia,"
+              }
+            ],
+            [
+              {
+                "text": "IV. štádium ",
+                "bold": true
+              },
+              {
+                "text": "– jazva staršia (1rok a viac) "
+              },
+              {
+                "text": "→ ",
+                "italic": true
+              },
+              {
+                "text": "intenzívna masáž cez jazvu (bruškami prstov a palcom), riasu i cez jazvu („C“, „S“), vhodná aplikácia všetkých procedúr."
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p3060",
+          "kind": "text",
+          "items": [
+            "pri opuchu: Priessnitzove zábaly (pozor na jazvu, aby nedošlo k mokvaniu jazvy),",
+            "pri opuchu, hematóme, na urýchlenie hojenia jazvy: biolampa (niekedy sa v akútnom štádiu neodporúča)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3062",
+      "title": "Základné hmaty pri ošetrení mäkkých štruktúr pohybového aparátu",
+      "shortTitle": "Základné hmaty pri ošetrení mäkkých štruktúr pohybového aparátu",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p3063",
+          "kind": "text",
+          "paragraphs": [
+            "Vyšetrenie bariéry (tkanivového odporu).",
+            "Anatomická bariéra je daná anatomickými štruktúrami (nepracujeme s ňou).",
+            "Fyziologická bariéra je miesto prvého odporu, ktorý cítime pri vyšetrení, je možné dopruženie. Odpor medzi tkanivami je elastický, postupný.",
+            "Patologická bariéra je miesto prvého odporu, ktorý nemôžeme dopružiť. Odpor je náhly a ostrý.",
+            "Fenomén bariéry – mäkké tkanivá a kĺby vykazujú pri dysfunkcii určitej časti pohybového aparátu tendenciu k zníženiu svojej mobility. Pred dosiahnutím anatomickej bariéry začne pri použití veľmi malého tlaku klásť vyšetrované tkanivo prvý malý odpor (funkčná bariéra). Vyšetrenie ďalej spočíva v miernom zvýšení tlaku v bariére a pokiaľ tieto bariéry ďalej pružia, jedná sa o fyziologický stav. Pokiaľ však v mieste bariéry tkanivo nepruží, jedná sa o patologickú bariéru predstavujúcu poruchu v danom segmente.",
+            "Fenomén topenia (release fenomén) - fenomén topenia znamená postupné uvoľnenie bariéry a jej praktický rozpad. Je to dosiahnuté ľahkým tlakovým pôsobením (predpätím) v mieste bariéry a vyčkaním na jej uvoľnenie. Pri vyšetrení dosahujeme tzv. predpätie = prvý odpor, ktorý nám tkanivo kladie pri vyšetrení"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vyšetrenie bariéry ",
+                "bold": true
+              },
+              {
+                "text": "(tkanivového odporu)."
+              }
+            ],
+            [
+              {
+                "text": "Anatomická bariéra ",
+                "bold": true
+              },
+              {
+                "text": "je daná anatomickými štruktúrami (nepracujeme s ňou)."
+              }
+            ],
+            [
+              {
+                "text": "Fyziologická bariéra ",
+                "bold": true
+              },
+              {
+                "text": "je miesto prvého odporu, ktorý cítime pri vyšetrení, je možné dopruženie. Odpor medzi tkanivami je elastický, postupný."
+              }
+            ],
+            [
+              {
+                "text": "Patologická bariéra ",
+                "bold": true
+              },
+              {
+                "text": "je miesto prvého odporu, ktorý nemôžeme dopružiť. Odpor je náhly a ostrý."
+              }
+            ],
+            [
+              {
+                "text": "Fenomén bariéry ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– mäkké tkanivá a kĺby vykazujú pri dysfunkcii určitej časti pohybového aparátu tendenciu k zníženiu svojej mobility. Pred dosiahnutím anatomickej bariéry začne pri použití veľmi malého tlaku klásť vyšetrované tkanivo prvý malý odpor (funkčná bariéra). Vyšetrenie ďalej spočíva v miernom zvýšení tlaku v bariére a pokiaľ tieto bariéry ďalej pružia, jedná sa o fyziologický stav. Pokiaľ však v mieste bariéry tkanivo nepruží, jedná sa o patologickú bariéru predstavujúcu poruchu v danom segmente."
+              }
+            ],
+            [
+              {
+                "text": "Fenomén topenia (release fenomén) ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "- fenomén topenia znamená postupné uvoľnenie bariéry a jej praktický rozpad. Je to dosiahnuté ľahkým tlakovým pôsobením (predpätím) v mieste bariéry a vyčkaním na jej uvoľnenie. Pri vyšetrení dosahujeme tzv. "
+              },
+              {
+                "text": "predpätie ",
+                "bold": true
+              },
+              {
+                "text": "= prvý odpor, ktorý nám tkanivo kladie pri vyšetrení"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3070",
+          "kind": "text",
+          "items": [
+            "v predpätí vykonáme dopruženie vo vyšetrovanom smere,",
+            "pokiaľ dopruženie chýba, pôsobíme v danom smere a čakáme na fenomén topenia,",
+            "k fenoménu topenia dochádza po dosiahnutí fyziologickej bariéry, neprerušujeme ho, pokiaľ stále cítime, že tkanivo sa „topí“ (mäkne)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3073",
+      "title": "Indikácie a kontraindikácie ošetrenia mäkkých štruktúr pohybového aparátu",
+      "shortTitle": "Indikácie a kontraindikácie ošetrenia mäkkých štruktúr pohybového aparátu",
+      "level": 2,
+      "number": 9,
+      "blocks": [
+        {
+          "id": "p3074",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3075",
+          "kind": "text",
+          "items": [
+            "svalové, úponové bolesti, alebo ako predpríprava pred ďalšími úkonmi,",
+            "v starostlivosti o preťažené svaly alebo športové zranenia,",
+            "pre zníženie napätia vo svaloch a tkanivách,",
+            "pre rýchlejšie hojenie, zrýchlenie krvného obehu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3079",
+          "kind": "text",
+          "paragraphs": [
+            "Kontraindikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kontraindikácie ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3080",
+          "kind": "text",
+          "items": [
+            "horúčkové stavy, infekčné ochorenia, zápalové ochorenia,",
+            "onkologické ochorenia.",
+            "narušená celistvosť kože,",
+            "krvácavé ochorenia,",
+            "tehotenstvo (relatívna KI) závisí od segmentu a dĺžky tehotenstva,",
+            "bolesti chrbta v akútnej fáze,",
+            "stavy po zlomeninách, vyvrtnutiach."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

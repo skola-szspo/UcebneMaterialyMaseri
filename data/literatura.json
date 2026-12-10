@@ -1,0 +1,184 @@
+{
+  "id": "literatura",
+  "title": "Literatúra",
+  "lessons": [
+    {
+      "id": "p5520-text",
+      "title": "Literatúra",
+      "shortTitle": "Literatúra",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p5520",
+          "kind": "text",
+          "paragraphs": [
+            "BECHYNE, M., BECHYŇOVÁ, R. Mízni otok – lymfedém. Praha: Phlebomedika, 1997. ISBN 80-9012981-1",
+            "FÖLDI, M., FÖLDI, E. 2014. Lymfologie. Praha: Grada Publishing, 2014. ISBN 978-80-247-4300-4",
+            "GÚTH, A. 1998. Vyšetrovacie a liečebné metodiky pre fyzioterapeutov.",
+            "JENDRICHOVSKÝ, I. 2011. Neuro-muskulo-skeletálny koncept diagnostiky pre fyzioterapeutov.",
+            "KADLECOVÁ, D., KOLLÁROVÁ, E., GOLÁŇOVÁ, M., PÓŠOVÁ, R., PLUHÁROVÁ, Z. 2011. Masáž lávovými kameňmi. Interné učebné texty. Trnava: Stredná zdravotnícka škola Trnava, 2011.",
+            "KOMAČEKOVÁ, D. 2026. Fyzikálna terapia. Martin: Osveta, 2006. ISBN 80-8063-133-6.",
+            "LEWIT, K. 1996. Manipulační léčba.",
+            "PAOLETTI, S. 2009. Fascie anatomie, poruchy a osetření."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "BECHYNE, M., BECHYŇOVÁ, R. "
+              },
+              {
+                "text": "Mízni otok – lymfedém.",
+                "italic": true
+              },
+              {
+                "text": " Praha: Phlebomedika, 1997. ISBN 80-9012981-1"
+              }
+            ],
+            [
+              {
+                "text": "FÖLDI, M., FÖLDI, E. 2014. "
+              },
+              {
+                "text": "Lymfologie.",
+                "italic": true
+              },
+              {
+                "text": " Praha: Grada Publishing, 2014. ISBN 978-80-247-4300-4"
+              }
+            ],
+            [
+              {
+                "text": "GÚTH, A. 1998. "
+              },
+              {
+                "text": "Vyšetrovacie a liečebné metodiky pre fyzioterapeutov.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "JENDRICHOVSKÝ, I. 2011. "
+              },
+              {
+                "text": "Neuro-muskulo-skeletálny koncept diagnostiky pre fyzioterapeutov.",
+                "italic": true
+              }
+            ],
+            [],
+            [
+              {
+                "text": "KOMAČEKOVÁ, D. 2026. "
+              },
+              {
+                "text": "Fyzikálna terapia.",
+                "italic": true
+              },
+              {
+                "text": " Martin: Osveta, 2006. ISBN 80-8063-133-6."
+              }
+            ],
+            [
+              {
+                "text": "LEWIT, K. 1996. "
+              },
+              {
+                "text": "Manipulační léčba.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "PAOLETTI, S. 2009. "
+              },
+              {
+                "text": "Fascie anatomie, poruchy a osetření.",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5528",
+          "kind": "text",
+          "paragraphs": [
+            "PLAČKOVÁ, A. 1992. Liečebná masáž.",
+            "PLESNÍKOVÁ, V. ZAMBOJOVÁ, 2023. Vademecum pre fyzioterapeutov. Moravské Lieskové, Nové mesto nad Váhom: RV-VITAL s. r. o., 2023. ISBN 978-80-974466-0-4.",
+            "Profesionálna etika maséra. Hlavné zásady poskytovania masáže. 2023. [online]. Masér. Dostupné: https://www.velvesa.sk/maser/profesionalna-etika-masera",
+            "VILČEKOVÁ, M. Ošetrenie mäkkých štruktúr pohybového aparátu – metodický materiál SZŠ Trenčín pre študijný odbor Masér.",
+            "ŽELINSKÝ, Ľ. 1995. Mäkké mobilizačné techniky. Košice Šaca, I. a II. časť (odborný kurz).",
+            "© Stredná zdravotnícka škola, Sládkovičova 36, Prešov 2025"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "PLAČKOVÁ, A. 1992. "
+              },
+              {
+                "text": "Liečebná masáž.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "PLESNÍKOVÁ, V. ZAMBOJOVÁ, 2023. "
+              },
+              {
+                "text": "Vademecum pre fyzioterapeutov. ",
+                "italic": true
+              },
+              {
+                "text": "Moravské Lieskové,"
+              },
+              {
+                "text": " ",
+                "italic": true
+              },
+              {
+                "text": "Nové mesto nad Váhom: RV-VITAL s. r. o., 2023. ISBN 978-80-974466-0-4."
+              }
+            ],
+            [
+              {
+                "text": "Profesionálna etika maséra. Hlavné zásady poskytovania masáže.",
+                "italic": true
+              },
+              {
+                "text": " 2023. [online]. "
+              },
+              {
+                "text": "Masér. ",
+                "italic": true
+              },
+              {
+                "text": "Dostupné: https://www.velvesa.sk/maser/profesionalna-etika-masera"
+              }
+            ],
+            [
+              {
+                "text": "VILČEKOVÁ, M. "
+              },
+              {
+                "text": "Ošetrenie mäkkých štruktúr pohybového aparátu – metodický materiál SZŠ Trenčín pre študijný odbor Masér.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "ŽELINSKÝ, Ľ. 1995. "
+              },
+              {
+                "text": "Mäkké mobilizačné techniky",
+                "italic": true
+              },
+              {
+                "text": ". Košice Šaca, I. a II. časť (odborný kurz)."
+              }
+            ],
+            []
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1255 @@
+{
+  "id": "bankovanie",
+  "title": "Bankovanie",
+  "lessons": [
+    {
+      "id": "p2038",
+      "title": "Charakteristika bankovania",
+      "shortTitle": "Charakteristika bankovania",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p2039",
+          "kind": "text",
+          "paragraphs": [
+            "Bankovanie je súčasťou tradičnej čínskej medicíny – prikladanie baniek s nahriatym vzduchom – alternatívna liečiteľská metóda využívajúca spojenie akupunktúrnych dráh s vnútornými orgánmi. V bankách sa ochladzovaním vytvorí podtlak, ktorý spôsobí ich prisatie na pokožku, čo spôsobí, okrem iného, aj popraskanie drobných cievok. Červené krvinky preniknú do priestoru, malý výron krvi aj lymfy zvýši cirkuláciu krvi a prívod kyslíku do okolia, nastane reakcia organizmu a aktivácia životných procesov na mieste prisatia banky, v priamom okolí, i vo vnútornom orgáne – kutiviscerálny prejav. Výrony môžu vyzerať ako modriny, ale sú hlbšie. Hematómy vznikajúce vplyvom bankovania sú dôležité pre diagnostiku problému. Doba vstrebania hematómu sa líši od koncentrácie narušenej cievnej steny (od výslednej farby). Bledšie hematómy sa vstrebajú už po 3 až 4 dňoch, tmavšie po 5 až 7 dňoch.",
+            "Metóda je vhodná pri ochoreniach a problémoch pohybového aparátu i pri iných ochoreniach tráviaceho, dýchacieho, kardiovaskulárneho, nervového systému. Cieľom je posilniť samoliečebné sily a procesy organizmu.",
+            "História bankovania",
+            "Bankovanie je známe viac ako 5 000 rokov (účinky zostávajú rovnaké, menia sa banky a technika) – Babylon, Egypt."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Bankovanie",
+                "bold": true
+              },
+              {
+                "text": " je súčasťou tradičnej čínskej medicíny – prikladanie baniek s nahriatym vzduchom – alternatívna liečiteľská metóda využívajúca spojenie akupunktúrnych dráh s vnútornými orgánmi. V bankách sa ochladzovaním vytvorí podtlak, ktorý spôsobí ich prisatie na pokožku, čo spôsobí, okrem iného, aj popraskanie drobných cievok. Červené krvinky preniknú do priestoru, malý výron krvi aj lymfy zvýši cirkuláciu krvi a prívod kyslíku do okolia, nastane reakcia organizmu a aktivácia životných procesov na mieste prisatia banky, v priamom okolí, i vo vnútornom orgáne – kutiviscerálny prejav. Výrony môžu vyzerať ako modriny, ale sú hlbšie. Hematómy vznikajúce vplyvom bankovania sú dôležité pre diagnostiku problému. Doba vstrebania hematómu sa líši od koncentrácie narušenej cievnej steny (od výslednej farby). Bledšie hematómy sa vstrebajú už po "
+              },
+              {
+                "text": "3 až 4 dňoch,",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " tmavšie po "
+              },
+              {
+                "text": "5 až 7 dňoch.",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [],
+            [
+              {
+                "text": "História bankovania",
+                "bold": true
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p2043",
+          "kind": "text",
+          "items": [
+            "Hippokrates „otec medicíny“– grécky lekár poznal túto metódu veľmi dobre,",
+            "bankovanie patrí aj k tradičnej čínskej medicíne – bambusové banky (odsávanie nečistôt ústami, prikladanie pijavíc, púšťanie žilou),",
+            "do prvej polovice 19. storočia bolo bankovanie bežné v praxi praktických lekárov a v nemocniciach,",
+            "v priebehu 19 storočia – veľké objavy v chemickom priemysle (medikamntózne liečenie),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2047",
+          "kind": "text",
+          "items": [
+            "bankovanie postupne upadalo v rámci školskej medicíny do zabudnutia – stalo sa doménou prírodných liečiteľov (škodlivé účinky sa neskôr nepotvrdili)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2048",
+      "title": "Účinky bankovania",
+      "shortTitle": "Účinky bankovania",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p2049",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky bankovania – lokálne",
+            "A) Vplyv na kožu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky bankovania – lokálne",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "A) Vplyv na kožu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2051",
+          "kind": "text",
+          "items": [
+            "Bankovanie otvára kožné póry, čím dochádza k eliminácii škodliviny kožou von z tela.",
+            "Zlepšuje sa tkanivový metabolizmus kože, zlepšuje sa činnosť potných a mazových žliaz, zlepšuje sa kožné dýchanie, zvyšuje sa prísun živín k tkanivám, zlepšuje sa aj rast ochlpenia, vlasov.",
+            "Podstata bankovania je nielen odstránenie stagnácie, ale i vyčistenie kožného povrchu od splodín metabolizmu. Regenerácia kože a zvýšenie jej odolnosti voči rôznym škodlivým účinkom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2054",
+          "kind": "text",
+          "paragraphs": [
+            "B) Vplyv na svaly"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "B) Vplyv na svaly",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2055",
+          "kind": "text",
+          "items": [
+            "Slabý podtlak pri bankovaní stimuluje podkožné kapiláry, čo aktivuje cievy vo svaloch.",
+            "Dilatácia ciev vo svaloch uľahčuje cirkuláciu krvi, odstraňuje jej stázu, zlepšuje i lymfatický obeh.",
+            "Zvýšený prietok krvi svalmi vyvolá lokálnu hypertermiu v koži i vo svaloch, takže po bankovaní vzniká dojem akoby koža sálala."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2058",
+          "kind": "text",
+          "paragraphs": [
+            "C) Vplyv na kĺby"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "C) Vplyv na kĺby",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2059",
+          "kind": "text",
+          "items": [
+            "Chronický reumatizmus – jedna z indikácií bankovania. Pozitívne sa tu uplatňuje lokálne prekrvenie kĺbu, zvýšenie sekrécie synoviálnej tekutiny.",
+            "Bankovanie môže odstrániť i svalové spazmy v okolí postihnutého kĺbu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2061",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky bankovania – celkové",
+            "Čistenie krvi"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky bankovania – celkové",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Čistenie krvi",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2063",
+          "kind": "text",
+          "items": [
+            "Od samého začiatku aplikácie baniek môžeme pozorovať pohyb krvi.",
+            "Najdôležitejším účinkom bankovania je ovplyvnenie obehového systému.",
+            "Pôsobením podtlaku sa zlepšuje krvný obeh v cievach, dochádza pritom k prechodnému vzniku hematómov. Uľahčujeme cirkuláciu krvi, zabraňujeme tvorbe zápalu kože.",
+            "Bankovanie má vplyv na zloženie krvi – zvyšuje sa počet ER, LEU a kyslé pH sa mení na zásadité, alebo neutrálne, čo odpovedá čisteniu krvi."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2067",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky na nervový systém"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky na nervový systém",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2068",
+          "kind": "text",
+          "items": [
+            "Bankovanie stimuluje senzitívne kožné nervy.",
+            "Analgetický efekt bankovania sa neobmedzuje len na miesto aplikácie, ale dochádza k ovplyvneniu i zón kontrolovaných odpovedajúcimi nervami.",
+            "Bankovanie ovplyvňuje nielen autonómny nervový systém, ale i periférny."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2071",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky bankovania – všeobecné"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky bankovania – všeobecné",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2072",
+          "kind": "text",
+          "items": [
+            "Bankovanie svojimi lokálnymi i celkovými účinkami posilňuje vlastnú obranyschopnosť, zvyšuje imunitu. Je vhodné k liečbe bolesti, ochorenia krvného obehu, GIT-u, dýchacieho ústroja, niektoré kožné ochorenia – akné, furunkul, karbunkul, ataky vetrom – obrna n.VII, svalová slabosť."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2074",
+      "title": "Aplikačné techniky bankovania",
+      "shortTitle": "Aplikačné techniky bankovania",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p2075",
+          "kind": "text",
+          "paragraphs": [
+            "Aplikácia"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aplikácia",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2076",
+          "kind": "text",
+          "items": [
+            "na určité miesta – reflexné zóny / akupunktúrne body,",
+            "na masáž."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1)"
+            },
+            {
+              "level": 0,
+              "label": "2)"
+            }
+          ]
+        },
+        {
+          "id": "p2078",
+          "kind": "text",
+          "paragraphs": [
+            "1. Segmentálna terapia – rozhodujúce je miesto priloženia bánk.",
+            "2. Terapia preladením – extravazáty: tekutiny vystupujúce z krvných ciev – pôsobia ako podnety.",
+            "Druhy baniek"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "1. Segmentálna terapia ",
+                "bold": true
+              },
+              {
+                "text": "– rozhodujúce je miesto priloženia bánk."
+              }
+            ],
+            [
+              {
+                "text": "2. Terapia preladením – extravazáty: ",
+                "bold": true
+              },
+              {
+                "text": "tekutiny vystupujúce z krvných ciev – pôsobia ako podnety."
+              }
+            ],
+            [
+              {
+                "text": "Druhy baniek",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2081",
+          "kind": "text",
+          "items": [
+            "sklenené,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2081-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image69.png",
+            "alt": "Obrázok z časti Aplikačné techniky bankovania",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2082",
+          "kind": "text",
+          "items": [
+            "bambusové,",
+            "plastové s pumpou,",
+            "so stlačiteľným gumeným balónikom,",
+            "gumené / silikónové."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2086",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 19 Sklenené banky"
+          ]
+        },
+        {
+          "id": "p2087",
+          "kind": "text",
+          "paragraphs": [
+            "Sklenené banky sa používajú od objavenia skla (2 550 rokov p.n.l.). Podľa plameňa nimi možeme dosiahnuť slabý/ stredný/silný podtlak, dobre sa strerilizujú, je tam riziko rozbitia.",
+            "Slenené hrubostenné banky sú odolnejšie voči rozbitiu, veľkosť je 40, 45, 56, 64 mm.",
+            "Tenkostenné banky z borosilikátového skla, majú kvalitnejšie hrdlo, veľkosť je 15, 30, 40, 50, 58, 90 mm.",
+            "Bambusové banky sú rozšírené najmä v Číne. Majú nerovné okraje, nedá sa vidieť do vnútra (nemôžme kontrolovať silu podtlaku), nedajú sa dobre sterilizovať."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Sklenené banky ",
+                "bold": true
+              },
+              {
+                "text": "sa používajú od objavenia skla (2 550 rokov p.n.l.). Podľa plameňa nimi možeme dosiahnuť slabý/ stredný/silný podtlak, dobre sa strerilizujú, je tam riziko rozbitia."
+              }
+            ],
+            [
+              {
+                "text": "Slenené hrubostenné banky ",
+                "bold": true
+              },
+              {
+                "text": "sú odolnejšie voči rozbitiu, veľkosť je 40, 45, 56, 64 mm."
+              }
+            ],
+            [
+              {
+                "text": "Tenkostenné banky z borosilikátového skla, ",
+                "bold": true
+              },
+              {
+                "text": "majú kvalitnejšie hrdlo, veľkosť je 15, 30, 40, 50, 58, 90 mm."
+              }
+            ],
+            [
+              {
+                "text": "Bambusové banky ",
+                "bold": true
+              },
+              {
+                "text": "sú rozšírené najmä v Číne. Majú nerovné okraje, nedá sa vidieť do vnútra (nemôžme kontrolovať silu podtlaku), nedajú sa dobre sterilizovať."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2090-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image70.png",
+            "alt": "Obrázok 20 Bambusové banky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2091",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 20 Bambusové banky"
+          ]
+        },
+        {
+          "id": "p2092",
+          "kind": "text",
+          "paragraphs": [
+            "Plastové banky s pumpou – podtlak sa vyvoláva mechanickou pumpou za studena."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Plastové banky s pumpou ",
+                "bold": true
+              },
+              {
+                "text": "– podtlak sa vyvoláva mechanickou pumpou za studena."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2093-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image71.png",
+            "alt": "Obrázok z časti Aplikačné techniky bankovania",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2093-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image72.png",
+            "alt": "Obrázok 21 Plastové banky s pumpou",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2094",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 21 Plastové banky s pumpou"
+          ]
+        },
+        {
+          "id": "p2095",
+          "kind": "text",
+          "paragraphs": [
+            "Banky so stlačiteľným gumeným balónikom sa používajú najmä u ľudí, kde oheň predstavuje problém. Podtlak vznikne stlačením a uvoľnením balónika, intenzita je nižšia ako pri klasickom bankovaní."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Banky so stlačiteľným gumeným balónikom ",
+                "bold": true
+              },
+              {
+                "text": "sa používajú najmä u ľudí, kde oheň predstavuje problém. Podtlak vznikne stlačením a uvoľnením balónika, intenzita je nižšia ako pri klasickom bankovaní."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2096",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 22 Banky so stlačiteľným gumeným balónikom"
+          ]
+        },
+        {
+          "id": "p2097",
+          "kind": "text",
+          "paragraphs": [
+            "Gumené / silikónové banky sa používajú hlavne na nerovné plochy, vyznačujú sa ľahkou manipuláciou (vhodné aj na domáce použitie), dobre sa dezinfekujú."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Gumené / silikónové banky ",
+                "bold": true
+              },
+              {
+                "text": "sa používajú hlavne na nerovné plochy, vyznačujú sa ľahkou manipuláciou (vhodné aj na domáce použitie), dobre sa dezinfekujú."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2097-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image73.png",
+            "alt": "Obrázok 23 Gumené / silikónové banky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2098",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 23 Gumené / silikónové banky"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2099",
+      "title": "Zostavy masáží bankami",
+      "shortTitle": "Zostavy masáží bankami",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p2100",
+          "kind": "text",
+          "paragraphs": [
+            "Suché „nekrvavé“ bankovanie – zahriatie vzduchu – ochladenie – podtlak – nasatie – hyprémia – extravazát (tekutina vytekajúca z cievy do okolitého tkaniva), + masáž bankovaním (banková masáž).",
+            "Mokré „krvavé“ bankovanie – odsávanie krvi z ošetrovaného miesta.",
+            "Slabé bankovanie – tonizačné, nevzniká začervenanie, na rôznych miestach, 30 minút.",
+            "Stredné bankovanie – doplňujúce, banky zapálime bližšie pri tele, vzniká až fialové sfarbenie.",
+            "Silné bankovanie – vypúšťacie, drenujúce, použijeme aj dva zámotky vaty, fialové sfarbenie až kvapky krvi, 20 minút.",
+            "Pohyblivé bankovanie – u nás známe ako banková masáž, 5 – 15 min.",
+            "Bankovanie ihlou – prevádza sa ihlou pri akupunktúre.",
+            "Prázdne bleskové bankovanie – na stimuláciu slabých a krehkých jedincov, 12 baniek sa prisaje a po jednej minúte sa odoberie, premiestni sa na iné miesta."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Suché „nekrvavé“ bankovanie ",
+                "bold": true
+              },
+              {
+                "text": "– zahriatie vzduchu – ochladenie – podtlak – nasatie – hyprémia – extravazát (tekutina vytekajúca z cievy do okolitého tkaniva), "
+              },
+              {
+                "text": "+",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "masáž bankovaním",
+                "bold": true
+              },
+              {
+                "text": " (banková masáž)."
+              }
+            ],
+            [
+              {
+                "text": "Mokré „krvavé“ bankovanie",
+                "bold": true
+              },
+              {
+                "text": " – odsávanie krvi z ošetrovaného miesta."
+              }
+            ],
+            [
+              {
+                "text": "Slabé bankovanie",
+                "bold": true
+              },
+              {
+                "text": " – tonizačné, nevzniká začervenanie, na rôznych miestach, 30 minút."
+              }
+            ],
+            [
+              {
+                "text": "Stredné bankovanie",
+                "bold": true
+              },
+              {
+                "text": " – doplňujúce, banky zapálime bližšie pri tele, vzniká až fialové sfarbenie."
+              }
+            ],
+            [
+              {
+                "text": "Silné bankovanie",
+                "bold": true
+              },
+              {
+                "text": " – vypúšťacie, drenujúce, použijeme aj dva zámotky vaty, fialové sfarbenie až kvapky krvi, 20 minút."
+              }
+            ],
+            [
+              {
+                "text": "Pohyblivé bankovanie ",
+                "bold": true
+              },
+              {
+                "text": "– u nás známe ako banková masáž, 5 – 15 min."
+              }
+            ],
+            [
+              {
+                "text": "Bankovanie ihlou",
+                "bold": true
+              },
+              {
+                "text": " – prevádza sa ihlou pri akupunktúre."
+              }
+            ],
+            [
+              {
+                "text": "Prázdne bleskové bankovanie",
+                "bold": true
+              },
+              {
+                "text": " – na stimuláciu slabých a krehkých jedincov, 12 baniek sa prisaje a po jednej minúte sa odoberie, premiestni sa na iné miesta."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2108",
+          "kind": "text",
+          "paragraphs": [
+            "Bylinkové bankovanie – bambusové banky vložíme do vriaceho bylinkového extraktu a prikladáme na telo (!popáleniny!).",
+            "Vodné bankovanie – neutrálne, banku naplníme do 1/3 vodou, rýchlo otáčame ku koži, vhodné pri pľúcnych ochoreniach, suchom kašli a astme.",
+            "Príprava na bankovanie",
+            "Vybavenie miestnosti – pohodlný masérsky stôl, dostatočná teplota, relaxačná hudba / regulácia osvetlenia, umývadlo, príručné stolíky, skrinky na pomôcky.",
+            "Poučenie klienta – vyzliecť sa do spodného prádla, zakryť časti tela, na ktoré neprikladáme B, zopnúť vlasy,"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Bylinkové bankovanie ",
+                "bold": true
+              },
+              {
+                "text": "– bambusové banky vložíme do vriaceho bylinkového extraktu a prikladáme na telo "
+              },
+              {
+                "text": "(!popáleniny!).",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Vodné bankovanie",
+                "bold": true
+              },
+              {
+                "text": " – neutrálne, banku naplníme do 1/3 vodou, rýchlo otáčame ku koži, vhodné pri pľúcnych ochoreniach, suchom kašli a astme."
+              }
+            ],
+            [
+              {
+                "text": "Príprava na bankovanie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Vybavenie miestnosti ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– pohodlný masérsky stôl, dostatočná teplota, relaxačná hudba / regulácia osvetlenia, umývadlo, príručné stolíky, skrinky na pomôcky."
+              }
+            ],
+            [
+              {
+                "text": "Poučenie klienta ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "vyzliecť sa do spodného prádla, zakryť časti tela, na ktoré neprikladáme B, zopnúť vlasy,"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2113",
+          "kind": "text",
+          "items": [
+            "ukázať klientovi B, umožniť si ich chytiť, vysvetliť mu účinky B,",
+            "vysvetliť, aby nerobil prudké pohyby počas B (odlepenie, rozbitie B),",
+            "poloha klienta: (podľa problémov) v leže na chrbte/bruchu/polosed/sed."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2116",
+          "kind": "text",
+          "paragraphs": [
+            "Príprava maséra – obuv / oblečenie, úprava vlasov, nechtov, ruky, BOZP.",
+            "POSTUP",
+            "Bankovanie s ohňom – sklenená banka – komunikácia – predhriatie / prekrvenie pokožky (klasická masáž), banka sa predhreje – položí sa na pokožku a prisaje – podtlak – silné prekrvenie – popraskanie drobných kapilár – podliatiny.",
+            "Vákuové banky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Príprava maséra",
+                "bold": true
+              },
+              {
+                "text": " – obuv / oblečenie, úprava vlasov, nechtov, ruky, BOZP."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Bankovanie s ohňom – sklenená banka",
+                "bold": true
+              },
+              {
+                "text": " – komunikácia – predhriatie / prekrvenie pokožky (klasická masáž), "
+              },
+              {
+                "text": "banka sa predhreje ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "položí sa na pokožku a prisaje – podtlak – silné prekrvenie – popraskanie drobných kapilár – podliatiny."
+              }
+            ],
+            [
+              {
+                "text": "Vákuové banky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2120",
+          "kind": "text",
+          "items": [
+            "pomocou pumpičky regulujeme podtlak – prispôsobenie konkrétnemu pacientovi,",
+            "B s ventilom (odsatie B) – masážna emulzia / olej – KM (uvoľnenie pacienta / priľnavosť),",
+            "pumpovanie podtlakovou pumpičkou – nasatie kože – vytiahnutie pumpičky – zatlačenie prsta na kožu tesne pri hrane banky,",
+            "veľkosť B – závisí od masírovanej partie a fyzickej disponovanosti pacienta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2124",
+          "kind": "text",
+          "paragraphs": [
+            "PRAKTICKÉ PRÍKLADY POUŽITIA BANIEK",
+            "Lokomočný systém Oči, uši, zuby, trojklanný nerv"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "PRAKTICKÉ PRÍKLADY POUŽITIA BANIEK",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Lokomočný systém    Oči, uši, zuby, trojklanný nerv",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2126-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image74.png",
+            "alt": "Obrázok z časti Zostavy masáží bankami",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2126-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image75.png",
+            "alt": "Obrázok z časti Zostavy masáží bankami",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2127",
+          "kind": "text",
+          "paragraphs": [
+            "Obličky, močové cesty, močový mechúr, pohlavné orgány Dýchacie cesty"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obličky, močové cesty, močový mechúr, pohlavné orgány   Dýchacie cesty",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2128-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image76.png",
+            "alt": "Obrázok z časti Zostavy masáží bankami",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2128-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image77.png",
+            "alt": "Obrázok z časti Zostavy masáží bankami",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2129",
+          "kind": "text",
+          "paragraphs": [
+            "Orgány tráviaceho traktu Srdce, cievy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "       Orgány tráviaceho traktu     Srdce, cievy",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2130-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image78.png",
+            "alt": "Obrázok z časti Zostavy masáží bankami",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2130-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image79.png",
+            "alt": "Obrázok z časti Zostavy masáží bankami",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2131",
+          "kind": "text",
+          "paragraphs": [
+            "Hormonálny systém Lymfatický systém"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hormonálny systém    Lymfatický systém",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2132-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image80.png",
+            "alt": "Obrázok z časti Zostavy masáží bankami",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2132-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image81.png",
+            "alt": "Obrázok z časti Zostavy masáží bankami",
+            "caption": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2133",
+      "title": "Indikácie a kontraindikácie bankovania",
+      "shortTitle": "Indikácie a kontraindikácie bankovania",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p2134",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie",
+            "Hlava – bolesti hlavy, migréna, zápal stredného ucha, Tinnitus, zápal nosných dutín.",
+            "Dýchací systém – astma bronchiale, zápal priedušiek, pľúc, pohrudnice, chrípkové ochorenia, bolesti v krku.",
+            "Kardiovaskulárny systém – angina pectoris, krvný tlak (nízky alebo vysoký).",
+            "Tráviaci systém – zápal žalúdka, pankreasu, ochorenia pečene žlčníka a žlčovodov, črevné ochorenia (zápcha), nadváha.",
+            "Pohybový aparát – reumatické ochorenia (artróza, artritída), ochorenia chrbtice (spondylitída, spondylóza, lumbago).",
+            "Pohlavný systém – poruchy menštruačného cyklu, zápaly pohlavných orgánov, klimakterické poruchy, zápal prostaty, impotencia.",
+            "Močové cesty – zápal obličiek, močového mechúra."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Hlava ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "bolesti hlavy, migréna, zápal stredného ucha, Tinnitus, zápal nosných dutín."
+              }
+            ],
+            [
+              {
+                "text": "Dýchací systém ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "astma bronchiale, zápal priedušiek, pľúc, pohrudnice, chrípkové ochorenia, bolesti v krku."
+              }
+            ],
+            [
+              {
+                "text": "Kardiovaskulárny systém ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– angina pectoris, krvný tlak (nízky alebo vysoký)."
+              }
+            ],
+            [
+              {
+                "text": "Tráviaci systém",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – ",
+                "italic": true
+              },
+              {
+                "text": "zápal žalúdka, pankreasu, ochorenia pečene žlčníka a žlčovodov, črevné ochorenia (zápcha), nadváha."
+              }
+            ],
+            [
+              {
+                "text": "Pohybový aparát",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – reumatické ochorenia (artróza, artritída), ochorenia chrbtice (spondylitída, spondylóza, lumbago)."
+              }
+            ],
+            [
+              {
+                "text": "Pohlavný systém",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – poruchy menštruačného cyklu, zápaly pohlavných orgánov, klimakterické poruchy, zápal prostaty, impotencia."
+              }
+            ],
+            [
+              {
+                "text": "Močové cesty",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – zápal obličiek, močového mechúra."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2142",
+          "kind": "text",
+          "paragraphs": [
+            "Nervová sústava – zápal nervov, neuralgia.",
+            "Cievny systém – kŕčové žily, celulitída.",
+            "Kontraindikácie – tehotenstvo (do 4. mesiaca), tuberkulóza, tumory – nádorové ochorenia, horúčka, krehké cievy, + KI KM, vyčerpanosť organizmu, kožné choroby.",
+            "Mokré bankovanie – hemofília – krvácavosť, anemické stavy, menštruácia, srdcová nedostatočnosť."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nervová sústava",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – zápal nervov, neuralgia."
+              }
+            ],
+            [
+              {
+                "text": "Cievny systém",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – kŕčové žily, celulitída."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie ",
+                "bold": true
+              },
+              {
+                "text": "– tehotenstvo (do 4. mesiaca), tuberkulóza, tumory – nádorové ochorenia, horúčka, krehké cievy, + KI KM, vyčerpanosť  organizmu, kožné choroby."
+              }
+            ],
+            [
+              {
+                "text": "Mokré bankovanie ",
+                "italic": true
+              },
+              {
+                "text": "– hemofília – krvácavosť, anemické stavy, menštruácia, srdcová nedostatočnosť."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

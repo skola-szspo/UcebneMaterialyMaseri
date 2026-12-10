@@ -1,0 +1,1192 @@
+<!doctype html>
+<html lang="sk" data-root="../" data-page="kapitoly/specifika-segmentovej-techniky.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Digitálna učebnica fyzikálnej terapie pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Špecifiká segmentovej techniky reflexnej masáže | FYT</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.chapter-nav h2 {
+  margin: .55rem 0 .65rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 1.7rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.cover {
+  padding: clamp(1.45rem, 5vw, 3.1rem);
+  border-top: 6px solid #7dd8be;
+  border-radius: .62rem;
+  background: var(--navy);
+  color: var(--white);
+}
+.cover-kicker { margin: 0 0 .72rem; color: #b9e8db; font-size: .95rem; font-weight: 650; }
+.cover h1 { margin: 0; max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4.2rem); letter-spacing: -.035em; line-height: 1.06; }
+.cover-meta { margin: 1rem 0 .7rem; color: #daf1eb; font-size: .98rem; }
+.cover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: #d7ffe9;
+  font-weight: 700;
+}
+.cover-link:focus-visible { outline-color: #96eed1; }
+
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+#search-dialog {
+  max-width: 100%;
+  width: min(39rem, calc(100% - 1.5rem));
+  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
+  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search {
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  padding: .58rem .75rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+}
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
+.result-title { display: block; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .cover-link, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .cover { padding: 0 0 1rem; border: 0; background: none; color: #000; }
+  .cover-kicker, .cover-meta { color: #000; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+
+.catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
+.catalog h2 { margin: 0 0 .85rem; }
+.year-nav ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.15rem; padding: 0; list-style: none; }
+.year-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .3rem .7rem;
+  border: 1px solid #acc7c2;
+  border-radius: .4rem;
+  background: #e5f1ee;
+  font-weight: 700;
+}
+.year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
+.year-section h3 { margin: 0 0 .45rem; }
+.catalog-links { margin: 0; padding: 0; list-style: none; }
+.catalog-links li + li { border-top: 1px solid var(--line); }
+.catalog-links a {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .53rem .15rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.catalog-number {
+  flex: 0 0 1.3rem;
+  color: var(--subtle);
+  font-size: .85rem;
+  text-align: center;
+}
+.catalog .supplements { max-width: var(--text-width); }
+.intro-chapter {
+  margin-top: 3rem;
+  padding: .85rem 0 1rem;
+  border-block: 1px solid #9db8b3;
+}
+.intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
+.intro-chapter h2 { margin: 0; }
+.chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.block figure { margin-top: .4rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--teal); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.wide-table { min-width: 35rem; table-layout: auto; }
+.wide-table th { width: auto; }
+.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+#show-more { margin-top: .75rem; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid #a76b16;
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media (max-width: 40rem) {
+  .year-grid { grid-template-columns: 1fr; }
+  .table-hint { display: block; }
+}
+@media print {
+  .catalog, .chapter-pager, .table-hint { display: none; }
+  .wide-table { min-width: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html"><strong>FYT</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p4635"><span class="nav-index">18.1</span><span>Špecifiká segmentovej techniky reflexnej masáže (STRM) pri ochoreniach srdca</span></a></li><li><a href="#p4659"><span class="nav-index">18.2</span><span>Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach dýchacieho systému</span></a></li><li><a href="#p4688"><span class="nav-index">18.3</span><span>Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach tráviaceho systému</span></a></li><li><a href="#p4734"><span class="nav-index">18.4</span><span>Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach vylučovacieho systému</span></a></li><li><a href="#p4761"><span class="nav-index">18.5</span><span>Špecifiká segmentovej techniky reflexnej masáže pri VAS, CCS, CBS, LIS</span></a></li><li><a href="#p4832"><span class="nav-index">18.6</span><span>Špecifiká segmentovej techniky reflexnej masáže pri gynekologických ochoreniach</span></a></li><li><a href="#p4852"><span class="nav-index">18.7</span><span>Presuny reflexov pri segmentovej technike reflexnej masáže</span></a></li><li><a href="#p4869"><span class="nav-index">18.8</span><span>Indikácie a kontraindikácie segmentovej techniky reflexnej masáže</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
+        <h2 id="desktop-nav-title">Obsah</h2>
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p4635"><span class="nav-index">18.1</span><span>Špecifiká segmentovej techniky reflexnej masáže (STRM) pri ochoreniach srdca</span></a></li><li><a href="#p4659"><span class="nav-index">18.2</span><span>Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach dýchacieho systému</span></a></li><li><a href="#p4688"><span class="nav-index">18.3</span><span>Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach tráviaceho systému</span></a></li><li><a href="#p4734"><span class="nav-index">18.4</span><span>Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach vylučovacieho systému</span></a></li><li><a href="#p4761"><span class="nav-index">18.5</span><span>Špecifiká segmentovej techniky reflexnej masáže pri VAS, CCS, CBS, LIS</span></a></li><li><a href="#p4832"><span class="nav-index">18.6</span><span>Špecifiká segmentovej techniky reflexnej masáže pri gynekologických ochoreniach</span></a></li><li><a href="#p4852"><span class="nav-index">18.7</span><span>Presuny reflexov pri segmentovej technike reflexnej masáže</span></a></li><li><a href="#p4869"><span class="nav-index">18.8</span><span>Indikácie a kontraindikácie segmentovej techniky reflexnej masáže</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="cover"><p class="cover-kicker">4. ročník / Kapitola 18</p><h1>Špecifiká segmentovej techniky reflexnej masáže</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
+<section class="lesson" id="p4635" aria-labelledby="p4635-heading">
+<h2 id="p4635-heading" tabindex="-1"><span class="lesson-index">18.1</span> Špecifiká segmentovej techniky reflexnej masáže (STRM) pri ochoreniach srdca</h2>
+<div class="block block-text" id="p4635-p4636" tabindex="-1">
+<p>STRM vykonávame na ordináciu lekára, ktorý zhodnotí zdravotný stav chorého, pohybový režim a naordinuje dávkovanie reflexnej masáže. <strong>Účinok</strong> sa prejavuje na celkom stave chorých: zmierňuje nepríjemné bolesti, odstraňuje pocit strachu, napätia a úzkosti.</p>
+</div>
+<div class="block block-figure" id="p4635-p4636-obr1" tabindex="-1">
+<figure><img src="../assets/source/image148.jpg" alt="Obrázok z časti Špecifiká segmentovej techniky reflexnej masáže (STRM) pri ochoreniach srdca" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image148.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4635-p4637" tabindex="-1">
+<p><strong>Indikácie</strong> – po infarkte myokardu v štádiu uzdravovania sa, pri mitrálnej stenóze, po myokarditíde.</p>
+<p><strong>Kontraindikácie</strong> – angina pectoris, infarkt myokardu, dekompenzácia srdca, ochorenia ohrozujúce život pacienta.</p>
+<p><strong>Nálezy reflexných zmien na zadnej strane hrudníka vľavo</strong></p>
+</div>
+<div class="block block-text" id="p4635-p4640" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pozdĺž rebrového oblúka Th9 – Th8</li><li><span class="list-label">•</span> pri dolnom uhle lopatky Th5 – Th4</li><li><span class="list-label">•</span> medzi chrbticou a okrajom lopatky Th5 – Th2</li><li><span class="list-label">•</span> pod hrebeňom lopatky Th1 – C7</li><li><span class="list-label">•</span> na hornej časti trapézového svalu C6 – C4</li></ul>
+</div>
+<div class="block block-caption" id="p4635-p4645" tabindex="-1">
+<p><strong>Obrázok 82 Segmentová technika reflexnej masáže – ochorenia srdca</strong></p>
+</div>
+<div class="block block-text" id="p4635-p4646" tabindex="-1">
+<p><strong>Nálezy reflexných zmien na prednej strane hrudníka</strong></p>
+</div>
+<div class="block block-text" id="p4635-p4647" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pozdĺž rebrového oblúka Th9 – Th8</li><li><span class="list-label">•</span> laterálne od stredovej čiary asi tri prsty pod úrovňou mečovitého výbežku Th8</li><li><span class="list-label">•</span> medzi medioklavikulárnou a prednou axilárnou čiarou Th6 –Th5</li><li><span class="list-label">•</span> pozdĺž sterna nad úponmi rebier Th5 – Th1</li><li><span class="list-label">•</span> v prednej axilárnej čiare Th4 – Th3</li><li><span class="list-label">•</span> pri dolnom úpone m. Sternocleidomastoideus (SCM) C4</li><li><span class="list-label">•</span> na hornej časti trapézového stavu C4</li></ul>
+</div>
+<div class="block block-text" id="p4635-p4654" tabindex="-1">
+<p><strong>Nálezy reflexných zmien sú lokalizované vľavo</strong></p>
+<p><strong>Vykonanie masáže </strong>– vykonávame hrudníkovú zostavu, vyšetrujeme diagnostickými hmatmi</p>
+</div>
+<div class="block block-text" id="p4635-p4656" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> RZ: medzi okrajom lopatky a chrbticou vľavo v segmentoch Th2-Th3 (v tomto mieste môžeme prísuvnú špirálu aj prerušiť), medzi jednotlivé hmaty vsúvame hmaty z KM: vytieranie, roztieranie, hnetenie,</li><li><span class="list-label">•</span> robíme plošný výter pozdĺž ľavého rebrového oblúka od sterna smerom k chrbtici,</li><li><span class="list-label">•</span> zostavu končíme plošnou vibráciou chrbta a so súhlasom lekára robíme uvoľňovanie hrudníka.</li></ul>
+</div>
+<section class="review" aria-labelledby="p4635-review">
+<h3 id="p4635-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4635-otazka-1"><summary data-search-title>Kto pri ochoreniach srdca ordinuje a dávkuje segmentovú techniku reflexnej masáže?</summary><div class="answer"><p>Lekár. Posudzuje stav pacienta a jeho pohybový režim a určuje dávkovanie reflexnej masáže.</p></div></details>
+<details class="question" id="p4635-otazka-2"><summary data-search-title>Ako sa v učive rozlišuje infarkt myokardu podľa štádia vo vzťahu k STRM?</summary><div class="answer"><p>Infarkt myokardu je uvedený ako kontraindikácia. Stav po infarkte v štádiu uzdravovania je v texte medzi indikáciami.</p></div></details>
+<details class="question" id="p4635-otazka-3"><summary data-search-title>Na ktorej strane zadnej časti hrudníka sa uvádzajú reflexné zmeny pri ochoreniach srdca?</summary><div class="answer"><p>Vľavo, napríklad pozdĺž rebrového oblúka, pri dolnom uhle lopatky a medzi jej okrajom a chrbticou.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4659" aria-labelledby="p4659-heading">
+<h2 id="p4659-heading" tabindex="-1"><span class="lesson-index">18.2</span> Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach dýchacieho systému</h2>
+<div class="block block-text" id="p4659-p4660" tabindex="-1">
+<p>Uvoľňujeme zvýšené napätie a stuhnutie svalov hrudníka a aktivizujeme činnosť bránice. Zasahujeme do sympatikoparasympatikových nervov svalov priedušiek. Zlepšujeme prekrvenie v dolných dýchacích cestách a jednotlivých pľúcnych segmentoch.</p>
+<p><strong>Indikácie </strong>–<strong> </strong>spastická bronchitída, emfyzém pľúc, po zápaloch pľúc, pri chronickom rozšírení priedušiek, pri bronchiálnej astme – v štádiu bez záchvatov.</p>
+</div>
+<div class="block block-figure" id="p4659-p4661-obr1" tabindex="-1">
+<figure><img src="../assets/source/image149.jpg" alt="Obrázok z časti Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach dýchacieho systému" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image149.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4659-p4662" tabindex="-1">
+<p><strong>Nálezy reflexných zmien na zadnej strane</strong></p>
+</div>
+<div class="block block-text" id="p4659-p4663" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> medzi zadnou a prednou axilárnou čiarou v 9. – 6. medzirebrí Th9 – Th6</li><li><span class="list-label">•</span> rovnobežne pozdĺž chrbtice a okrajov lopatky Th5 – Th4</li><li><span class="list-label">•</span> pod hrebeňom lopatky Th1 – C7</li><li><span class="list-label">•</span> rovnobežne pozdĺž chrbtice nad horným okrajom lopatky C8 – C5</li><li><span class="list-label">•</span> na hornej časti trapézového svalu C6 – C4</li><li><span class="list-label">•</span> šijové svalstvo pod linea nuchae terminalis C3</li></ul>
+</div>
+<div class="block block-text" id="p4659-p4669" tabindex="-1">
+<p><strong>Nálezy reflexných zmien na prednej strane</strong></p>
+</div>
+<div class="block block-text" id="p4659-p4670" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> od prednej axilárnej čiary k zadnej v 9. – 6. medzirebrí Th9 – Th6</li><li><span class="list-label">•</span> pozdĺž sterna pri úpone chrupiek rebier Th4 – Th2</li><li><span class="list-label">•</span> v celom priebehu pod kľúčnou kosťou C5</li><li><span class="list-label">•</span> pozdĺž zdvíhačov hlavy C4 – C3</li></ul>
+</div>
+<div class="block block-caption" id="p4659-p4674" tabindex="-1">
+<p>Obrázok 83 Segmentová technika reflexnej masáže – ochorenia dýchacieho systému</p>
+</div>
+<div class="block block-text" id="p4659-p4675" tabindex="-1">
+<p><strong>Nálezy reflexných zmien sú lokalizované obojstranne na</strong></p>
+</div>
+<div class="block block-text" id="p4659-p4676" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> prednej a zadnej strane hrudníka v segmentoch Th9 – Th1</li><li><span class="list-label">•</span> šiji v segmentoch C8 – C3</li></ul>
+</div>
+<div class="block block-text" id="p4659-p4679" tabindex="-1">
+<p><strong>Vykonanie masáže </strong>– vykonávame</p>
+</div>
+<div class="block block-text" id="p4659-p4680" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> hrudníkovú zostavu,</li><li><span class="list-label">•</span> hmaty z dorzálnej zostavy,</li><li><span class="list-label">•</span> hmaty zo zostavy pre hlavu a šiju,</li><li><span class="list-label">•</span> najmä masáž podlopatkových svalov a medzirebrových priestorov,</li><li><span class="list-label">•</span> na prednej a bočnej strane hrudníka v oblasti segmetov Th9 – Th6 vľavo masírujeme veľmi jemne (RZ),</li><li><span class="list-label">•</span> vykonávame trecie a roztieracie hmaty z KM,</li><li><span class="list-label">•</span> pacient môže pociťovať subjektívne ťažkosti až bolesť pri srdci,</li><li><span class="list-label">•</span> je vhodný výter pozdĺž rebrového oblúka + trenie medzirebria na ľavej strane hrudníka smerom k chrbtici.</li></ul>
+</div>
+<section class="review" aria-labelledby="p4659-review">
+<h3 id="p4659-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4659-otazka-1"><summary data-search-title>Čo má podľa učiva segmentová technika ovplyvniť na svaloch hrudníka a bránici?</summary><div class="answer"><p>Uvoľňuje zvýšené napätie a stuhnutie svalov hrudníka a aktivizuje činnosť bránice.</p></div></details>
+<details class="question" id="p4659-otazka-2"><summary data-search-title>V akom štádiu bronchiálnej astmy uvádza text použitie STRM?</summary><div class="answer"><p>V štádiu bez záchvatov.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4688" aria-labelledby="p4688-heading">
+<h2 id="p4688-heading" tabindex="-1"><span class="lesson-index">18.3</span> Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach tráviaceho systému</h2>
+<div class="block block-text" id="p4688-p4689" tabindex="-1">
+<p><strong>STRM</strong> má priaznivé účinky pri funkčných poruchách tráviacich ústrojov, pri ochorení žalúdka sú RZ na ľavej strane trupu, pri ochorení proximálnej časti tenkého čreva sú RZ vpravo.</p>
+</div>
+<div class="block block-figure" id="p4688-p4689-obr1" tabindex="-1">
+<figure><img src="../assets/source/image150.png" alt="Obrázok z časti Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach tráviaceho systému" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image150.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4688-p4690" tabindex="-1">
+<p><strong>Indikácie </strong>–<strong> </strong>choroby tenkého čreva, chronický zápal žalúdka, vredová choroba žalúdka a dvanástnika, neinfekčné zápaly čreva, ochabnutie, pokles žalúdka, poruchy sekrécie žalúdočnej šťavy bez organických príčin.</p>
+<p><strong>Nálezy reflexných zmien pri ochoreniach žalúdka a tenkého čreva </strong></p>
+<p><em><strong>Na zadnej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4688-p4693" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pri chrbtici vpravo Th9 – Th8</li><li><span class="list-label">•</span> pri chrbtici pod úrovňou dolného uhla lopatky vľavo Th8 – Th7</li><li><span class="list-label">•</span> pri dolnom uhle lopatky vľavo Th5 – Th4</li><li><span class="list-label">•</span> pod axilárnou časťou hrebeňa ľavej lopatky C8 – C7</li><li><span class="list-label">•</span> na hornej časti musculus trapezius C6 – C4</li></ul>
+</div>
+<div class="block block-caption" id="p4688-p4698" tabindex="-1">
+<p><strong>Obrázok 84 Segmentová technika reflexnej masáže – ochorenia tráciaceho systému</strong></p>
+</div>
+<div class="block block-text" id="p4688-p4699" tabindex="-1">
+<p><em><strong>Na prednej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4688-p4700" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pod pupkom laterálne vpravo od stredovej čiary Th11</li><li><span class="list-label">•</span> šikmo nahor od ľavého okraja priameho brušného svalu nad úrovňou pupka Th10 – Th9</li><li><span class="list-label">•</span> vľavo od stredovej čiary asi 4 prsty pod mečovitým výbežkom Th8</li><li><span class="list-label">•</span> vľavo od stredovej čiary asi 2 prsty pod mečovitým výbežkom Th8 – Th7</li><li><span class="list-label">•</span> v tej iste úrovni vľavo v medioklavikulárnej čiare Th8 – Th7</li><li><span class="list-label">•</span> vpravo pri rebrovom oblúku Th8 – Th7</li><li><span class="list-label">•</span> v miestach dolného úponu kývača hlavy (m. SCM) C5 – C4</li><li><span class="list-label">•</span> na hornej časti musculus trapezius C5 – C4</li></ul>
+</div>
+<div class="block block-text" id="p4688-p4708" tabindex="-1">
+<p><strong>Vykonanie masáže</strong> – robíme dorzálnu zostavu (intenzitu hmatov prispôsobujeme RZ), vhodné je urobiť aj panvovú zostavu pri poklese a ochabnutí žalúdka,</p>
+</div>
+<div class="block block-text" id="p4688-p4709" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> ak sa nachádza RZ vo svale nad hrebeňom ľ. lopatky, masírujeme ju hmatmi z KM – preventívne (aby nevznikli ťažkosti: B hlavy, malátnosť, mdloba, srdcové problémy),</li><li><span class="list-label">•</span> pri masáži vykonávame tzv. vyrovnávacie hmaty = predchádzame vzniku ťažkostí a nepríjemným pocitom – výter pozdĺž ľavého rebrového oblúka, trenie a chvenie celou plochou ruky, v ľavom medzirebrí od stredu k chrbtici,</li><li><span class="list-label">•</span> pri chrbtici vľavo a pri dolnom uhle lopatky v oblasti Th7 – Th8 zmeny masírujeme jemným tlakom (trenie/chvenie z kasickej masáže),</li><li><span class="list-label">•</span> po masáže chrbtice vykonávame masáž na prednej str. trupu = hmaty trecie a chvejivé v segmentoch Th7 po Th11 od stredu hrudníka k chrbtici,</li><li><span class="list-label">•</span> pri zníženej sekrečnej činnosti žalúdka masírujeme oblasť v rozpätí Th5 – Th9 intenzívnejším tlakom.</li></ul>
+</div>
+<div class="block block-text" id="p4688-p4714" tabindex="-1">
+<p><strong>Choroby hrubého čreva</strong></p>
+<p>Reflexná masáž (RM) sa ordinuje hlavne pri spastickej zápche, zápche atonického typu, po operáciách v štádiu uzdravovania a pri doliečovaní po infekčnom ochorení – <em>spastická zápcha:</em> v miestach a okolí RZ je zvýšený svalový tonus, <em>zápcha atonického typu: </em>svalový tonus je znížený, masážou uvoľňujeme/upravujeme svalové napätie = používame panvovú zostavu (pri zápche aj klasickú masáž brucha).</p>
+<p><strong>Nálezy reflexných zmien pri ochoreniach hrubého čreva</strong></p>
+<p><em><strong>Na zadnej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4688-p4718" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> po obidvoch stranách chrbtice šikmo nadol od hrebeňa krížovej kosti S2 – S1</li><li><span class="list-label">•</span> pri hornom okraji krížovej kosti po obidvoch stranách chrbtice S1 – L4</li><li><span class="list-label">•</span> na hornej časti musculus trapezius vpravo C6 – C4</li></ul>
+</div>
+<div class="block block-text" id="p4688-p4722" tabindex="-1">
+<p><em><strong>Na prednej strane</strong></em></p>
+</div>
+<div class="block block-figure" id="p4688-p4722-obr1" tabindex="-1">
+<figure><img src="../assets/source/image151.png" alt="Obrázok z časti Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach tráviaceho systému" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image151.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4688-p4723" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> v ľavej bedrovej jame v hornej časti slabinového väzu L2 – L1</li><li><span class="list-label">•</span> asi 3 prsty dovnútra od spina iliaca ventralis vpravo Th12 – Th11</li><li><span class="list-label">•</span> pri dolnom úpone pravého kývača hlavy C5 – C4</li><li><span class="list-label">•</span> na hornej časti musculus trapezius C5 – C4</li></ul>
+</div>
+<div class="block block-text" id="p4688-p4727" tabindex="-1">
+<p><strong>Vykonanie masáže</strong></p>
+</div>
+<div class="block block-text" id="p4688-p4728" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> robíme panvovú zostavu, pri zápche aj klasickú masáž brucha,</li><li><span class="list-label">•</span> spastická zápcha: hmaty vykonávame jemným tlakom a vsúvame medzi hnietivé a nárazové hmaty trenie brucha, vytieranie, roztieranie a chvenie,</li><li><span class="list-label">•</span> zápcha atonického typu: hmaty sa robia väčším tlakom.</li></ul>
+</div>
+<div class="block block-caption" id="p4688-p4731" tabindex="-1">
+<p><strong>Obrázok 85 Segmentová technika reflexnej masáže – ochorenia hrubého čreva</strong></p>
+</div>
+<div class="block block-text" id="p4688-p4732" tabindex="-1">
+<p><strong>Nálezy reflexných zmien pri ochorení pečene a žlčových ciest</strong></p>
+<p><strong>RM sa vykonáva </strong>pri chronickom zápale žlčníka – po operácii v štádiu uzdravovania, po vyliečenej infekčnej hepatitíde, pri sťaženom pohybe žlče v žlčových cestách, pri nekomplikovanom výskyte žlčových kameňov, pri začínajúcom záchvate žlčníka môžeme reflexnou masážou ovplyvniť stúpajúcu intenzitu bolesti a znížiť emocionálne napätie chorého.</p>
+</div>
+<section class="review" aria-labelledby="p4688-review">
+<h3 id="p4688-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4688-otazka-1"><summary data-search-title>Na ktorej strane trupu sa uvádzajú reflexné zmeny pri ochorení žalúdka a pri ochorení proximálnej časti tenkého čreva?</summary><div class="answer"><p>Pri ochorení žalúdka vľavo a pri ochorení proximálnej časti tenkého čreva vpravo.</p></div></details>
+<details class="question" id="p4688-otazka-2"><summary data-search-title>Ktoré vybrané poruchy tráviaceho systému sú v texte uvedené medzi indikáciami?</summary><div class="answer"><p>Napríklad chronický zápal žalúdka, vredová choroba žalúdka a dvanástnika a neinfekčné zápaly čreva.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4734" aria-labelledby="p4734-heading">
+<h2 id="p4734-heading" tabindex="-1"><span class="lesson-index">18.4</span> Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach vylučovacieho systému</h2>
+<div class="block block-text" id="p4734-p4735" tabindex="-1">
+<p><strong>Indikácie </strong>–<strong> </strong>RM robíme</p>
+</div>
+<div class="block block-figure" id="p4734-p4735-obr1" tabindex="-1">
+<figure><img src="../assets/source/image152.png" alt="Obrázok z časti Špecifiká segmentovej techniky reflexnej masáže pri ochoreniach vylučovacieho systému" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image152.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4734-p4736" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pri funkčných ťažkostiach, pri ťažkostiach spojených s močením,</li><li><span class="list-label">•</span> zápalových a degeneratívnych ochoreniach obličiek a močových ciest, pri zápale močového mechúra (porucha nervovej regulácie),</li><li><span class="list-label">•</span> pri zápale predstojnice (prostaty),</li><li><span class="list-label">•</span> v rámci komplexnej pooperačnej starostlivosti.</li></ul>
+</div>
+<div class="block block-text" id="p4734-p4740" tabindex="-1">
+<p><strong>Kontraindikácie </strong>–<strong> </strong>akútne štádia choroby.</p>
+<p>Pri začínajúcom obličkovom záchvate (ak je bolesť mierna, možno reflexnou cestou ovplyvniť priebeh a intenzitu bolesti) = je vhodná!</p>
+<p><strong>Nálezy reflexných zmien pri ochoreniach močových ústrojov</strong></p>
+<p><em><strong>Na zadnej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4734-p4744" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> rovnobežne pozdĺž chrbtice L3 – Th12</li><li><span class="list-label">•</span> v priebehu zadnej časti rebrového oblúka Th10 – Th9</li><li><span class="list-label">•</span> medzi chrbticou a okrajom lopatky Th4 – Th2</li><li><span class="list-label">•</span> na zadnej časti musculus trapezius C6 – C4</li></ul>
+</div>
+<div class="block block-caption" id="p4734-p4748" tabindex="-1">
+<p><strong>Obrázok 86 Segmentová technika reflexnej masáže – ochorenia vylučovacieho systému</strong></p>
+</div>
+<div class="block block-text" id="p4734-p4749" tabindex="-1">
+<p><em><strong>Na prednej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4734-p4750" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> nad lonovou sponou L1</li><li><span class="list-label">•</span> šikmo po okraji priameho brušného svalu L1 – Th11</li><li><span class="list-label">•</span> pri hornom úpone musculus iliopsoas L1 – Th11</li><li><span class="list-label">•</span> pri vonkajšom okraji priameho brušného svalu nad úrovňou pupka Th10 – Th9</li><li><span class="list-label">•</span> pri dolnom úpone kývača hlavy C5 – C4</li><li><span class="list-label">•</span> na hornej časti musculus trapezius C5 – C4</li></ul>
+</div>
+<div class="block block-text" id="p4734-p4756" tabindex="-1">
+<p>RZ môžu byť na obidvoch stranách/na jednej strane trupu. Výskyt RZ závisí od toho, ktorý z párového orgánu je postihnutý.</p>
+<p><strong>Vykonanie masáže</strong> – robíme dorzálnu zostavu (ak sa RZ nachádzajú prevažne na chrbte),</p>
+</div>
+<div class="block block-text" id="p4734-p4758" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pozornosť venujeme RZ medzi chrbicou a lopatkou v segmente Th4 – Th2,</li><li><span class="list-label">•</span> robíme trenie, vytieranie, roztieranie a hnetenie z klasickej masáže,</li><li><span class="list-label">•</span> ak sa RZ vyskytujú i na prednej strane trupu, robíme okrem dorzálnej aj panvovú zostavu (dôležité je prehnetenie sedacieho hrboľa a výter sedacej ryhy).</li></ul>
+</div>
+<section class="review" aria-labelledby="p4734-review">
+<h3 id="p4734-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4734-otazka-1"><summary data-search-title>Ktoré stavy močového ústrojenstva uvádza učivo medzi príkladmi indikácií?</summary><div class="answer"><p>Funkčné ťažkosti a ťažkosti pri močení, zápalové a degeneratívne ochorenia obličiek a močových ciest, zápal prostaty a komplexnú pooperačnú starostlivosť.</p></div></details>
+<details class="question" id="p4734-otazka-2"><summary data-search-title>Kde sa nachádzajú dva z uvedených predných nálezov reflexných zmien pri ochoreniach močových ústrojov?</summary><div class="answer"><p>Nad lonovou sponou (L1) a šikmo po okraji priameho brušného svalu (L1 – Th11).</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4761" aria-labelledby="p4761-heading">
+<h2 id="p4761-heading" tabindex="-1"><span class="lesson-index">18.5</span> Špecifiká segmentovej techniky reflexnej masáže pri VAS, CCS, CBS, LIS</h2>
+<div class="block block-text" id="p4761-p4762" tabindex="-1">
+<p>Ppribúdajú civilizačné choroby (psychogénne faktory) = ich priebeh závisí od stavu nervového a svalového systému. Masážou uvoľňuje svalové napätie.</p>
+<p><strong>Ochorenia – </strong>reumatické, vertebrogénne, postihnutia chrbtice následkom úrazov, vrodené chyby, chybné držanie tela...</p>
+<p>RZ sa nachádzajú sa v povrchových tkanivách chrbta i vo svaloch. Veľký výskyt zmien je pozdĺž chrbtice.</p>
+<p>Najčastejšie vertebrogénne syndrómy:</p>
+</div>
+<div class="block block-figure" id="p4761-p4766-obr1" tabindex="-1">
+<figure><img src="../assets/source/image153.png" alt="Obrázok z časti Špecifiká segmentovej techniky reflexnej masáže pri VAS, CCS, CBS, LIS" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image153.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4761-p4767" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> CCS – Cervikokraniálny syndróm</li><li><span class="list-label">•</span> CBS – Cervikobrachiálny syndróm</li><li><span class="list-label">•</span> LIS – Lumboischiadický syndróm</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4770" tabindex="-1">
+<p><strong>CCS </strong>– bolesti hlavy (tupá, ostrá, migrenózna, vyžarujúca do záhlavia), príčina vzniku: nadmerné zaťaženie horných končatín, stuhnutie šijového svalstva, po hlbokom spánku (v jednej polohe), obmedzená pohyblivosť ramenného kĺbu, pocit bolesti v oblasti krčnej chrbtice.</p>
+</div>
+<div class="block block-caption" id="p4761-p4771" tabindex="-1">
+<p>Obrázok 87 Segmentová technika reflexnej masáže – CCS</p>
+</div>
+<div class="block block-text" id="p4761-p4772" tabindex="-1">
+<p><strong>Nálezy reflexných zmien pri CCS</strong></p>
+<p><em><strong>Na zadnej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4761-p4774" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> široký pruh prebiehajúci v tvare striešky od chrbice k okrajom lopatky Th3 – Th1</li><li><span class="list-label">•</span> laterálne pod hrebeňom lopatiek C8 – C7</li><li><span class="list-label">•</span> široké pruhy pozdĺž chrbtice C7 – C5</li><li><span class="list-label">•</span> na hornej časti muculus trapezius C6 – C4</li><li><span class="list-label">•</span> na šiji šikmo pozdĺž krčnej chrbtice C4 – C3</li><li><span class="list-label">•</span> v celom priebehu linea nuchae terminalis C3 – C2</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4780" tabindex="-1">
+<p><em><strong>Na prednej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4761-p4781" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> nad prsníkovými bradavkami Th4 – Th2</li><li><span class="list-label">•</span> na hornej časti musculus trapezius C5 – C4</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4783" tabindex="-1">
+<p><strong>Vykonanie masáže</strong> – vykonávame zostavu pre hlavu a šiju a hmaty z hrudníkovej zostavy (len na prednej ploche hrudníka), citlivé a bolestivé miesta: v mieste úponu kývača hlavy, v priebehu dolnej šijovej čiary na záhlavnej kosti.</p>
+<p><strong>CBS</strong> – patria tu všetky bolestivé stavy prevádzané trofickými zmenami, poruchami hybnosti v krčnej chrbtici a zníženou pohyblivosťou hornej končatiny, bolesť v oblasti ramenného kĺbu a obmedzenie aktívneho a pasívneho pohybu, bolesť vyžaruje do hornej končatiny, v akútnej fáze: pokoj, neskôr podľa stavu vykonávame reflexnej masáže.</p>
+</div>
+<div class="block block-figure" id="p4761-p4784-obr1" tabindex="-1">
+<figure><img src="../assets/source/image154.png" alt="Obrázok 88 Segmentová technika reflexnej masáže – CBS" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image154.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-caption" id="p4761-p4785" tabindex="-1">
+<p>Obrázok 88 Segmentová technika reflexnej masáže – CBS</p>
+</div>
+<div class="block block-text" id="p4761-p4786" tabindex="-1">
+<p><strong>Nálezy reflexných zmien pri CBS</strong></p>
+<p><em><strong>Na zadnej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4761-p4788" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> od okraja vzpieračov trupu šikmo nahor k axile Th7 – Th5</li><li><span class="list-label">•</span> na zadnej ploche lopatky v priebehu vláken musculus infraspinatus Th4 – C8</li><li><span class="list-label">•</span> na hrebeni lopatky v priebehu musculus supraspinatus C8 – C7</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4791" tabindex="-1">
+<p><em>Pri postihnutí len ramena</em></p>
+</div>
+<div class="block block-text" id="p4761-p4792" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pozdĺž chrbtice nahor Th4 – C4</li><li><span class="list-label">•</span> na hornej časti musculus trapezius C6 – C4</li><li><span class="list-label">•</span> v miestach začiatku musculus deltoideus C7 – C6</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4795" tabindex="-1">
+<p><em>Pri postihnutí ramena i ruky</em></p>
+</div>
+<div class="block block-text" id="p4761-p4796" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> laterálnejšie od horného úponu musculus trapezius C6</li><li><span class="list-label">•</span> v miestach začiatku musculus deltoideus C6</li><li><span class="list-label">•</span> po obidvoch stranách predlaktia C6, C8</li><li><span class="list-label">•</span> v medzikostnom záprstnom priestore C6 – C8</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4800" tabindex="-1">
+<p><em><strong>Na prednej strane</strong></em></p>
+<p><em>Pri postihnutí len ramena</em></p>
+</div>
+<div class="block block-text" id="p4761-p4802" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> na hornej časti musculus trapezius C5 – C4</li><li><span class="list-label">•</span> nad kľúčnou kosťou až k ramenu C5 – C6</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4804" tabindex="-1">
+<p><em>Pri postihnutí ramena aj ruky</em></p>
+</div>
+<div class="block block-text" id="p4761-p4805" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> v miestach odstupu musculus deltoideus C6</li><li><span class="list-label">•</span> v dolnej časti musculus biceps brachii C5</li><li><span class="list-label">•</span> po obidvoch stranách proximálnej časti prdlaktia C6, C8</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4808" tabindex="-1">
+<p><strong>Vykonanie masáže </strong>– vykonávame hrudníkovu zostavu a hmaty zo zostavy pre hlavu a šiju – masáž šijového svalstva a linea nuchae terminalis, nasleduje reflexná masáž na hornú končatinu a doplnenie hmatmi z klasickej masáže bez tepacích úkonov. </p>
+<p><strong>LIS</strong> – bolesť v krížovej oblasti = môže sa šíriť do jednej, prípadne do obidvoch dolných končatín, vzniká náhle pri zdvihnutí ťažkého bremena, pri prudkom pohybe, po prechladnutí a pod., najčastejšie sú postihnuté degenerované medzistavcové platničky L<sub>5</sub> – S<sub>1, </sub>bolesť sa šíri z krížov po zadnej strane stehna a lýtka k vonkajšej strane členka a malíčka, v akútnom štádiu je masáž kontraindikovaná.</p>
+<p><strong>Nálezy reflexných zmien pri LIS</strong></p>
+</div>
+<div class="block block-figure" id="p4761-p4810-obr1" tabindex="-1">
+<figure><img src="../assets/source/image155.png" alt="Obrázok z časti Špecifiká segmentovej techniky reflexnej masáže pri VAS, CCS, CBS, LIS" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image155.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4761-p4811" tabindex="-1">
+<p><em><strong>Na zadnej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4761-p4812" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> nad horným okrajom os sacrum L5 – L4</li><li><span class="list-label">•</span> pozdĺž chrbtice nad hrebeňom bedrovej kosti L4 – L3</li><li><span class="list-label">•</span> pozdĺž chrbtice na vzpriamovačoch trupu Th11 – Th9</li><li><span class="list-label">•</span> na sedacom hrbole a v priebehu gluteálnej ryhy S3 – S2</li><li><span class="list-label">•</span> v miestach bedrového kĺbu L5</li><li><span class="list-label">•</span> v zákolennej jame S2 – S1</li><li><span class="list-label">•</span> stredom lýtka S2 – S1</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4819" tabindex="-1">
+<p><em><strong>Na prednej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4761-p4820" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pri hornom úpone musculus iliopsoas L1 – Th11</li><li><span class="list-label">•</span> laterálne od bedrového kĺbu k vnútornej strane kolena L4 – L3</li><li><span class="list-label">•</span> šikmo stredom predkolenia L5 – L4</li></ul>
+</div>
+<div class="block block-caption" id="p4761-p4823" tabindex="-1">
+<p><strong>Obrázok 89 Segmentová technika reflexnej masáže – LIS</strong></p>
+</div>
+<div class="block block-text" id="p4761-p4824" tabindex="-1">
+<p><strong>Vykonanie masáže </strong>–<strong> </strong>vykonávame panvovú zostavu a vhodná je klasická masáž nepostihnutej dolnej končatiny</p>
+</div>
+<div class="block block-text" id="p4761-p4825" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> RM na dolnej končatine robíme po preliečení akútneho zápalu,</li><li><span class="list-label">•</span> vykonávame masáž adduktorov stehna, vonkajšej časti stehna, prehnetieme celou dlaňou sedací hrboľ a vytrieme ryhu pod sedacím svalom,</li><li><span class="list-label">•</span> masírujeme zákolennú plochu, okraje musculus soleus a tibiálnu skupinu svalov,</li><li><span class="list-label">•</span> vhodná je i klasická masáž chrbta a vytieranie, roztieranie, hnetenie na postihnutej končatine.</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4829" tabindex="-1">
+<p><strong>Nálezy reflexných zmien pri neurologických chorobách</strong></p>
+</div>
+<div class="block block-text" id="p4761-p4830" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> nachádzame ich v koreňovej oblasti segmentov, ostatné ako pri ochoreniach chrbtice.</li></ul>
+</div>
+<div class="block block-text" id="p4761-p4831" tabindex="-1">
+<p><strong>Vykonanie masáže</strong> – vykonávame dorzálnu zostavu a zostavu pre hlavu a šiju, reflexná masáž na dolnej končatine a hornej končatine vykonávame podľa príslušného ochorenia a ordinácie lekára.</p>
+</div>
+<section class="review" aria-labelledby="p4761-review">
+<h3 id="p4761-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4761-otazka-1"><summary data-search-title>Čo znamenajú skratky CCS, CBS a LIS?</summary><div class="answer"><p>Cervikokraniálny, cervikobrachiálny a lumboischiadický syndróm.</p></div></details>
+<details class="question" id="p4761-otazka-2"><summary data-search-title>Kde sa podľa učiva vyskytujú reflexné zmeny pri vertebrogénnych ochoreniach?</summary><div class="answer"><p>V povrchových tkanivách chrbta aj vo svaloch. Časté sú pozdĺž chrbtice.</p></div></details>
+<details class="question" id="p4761-otazka-3"><summary data-search-title>Aké bolesti hlavy opisuje podkapitola pri cervikokraniálnom syndróme?</summary><div class="answer"><p>Tupé, ostré alebo migrenózne, ktoré môžu vyžarovať do záhlavia.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4832" aria-labelledby="p4832-heading">
+<h2 id="p4832-heading" tabindex="-1"><span class="lesson-index">18.6</span> Špecifiká segmentovej techniky reflexnej masáže pri gynekologických ochoreniach</h2>
+<div class="block block-text" id="p4832-p4833" tabindex="-1">
+<p>Reflexná masáž je vhodná pri<strong> </strong>bolestivej menštruácii s ťažkosťami, ako sú nauzea, vracanie a hnačka. Odporúča sa aj pri gynekologických operáciách. Odstraňujú sa ňou aj bolesti v krížovej oblasti a v podbruší, zápcha a nepravidelná stolica. Po masáži sa stráca bolesť hlavy, nechutenstvo a zlepšuje sa celkový psychický stav, masáž je vhodná aj pri nepravidelnej menštruácii (z psychických príčin). </p>
+</div>
+<div class="block block-figure" id="p4832-p4833-obr1" tabindex="-1">
+<figure><img src="../assets/source/image156.png" alt="Obrázok z časti Špecifiká segmentovej techniky reflexnej masáže pri gynekologických ochoreniach" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image156.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4832-p4834" tabindex="-1">
+<p><strong>Nálezy reflexných zmien pri gynekologických ochoreniach</strong></p>
+<p><em><strong>Na zadnej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4832-p4836" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> pod hrebeňmi lopát bedrových kostí L3 – L2</li><li><span class="list-label">•</span> krížová zóna od chrbtice do strán L2 – L1</li><li><span class="list-label">•</span> na vnútornej ploche stehien S2 – S3</li></ul>
+</div>
+<div class="block block-caption" id="p4832-p4839" tabindex="-1">
+<p><strong>Obrázok 90 Segmentová technika reflexnej masáže – gynekologické ochorenia</strong></p>
+</div>
+<div class="block block-text" id="p4832-p4840" tabindex="-1">
+<p><em><strong>Na prednej strane</strong></em></p>
+</div>
+<div class="block block-text" id="p4832-p4841" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> nad lonovou sponou L1</li><li><span class="list-label">•</span> v dolnej časti slabín L1</li><li><span class="list-label">•</span> na vnútornej ploche stehien L2 – L3</li><li><span class="list-label">•</span> v miestach bedrových hrebeňov L1 – Th11</li></ul>
+</div>
+<div class="block block-text" id="p4832-p4845" tabindex="-1">
+<p><strong>Vykonanie masáže</strong></p>
+</div>
+<div class="block block-text" id="p4832-p4846" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vykonávame panvovú zostavu,</li><li><span class="list-label">•</span> jemným tlakom masírujeme vnútornú plochu bedrovej kosti a hornú časť musculus iliopsoas,</li><li><span class="list-label">•</span> vytierame a roztierame bolestivé miesta,</li><li><span class="list-label">•</span> po skončení panvovej zostavy masírujeme stehno hmatmi z klasickej masáže bez tepacích úkonov (prehnetieme sedací hrboľ a robíme výter gluteálnej ryhy),</li><li><span class="list-label">•</span> masáž sa odporúča pri zníženej laktácii (psychogénny faktor),</li><li><span class="list-label">•</span> vykonáva sa hrudníková zostava a reflexná masáž hlavy.</li></ul>
+</div>
+<section class="review" aria-labelledby="p4832-review">
+<h3 id="p4832-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4832-otazka-1"><summary data-search-title>Akými ťažkosťami môže byť podľa textu sprevádzaná bolestivá menštruácia?</summary><div class="answer"><p>Nauzeou, vracaním a hnačkou.</p></div></details>
+<details class="question" id="p4832-otazka-2"><summary data-search-title>Ktoré reflexné zmeny sa uvádzajú na zadnej strane pri gynekologických ochoreniach?</summary><div class="answer"><p>Pod hrebeňmi lopát bedrových kostí (L3 – L2), v krížovej zóne od chrbtice do strán (L2 – L1) a na vnútornej ploche stehien (S2 – S3).</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4852" aria-labelledby="p4852-heading">
+<h2 id="p4852-heading" tabindex="-1"><span class="lesson-index">18.7</span> Presuny reflexov pri segmentovej technike reflexnej masáže</h2>
+<div class="block block-text" id="p4852-p4853" tabindex="-1">
+<p>Pri masírovaní reflexných zmien môžu vznikať ťažkosti, bolesti a nepríjemné pocity. Na ich odstránenie / uvoľnenie používame vyrovnávacie hmaty. Niektoré príznaky ochorenia sa môžu prejaviť až pri vykonávaní reflexnej masáži.</p>
+<p><strong>1. Masáž L</strong><sub><strong>3</strong></sub><strong> – L</strong><sub><strong>4 </strong></sub><sub>– </sub>bolesť vyžarujúca do dolenj končatiny, subjektívne: pocit mravenčenia, nevládnosť končatiny, bolesť v oblasti členkov a v stupaji. <strong>Vykonáme</strong>: vytieranie, roztieranie a hnetenie v oblasti medzi veľkým chocholom stehnovej kosti a sedacím hrboľom a časti sedacieho svalstva.</p>
+<p><strong>2. Masáž v bedrových a dolných hrudných segmentoch na paravertebrálnych svaloch (PVS)</strong> – bolesť v močovom mechúre a pocit tupého tlaku. <strong>Vykonáme</strong>: trenie viackrát celou plochou ruky v podbruší a pozdĺž slabín.</p>
+</div>
+<div class="block block-figure" id="p4852-p4856-obr1" tabindex="-1">
+<figure><img src="../assets/source/image157-crop-4991-3528--12-2452.png" alt="Dermatom – Wikipedia" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image157-crop-4991-3528--12-2452.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p4852-p4857" tabindex="-1">
+<p><strong>3. Masáž medzi vnútorným okrajom lopatky a chrbticou vľavo </strong>– nepríjemné pocity tlaku až bolesť v okolí srdca. <strong>Vykonáme</strong>: výter celou plochou ruky pozdĺž ľavého rebrového oblúka. <strong>Vykonávame</strong>: trenie dlaňou až na plece na prednej hornej polovici hrudníka – vytierame medzirebrie, robíme krúživý výter s vynechaním prsníkovej žľazy.</p>
+<p><strong>4. Masáž pri ochorení pečene a žlčníka</strong> – masírujeme miesta medzi chrbticou a vnútornýcm okrajom pravej lopatky v rozsahu segmentov Th<sub>2</sub>-Th<sub>1, </sub>bolesť vyžarujúca spod pravého rebrového oblúka do chrbta. <strong>Vykonávame</strong>: vytretie celej oblasti pozdĺž pravého rebrového oblúka až k chrbtici.</p>
+<p><strong>5. Masáž axilárneho okraja hrebeňa lopatky</strong> – pocit mravenčenia a slabosť HK, vyžarovanie až do ruky. <strong>Vykonávame</strong>: vytretie celou plochou ruky od zadného pazuchového okraja po predný.</p>
+</div>
+<div class="block block-caption" id="p4852-p4860" tabindex="-1">
+<p><strong>Obrázok 91 Koreňové zásobenie (schéma podľa Hansena)</strong></p>
+</div>
+<div class="block block-text" id="p4852-p4861" tabindex="-1">
+<p><strong>6. Masáž ľavej pazuchy</strong> – tiesnivý pocit s úzkosťou a strachom, bolesť pri srdci. <strong>Vykonávame</strong>: vyrovnávajúci hmat na ľavej strane hrudníka a výter pozdĺž ľavého rebrového oblúka.</p>
+<p><strong>7. Masáž pri žalúdočných ťažkostiach</strong> – nad hrebeňom ľavej lopatky, potom pod hrebeňom. <strong>Vykonáme</strong>: trenie celou plochou ruky pozdĺž ľavého rebrového oblúka.</p>
+<p><strong>8. Masáž sterna a chrupkových úponov rebier </strong>– sucho v ústach, smäd, zovretie v hrdle. <strong>Vykonáme</strong>: trenie prstami miesta v okolí stavca C<sub>7.</sub></p>
+<p><strong>9. Masáž na hornej časti chrbta, šije a záhlavia</strong> – nepríjemné napätie na krku a hrudníku (medzi kľúčnou kosťou a sternom). <strong>Vykonáme</strong>: trenie a plošnú vibráciu na prednej strane hrudníka.</p>
+<p><strong>10. Masáž šijového svalstva a vonkajších častí krčných segmentov</strong> – bolesti hlavy, závrat, pocit úzkosti až mdloba. <strong>Vykonáme</strong>: výter cez oči a plošný výter čela.</p>
+<p><strong>11. Masáž na ľavej strane hrudníka (6. – 10. medzirebrie)</strong> – bolesť v srdcovej oblasti. <strong>Vykonáme</strong>: trenie pozdĺž ľavého rebrového oblúka.</p>
+<p><strong>12. Masáž na oblasť Th</strong><sub><strong>10</strong></sub><strong>-Th</strong><sub><strong>12 </strong></sub>–<strong> </strong>rezavá B v močovom mechúre. <strong>Vykonáme</strong>: trenie celou plochou ruky v podbruší a slabinách. </p>
+<p><strong>13. Masáž sedacieho hrboľa</strong> – B v driekovej oblasti. <strong>Vykonáme</strong>: masáž s uvoľnením v koreňovej lumbálnej oblasti.</p>
+</div>
+<section class="review" aria-labelledby="p4852-review">
+<h3 id="p4852-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4852-otazka-1"><summary data-search-title>Aký je účel vyrovnávacích hmatov pri presunoch reflexov?</summary><div class="answer"><p>Uvoľniť ťažkosti, bolesti alebo nepríjemné pocity, ktoré sa môžu objaviť pri masírovaní reflexných zmien.</p></div></details>
+<details class="question" id="p4852-otazka-2"><summary data-search-title>Akými pocitmi v hornej končatine sa môže podľa príkladu prejaviť presun reflexu pri masáži axilárneho okraja hrebeňa lopatky?</summary><div class="answer"><p>Mravenčením a slabosťou hornej končatiny s vyžarovaním až do ruky.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p4869" aria-labelledby="p4869-heading">
+<h2 id="p4869-heading" tabindex="-1"><span class="lesson-index">18.8</span> Indikácie a kontraindikácie segmentovej techniky reflexnej masáže</h2>
+<div class="block block-alert" id="p4869-p4870" tabindex="-1">
+<span class="kind-label">Klinické upozornenie</span>
+<p><strong>Indikácie</strong> – funkčné a štrukturálne ochorenia vnútorných orgánov, poruchy prekrvenia, funkčné, degeneratívne a niektoré chronické reumatické ochorenia chrbtice a kĺbov, poúrazové a pooperačné stavy, vegetatívne a endokrinné dysregulácie.</p>
+<p><strong>Kontraindikácie</strong> – akútne zápaly tkanív (Apendicitis), stavy vyžadujúce kľud na lôžku (akútny infarkt myokardu, otras mozgu, akútne štádium diskogénnej choroby), horúčkovité stavy, infekčné ochorenia, akútne zápaly a plesňové ochorenia kože.</p>
+<p><strong>Kontraindikácie – miestne</strong> – nádorové ochorenia (nad miestom nádoru), gravidita a menštruácia (panvová zostava), resekcia rebier, pneumothorax, Morbus Bechterev – pokročilý stav (hrudná zostava).</p>
+</div>
+<section class="review" aria-labelledby="p4869-review">
+<h3 id="p4869-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p4869-otazka-1"><summary data-search-title>Ktoré skupiny stavov patria medzi príklady všeobecných indikácií segmentovej techniky reflexnej masáže?</summary><div class="answer"><p>Napríklad poruchy prekrvenia, niektoré funkčné, degeneratívne a chronické reumatické ochorenia chrbtice a kĺbov a poúrazové či pooperačné stavy.</p></div></details>
+<details class="question" id="p4869-otazka-2"><summary data-search-title>Ktoré príklady sa uvádzajú medzi kontraindikáciami a ktoré sú výslovne miestne?</summary><div class="answer"><p>Medzi kontraindikáciami sú napríklad akútny zápal tkanív, horúčkovité a infekčné ochorenia. Miestne sa uvádza napríklad oblasť nad nádorom alebo panvová zostava pri gravidite a menštruácii.</p></div></details>
+</section>
+</section>
+<nav class="chapter-pager" aria-label="Prechod medzi kapitolami"><a href="../kapitoly/hydroterapia.html"><span>Predchádzajúca kapitola</span>Hydroterapia</a><a href="../kapitoly/fototerapia.html"><span>Nasledujúca kapitola</span>Fototerapia</a></nav>
+      <footer class="footer">
+        <p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p>
+        <p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="search-panel">
+      <div class="search-heading">
+        <h2 id="search-title">Hľadať v učebnici</h2>
+        <form method="dialog">
+          <button type="submit" class="tool-button close-search">Zavrieť</button>
+        </form>
+      </div>
+      <label class="sr-only" for="search">Hľadaný výraz</label>
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+      <ol class="search-results" id="search-results"></ol>
+      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    </div>
+  </dialog>
+  <script>
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const searchButton = document.querySelector('[data-open-search]');
+  const searchInput = document.querySelector('#search');
+  const searchStatus = document.querySelector('#search-status');
+  const searchResults = document.querySelector('#search-results');
+  const showMore = document.querySelector('#show-more');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
+  const normalize = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('sk')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    anchor.focus({ preventScroll: true });
+    anchor.scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function openLinkedQuestion() {
+    const target = targetFrom(location.hash);
+    if (!target?.matches('details')) return;
+    target.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  window.addEventListener('hashchange', openLinkedQuestion);
+  openLinkedQuestion();
+
+  let navigationFrame = null;
+  let activeSection = null;
+
+  function markCurrentSection() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > line) break;
+      active = section;
+    }
+    if (activeSection === active) return;
+    activeSection = active;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleCurrentSection() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentSection);
+  }
+
+  window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+  window.addEventListener('resize', scheduleCurrentSection);
+  scheduleCurrentSection();
+
+  if (typeof dialog.showModal !== 'function') return;
+
+  const pageSize = 24;
+  let entries;
+  let loading = false;
+  let searchError = false;
+  let lastQuery = undefined;
+  let hits = [];
+  let drawn = 0;
+
+  function loadSearch() {
+    if (entries || loading) return;
+    loading = true;
+    searchError = false;
+    const indexScript = document.createElement('script');
+    function fail() {
+      loading = false;
+      searchError = true;
+      indexScript.remove();
+      renderSearch();
+    }
+    indexScript.src = doc.dataset.searchSrc;
+    indexScript.onerror = fail;
+    indexScript.onload = () => {
+      if (!Array.isArray(window.fytSearchIndex)) {
+        fail();
+        return;
+      }
+      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
+        page, id, title, text, kind, context,
+        titleKey: normalize(title),
+        textKey: normalize(title + ' ' + text + ' ' + aliases),
+      }));
+      delete window.fytSearchIndex;
+      loading = false;
+      renderSearch();
+    };
+    document.head.append(indexScript);
+  }
+
+  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+
+  function rank(entry, query, words) {
+    if (!words.every(word => entry.textKey.includes(word))) return -1;
+    const weight = kindWeights[entry.kind];
+    if (entry.kind !== 'passage') {
+      if (entry.titleKey === query) return 40 + weight;
+      if (entry.titleKey.startsWith(query)) return 30 + weight;
+      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
+    }
+    if (entry.textKey.includes(query)) return 10 + weight;
+    return weight;
+  }
+
+  function excerpt(text, query) {
+    const key = normalize(text);
+    const exact = key.indexOf(query);
+    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
+    const start = Math.max(0, hit - 34);
+    const end = Math.min(text.length, start + 140);
+    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+
+  function drawNextPage(query) {
+    const end = Math.min(drawn + pageSize, hits.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of hits.slice(drawn, end)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
+      link.href = path + '#' + entry.id;
+      const type = document.createElement('span');
+      type.className = 'result-type';
+      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
+      const title = document.createElement('strong');
+      title.className = 'result-title';
+      title.textContent = entry.title;
+      link.append(type, title);
+      if (entry.text) {
+        const snippet = document.createElement('span');
+        snippet.className = 'result-snippet';
+        snippet.textContent = excerpt(entry.text, query);
+        link.append(snippet);
+      }
+      row.append(link);
+      fragment.append(row);
+    }
+    searchResults.append(fragment);
+    drawn = end;
+    showMore.hidden = drawn === hits.length;
+    searchStatus.textContent = hits.length
+      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
+      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+  }
+
+  function renderSearch() {
+    const query = normalize(searchInput.value);
+    if (lastQuery === query) return;
+    searchResults.replaceChildren();
+    showMore.hidden = true;
+    drawn = 0;
+    if (query.length < 2) {
+      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      searchStatus.textContent = searchError
+        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
+        : 'Načítavam vyhľadávanie…';
+      return;
+    }
+    lastQuery = query;
+    const words = query.split(' ');
+    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
+      .filter(hit => hit.rank >= 0)
+      .sort((a, b) => b.rank - a.rank);
+    drawNextPage(query);
+  }
+
+  function updateSearchViewport() {
+    const viewport = window.visualViewport;
+    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
+  }
+
+  searchButton.hidden = false;
+  searchButton.addEventListener('click', () => {
+    mobileContents.open = false;
+    updateSearchViewport();
+    dialog.showModal();
+    searchInput.focus();
+    searchInput.select();
+    loadSearch();
+    renderSearch();
+  });
+  window.visualViewport?.addEventListener('resize', updateSearchViewport);
+  searchInput.addEventListener('input', () => {
+    lastQuery = undefined;
+    renderSearch();
+  });
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      searchResults.querySelector('a')?.click();
+    }
+  });
+  showMore.addEventListener('click', () => {
+    const previouslyDrawn = drawn;
+    drawNextPage(lastQuery);
+    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+})();
+  </script>
+</body>
+</html>

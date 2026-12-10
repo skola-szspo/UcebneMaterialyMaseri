@@ -1,0 +1,1205 @@
+<!doctype html>
+<html lang="sk" data-root="../" data-page="kapitoly/mechanoterapia.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Digitálna učebnica fyzikálnej terapie pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Mechanoterapia | FYT</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.chapter-nav h2 {
+  margin: .55rem 0 .65rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 1.7rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.cover {
+  padding: clamp(1.45rem, 5vw, 3.1rem);
+  border-top: 6px solid #7dd8be;
+  border-radius: .62rem;
+  background: var(--navy);
+  color: var(--white);
+}
+.cover-kicker { margin: 0 0 .72rem; color: #b9e8db; font-size: .95rem; font-weight: 650; }
+.cover h1 { margin: 0; max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4.2rem); letter-spacing: -.035em; line-height: 1.06; }
+.cover-meta { margin: 1rem 0 .7rem; color: #daf1eb; font-size: .98rem; }
+.cover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: #d7ffe9;
+  font-weight: 700;
+}
+.cover-link:focus-visible { outline-color: #96eed1; }
+
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+#search-dialog {
+  max-width: 100%;
+  width: min(39rem, calc(100% - 1.5rem));
+  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
+  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search {
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  padding: .58rem .75rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+}
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
+.result-title { display: block; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .cover-link, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .cover { padding: 0 0 1rem; border: 0; background: none; color: #000; }
+  .cover-kicker, .cover-meta { color: #000; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+
+.catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
+.catalog h2 { margin: 0 0 .85rem; }
+.year-nav ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.15rem; padding: 0; list-style: none; }
+.year-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .3rem .7rem;
+  border: 1px solid #acc7c2;
+  border-radius: .4rem;
+  background: #e5f1ee;
+  font-weight: 700;
+}
+.year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
+.year-section h3 { margin: 0 0 .45rem; }
+.catalog-links { margin: 0; padding: 0; list-style: none; }
+.catalog-links li + li { border-top: 1px solid var(--line); }
+.catalog-links a {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .53rem .15rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.catalog-number {
+  flex: 0 0 1.3rem;
+  color: var(--subtle);
+  font-size: .85rem;
+  text-align: center;
+}
+.catalog .supplements { max-width: var(--text-width); }
+.intro-chapter {
+  margin-top: 3rem;
+  padding: .85rem 0 1rem;
+  border-block: 1px solid #9db8b3;
+}
+.intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
+.intro-chapter h2 { margin: 0; }
+.chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.block figure { margin-top: .4rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--teal); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.wide-table { min-width: 35rem; table-layout: auto; }
+.wide-table th { width: auto; }
+.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+#show-more { margin-top: .75rem; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid #a76b16;
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media (max-width: 40rem) {
+  .year-grid { grid-template-columns: 1fr; }
+  .table-hint { display: block; }
+}
+@media print {
+  .catalog, .chapter-pager, .table-hint { display: none; }
+  .wide-table { min-width: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html"><strong>FYT</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p215"><span class="nav-index">2.1</span><span>Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii</span></a></li><li><a href="#p233"><span class="nav-index">2.2</span><span>Indikácie a kontraindikácie mechanoterapie</span></a></li><li><a href="#p245"><span class="nav-index">2.3</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia</span></a></li><li><a href="#p254"><span class="nav-index">2.4</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia</span></a></li><li><a href="#p273"><span class="nav-index">2.5</span><span>Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou</span></a></li><li><a href="#p298"><span class="nav-index">2.6</span><span>Základná charakteristika vybraných procedúr mechanoterapie – trakcie</span></a></li><li><a href="#p314"><span class="nav-index">2.7</span><span>Základná charakteristika vybraných procedúr mechanoterapie – polohovanie</span></a></li><li><a href="#p318"><span class="nav-index">2.8</span><span>Ultrazvuk</span></a></li><li><a href="#p354"><span class="nav-index">2.9</span><span>Podstata a význam masáže</span></a></li><li><a href="#p357"><span class="nav-index">2.10</span><span>Druhy liečebných masáží</span></a></li><li><a href="#p402"><span class="nav-index">2.11</span><span>Účinky liečebnej masáže na telo</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
+        <h2 id="desktop-nav-title">Obsah</h2>
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p215"><span class="nav-index">2.1</span><span>Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii</span></a></li><li><a href="#p233"><span class="nav-index">2.2</span><span>Indikácie a kontraindikácie mechanoterapie</span></a></li><li><a href="#p245"><span class="nav-index">2.3</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia</span></a></li><li><a href="#p254"><span class="nav-index">2.4</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia</span></a></li><li><a href="#p273"><span class="nav-index">2.5</span><span>Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou</span></a></li><li><a href="#p298"><span class="nav-index">2.6</span><span>Základná charakteristika vybraných procedúr mechanoterapie – trakcie</span></a></li><li><a href="#p314"><span class="nav-index">2.7</span><span>Základná charakteristika vybraných procedúr mechanoterapie – polohovanie</span></a></li><li><a href="#p318"><span class="nav-index">2.8</span><span>Ultrazvuk</span></a></li><li><a href="#p354"><span class="nav-index">2.9</span><span>Podstata a význam masáže</span></a></li><li><a href="#p357"><span class="nav-index">2.10</span><span>Druhy liečebných masáží</span></a></li><li><a href="#p402"><span class="nav-index">2.11</span><span>Účinky liečebnej masáže na telo</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="cover"><p class="cover-kicker">1. ročník / Kapitola 2</p><h1>Mechanoterapia</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
+<section class="lesson" id="p215" aria-labelledby="p215-heading">
+<h2 id="p215-heading" tabindex="-1"><span class="lesson-index">2.1</span> Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii</h2>
+<div class="block block-definition" id="p215-p216" tabindex="-1">
+<span class="kind-label">Definícia</span>
+<p><strong>Mechanoterapia</strong> je fyzikálna terapia aplikujúca mechanickú energiu pôsobením mechanických síl. Princíp spočíva v pôsobení mechanickej energie na ľudský organizmus na makroskopickej alebo mikroskopickej úrovni. Mechanoterapia využíva pôsobenie statických a dynamických síl na ľudský organizmus, je vhodným doplnkom ostatných rehabilitačných postupov. Formu, druh, trvanie terapie určuje lekár. </p>
+<p>Mechanoterapia môže byť <em>ručná, prístrojová, ultrasonoterapia (ultrazvuková).</em></p>
+<p><strong>Využitie mechanickej energie</strong></p>
+</div>
+<div class="block block-text" id="p215-p219" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Trakcia (prístrojová/mechanická).</li><li><span class="list-label">•</span> Kompresná terapia.</li><li><span class="list-label">•</span> Vákuová terapia.</li><li><span class="list-label">•</span> Vákuum kompresívna terapia.</li><li><span class="list-label">•</span> Ultrasonoterapia (USG).</li><li><span class="list-label">•</span> Terapia rázovou vlnou.</li></ul>
+</div>
+<div class="block block-text" id="p215-p225" tabindex="-1">
+<p><strong>Liečebné procedúry</strong> zahŕňajú</p>
+</div>
+<div class="block block-text" id="p215-p226" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> terapeutické masáže,</li><li><span class="list-label">•</span> bodové aplikácie,</li><li><span class="list-label">•</span> extenzie,</li><li><span class="list-label">•</span> trakcie,</li><li><span class="list-label">•</span> manipulácie,</li><li><span class="list-label">•</span> pasívne pohyby,</li><li><span class="list-label">•</span> polohovanie kĺbov.</li></ul>
+</div>
+<section class="review" aria-labelledby="p215-review">
+<h3 id="p215-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p215-otazka-1"><summary data-search-title>Na akom princípe je založená mechanoterapia?</summary><div class="answer"><p>Využíva mechanickú energiu a pôsobenie statických a dynamických síl na ľudský organizmus na makroskopickej alebo mikroskopickej úrovni.</p></div></details>
+<details class="question" id="p215-otazka-2"><summary data-search-title>Kto určuje formu, druh a trvanie mechanoterapie a aké formy uvádza učivo?</summary><div class="answer"><p>Určuje ich lekár. Učivo uvádza ručnú a prístrojovú mechanoterapiu a ultrasonoterapiu.</p></div></details>
+<details class="question" id="p215-otazka-3"><summary data-search-title>Uveď tri príklady využitia mechanickej energie v terapii.</summary><div class="answer"><p>Medzi príklady patria trakcia, kompresná terapia, vákuová a vákuum kompresívna terapia, ultrasonoterapia a terapia rázovou vlnou.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p233" aria-labelledby="p233-heading">
+<h2 id="p233-heading" tabindex="-1"><span class="lesson-index">2.2</span> Indikácie a kontraindikácie mechanoterapie</h2>
+<div class="block block-alert" id="p233-p234" tabindex="-1">
+<span class="kind-label">Klinické upozornenie</span>
+<p>Mechanoterapia je vhodná na liečbu lokálnej a prenesenej bolesti pohybového systému, úponových bolestí, kĺbových zápalových zmien, degeneratívnych kĺbových porúch, natrhnutia šliach a kĺbových puzdier. Zlepšuje kĺbovú pohyblivosť (zväčšuje rozsah pohyblivosti v kĺbe), uvoľneňuje štruktúry (svaly).</p>
+<p>vzájomnú koordináciu pohybov</p>
+<p><strong>Indikácie </strong>– skrátenie mäkkých tkanív, stuhnutosť kĺbov, zhoršená pohyblivosť pacienta (blokády), napätie v organizme (telesné / duševné). </p>
+<p><strong>Kontraindikácie</strong> – akútne zápalové ochorenia, horúčkovité stavy, výrazná telesná slabosť, hnisavé, plesňové ochorenia kože, krvácavé choroby, varixy, gravidita, menštruácia, osteoporóza, aplikácia tesne po jedení.</p>
+<p><strong>Rozdelenie, aplikačné techniky mechanoterapie</strong></p>
+<p>1. Vákuová terapia.</p>
+<p>2. Vákuum kompresívna terapia.</p>
+<p>3. Terapia rázovou vlnou.</p>
+</div>
+<div class="block block-text" id="p233-p242" tabindex="-1">
+<p>4. Trakcie.</p>
+<p>5. Polohovanie.</p>
+<p>6. Ultrazvuková terapia.</p>
+</div>
+<div class="block block-figure" id="p233-p244-obr1" tabindex="-1">
+<figure><img src="../assets/source/image7-crop-19678-6001-3491-5332.jpg" alt="Bankovanie" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image7-crop-19678-6001-3491-5332.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<section class="review" aria-labelledby="p233-review">
+<h3 id="p233-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p233-otazka-1"><summary data-search-title>Ktoré príklady indikácií mechanoterapie uvádza učivo?</summary><div class="answer"><p>Skrátenie mäkkých tkanív, stuhnutosť kĺbov, zhoršená pohyblivosť pacienta pri blokádach a telesné alebo duševné napätie.</p></div></details>
+<details class="question" id="p233-otazka-2"><summary data-search-title>Ktoré horúčkové, kožné a zápalové stavy uvádza text medzi kontraindikáciami?</summary><div class="answer"><p>Horúčkovité stavy, hnisavé a plesňové ochorenia kože a akútne zápalové ochorenia.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p245" aria-labelledby="p245-heading">
+<h2 id="p245-heading" tabindex="-1"><span class="lesson-index">2.3</span> Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia</h2>
+<div class="block block-text" id="p245-p246" tabindex="-1">
+<p><strong>Vákuová terapia </strong>je liečba s regulovaným podtlakom<strong> </strong>(s použitím sacieho zariadenia). Podľa intenzity vákua sa do pracovného priestoru vťahuje: koža, podkožie a povrchové fascie, pri reflexných zmenách aj hlbšie vrstvy (svaly). </p>
+</div>
+<div class="block block-text" id="p245-p246-pozn4" tabindex="-1">
+<p>(Poznámka 4 v zdroji: Vákuová terapia sa používa stovky rokov – s tarovekí lekári zapálili oheň vo vnútri pohára a ten položili na kožu pacienta – oheň rýchlo spotreboval všetok vzduch a vytvoril vákuum na koži .)</p>
+</div>
+<div class="block block-caption" id="p245-p247" tabindex="-1">
+<p>Obrázok 4 Vákuová terapia</p>
+</div>
+<div class="block block-caption" id="p245-p248" tabindex="-1">
+<p><em>(Zdroj: Vákuová masáž – bankovanie. In https://www.masazebb.sk/sluzby/vakuova-masaz-bankovanie/)</em></p>
+</div>
+<div class="block block-text" id="p245-p249" tabindex="-1">
+<p><strong>Aplikácia terapie môže spôsobiť</strong> začervenanie, hematómy, lokalizovaný opuch (pomerne rýchlo zmizne).</p>
+<p>Spôsob aplikácie – vákuová jednotka, bankovanie.</p>
+<p><strong>Využitie</strong> – zlepšenie prietoku krvi do určitých častí tela, celulitída, liečba rán, jaziev, skrátenie doby hojenia a zníženie rizika infekcie pri poraneniach.</p>
+<p><strong>Skrášľovacie účinky</strong> – vyčistí pleť, zmierni akné, vyhladí vrásky, spevní ochabnutú kožu, zregeneruje jazvy a strie, redukuje prebytočný tuk, uvoľní napnuté svalstvo a má anticelulitídne účinky. </p>
+</div>
+<section class="review" aria-labelledby="p245-review">
+<h3 id="p245-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p245-otazka-1"><summary data-search-title>Čím sa vyznačuje vákuová terapia a ktoré vrstvy tkaniva ovplyvňuje?</summary><div class="answer"><p>Využíva regulovaný podtlak. Podľa intenzity vákua sa vťahuje koža, podkožie a povrchové fascie, pri reflexných zmenách aj hlbšie vrstvy, napríklad svaly.</p></div></details>
+<details class="question" id="p245-otazka-2"><summary data-search-title>Ktoré prejavy sa podľa učiva môžu vyskytnúť po aplikácii vákuovej terapie?</summary><div class="answer"><p>Začervenanie, hematómy a lokalizovaný opuch.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p254" aria-labelledby="p254-heading">
+<h2 id="p254-heading" tabindex="-1"><span class="lesson-index">2.4</span> Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia</h2>
+<div class="block block-text" id="p254-p255" tabindex="-1">
+<p><strong>Vákuum kompresívna terapia </strong>je<strong> </strong>liečba, ktorá využíva striedanie pretlaku a podtlaku v aplikačnom valci (prístroj). Terapia sa nachádza sa na rozhraní elektroterapie a mechanoterapie.</p>
+</div>
+<div class="block block-figure" id="p254-p255-obr1" tabindex="-1">
+<figure><img src="../assets/source/image8.png" alt="EMBITRON Professional Seminar Held in Karlovy Vary :: EMBITRON" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image8.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p254-p256" tabindex="-1">
+<p><strong>Princíp </strong>–<strong> </strong>postihnutá končatina je pomocou nafukovacej manžety vzduchotesne upevnená v priehľadnom pracovnom valci prístroja, v ktorom sa v nastaviteľných časových intervaloch strieda pretlak a podtlak. Odporúča a dávkovať asi 10 krát. Dĺžka aplikácie – približne 30 minút na jednu končatinu.</p>
+<p><strong>Využitie</strong> – zlepšuje prekrvenie končatín, metabolizmus, trofiku, odtok lymfy, obnovuje krvné zásobenie, odstraňuje nežiadúce metabolity.</p>
+</div>
+<div class="block block-caption" id="p254-p258" tabindex="-1">
+<p><strong>Obrázok 5 Vákuum kompresívna terapia</strong></p>
+</div>
+<div class="block block-text" id="p254-p259" tabindex="-1">
+<p><strong>Indikácie</strong></p>
+<p><em><strong>Poruchy ciev</strong></em><em> </em></p>
+</div>
+<div class="block block-text" id="p254-p261" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> arterioskleróza, diabetická angiopatia, sklerodermia, dermatomyozitída, reumatická artritída.</li></ul>
+</div>
+<div class="block block-text" id="p254-p262" tabindex="-1">
+<p><em><strong>Funkčné poruchy tepien</strong></em></p>
+</div>
+<div class="block block-text" id="p254-p263" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Raynaudov syndróm, Dystrofický syndróm,</li><li><span class="list-label">•</span> omrzliny, posttraumatické stavy so zhoršenou cirkuláciou, poruchy žilového a lymfatického odtoku,</li><li><span class="list-label">•</span> vredy s nešpecifickým bakteriálnym nálezom,</li><li><span class="list-label">•</span> podporná terapia kožných defektov, prevencia po zhojených vredoch predkolenia,</li><li><span class="list-label">•</span> podpora hemodynamických pomerov, zlepšenie hojenia pri chirurgických zákrokoch,</li><li><span class="list-label">•</span> kozmetické dôvody.</li></ul>
+</div>
+<div class="block block-alert" id="p254-p269" tabindex="-1">
+<span class="kind-label">Klinické upozornenie</span>
+<p><strong>Kontraindikácie</strong></p>
+</div>
+<div class="block block-text" id="p254-p270" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> žilové trombózy, žilové embólie, aneuryzmy na končatine, edémy kardialného pôvodu,</li><li><span class="list-label">•</span> krvácavé stavy, otvorené krvácajúce zranenia, lokálne hnisavé infekcie, gangréna,</li><li><span class="list-label">•</span> lokálne zhubné nádory.</li></ul>
+</div>
+<section class="review" aria-labelledby="p254-review">
+<h3 id="p254-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p254-otazka-1"><summary data-search-title>Ktorý fyzikálny princíp využíva vákuum kompresívna terapia?</summary><div class="answer"><p>V aplikačnom valci sa strieda pretlak a podtlak. Terapia je na rozhraní elektroterapie a mechanoterapie.</p></div></details>
+<details class="question" id="p254-otazka-2"><summary data-search-title>Ktoré účinky vákuum kompresívnej terapie uvádza text pri krvnom a lymfatickom obehu?</summary><div class="answer"><p>Zlepšuje prekrvenie končatín a odtok lymfy a obnovuje krvné zásobenie.</p></div></details>
+<details class="question" id="p254-otazka-3"><summary data-search-title>Ktoré žilové kontraindikácie uvádza učivo?</summary><div class="answer"><p>Žilové trombózy a žilové embólie.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p273" aria-labelledby="p273-heading">
+<h2 id="p273-heading" tabindex="-1"><span class="lesson-index">2.5</span> Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou</h2>
+<div class="block block-text" id="p273-p274" tabindex="-1">
+<p><strong>Terapia rázovou vlnou</strong> – liečebná metóda využívajúca mechanickú tlakovú – šokovú vlnu. Pri aplikácii sa využívajú pneumaticky tvorené, balistické vlny s voliteľnou nárazovou frekvenciou 5 – 10 Hz, s nastaviteľnou úrovňou energie. Poznáme viac priemerov aplikačných hlavíc.</p>
+<p><strong>Účinky </strong>–<strong> </strong><em>fyzikálny</em><strong> </strong>(narušenie kalciových depozitov), <em>biologický </em><strong>– </strong>metabolický (zvýšenie základnej aktivity buniek), <em>analgetický.</em></p>
+<p><strong>Možnosti aplikácie</strong></p>
+</div>
+<div class="block block-text" id="p273-p277" tabindex="-1">
+<ul class="word-list"><li class="list-level-2"><span class="list-label">•</span> plošné – v mäkkých tkanivách, v blízkosti kostných štruktúr,</li><li class="list-level-2"><span class="list-label">•</span> priestorovo ohraničené – trigger pointy, tender pointy,</li><li class="list-level-2"><span class="list-label">•</span> bodové – akupunktúrne body.</li></ul>
+</div>
+<div class="block block-text" id="p273-p280" tabindex="-1">
+<p><strong>Dávkovanie</strong></p>
+<p><strong>1 aplikácia – </strong><em><strong>čas</strong></em><em>:</em><strong> </strong>cca 15 minút (podľa diagnózy), <em><strong>frekvencia – </strong></em><em>akútny prípad:</em> prestávka medzi aplikáciami 3 – 7 dní, <em>chronické ochorenia pohybového aparátu:</em> 7 – 14 dní. <em><strong>Počet aplikácií:</strong></em> 3 – 7 (závisí od trvania ochorenia). </p>
+<p><strong>Všeobecné indikácie – </strong><em><strong>akútne a chronické ochoreniach pohybového aparátu </strong></em>– tenisový a golfový lakeť, ochorenia ramenného kĺbu, poškodenia Achillovej šľachy, pätná ostroha, bolesti v krčnej a krížovej oblasti chrbtice.</p>
+<p><strong>Konkrétne indikácie</strong></p>
+</div>
+<div class="block block-text" id="p273-p284" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> ochorenia úponov šliach, väzov a fascií – tenisový, golfový lakeť, zápal Achillovej šlachy, plantárna fascitída, skokanské koleno, bolestivé trieslo,</li><li><span class="list-label">•</span> myofasciálne bolestivé syndrómy,</li><li><span class="list-label">•</span> kostné výrastky – pätová ostroha, vbočený palec, kladivkovité prsty,</li><li><span class="list-label">•</span> ochorenia ramenného kĺbu a svalových spojení ramena – zamrznuté rameno, postihnutie rotátorovej manžety ramena,</li><li><span class="list-label">•</span> ochorenia chrbtice,</li><li><span class="list-label">•</span> ochorenia kolenného a bedrového kĺbu,</li><li><span class="list-label">•</span> pseudoartritídy – pakĺby,</li><li><span class="list-label">•</span> nehojace sa zlomeniny,</li></ul>
+</div>
+<div class="block block-text" id="p273-p292" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> akupunktúrne body.</li></ul>
+</div>
+<div class="block block-text" id="p273-p293" tabindex="-1">
+<p><strong>Ďalšie využitie </strong>terapie je v extetickej medicíne<strong> </strong>– liposukcia, celulitída, jazvy, strie. Z medicínskeho hľadiska je vhodné použiť túto liečbu ako metódu prvej voľby:</p>
+</div>
+<div class="block block-text" id="p273-p294" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> zanedbateľné vedľajšie nežiaduce účinky, vysoké percento účinnosti: 80 – 90 %,</li><li class="list-level-1"><span class="list-label">•</span> komfort pre pacienta, bezbolestná liečba, bez nutnosti znehybnenia liečenej končatiny,</li><li class="list-level-1"><span class="list-label">•</span> možnosť zátaže a športovej aktivity behom liečby, v mnohých prípadoch odvrátenie operácie.</li></ul>
+</div>
+<div class="block block-text" id="p273-p297" tabindex="-1">
+<p><strong>Kontraindikácie</strong> – poruchy zrážania krvi, užívanie antikoagulantov, trombóza, nádorové ochorenia, tehotenstvo, deti v období rastu, polyneuropatia v prípade diabetes mellitus, akútne zápaly/hnisavé ložiská v cieľovej oblasti, liečba kortikoidmi v období 6 týždňov pred aplikáciou.</p>
+</div>
+<section class="review" aria-labelledby="p273-review">
+<h3 id="p273-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p273-otazka-1"><summary data-search-title>Aký podnet využíva terapia rázovou vlnou a ktoré tri účinky sa uvádzajú?</summary><div class="answer"><p>Využíva mechanickú tlakovú (šokovú) vlnu. Účinky sú fyzikálny, biologický (metabolický) a analgetický.</p></div></details>
+<details class="question" id="p273-otazka-2"><summary data-search-title>Ako text rozlišuje možnosti aplikácie rázovej vlny?</summary><div class="answer"><p>Na plošné, priestorovo ohraničené a bodové.</p></div></details>
+<details class="question" id="p273-otazka-3"><summary data-search-title>Ktoré stavy súvisiace s krvou uvádza učivo medzi kontraindikáciami rázovej vlny?</summary><div class="answer"><p>Poruchy zrážania krvi, užívanie antikoagulantov a trombózu.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p298" aria-labelledby="p298-heading">
+<h2 id="p298-heading" tabindex="-1"><span class="lesson-index">2.6</span> Základná charakteristika vybraných procedúr mechanoterapie – trakcie</h2>
+<div class="block block-text" id="p298-p299" tabindex="-1">
+<p>Pasívne procedúry, pri ktorých mechanická sila spôsobí:</p>
+</div>
+<div class="block block-text" id="p298-p300" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> centrifugálny ťah v ose končatiny = EXTENZIA (používa sa ako konzervatívna liečba v ortopédii a traumatológii)</li><li><span class="list-label">•</span> centrifugálny ťah chrbtice či koreňového kĺbu = TRAKCIA</li></ul>
+</div>
+<div class="block block-text" id="p298-p302" tabindex="-1">
+<p><strong>Pojem trakcia v</strong></p>
+</div>
+<div class="block block-text" id="p298-p303" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> technike – ťah, záberová vlastnosť (trakcia pneumatiky), spôsob pohonu pohonnej (ťažnej) jednotky dopravných prostriedkov,</li><li><span class="list-label">•</span> geológii – zložka napätia ktoréhokoľvek smeru,</li><li><span class="list-label">•</span> zdravotníctve – pôsobenie ťahu na poddajné tkanivá pohybového systému – väzy, svaly, šľachy, kĺbové puzdra.</li></ul>
+</div>
+<div class="block block-text" id="p298-p306" tabindex="-1">
+<p><strong>Cieľom </strong>je <em><strong>uvoľniť</strong></em> skrátené a tuhé svaly okolo chrbtice, <em><strong>vzdialiť</strong></em> jednotlivé kostenné segmenty voči sebe.</p>
+<p><strong>Ťah môže byť vyvolaný </strong>druhou osobou – terapeutom, tiažou inej časti tela, závažím, elektromotorom. <strong>Prístrojové trakcie a extenzie</strong> sa vykonávajú pomocou závažia, lanka, kladky, zariadenia pre fixáciu ťahom za telový segment. Do tejto skupiny patrí aj <em>redresné polohovanie</em> – použitie ťahu za segment v ose pohybu proximálneho kĺbu pre zväčšenie alebo udržanie rozsahu pohybu. Stála sila závažia pôsobí na páku segmentu.</p>
+</div>
+<div class="block block-figure" id="p298-p307-obr1" tabindex="-1">
+<figure><img src="../assets/source/image9-crop-2480-0-11045-0.jpg" alt="Termálne Kúpele Trenčianske Teplice: Oficiálna stránka: Liečebná rehabilitácia" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image9-crop-2480-0-11045-0.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p298-p308" tabindex="-1">
+<p><em><strong>Podľa zdroja sily</strong></em><strong> </strong>sú trakcie <em>prístrojové</em> a <em>manuálne. </em></p>
+<p><em><strong>Podľa priebehu</strong></em><strong> – </strong><em>kontinuálne</em> alebo <em>intermitentné. </em></p>
+</div>
+<div class="block block-caption" id="p298-p310" tabindex="-1">
+<p>Obrázok 6 Trakcia</p>
+</div>
+<div class="block block-text" id="p298-p311" tabindex="-1">
+<p><strong>Využitie </strong>– ochorenia krčnej, hrudnej, driekovej chrbtice, poruchy bedrového a ramenného kĺbu.</p>
+<p><strong>Indikácie</strong> – bolestivá blokáda v segmente, bolestivé synndrómy, lumboischiadický syndróm (LIS), statické preťaženie chrbtice a kĺbov, nervové útlaky.</p>
+<p><strong>Kontraindikácie </strong>–<strong> </strong>pozitívny trakčný test (zhoršenie problémov), sklon k ortostatickým kolapsom, neurovegetatívne dystónie, hypertenzia II. a III stupňa, neschopnosť pacienta dokonale relaxovať.</p>
+</div>
+<section class="review" aria-labelledby="p298-review">
+<h3 id="p298-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p298-otazka-1"><summary data-search-title>Aký je rozdiel medzi extenziou a trakciou podľa miesta pôsobenia ťahu?</summary><div class="answer"><p>Extenzia je centrifugálny ťah v osi končatiny. Trakcia je centrifugálny ťah chrbtice alebo koreňového kĺbu.</p></div></details>
+<details class="question" id="p298-otazka-2"><summary data-search-title>Ako sa delia trakcie podľa zdroja sily a podľa priebehu?</summary><div class="answer"><p>Podľa zdroja sily sú prístrojové a manuálne, podľa priebehu kontinuálne alebo intermitentné.</p></div></details>
+<details class="question" id="p298-otazka-3"><summary data-search-title>Čo znamená pozitívny trakčný test v zozname kontraindikácií?</summary><div class="answer"><p>Znamená zhoršenie problémov a patrí medzi kontraindikácie uvedené v texte.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p314" aria-labelledby="p314-heading">
+<h2 id="p314-heading" tabindex="-1"><span class="lesson-index">2.7</span> Základná charakteristika vybraných procedúr mechanoterapie – polohovanie</h2>
+<div class="block block-text" id="p314-p315" tabindex="-1">
+<p>Polohovanie je uloženie chorého alebo časti jeho tela do optimálnej polohy. Dôvodom je prevencia, úľava od bolesti, terapia. Do mechanoterapie patrí polohovanie <em><strong>terapeutické.</strong></em></p>
+<p><strong>Rozdelenie </strong>– antalgické (úľavové), preventívne, korekčné, redresné (použitie ťahu za segment v ose pohybu proximálneho kĺbu – stála sila závažia pôsobiaca na páku segmentu).</p>
+<p><strong>Terapeutické polohovanie </strong>– pasívnym <strong>ťahom / tlakom </strong>na susedné pohybové segmenty sa snažíme <strong>natiahnuť mäkké štruktúry </strong>(obmedzujúce normálny rozsah pohybu v kĺbe). K polohovaniu používame špeciálne lehátko a popruhy. Dĺžka aplikácie je približne <strong>10 – 20 minút. </strong>Prekročenie <em><strong>miery tolerancie</strong></em> – vznik, zhoršenie bolestivosti, zvýšenie svalového tonusu. Procedúru ordinuje lekár<strong> </strong>– vykonáva ju fyzioterapeut.</p>
+</div>
+<div class="block block-figure" id="p314-p317-obr1" tabindex="-1">
+<figure><img src="../assets/source/image10.jpg" alt="Ultrasound Warms Neck or Back Muscles for Active Physical Therapy" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image10.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<section class="review" aria-labelledby="p314-review">
+<h3 id="p314-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p314-otazka-1"><summary data-search-title>Čo znamená polohovanie a aké druhy učivo rozlišuje?</summary><div class="answer"><p>Ide o uloženie chorého alebo časti jeho tela do optimálnej polohy. Druhy sú antalgické (úľavové), preventívne, korekčné a redresné.</p></div></details>
+<details class="question" id="p314-otazka-2"><summary data-search-title>Kto ordinuje a kto vykonáva terapeutické polohovanie?</summary><div class="answer"><p>Procedúru ordinuje lekár a vykonáva ju fyzioterapeut.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p318" aria-labelledby="p318-heading">
+<h2 id="p318-heading" tabindex="-1"><span class="lesson-index">2.8</span> Ultrazvuk</h2>
+<div class="block block-text" id="p318-p319" tabindex="-1">
+<p><strong>Terapia ultrazvukom </strong>je liečba, ktorá využíva <strong>konverziu </strong>(premenu) <strong>elektrickej energie </strong>(vysokofrekvenčného prúdu) <strong>na energiu ultrazvuku </strong>(mechanická a tepelná).</p>
+</div>
+<div class="block block-caption" id="p318-p320" tabindex="-1">
+<p>Obrázok 7 Aplikácia ultrazvuku / USG prístroj</p>
+</div>
+<div class="block block-text" id="p318-p321" tabindex="-1">
+<p><strong>Mechanizmus účinku</strong> – miesto aplikácie: rozkmitanie všetkých atómov, molekúl až buniek = mikromasáž, súčasne sa tkanivo v kĺbe zohrieva. Prístroj <strong>generuje UZ vlny</strong>, ktoré prenikajú hlboko do tkanív. Tkanivo <strong>premení mechanickú energiu na energiu tepelnú</strong>, dochádza tak k lokálnemu zvýšeniu teploty hlboko uložených tkanív. Liečba využíva mechanické vlastnosti zvukových vĺn s <strong>vysokou frekvenciou</strong> (napr. 800 000 Hz a 2 400 000 Hz a ich mix). <strong>Účinky</strong> sa realizujú cez mikromasáž tkanív, termický efekt, hyperémiu, prevažne <strong>medzi tkanivami </strong>tuk – sval, sval – kosť.</p>
+</div>
+<div class="block block-figure" id="p318-p321-obr1" tabindex="-1">
+<figure><img src="../assets/source/image11-crop-4582-3653-11123-5783.jpg" alt="EMS PHYSIO Primo Therasonic 460 dual frequency unit (mains only) – HCE Ghana Limited" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image11-crop-4582-3653-11123-5783.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p318-p322" tabindex="-1">
+<p><strong>USG </strong>sa aplikuje sa použitím malej <em><strong>kovovej hlavice.</strong></em><strong> </strong>Používajú sa <em><strong>kontaktné médiá</strong></em><strong> </strong>– vodivé gély, ktoré slúžia na zlepšenie kontaktu pokožky s prístrojom a pre efektívny prenos UZ (gel, parafínový olej, voda). Terapiu aplikuje fyzioterapeut <em><strong>krúživými pohybmi</strong></em><em>,</em> priamo na postihnuté miesto.</p>
+<p><strong>Výhody liečby </strong>– nebolestivosť, ošetrenie väčšej plochy, schopnosť prieniku do tkaniva až do hĺbky štyroch cm.</p>
+<p><strong>Účinky</strong></p>
+</div>
+<div class="block block-text" id="p318-p325" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> analgetický efekt,</li><li><span class="list-label">•</span> disperzný účinok,</li><li><span class="list-label">•</span> resorbčný,</li><li><span class="list-label">•</span> termický,</li><li><span class="list-label">•</span> myorelaxačný,</li><li><span class="list-label">•</span> mikromasáž tkanív,</li><li><span class="list-label">•</span> zlepšuje krvný obeh, metabolizmus a napätie svalstva,</li><li><span class="list-label">•</span> zlepšuje vstrebávanie opuchov a hematómov,</li></ul>
+</div>
+<div class="block block-text" id="p318-p333" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> urýchľuje regeneráciu.</li></ul>
+</div>
+<div class="block block-text" id="p318-p334" tabindex="-1">
+<p><strong>Formy aplikácie – priama</strong> a <strong>subaquálna</strong> aplikácia.</p>
+<p><strong>Indikácie</strong> (je potrebný lekársky predpis) – myalgia, lumbago, artrózy, artritídy, opuchy kĺbov, Bechterevova choroba, terapia poúrazových bolestí (luxácia kĺbu, tenisový lakeť), vredy predkolenia, jazvy.</p>
+<p><strong>Ďalšie využitie</strong> – urýchlenie hojenia zlomenín, v plastickej chirurgii (odstraňovanie tukového tkaniva), spájanie fragmentov kostí syntetickým spojivom (použitie ultrazvuku skracuje dobu tuhnutia v dôsledku lokálneho pôsobenia vyššej teploty), odstraňovanie aterosklerotických plátov v cievach, terapia nádorov prostaty, výkony na vaječníkoch.</p>
+<p><strong>Kontraindikácie</strong> – čerstvé krvácanie, hematómy,<strong> </strong>menštruácia (vazodilatácia), varixy, čerstvé zlomeniny, gravidita, stav po totálnej endoprotéze, kardiostimulátor, v oblasti štítnej žľazy a hlavy, aplikácia v oblasti rastových zón u detí a dorastu, v oblasti srdca a parenchymových orgánov, po operáciách chrbtice, kde miecha nie je krytá kostným obalom, nad nervami s kostnými výrastkami blízko povrchu.</p>
+<p><strong>Dôvodom neúspechu terapie može byť </strong>nekvalitný prístroj, ktorý neposkytuje terapeutovi informáciu o 100 % kontakte hlavice s tkanivom, nesprávna indikácia, spôsob podania alebo dávkovanie. UZ sa nesmie podávať priamo na kostené výčnelky: členky, lakeť a pod. Najlepšie výsledky sa dosahujú pri ošetrení plochy max 8x8 cm.</p>
+<p><strong>Použitie a výhody</strong></p>
+</div>
+<div class="block block-text" id="p318-p340" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> UZ vlny pri prechode na kožu cez ošetrujúcu hlavicu vyvolávajú vibrácie okolitého tkaniva obsahujúce kolagén,</li><li><span class="list-label">•</span> teplo môže pomôcť pri redukcii bolesti a svalových spazmov a môže zároveň urýchliť proces liečenia,</li><li><span class="list-label">•</span> dávka sa môže líšiť intenzitou alebo frekvenciou UZ vĺn – pri nižšej frekvencii prenikajú vlny hlbšie do tkaniva,</li><li><span class="list-label">•</span> naopak, vyššia frekvencia sa používa na ošetrenie poranení bližšie pod povrchom kože.</li></ul>
+</div>
+<div class="block block-text" id="p318-p344" tabindex="-1">
+<p><strong>Výhody USG </strong>– zvyšujú prietok krvi v ošetrovanej oblasti a tým sa zrýchľuje proces liečenia, zmierňujú opuchy, ktoré sú hlavným zdrojom bolesti, UZ terapia znižuje čas liečby istých druhov poranení mäkkého tkaniva.</p>
+<p><strong>Dávkovanie</strong></p>
+</div>
+<div class="block block-text" id="p318-p346" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> čím akútnejší je chorobný proces, tým nižšia intenzita, kratší čas aplikácie a intervaly aplikácie, liečbu môžeme opakovať pri akútnych poraneniach 1-2 krát denne, pri chronickej bolesti menej častejšie,</li><li><span class="list-label">•</span> intenzita: 0,5 – 2 W/cm2, čas aplikácie: 1 – 30 minút, terapeutická séria: 6 – 15 aplikácií (podľa štádia ochorenia).</li></ul>
+</div>
+<div class="block block-figure" id="p318-p347-obr1" tabindex="-1">
+<figure><img src="../assets/source/image12-crop-0-0-0-44046.png" alt="Obrázok z časti Ultrazvuk" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image12-crop-0-0-0-44046.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p318-p348" tabindex="-1">
+<p><strong>Ďalšie informácie – UZ</strong></p>
+</div>
+<div class="block block-text" id="p318-p349" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> podporuje obnovenie tkaniva v postihnutej oblasti, čím urýchľuje čas potrebný na rozloženie zápalového procesu,</li></ul>
+</div>
+<div class="block block-figure" id="p318-p349-obr1" tabindex="-1">
+<figure><img src="../assets/source/image13-crop-0-18855-0-18523.jpg" alt="Gymna ultrasound therapy device Pulson 100 buy online | Sport-Tec" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image13-crop-0-18855-0-18523.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p318-p350" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> môže stimulovať produkciu väčšieho množstva kolagénu mäkkého tkaniva, v šľachách, väzivách,</li><li><span class="list-label">•</span> USG zlepšuje rozpínavosť zrelého kolagénu, a môže tak mať pozitívny vplyv na jazvy.</li></ul>
+</div>
+<div class="block block-figure" id="p318-p352-obr1" tabindex="-1">
+<figure><img src="../assets/source/image14-crop-1454-1114-1576-1604.png" alt="Obrázok z časti Ultrazvuk" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image14-crop-1454-1114-1576-1604.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-figure" id="p318-p352-obr2" tabindex="-1">
+<figure><img src="../assets/source/image15-crop-8272-58644-18949-1061.png" alt="Obrázok z časti Ultrazvuk" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image15-crop-8272-58644-18949-1061.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-caption" id="p318-p353" tabindex="-1">
+<p>Tabuľka 3 Indikácia ultrazvukovej terapie</p>
+</div>
+<section class="review" aria-labelledby="p318-review">
+<h3 id="p318-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p318-otazka-1"><summary data-search-title>Aká premena energie je základom terapie ultrazvukom?</summary><div class="answer"><p>Elektrická energia vysokofrekvenčného prúdu sa premieňa na energiu ultrazvuku, ktorá má mechanický a tepelný účinok.</p></div></details>
+<details class="question" id="p318-otazka-2"><summary data-search-title>Ktorými účinkami sa podľa textu vysvetľuje pôsobenie ultrazvuku v tkanivách?</summary><div class="answer"><p>Mikromasážou tkanív, termickým efektom a hyperémiou.</p></div></details>
+<details class="question" id="p318-otazka-3"><summary data-search-title>Ktoré dve formy aplikácie uvádza učivo a kto terapiu vykonáva?</summary><div class="answer"><p>Priamu a subakválnu aplikáciu. Terapiu aplikuje fyzioterapeut. Pri indikáciách je potrebný lekársky predpis.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p354" aria-labelledby="p354-heading">
+<h2 id="p354-heading" tabindex="-1"><span class="lesson-index">2.9</span> Podstata a význam masáže</h2>
+<div class="block block-text" id="p354-p355" tabindex="-1">
+<p><strong>Masáž </strong>– <em>massó</em> (gr.) –<strong> </strong>stláčať, hnietiť, <em>massein</em><strong> </strong>(gr.) – stláčať, mačkať, hnietiť. Pri masáži na organizmus pôsobia mechanické podnety. Patrí medzi najstaršie liečebné prostriedky, je to činnosť, pri ktorej pôsobíme rukami na povrch tela (manuálna masáž). Masáž by mala byť súčasťou komplexnej liečby. Liečebnú masáž majú vykonávať v praxi maséri podľa technických a metodických zásad.</p>
+</div>
+<section class="review" aria-labelledby="p354-review">
+<h3 id="p354-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p354-otazka-1"><summary data-search-title>Aké podnety sa využívajú pri masáži a čím sa aplikujú pri manuálnej masáži?</summary><div class="answer"><p>Mechanické podnety, ktoré sa pri manuálnej masáži aplikujú rukami na povrch tela.</p></div></details>
+<details class="question" id="p354-otazka-2"><summary data-search-title>Aké miesto má podľa zdroja liečebná masáž v starostlivosti a kto ju vykonáva?</summary><div class="answer"><p>Má byť súčasťou komplexnej liečby. V praxi ju vykonávajú maséri podľa technických a metodických zásad.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p357" aria-labelledby="p357-heading">
+<h2 id="p357-heading" tabindex="-1"><span class="lesson-index">2.10</span> Druhy liečebných masáží</h2>
+<div class="block block-text" id="p357-p358" tabindex="-1">
+<p><em><strong>Podľa spôsobu aplikácie mechanických podnetov</strong></em><strong> – masáž </strong>–<strong> </strong>manuálna, prístrojová, kombinovaná.</p>
+<p><em><strong>Podľa liečebných účinkov manuálnej masáže</strong></em><strong> – masáž </strong>–<strong> </strong>klasická, reflexná a manuálna lymfodrenáž.</p>
+<p><em><strong>Podľa rozsahu aplikácie</strong></em><strong> – masáž </strong>–<strong> </strong>lokálna, celková. </p>
+<p><strong>Klasická masáž (KM) </strong>– sústava masážnych hmatov, ktoré vykonáva masér na tele pacienta (koži, podkožných fasciách a svaloch).</p>
+<p><strong>Zostavy KM</strong></p>
+</div>
+<div class="block block-text" id="p357-p363" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> brucho, hrudník, chrbát,</li><li><span class="list-label">•</span> DK predná/zadná strana, HK,</li><li><span class="list-label">•</span> hlava, šija a plecia, tvár,</li><li><span class="list-label">•</span> krížová oblasť, koleno.</li></ul>
+</div>
+<div class="block block-text" id="p357-p367" tabindex="-1">
+<p><strong>Reflexná masáž (RM) </strong>– manuálny liečebný zásah<strong> </strong>na povrchu tela, aplikuje sa v miestach druhotných zmien reflexne vyvolaných ochorení. Miestom zásahu <em><strong>nie je</strong></em><strong> </strong>primárne postihnuté tkanivo alebo vnútorný orgán.</p>
+<p><strong>Základné techniky RM</strong> – <strong>technika </strong>– väzivová, segmentová, periostová.</p>
+<p><strong>Reflexná terapia </strong>– liečebné zásahy, ktoré ovplyvňujú chorobné procesy prostredníctvom <strong>nervových spojov.</strong></p>
+<p><strong>Metódy</strong> <strong>reflexnej terapie</strong> – reflexná masáž, akupunktúra, akupresúra, niektoré druhy elektroterapie.</p>
+<p><strong>Manuálna lymfodrenáž (ML) </strong>– špeciálna hmatová technika<strong> </strong>zameraná na lymfatický systém. Hhmaty sa vykonávajú na koži a v podkoží, majú kruhový a špirálový charakter a pomalú frekvenciu. <em>Lymfa</em> sa transportuje do veľkých zberných ciev a ďalej do angulus venosus, kde lymfatický systém vyúsťuje do krvného riečiska.</p>
+<p><strong>Historický vývoj masáže – dôkazy existencie masáže v minulosti</strong></p>
+<p><em><strong>Starovek</strong></em></p>
+</div>
+<div class="block block-text" id="p357-p374" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> písomné správy z čínskeho kánonu N e i Tching Son Wen, z obdobia asi 3700 rokov pred n. l. a z Konfuciových kníh z 5. storočia pred n. l., masáž sa pokladala za liečebný prostriedok a využívala sa pri liečbe s cvičeniami,</li></ul>
+</div>
+<div class="block block-text" id="p357-p375" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> v indických vedách sa podrobne hovorí o liečebnej telesnej výchove (LTV) a masáži (spojenie s božstvami),</li><li><span class="list-label">•</span> Číne, Indii, Japonsku a Kórei sa masáž pokladala za súčasť dennej hygieny (využívali ju najširšie vrstvy obyvateľstva). Spájali ju s účinnkami slnka, vzduchu, vody a s druhmi telesných cvičení (najmä s dýchacími cvičeniami),</li></ul>
+</div>
+<div class="block block-text" id="p357-p377" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> u Asýrčanov, Babylončanov, Peržanov a Egypťanov bola masáž dobre známa,</li><li><span class="list-label">•</span> mesto Ninive – palác kráľa Sancheriba – alabastrová váza s vyobrazením masáže,</li><li><span class="list-label">•</span> Krauseov papyrus znázorňuje výjavy z masáže egyptských vojakov,</li><li><span class="list-label">•</span> Ebersov papyrus – najstaršou pamiatkou (cca z roku 5000 pred n. l) = zmienka o masáži,</li></ul>
+</div>
+<div class="block block-text" id="p357-p381" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Egypťania používali rozličné voňavé masti a oleje (prvé masážne prostriedky),</li><li><span class="list-label">•</span> od nich prebrali masáž Židia, zaoberali sa ňou najmä kňazi – zahalili ju do rúcha náboženských obradov, plnila liečebné poslanie,</li></ul>
+</div>
+<div class="block block-text" id="p357-p383" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> z Egypta sa rozšírila masáž do Grécka. Gréci venovali veľkú pozornosť starostlivosti o telo, masáž využívali pri telesných cvičeniach a telesnej výchove, masérsku techniku ovládali najširšie vrstvy obyvateľstva,</li></ul>
+</div>
+<div class="block block-text" id="p357-p384" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> Rím, Galenos (131-201 n. l.) zdôrazňoval význam cvičenia a masáže pre zdravie, masáž spájali s kúpeľmi (bohatšie vrstvy), chudobnejší využívali sebamasáž, automasáž využívali rímski vojaci (veliteľov masírovali otroci).</li></ul>
+</div>
+<div class="block block-text" id="p357-p385" tabindex="-1">
+<p><em><strong>Stredovek</strong></em></p>
+</div>
+<div class="block block-text" id="p357-p386" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> vplyv kresťanstva – úpadok prírodných vied, medicíny, starostlivosť o telo sa pokladala za hriešnu,</li><li><span class="list-label">•</span> Arabi naďalej rozvíjali prírodné vedy, medicínu i celkovú starostlivosť o telo,</li><li><span class="list-label">•</span> v knihách Avicennu sa masáž opisuje ako prostriedok starostlivosti o zdravie a telesný stav človeka.</li></ul>
+</div>
+<div class="block block-text" id="p357-p389" tabindex="-1">
+<p><em><strong>Novovek</strong></em></p>
+</div>
+<div class="block block-text" id="p357-p390" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> oživenie masáže – S. Champié knihy o telesnom pohybe, pokoji a masáži,</li><li><span class="list-label">•</span> H. Mercurialis zozbieral poznatky o masáži a pohybovej aktivite a vydal dielo De arte gymnastica,</li><li><span class="list-label">•</span> propagátori masáže boli v 18. storočí Nemci Hoffmann a Fuller a Francúz Tissot.</li></ul>
+</div>
+<div class="block block-text" id="p357-p393" tabindex="-1">
+<p><em><strong>Moderné obdobie</strong></em><em> </em></p>
+</div>
+<div class="block block-text" id="p357-p394" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> masáže – od 19. storočia, masáž sa považuje za všeobecný zdravotný prostriedok,</li><li><span class="list-label">•</span> Per Henri Ling autor prvej techniky masáže = založil v Štokholme v roku 1813 Ústredný ústav pre gymnastiku,</li></ul>
+</div>
+<div class="block block-text" id="p357-p396" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> masérska škola I. Z. Zabludovského: rozvoj masáže (pôsobil v Petrohrade, neskôr v Berlíne),</li><li><span class="list-label">•</span> rozpracoval otázky metodiky masáže a jej fyziologické účinky na organizmus,</li></ul>
+</div>
+<div class="block block-text" id="p357-p398" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> V. Chlumský: prvá publikácia o masáži v bývalom ČSR Učebnice o masáži (Praha, 1906),</li><li><span class="list-label">•</span> E. Cmunt – Príručka masáže lázeňských úkonú a pedikúry,</li></ul>
+</div>
+<div class="block block-text" id="p357-p400" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> po druhej svetovej vojne = oživenie liečebnej masáže (v kúpeľoch), neskôr aj športovej masáže,</li><li><span class="list-label">•</span> K. Žaloudek, r. 1975: učebnica pre zdravotnícke školy Masáž (určená na výučbu masérov).</li></ul>
+</div>
+<section class="review" aria-labelledby="p357-review">
+<h3 id="p357-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p357-otazka-1"><summary data-search-title>Ako rozdeľujeme masáž podľa spôsobu aplikácie a ako podľa rozsahu?</summary><div class="answer"><p>Podľa spôsobu aplikácie na manuálnu, prístrojovú a kombinovanú. Podľa rozsahu na lokálnu a celkovú.</p></div></details>
+<details class="question" id="p357-otazka-2"><summary data-search-title>Aké druhy manuálnej masáže učivo rozlišuje podľa liečebných účinkov?</summary><div class="answer"><p>Klasickú masáž, reflexnú masáž a manuálnu lymfodrenáž.</p></div></details>
+<details class="question" id="p357-otazka-3"><summary data-search-title>V čom sa líši miesto zásahu pri reflexnej masáži od primárneho postihnutia?</summary><div class="answer"><p>Reflexná masáž sa aplikuje na povrchu tela v miestach druhotných reflexných zmien. Miestom zásahu nie je primárne postihnuté tkanivo ani vnútorný orgán.</p></div></details>
+<details class="question" id="p357-otazka-4"><summary data-search-title>Aký charakter majú hmaty manuálnej lymfodrenáže?</summary><div class="answer"><p>Vykonávajú sa na koži a v podkoží. Majú kruhový a špirálový charakter a pomalú frekvenciu.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p402" aria-labelledby="p402-heading">
+<h2 id="p402-heading" tabindex="-1"><span class="lesson-index">2.11</span> Účinky liečebnej masáže na telo</h2>
+<div class="block block-text" id="p402-p403" tabindex="-1">
+<p><strong>1. Priame </strong>–<strong> </strong>vyvolávajú fyzikálne a biochemické zmeny v tkanivách.</p>
+<p><strong>2. nepriame </strong>– sprostredkované nervovým a endokrinným systémom.</p>
+<p><strong>Priame účinky </strong>sa prejavujú zmenami</p>
+</div>
+<div class="block block-text" id="p402-p406" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> zvýšenie prekrvenia, zlepšenie vstrebávania edémov, výpotkov a krvných výronov,</li><li class="list-level-1"><span class="list-label">•</span> zrýchlenie odstraňovania látok vyvolávajúcich únavu, zlepšenie výživy,</li><li class="list-level-1"><span class="list-label">•</span> zlepšenie toku miazgy (lymfy), zlepšenie svalovej činnosti,</li><li class="list-level-1"><span class="list-label">•</span> zvýšenie / zníženie svalového tonusu (správnou voľbou hmatov),</li><li class="list-level-1"><span class="list-label">•</span> rozrušenie zrastov v tkanivách (hmaty s hĺbkovým účinkom),</li><li class="list-level-1"><span class="list-label">•</span> zvýšenie sekrécie potných žliaz, normalizácia napätia kože.</li></ul>
+</div>
+<div class="block block-text" id="p402-p412" tabindex="-1">
+<p><strong>Výsledkom</strong> týchto zmien je zlepšenie činnosti tkanív, zníženie bolestivosti a zlepšenie výživy svalov (dráždením svalovo – nervových zakončení – proprioreceptorov).</p>
+<p><strong>Nepriame účinky</strong> sa prejavujú zmenami</p>
+</div>
+<div class="block block-text" id="p402-p414" tabindex="-1">
+<ul class="word-list"><li class="list-level-1"><span class="list-label">•</span> zlepšenie prietoku krvi na periférii na základe miestneho účinku,</li><li class="list-level-1"><span class="list-label">•</span> urýchlenie toku žilovej krvi (pozit. účinok na činnosť srdca),</li><li class="list-level-1"><span class="list-label">•</span> zvýšenie prekrvenia telových orgánov (napr. obličky – stúpa tvorba moču),</li><li class="list-level-1"><span class="list-label">•</span> zlepšenie výmeny CO2 a O2.</li></ul>
+</div>
+<div class="block block-text" id="p402-p418" tabindex="-1">
+<p><strong>Celkové účinky masáže</strong></p>
+</div>
+<div class="block block-text" id="p402-p419" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> dráždenie nervových zakončení a vznik biologicky aktívnych látok (amínov) v priebehu masáže,</li><li><span class="list-label">•</span> zmena vegetatívnej rovnováhy a zrýchlenie látkovej premeny,</li><li><span class="list-label">•</span> zmena činnosti žliaz s vnútornou sekréciou.</li></ul>
+</div>
+<div class="block block-text" id="p402-p422" tabindex="-1">
+<p>Masáž má celkový upokojujúci i povzbudzujúci účinok (podlá zvolenej techniky) na telesnú výkonnosť, ovplyvňuje stav CNS, ktorý spätne pôsobí na periférne orgány a ich funkciu.</p>
+</div>
+<section class="review" aria-labelledby="p402-review">
+<h3 id="p402-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p402-otazka-1"><summary data-search-title>Čím sa líšia priame a nepriame účinky liečebnej masáže?</summary><div class="answer"><p>Priame vyvolávajú fyzikálne a biochemické zmeny v tkanivách. Nepriame sú sprostredkované nervovým a endokrinným systémom.</p></div></details>
+<details class="question" id="p402-otazka-2"><summary data-search-title>Uveď príklady priamych účinkov liečebnej masáže.</summary><div class="answer"><p>Zvýšené prekrvenie, lepšie vstrebávanie edémov, výpotkov a krvných výronov, zlepšenie toku lymfy alebo zmena svalového tonusu podľa zvolených hmatov.</p></div></details>
+<details class="question" id="p402-otazka-3"><summary data-search-title>Ktoré zmeny uvádza text pri celkových účinkoch masáže?</summary><div class="answer"><p>Dráždenie nervových zakončení a vznik biologicky aktívnych látok, zmenu vegetatívnej rovnováhy a látkovej premeny a zmenu činnosti žliaz s vnútornou sekréciou.</p></div></details>
+</section>
+</section>
+<nav class="chapter-pager" aria-label="Prechod medzi kapitolami"><a href="../index.html#kapitola-1"><span>Predchádzajúca kapitola</span>Úvod do fyzikálnej terapie</a><a href="../kapitoly/klasicka-masaz.html"><span>Nasledujúca kapitola</span>Klasická masáž</a></nav>
+      <footer class="footer">
+        <p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p>
+        <p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="search-panel">
+      <div class="search-heading">
+        <h2 id="search-title">Hľadať v učebnici</h2>
+        <form method="dialog">
+          <button type="submit" class="tool-button close-search">Zavrieť</button>
+        </form>
+      </div>
+      <label class="sr-only" for="search">Hľadaný výraz</label>
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+      <ol class="search-results" id="search-results"></ol>
+      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    </div>
+  </dialog>
+  <script>
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const searchButton = document.querySelector('[data-open-search]');
+  const searchInput = document.querySelector('#search');
+  const searchStatus = document.querySelector('#search-status');
+  const searchResults = document.querySelector('#search-results');
+  const showMore = document.querySelector('#show-more');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
+  const normalize = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('sk')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    anchor.focus({ preventScroll: true });
+    anchor.scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function openLinkedQuestion() {
+    const target = targetFrom(location.hash);
+    if (!target?.matches('details')) return;
+    target.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  window.addEventListener('hashchange', openLinkedQuestion);
+  openLinkedQuestion();
+
+  let navigationFrame = null;
+  let activeSection = null;
+
+  function markCurrentSection() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > line) break;
+      active = section;
+    }
+    if (activeSection === active) return;
+    activeSection = active;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleCurrentSection() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentSection);
+  }
+
+  window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+  window.addEventListener('resize', scheduleCurrentSection);
+  scheduleCurrentSection();
+
+  if (typeof dialog.showModal !== 'function') return;
+
+  const pageSize = 24;
+  let entries;
+  let loading = false;
+  let searchError = false;
+  let lastQuery = undefined;
+  let hits = [];
+  let drawn = 0;
+
+  function loadSearch() {
+    if (entries || loading) return;
+    loading = true;
+    searchError = false;
+    const indexScript = document.createElement('script');
+    function fail() {
+      loading = false;
+      searchError = true;
+      indexScript.remove();
+      renderSearch();
+    }
+    indexScript.src = doc.dataset.searchSrc;
+    indexScript.onerror = fail;
+    indexScript.onload = () => {
+      if (!Array.isArray(window.fytSearchIndex)) {
+        fail();
+        return;
+      }
+      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
+        page, id, title, text, kind, context,
+        titleKey: normalize(title),
+        textKey: normalize(title + ' ' + text + ' ' + aliases),
+      }));
+      delete window.fytSearchIndex;
+      loading = false;
+      renderSearch();
+    };
+    document.head.append(indexScript);
+  }
+
+  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+
+  function rank(entry, query, words) {
+    if (!words.every(word => entry.textKey.includes(word))) return -1;
+    const weight = kindWeights[entry.kind];
+    if (entry.kind !== 'passage') {
+      if (entry.titleKey === query) return 40 + weight;
+      if (entry.titleKey.startsWith(query)) return 30 + weight;
+      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
+    }
+    if (entry.textKey.includes(query)) return 10 + weight;
+    return weight;
+  }
+
+  function excerpt(text, query) {
+    const key = normalize(text);
+    const exact = key.indexOf(query);
+    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
+    const start = Math.max(0, hit - 34);
+    const end = Math.min(text.length, start + 140);
+    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+
+  function drawNextPage(query) {
+    const end = Math.min(drawn + pageSize, hits.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of hits.slice(drawn, end)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
+      link.href = path + '#' + entry.id;
+      const type = document.createElement('span');
+      type.className = 'result-type';
+      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
+      const title = document.createElement('strong');
+      title.className = 'result-title';
+      title.textContent = entry.title;
+      link.append(type, title);
+      if (entry.text) {
+        const snippet = document.createElement('span');
+        snippet.className = 'result-snippet';
+        snippet.textContent = excerpt(entry.text, query);
+        link.append(snippet);
+      }
+      row.append(link);
+      fragment.append(row);
+    }
+    searchResults.append(fragment);
+    drawn = end;
+    showMore.hidden = drawn === hits.length;
+    searchStatus.textContent = hits.length
+      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
+      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+  }
+
+  function renderSearch() {
+    const query = normalize(searchInput.value);
+    if (lastQuery === query) return;
+    searchResults.replaceChildren();
+    showMore.hidden = true;
+    drawn = 0;
+    if (query.length < 2) {
+      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      searchStatus.textContent = searchError
+        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
+        : 'Načítavam vyhľadávanie…';
+      return;
+    }
+    lastQuery = query;
+    const words = query.split(' ');
+    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
+      .filter(hit => hit.rank >= 0)
+      .sort((a, b) => b.rank - a.rank);
+    drawNextPage(query);
+  }
+
+  function updateSearchViewport() {
+    const viewport = window.visualViewport;
+    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
+  }
+
+  searchButton.hidden = false;
+  searchButton.addEventListener('click', () => {
+    mobileContents.open = false;
+    updateSearchViewport();
+    dialog.showModal();
+    searchInput.focus();
+    searchInput.select();
+    loadSearch();
+    renderSearch();
+  });
+  window.visualViewport?.addEventListener('resize', updateSearchViewport);
+  searchInput.addEventListener('input', () => {
+    lastQuery = undefined;
+    renderSearch();
+  });
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      searchResults.querySelector('a')?.click();
+    }
+  });
+  showMore.addEventListener('click', () => {
+    const previouslyDrawn = drawn;
+    drawNextPage(lastQuery);
+    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+})();
+  </script>
+</body>
+</html>

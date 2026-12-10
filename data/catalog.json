@@ -1,0 +1,227 @@
+{
+  "title": "Fyzikálna terapia",
+  "source": {
+    "file": "FYT 2026+tvvp.docx",
+    "note": "Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov."
+  },
+  "chapters": [
+    {
+      "id": "studijny-program",
+      "title": "Študijný program a učebné zdroje",
+      "year": 0,
+      "file": "studijny-program.json",
+      "kind": "appendix"
+    },
+    {
+      "id": "ucebny-plan-1",
+      "title": "Učebný plán 1. ročník",
+      "year": 1,
+      "file": "ucebny-plan-1.json",
+      "kind": "plan"
+    },
+    {
+      "id": "uvod",
+      "title": "Úvod do fyzikálnej terapie",
+      "year": 1,
+      "file": "chapter-1.json",
+      "kind": "chapter",
+      "number": 1
+    },
+    {
+      "id": "mechanoterapia",
+      "title": "Mechanoterapia",
+      "year": 1,
+      "file": "mechanoterapia.json",
+      "kind": "chapter",
+      "number": 2
+    },
+    {
+      "id": "klasicka-masaz",
+      "title": "Klasická masáž",
+      "year": 1,
+      "file": "klasicka-masaz.json",
+      "kind": "chapter",
+      "number": 3
+    },
+    {
+      "id": "masazne-hmaty",
+      "title": "Jednotlivé masážne hmaty klasickej masáže",
+      "year": 1,
+      "file": "masazne-hmaty.json",
+      "kind": "chapter",
+      "number": 4
+    },
+    {
+      "id": "sportova-masaz",
+      "title": "Športová masáž, automasáž",
+      "year": 1,
+      "file": "sportova-masaz.json",
+      "kind": "chapter",
+      "number": 5
+    },
+    {
+      "id": "ucebny-plan-2",
+      "title": "Učebný plán 2. ročník",
+      "year": 2,
+      "file": "ucebny-plan-2.json",
+      "kind": "plan"
+    },
+    {
+      "id": "zostavy-klasickej-masaze",
+      "title": "Aplikačné techniky jednotlivých zostáv klasickej masáže",
+      "year": 2,
+      "file": "zostavy-klasickej-masaze.json",
+      "kind": "chapter",
+      "number": 6
+    },
+    {
+      "id": "lavove-kamene",
+      "title": "Lávové kamene",
+      "year": 2,
+      "file": "lavove-kamene.json",
+      "kind": "chapter",
+      "number": 7
+    },
+    {
+      "id": "bankovanie",
+      "title": "Bankovanie",
+      "year": 2,
+      "file": "bankovanie.json",
+      "kind": "chapter",
+      "number": 8
+    },
+    {
+      "id": "reflexna-masaz",
+      "title": "Reflexná masáž",
+      "year": 2,
+      "file": "reflexna-masaz.json",
+      "kind": "chapter",
+      "number": 9
+    },
+    {
+      "id": "vazivova-technika",
+      "title": "Väzivová technika reflexnej masáže",
+      "year": 2,
+      "file": "vazivova-technika.json",
+      "kind": "chapter",
+      "number": 10
+    },
+    {
+      "id": "periostova-technika",
+      "title": "Periostová technika reflexnej masáže",
+      "year": 2,
+      "file": "periostova-technika.json",
+      "kind": "chapter",
+      "number": 11
+    },
+    {
+      "id": "reflexna-masaz-nohy",
+      "title": "Reflexná masáž nohy",
+      "year": 2,
+      "file": "reflexna-masaz-nohy.json",
+      "kind": "chapter",
+      "number": 12
+    },
+    {
+      "id": "ucebny-plan-3",
+      "title": "Učebný plán 3. ročník",
+      "year": 3,
+      "file": "ucebny-plan-3.json",
+      "kind": "plan"
+    },
+    {
+      "id": "makke-struktury",
+      "title": "Ošetrenie mäkkých štruktúr pohybového aparátu",
+      "year": 3,
+      "file": "makke-struktury.json",
+      "kind": "chapter",
+      "number": 13
+    },
+    {
+      "id": "segmentova-technika",
+      "title": "Segmentová technika reflexnej masáže",
+      "year": 3,
+      "file": "segmentova-technika.json",
+      "kind": "chapter",
+      "number": 14
+    },
+    {
+      "id": "manualna-lymfodrenaz",
+      "title": "Manuálna lymfodrenáž",
+      "year": 3,
+      "file": "manualna-lymfodrenaz.json",
+      "kind": "chapter",
+      "number": 15
+    },
+    {
+      "id": "termoterapia",
+      "title": "Termoterapia",
+      "year": 3,
+      "file": "termoterapia.json",
+      "kind": "chapter",
+      "number": 16
+    },
+    {
+      "id": "hydroterapia",
+      "title": "Hydroterapia",
+      "year": 3,
+      "file": "hydroterapia.json",
+      "kind": "chapter",
+      "number": 17
+    },
+    {
+      "id": "ucebny-plan-4",
+      "title": "Učebný plán 4. ročník",
+      "year": 4,
+      "file": "ucebny-plan-4.json",
+      "kind": "plan"
+    },
+    {
+      "id": "specifika-segmentovej-techniky",
+      "title": "Špecifiká segmentovej techniky reflexnej masáže",
+      "year": 4,
+      "file": "specifika-segmentovej-techniky.json",
+      "kind": "chapter",
+      "number": 18
+    },
+    {
+      "id": "fototerapia",
+      "title": "Fototerapia",
+      "year": 4,
+      "file": "fototerapia.json",
+      "kind": "chapter",
+      "number": 19
+    },
+    {
+      "id": "elektroterapia",
+      "title": "Elektroterapia",
+      "year": 4,
+      "file": "elektroterapia.json",
+      "kind": "chapter",
+      "number": 20
+    },
+    {
+      "id": "balneoterapia",
+      "title": "Balneoterapia",
+      "year": 4,
+      "file": "balneoterapia.json",
+      "kind": "chapter",
+      "number": 21
+    },
+    {
+      "id": "bioklimatoterapia",
+      "title": "Bioklimatoterapia",
+      "year": 4,
+      "file": "bioklimatoterapia.json",
+      "kind": "chapter",
+      "number": 22
+    },
+    {
+      "id": "literatura",
+      "title": "Literatúra",
+      "year": 0,
+      "file": "literatura.json",
+      "kind": "appendix"
+    }
+  ]
+}

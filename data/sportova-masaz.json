@@ -1,0 +1,2391 @@
+{
+  "id": "sportova-masaz",
+  "title": "Športová masáž, automasáž",
+  "lessons": [
+    {
+      "id": "p686",
+      "title": "Charakteristika športovej masáže",
+      "shortTitle": "Charakteristika športovej masáže",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p687",
+          "kind": "text",
+          "paragraphs": [
+            "Športová masáž (ŠM) je druh KM, ktorý je špeciálne prispôsobený pre športovcov, pre osoby, ktoré podávajú náročné fyzické výkony. Využíva všetky hmaty KM – trenie, vytieranie a roztieranie, hnetenie, tepanie a chvenie.",
+            "Využitie: pri aktívnych športovcov počas celoročnej športovej prípravy. Aplikuje sa v rámci prípravy:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Športová masáž (ŠM) je druh KM, ktorý je špeciálne prispôsobený"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pre športovcov, pre osoby, ktoré podávajú náročné fyzické výkony. Využíva všetky hmaty KM"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– trenie, vytieranie a roztieranie, hnetenie, tepanie a chvenie. "
+              }
+            ],
+            [
+              {
+                "text": "Využitie:",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " pri aktívnych športovcov počas celoročnej športovej prípravy. Aplikuje sa v rámci prípravy:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p689",
+          "kind": "text",
+          "items": [
+            "PRED ZÁŤAŽOU (šport. výkonom, zápasom, pretekom, súťažou, turnajom...).",
+            "POČAS ZÁŤAŽE (športovým výkonom...).",
+            "PO ZÁŤAŽI jej cieľom je regenerácia síl)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p692",
+          "kind": "text",
+          "paragraphs": [
+            "Pri jej aplikácii je nutné rešpektovať druh športu, fázu športovej prípravy, rozsah a intenzitu zaťaženia, časové možnosti, podmienky v športovom družstve...",
+            "Masážne prostriedky – využívame všetky druhy, ich výber záleží od druhu športovej masáže, počasia, v ktorom sa realizuje športový výkon, cieľa masáže, iných faktorov.",
+            "Indikácie",
+            "1. Pred výkonom (aktivizačná fáza)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pri jej aplikácii je nutné rešpektovať ",
+                "bold": true
+              },
+              {
+                "text": "druh športu, fázu športovej prípravy, rozsah a intenzitu zaťaženia, časové možnosti, podmienky v športovom družstve..."
+              }
+            ],
+            [
+              {
+                "text": "Masážne prostriedky",
+                "bold": true
+              },
+              {
+                "text": " – využívame všetky druhy, ich výber záleží od druhu športovej masáže, počasia, v ktorom sa realizuje športový výkon, cieľa masáže, iných faktorov."
+              }
+            ],
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " "
+              }
+            ],
+            [
+              {
+                "text": "1. Pred výkonom (aktivizačná fáza)",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p696",
+          "kind": "text",
+          "items": [
+            "príprava svalov a tkanív na fyzickú záťaž, zvýšenie výkonnosti a prevencia zranení,",
+            "zlepšenie prekrvenia, ohybnosti a svalovej pružnosti, zníženie psychickej tenzie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p698",
+          "kind": "text",
+          "paragraphs": [
+            "2. Počas výkonu (u vytrvalostných športov)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "2. Počas výkonu (u vytrvalostných športov)",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p699",
+          "kind": "text",
+          "items": [
+            "odstránenie svalového napätia medzi jednotlivými výkonmi, udržanie optimálneho svalového tonusu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p700",
+          "kind": "text",
+          "paragraphs": [
+            "3. Po výkone (regeneračná fáza)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "3. Po výkone (regeneračná fáza)",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p701",
+          "kind": "text",
+          "items": [
+            "urýchlenie odstraňovania metabolitov (napr. kyseliny mliečnej), podpora regenerácie svalových vlákien,",
+            "zníženie rizika svalovice, prevencia pretrvávajúceho preťaženia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p703",
+          "kind": "text",
+          "paragraphs": [
+            "4. Mimo sezóny / v tréningovej príprave"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "4. Mimo sezóny / v tréningovej príprave",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p704",
+          "kind": "text",
+          "items": [
+            "odstránenie chronických spazmov, zlepšenie rozsahu pohybu a flexibility,",
+            "podpora celkového zotavenia organizmu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p706",
+          "kind": "text",
+          "paragraphs": [
+            "Všeobecné kontraindikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Všeobecné kontraindikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p707",
+          "kind": "text",
+          "items": [
+            "horúčka a akútne infekčné ochorenia, akútne zápalové ochorenia (napr. myozitída, artritída),",
+            "krvácavé stavy a poruchy zrážanlivosti krvi, trombóza alebo flebitída, nádorové ochorenia,",
+            "kožné choroby (infekčné, hnisavé, plesňové, alergické prejavy),",
+            "poranenia mäkkých tkanív (rozsiahle hematómy, čerstvé natrhnutia, výrony, výrony), zlomeniny a luxácie,",
+            "kardiovaskulárne ochorenia (napr. neliečený vysoký tlak, srdcová insuficiencia),",
+            "psychické poruchy a stavy, kde nie je možná spolupráca pacienta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p713",
+          "kind": "text",
+          "paragraphs": [
+            "Kontraindikácie špecifické pre športovú masáž"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kontraindikácie špecifické pre športovú masáž",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p714",
+          "kind": "text",
+          "items": [
+            "bezprostredne po výkone pri vyčerpaní alebo dehydratácii,",
+            "masáž bez predchádzajúceho lekárskeho vyšetrenia pri bolestivom stave,",
+            "po podaní liekov (analgetiká, myorelaxanciá), ktoré maskujú bolesť."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p717",
+      "title": "Rozdelenie športovej masáže",
+      "shortTitle": "Rozdelenie športovej masáže",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p718",
+          "kind": "text",
+          "paragraphs": [
+            "Z hľadiska vzťahu športovec – zaťaženie rozlišujeme štyri druhy športovej masáže:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Z hľadiska vzťahu športovec – zaťaženie ",
+                "bold": true
+              },
+              {
+                "text": "rozlišujeme štyri druhy športovej masáže:"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p719",
+          "kind": "text",
+          "items": [
+            "prípravná – tréningová masáž,",
+            "masáž odstraňujúca únavu,",
+            "masáž obnovujúca,",
+            "masáž pri doliečovaní."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            },
+            {
+              "level": 0,
+              "label": "c)"
+            },
+            {
+              "level": 0,
+              "label": "d)"
+            }
+          ]
+        },
+        {
+          "id": "p723",
+          "kind": "text",
+          "paragraphs": [
+            "I. Prípravná – tréningová – cieľom je pripraviť športovca na zaťaženie, bežne trvá 40 – 60 minút,"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "I.  Prípravná – tréningová – ",
+                "bold": true
+              },
+              {
+                "text": "cieľom je pripraviť športovca na zaťaženie, bežne trvá "
+              },
+              {
+                "text": "40 – 60 minút,",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p724",
+          "kind": "text",
+          "items": [
+            "v procese športovej prípravy by sa mala celková masáž striedať s lokálnou masážou s dopĺnením hydroterapeutickými procedúrami, automasážou,",
+            "rozsah masáže závisí od veľkosti zaťaženia, druhu športu, telesnej hmotnosti športovca."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p726",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa účinku môže byť prípravná masáž zahrievacia, dráždivá a tlmivá upokojujúca.",
+            "1) Zahrievacia masáž trvá 5 – 10 minút, sa aplikuje sa"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa účinku môže byť prípravná masáž ",
+                "bold": true
+              },
+              {
+                "text": "zahrievacia, dráždivá ",
+                "italic": true
+              },
+              {
+                "text": "a"
+              },
+              {
+                "text": " tlmivá upokojujúca.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "1) Zahrievacia masáž ",
+                "bold": true
+              },
+              {
+                "text": "trvá 5 – 10 minút, sa aplikuje sa"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p728",
+          "kind": "text",
+          "items": [
+            "pred krátkodobou záťažou, napr. u cyklistov (časovka), u bežcov (krátke trate), u futbalistov, hokejistov (zápas prípadne tréning), u zjazdárov, u rôznych ďalších športovcov..."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p729",
+          "kind": "text",
+          "items": [
+            "pred dlhšie trvajúcim zaťažením, napr. v chladnom prostredí pri vytrvalostných športových disciplínach (triatlon, bežecké lyžovanie, diaľkové plávanie...)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p730",
+          "kind": "text",
+          "items": [
+            "vykonáva sa v rýchlom tempe, cieľom je zahriať kožu, podkožie a svaly,",
+            "končí tesne pred zaťažením (výkonom)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p733",
+          "kind": "text",
+          "paragraphs": [
+            "2) Dráždivá masáž sa využíva u športovcov, ktorí nie sú dostatočne aktivovaní, trvá 2 – 8 minút"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "2) Dráždivá masáž s",
+                "bold": true
+              },
+              {
+                "text": "a"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "využíva u športovcov, ktorí nie sú dostatočne aktivovaní, trvá "
+              },
+              {
+                "text": "2 – 8 minút",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p734",
+          "kind": "text",
+          "items": [
+            "vykonáva sa tesne pred výkonom,",
+            "pomocou rýchlych pohybov, zmenami smerov masážnych hmatov a striedaním tempa hmatov sa snažíme optimálne aktivizovať športovca,",
+            "uplatňuje sa najmä trenie, tepanie a otriasanie na exponovaných častiach tela = na veľkých plochách – chrbát, stehná, lýtka, ramená)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p737",
+          "kind": "text",
+          "paragraphs": [
+            "3) Tlmivá upokojujúca masáž sa vykonáva niekoľko hodín (deň/dva) pred štartom, prípadne počas turnajov, trvá 10 – 20 minút"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "3) Tlmivá upokojujúca masáž ",
+                "bold": true
+              },
+              {
+                "text": "sa vykonáva niekoľko hodín (deň/dva) pred štartom, prípadne počas turnajov, trvá "
+              },
+              {
+                "text": "10 – 20 minút",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p738",
+          "kind": "text",
+          "items": [
+            "je určená športovcom, ktorí sú nadmerne aktivovaní,",
+            "má pravidelný a pomalý rytmus,",
+            "robí sa miernym tlakom, vynecháva sa tepanie,",
+            "zameriavame sa na väčšie plochy (masáž má mať upokojujúcia uvoľňujúci efekt)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p742",
+          "kind": "text",
+          "paragraphs": [
+            "II. Masáž odstraňujúca únavu sa využíva po skončení výkonu, aplikácia závisí od intenzity zaťaženia, dĺžky odpočinku... Únava je pri športe bežným sprievodným javom – jej prejavy sú rôzne, môže byť: lokálna / celková, akútna / dlhodobá, ľahká / ťažká.",
+            "1. skorá masáž odstraňujúca únavu – do 2 hodín od zaťaženia (výkonu),"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "II.  Masáž odstraňujúca únavu ",
+                "bold": true
+              },
+              {
+                "text": "sa využíva "
+              },
+              {
+                "text": "po skončení výkonu",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": ", aplikácia závisí od intenzity zaťaženia, dĺžky odpočinku... Únava je pri športe bežným sprievodným javom – jej prejavy sú rôzne, môže byť: lokálna / celková, akútna / dlhodobá, ľahká / ťažká."
+              }
+            ],
+            [
+              {
+                "text": "1. skorá masáž odstraňujúca únavu – ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "do 2 hodín od zaťaženia",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(výkonu),"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p744",
+          "kind": "text",
+          "items": [
+            "upokojujúca, nedráždivá (trenie, vytieranie, hnetenie a pomalé rytmické otriasanie),",
+            "nepoužívame tepanie!!! (napr. po zápase, preteku...)"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p746",
+          "kind": "text",
+          "paragraphs": [
+            "2. masáž na druhý deň po výkone"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "2. masáž na druhý deň po výkone",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p747",
+          "kind": "text",
+          "items": [
+            "pri veľkom zaťažení (maratón, 50 km beh na lyžiach, ťažký zápas, prípadne celodenný turnaj a pod.),",
+            "aplikuje sa masáž bez dráždivých úkonov,",
+            "po menšom zaťažení (menšia únava) sa vykonáva mierne dráždivá až dráždivá masáž."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p750",
+          "kind": "text",
+          "paragraphs": [
+            "III. Masáž obnovujúca výkon sa aplikuje v prestávkach neskončených výkonov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "III.  Masáž obnovujúca výkon",
+                "bold": true
+              },
+              {
+                "text": " sa aplikuje "
+              },
+              {
+                "text": "v ",
+                "italic": true
+              },
+              {
+                "text": "prestávkach neskončených výkonov",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p751",
+          "kind": "text",
+          "items": [
+            "podľa prestávok medzi výkonmi postupujeme takto:"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p752",
+          "kind": "text",
+          "items": [
+            "prestávka dlhšia ako 2 minúty"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            }
+          ]
+        },
+        {
+          "id": "p753",
+          "kind": "text",
+          "items": [
+            "využíva sa pri lokálnej únave,",
+            "masáž je mierne tonizačná,",
+            "dĺžka aplikácie 2 – 6 minút, napr. v prestávke počas zápasu,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p756",
+          "kind": "text",
+          "items": [
+            "prestávka kratšia ako 1 hodina"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "2."
+            }
+          ]
+        },
+        {
+          "id": "p757",
+          "kind": "text",
+          "items": [
+            "po 10 – 15 minútach odpočinku aplikujeme relaxačnú masáž na zaťažené svalové skupiny,",
+            "dĺžka aplikácie 5 – 10 minút, napr. v prestávkach počas turnaja,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p759",
+          "kind": "text",
+          "items": [
+            "prestávka 1 – 3 hodiny"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        },
+        {
+          "id": "p760",
+          "kind": "text",
+          "items": [
+            "po odpočinku aplikujeme M na celkové uvoľnenie zaťažovaných svalov,",
+            "dĺžka aplikácie 7 – 15 minút, možnosť opakovať päť minútovú masáž s hodinovými odstupmi,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p762",
+          "kind": "text",
+          "items": [
+            "prestávka 4 a viac hodín"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "4."
+            }
+          ]
+        },
+        {
+          "id": "p763",
+          "kind": "text",
+          "items": [
+            "odporúča sa aplikovať sprchovanie (zahrievanie) trvajúce asi 10 minút,",
+            "potom celkovú masáž v trvaní asi 20 min. = 80% času masáže venujeme najviac zaťažovaným svalom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p765",
+          "kind": "text",
+          "paragraphs": [
+            "IV. Masáž pri doliečovaní sa aplikuje sa u športovcov, ktorí utrpeli úraz, jej charakter závisí od druhu a fázy poranenia, je prísne individuálny, je riadený lekárom prípadne fyzioterapeutom!",
+            "Nikdy nemasírujeme"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "IV.  Masáž pri doliečovaní ",
+                "bold": true
+              },
+              {
+                "text": "sa aplikuje sa u športovcov, ktorí utrpeli úraz, jej charakter závisí od druhu a fázy poranenia, je prísne individuálny, je riadený lekárom prípadne fyzioterapeutom!"
+              }
+            ],
+            [
+              {
+                "text": "Nikdy nemasírujeme",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p767",
+          "kind": "text",
+          "items": [
+            "oblasť zákolennej, lakťovej a pazuchovej jamy, prednú časť krku, hrany a tŕňové výbežky kostí,",
+            "u žien oblasť prsníkov (sú aj výnimky), u mužov oblasť bradaviek, oblasť rozkroku."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p769",
+          "kind": "text",
+          "paragraphs": [
+            "Dočasne sa masáž nemá vykonávať v prípadoch"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Dočasne sa masáž nemá vykonávať v prípadoch",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p770",
+          "kind": "text",
+          "items": [
+            "do 30 minút po jedení,",
+            "počas menštruácie a v gravidite (nemasírujeme oblasť brucha, drieku a stehien),",
+            "pri kožných poraneniach, pri infikovaní miest po bodnutí hmyzom,",
+            "pri lokalizovaných chorobných procesoch (apendicitída, zápal vaječníkov a pod.),",
+            "pri akútnych krvných výronoch."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p775",
+      "title": "Základné zostavy športovej masáže",
+      "shortTitle": "Základné zostavy športovej masáže",
+      "level": 2,
+      "number": 3,
+      "blocks": []
+    },
+    {
+      "id": "p776",
+      "title": "DKK – predná strana",
+      "shortTitle": "DKK – predná strana",
+      "level": 4,
+      "number": 4,
+      "parentId": "p775",
+      "blocks": [
+        {
+          "id": "p777",
+          "kind": "text",
+          "paragraphs": [
+            "Poloha pacienta – ľah na chrbte, DKK mierne ohnuté v kolenných kĺboch (podložené), päty sa opierajú o masážnu lavicu.",
+            "Trenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poloha pacienta – ",
+                "bold": true
+              },
+              {
+                "text": "ľah na chrbte, DKK mierne ohnuté v kolenných kĺboch (podložené), päty sa opierajú o masážnu lavicu."
+              }
+            ],
+            [
+              {
+                "text": "Trenie",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p779",
+          "kind": "text",
+          "items": [
+            "celej končatiny proximálnym smerom,",
+            "celými plochami rúk súčasne (10 – 12 krát),",
+            "ruka cez ruku striedavo."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p782",
+          "kind": "text",
+          "paragraphs": [
+            "Ostatné hmaty",
+            "Noha"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ostatné hmaty",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Noha",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p784",
+          "kind": "text",
+          "items": [
+            "plošné vytieranie stupaje,",
+            "vytieranie palcami – chrbát nohy (spaknožie), jazdcový hmat – chrbát nohy,",
+            "lúčový hmat – chrbát nohy,",
+            "pätkou dlane – stupaj,",
+            "hánkami prstov – stupaj,",
+            "záverečné trenie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p790",
+          "kind": "text",
+          "paragraphs": [
+            "Členkový kĺb"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Členkový kĺb",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p791",
+          "kind": "text",
+          "items": [
+            "kruhové vytieranie bruškami prstov,",
+            "kruhové vytieranie bruškami palcov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p793",
+          "kind": "text",
+          "paragraphs": [
+            "Predkolenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Predkolenie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p794",
+          "kind": "text",
+          "items": [
+            "plošné trenie – celými plochami rúk súčasne/striedavo (ruka cez ruku),",
+            "bruškami palcov striedavo/súčasne (slalom) – medz svalové ryhy,",
+            "vlnovité hnetenie,",
+            "krúživé hnetenie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p798",
+          "kind": "text",
+          "paragraphs": [
+            "Lýtko (DK ohnutá v KK)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Lýtko ",
+                "bold": true
+              },
+              {
+                "text": "(DK ohnutá v KK)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p799",
+          "kind": "text",
+          "items": [
+            "plošné trenie,",
+            "bruškami palcov striedavo/súčasne – medzikostné ryhy,",
+            "vlnovité hnetenie,",
+            "krúživé hnetenie,",
+            "váľanie lýtka,",
+            "šklbanie a zmetanie,",
+            "otriasanie lýtka,",
+            "bruškami palcov a prstami oblasť Achillovej šľachy,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p807",
+          "kind": "text",
+          "items": [
+            "záverečné trenie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p808",
+          "kind": "text",
+          "paragraphs": [
+            "Kolenný kĺb"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kolenný kĺb",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p809",
+          "kind": "text",
+          "items": [
+            "krúživé vytieranie dlaňami, prstami a palcami po stranách,",
+            "intenzívny krížový hmat,",
+            "špirálky bruškami prstov a palcami – jabĺčko,",
+            "krčenie a naťahovanie úponu m. quadriceps,",
+            "krúživé vytieranie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p814",
+          "kind": "text",
+          "paragraphs": [
+            "Stehno"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Stehno",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p815",
+          "kind": "text",
+          "items": [
+            "plošné trenie,",
+            "bruškami palcov a prstov súčasne/striedavo – medzikostné ryhy,",
+            "pätkou dlane – vonkajšia strana stehna,",
+            "jazdcový hmat,",
+            "vlnovité hnetenie,",
+            "krúživé hnetenie,",
+            "prerušovaný stisk,",
+            "váľanie stehna,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p823",
+          "kind": "text",
+          "items": [
+            "tepanie vejárom, hrsťou, dlaňou, päsťou,",
+            "šklbanie a zmetanie,",
+            "chvenie svalstva stehna,",
+            "záverečné trenie celej končatiny spojené s chvením."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p827",
+      "title": "DKK – zadná strana a sedacie svalstvo",
+      "shortTitle": "DKK – zadná strana a sedacie svalstvo",
+      "level": 4,
+      "number": 5,
+      "parentId": "p775",
+      "blocks": [
+        {
+          "id": "p828",
+          "kind": "text",
+          "paragraphs": [
+            "Poloha pacienta – ľah na bruchu, nohy prečnievajú cez okraj masážnej lavice.",
+            "Zostava – technika masáže DK je rovnaká ako pri prednej strane,"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poloha pacienta ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ľah na bruchu, nohy prečnievajú cez okraj masážnej lavice."
+              }
+            ],
+            [
+              {
+                "text": "Zostava ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "technika masáže DK je rovnaká ako pri prednej strane,"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p830",
+          "kind": "text",
+          "items": [
+            "postupujeme od stupaje cez lýtka, Achillovú šľachu, KK až po oblasť stehna,",
+            "masáž ukončíme trením a chvením celej DKK."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p832",
+          "kind": "text",
+          "paragraphs": [
+            "Masážne hmaty",
+            "Sedacie svaly"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masážne hmaty",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Sedacie svaly",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p834",
+          "kind": "text",
+          "items": [
+            "trenie dlaňami súčasne, slučky prstami, roztieranie prstami, pätkou dlane, päsťou,",
+            "vlnovité hnetenie,",
+            "tepanie – všetky druhy,",
+            "chvenie dlaňou, päsťou,",
+            "záverečné trenie dlaňami súčasne a slučkami."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p839",
+          "kind": "text",
+          "paragraphs": [
+            "Poznámka: celková masáž stehna v polohe na chrbte s ohnutými KK sa robí iba pri pohotovostnej dráždivej masáži. Pri iných typoch masáže je táto poloha nevýhodná pre nedostatočné uvoľnenie svalstva."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poznámka:",
+                "bold": true
+              },
+              {
+                "text": " celková masáž stehna v polohe na chrbte s ohnutými KK sa robí iba pri pohotovostnej dráždivej masáži. Pri iných typoch masáže je táto poloha nevýhodná pre nedostatočné uvoľnenie svalstva."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p840",
+      "title": "Chrbát a šija",
+      "shortTitle": "Chrbát a šija",
+      "level": 4,
+      "number": 6,
+      "parentId": "p775",
+      "blocks": [
+        {
+          "id": "p841",
+          "kind": "text",
+          "paragraphs": [
+            "Poloha pacienta – ľah na bruchu, nohy prečnievajú cez okraj masážnej lavice, HKK voľne položené pozdĺž tela.",
+            "Trenie – chrbát obťahovaním šije a krku plošne dlaňami.",
+            "Vytieranie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poloha pacienta ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ľah na bruchu, nohy prečnievajú cez okraj masážnej lavice, HKK voľne položené pozdĺž tela."
+              }
+            ],
+            [
+              {
+                "text": "Trenie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "chrbát obťahovaním šije a krku plošne dlaňami."
+              }
+            ],
+            [
+              {
+                "text": "Vytieranie",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p844",
+          "kind": "text",
+          "items": [
+            "plošne celými plochami rúk s abdukovanými palcami,",
+            "pätkou dlane (smerom k ramenu) – lopatkové svaly,",
+            "bruškami prstov (smerom laterálne od chrbtice) – medzirebrové svaly,",
+            "osmičkový hmat dlaňou – oblasť lopatiek,",
+            "palcami, tenarom, pätkou dlane – mediálny okraj lopatiek,",
+            "bruškami prstov (špirálky) – PVS (kaudálnym smerom),",
+            "bruškami všetkých prstov položených kolmejšie – lopatkové svalstvo a obidve polovice chrbta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p851",
+          "kind": "text",
+          "paragraphs": [
+            "Hnetenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hnetenie",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p852",
+          "kind": "text",
+          "items": [
+            "vlnovité hnetenie – oblasť zadného axilárneho okraja, zadný vonkajší obrys krku a horný okraj pleca,",
+            "vlnovité hnetenie – vzpriamovač chrbtice (m. erector spinae)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p854",
+          "kind": "text",
+          "paragraphs": [
+            "Tepanie – plošné formy hrsťou, dlaňou.",
+            "Záverečné trenie – ako na úvod masáže."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Tepanie ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "plošné formy hrsťou, dlaňou."
+              }
+            ],
+            [
+              {
+                "text": "Záverečné trenie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – ako na úvod masáže."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p856",
+      "title": "Horné končatiny",
+      "shortTitle": "Horné končatiny",
+      "level": 4,
+      "number": 7,
+      "parentId": "p775",
+      "blocks": [
+        {
+          "id": "p857",
+          "kind": "text",
+          "paragraphs": [
+            "Poloha pacienta – sed na otáčavej stoličke/na masážnej lavici.",
+            "Trenie – na úvod masáže celou plochou ruky a jazdcovým hmatom.",
+            "Ruka"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poloha pacienta ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "sed na otáčavej stoličke/na masážnej lavici."
+              }
+            ],
+            [
+              {
+                "text": "Trenie ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "na úvod masáže celou plochou ruky a jazdcovým hmatom."
+              }
+            ],
+            [
+              {
+                "text": "Ruka",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p860",
+          "kind": "text",
+          "items": [
+            "trenie striedavo palmárna časť a dorzálna časť ruky,",
+            "trenie pätkou dlane,",
+            "trenie štipkou a vidličkou – jednotlivé prsty,",
+            "lúčový hmat – chrbát ruky (metakarpálne priestory),",
+            "trenie hánkami a päsťou (kruhovité roztieranie) – palmárna časť,",
+            "trenie bruškami prstov – tenarová a antitenarová časť,",
+            "záverečné trenie ruky,",
+            "trenie tenarmi a bruškami prstov – zápästný kĺb (+ pasívne pohyby v zápästnom kĺbe)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p868",
+          "kind": "text",
+          "paragraphs": [
+            "Predlaktie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Predlaktie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p869",
+          "kind": "text",
+          "items": [
+            "trenie, vytieranie jazdcovým hmatom,",
+            "vlnovité hnetenie,",
+            "stláčanie prstami,",
+            "bruškami prstov – vonkajšia oblasť lakťového kĺbu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p873",
+          "kind": "text",
+          "paragraphs": [
+            "Rameno"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rameno",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p874",
+          "kind": "text",
+          "items": [
+            "trenie prednej plochy (m. biceps brachii), trenie zadnej plochy (m. triceps brachii),",
+            "jazdcový hmat, vlnovité hnetenie,",
+            "váľanie ramena,",
+            "šklbanie a zmetanie,",
+            "záverečné trenie ramena."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p879",
+          "kind": "text",
+          "paragraphs": [
+            "Plece a ramenný kĺb"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Plece a ramenný kĺb",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p880",
+          "kind": "text",
+          "items": [
+            "trenie pätkami dlaní (m. deltoideus),",
+            "plošné vytieranie palcami,",
+            "vytieranie bruškami prstov,",
+            "vlnovité hnetenie,",
+            "záverečné trenie celej končatiny."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p885",
+      "title": "Charakteristika automasáže",
+      "shortTitle": "Charakteristika automasáže",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p886",
+          "kind": "text",
+          "paragraphs": [
+            "Automasáž (AM) = sebamasáž – masáž, ktorú robí pacient/športovec sám na sebe (podľa odporúčania odborníka). Uplatňujú sa techniky KM (v určitých situáciách sú modifikované). Cieľom je odstrániť lokálnu únavu, znížiť bolestivosť, zregenerovať sily. Možnosti AM sú z hľadiska aplikácie obmedzené.",
+            "AM sa najlepšie uplatňuje na"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Automasáž (AM) = sebamasáž ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "masáž, ktorú robí pacient/športovec sám na sebe (podľa odporúčania odborníka). Uplatňujú sa techniky KM"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(v určitých situáciách sú modifikované). Cieľom je odstrániť lokálnu únavu, znížiť bolestivosť, zregenerovať sily. Možnosti AM sú z hľadiska aplikácie obmedzené. "
+              }
+            ],
+            [
+              {
+                "text": "AM sa najlepšie uplatňuje na",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p888",
+          "kind": "text",
+          "items": [
+            "DKK,",
+            "tvári,",
+            "hlave (obidvoma rukami),",
+            "šiji,",
+            "chrbte,",
+            "bruchu,",
+            "hrudníku (tiež obidvoma rukami, ale horší prístup),",
+            "HKK (len jednou rukou)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p896",
+          "kind": "text",
+          "paragraphs": [
+            "AM je vhodné doplniť hydroterapeutickými procedúrami (napr. prísadový kúpeľ z výťažkov liečivých rastlín)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "AM",
+                "bold": true
+              },
+              {
+                "text": " je vhodné doplniť hydroterapeutickými procedúrami"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(napr. prísadový kúpeľ z výťažkov liečivých rastlín)."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p897",
+      "title": "Základné účinky a aplikácia automasáže",
+      "shortTitle": "Základné účinky a aplikácia automasáže",
+      "level": 2,
+      "number": 9,
+      "blocks": [
+        {
+          "id": "p898",
+          "kind": "text",
+          "paragraphs": [
+            "Automasáž – dolná končatina je vhodná pri únave DKK (napr. práca kde dlhodobo stojíme – vznik kŕčových žíl), ak už pacient varixy má, je to kontraindikácia!",
+            "Postup – masírovanú končatinu obnažíme, sedíme tak, aby sme mohli bez problémov robiť jednotlivé masážne hmaty. Masírujeme nasucho alebo s masážnym prostriedkom.",
+            "Trenie – celej plochy DK dlaňami súčasne/striedavo.",
+            "Vytieranie a roztieranie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Automasáž – dolná končatina ",
+                "bold": true
+              },
+              {
+                "text": "je vhodná pri únave DKK (napr. práca kde dlhodobo stojíme – vznik kŕčových žíl), ak už pacient varixy má, je to "
+              },
+              {
+                "text": "kontraindikácia!",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Postup ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "masírovanú končatinu obnažíme, sedíme tak, aby sme mohli bez problémov robiť jednotlivé masážne hmaty. Masírujeme nasucho alebo s masážnym prostriedkom."
+              }
+            ],
+            [
+              {
+                "text": "Trenie ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– celej plochy DK dlaňami súčasne/striedavo."
+              }
+            ],
+            [
+              {
+                "text": "Vytieranie a roztieranie",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p902",
+          "kind": "text",
+          "items": [
+            "prsty (od palca po malíček) – bruškami palcov striedavo/súčasne,",
+            "medzikostné ryhy – bruškami prstov (lúčové vytieranie), jazdcový hmat,",
+            "stupaj – bruškami prstov, hánkami prstov, pätkou dlane,",
+            "päta – bruškami palcov striedavo, vŕtavý pohyb,",
+            "členkový kĺb – dvojitý krúživý hmat,",
+            "Achillova šľacha – bruškami palcov súčasne/striedavo, vytieranie vidličkou,",
+            "lýtko – medzikostné a medzisvalové priestory bruškami palcov a prstov súčasne/striedavo, jazdcový hmat,",
+            "stehno – medzikostné a medzisvalové priestory bruškami palcov a prstov súčasne/striedavo, jazdcový hmat,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p910",
+          "kind": "text",
+          "items": [
+            "kolenný kĺb – dlaňami dvojitý krúživý hmat po stranách, krížový hmat, bruškami palcov súčasne."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p911",
+          "kind": "text",
+          "paragraphs": [
+            "Hnetenie – lýtko a stehno – vlnovité a krúživé hnetenie, váľanie.",
+            "Tepanie – podľa lokality: vejárovité tepanie, tepanie dlaňou/päsťou, šklbanie.",
+            "Chvenie – otriasanie svalov končatiny.",
+            "Automasáž – šija a plecia – najčastejší dôvod tejto masáže – stuhnutie strednej a hornej časti m. Trapezius, stuhnutie m. Levator scapulae, CBS, CCS, migrenózne stavy. Masáž sa môže robiť bez masážneho prostriedku a obnaženia a nielen v domácom prostredí.",
+            "Trenie – od záhlavnej časti po plecia prstami súčasne.",
+            "Vytieranie a roztieranie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hnetenie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "lýtko a stehno ",
+                "bold": true
+              },
+              {
+                "text": "– vlnovité a krúživé hnetenie, váľanie."
+              }
+            ],
+            [
+              {
+                "text": "Tepanie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – podľa lokality",
+                "bold": true
+              },
+              {
+                "text": ": vejárovité tepanie, tepanie dlaňou/päsťou, šklbanie."
+              }
+            ],
+            [
+              {
+                "text": "Chvenie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – otriasanie svalov končatiny."
+              }
+            ],
+            [
+              {
+                "text": "Automasáž – šija a plecia ",
+                "bold": true
+              },
+              {
+                "text": "– najčastejší dôvod tejto masáže – stuhnutie strednej a hornej časti m. Trapezius, stuhnutie m. Levator scapulae, CBS, CCS, migrenózne stavy. Masáž sa môže robiť bez masážneho prostriedku a obnaženia a nielen v domácom prostredí."
+              }
+            ],
+            [
+              {
+                "text": "Trenie – ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "od záhlavnej časti po plecia prstami súčasne."
+              }
+            ],
+            [
+              {
+                "text": "Vytieranie a roztieranie",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p917",
+          "kind": "text",
+          "items": [
+            "vidličkou (od processus mastoideus po akromion),",
+            "bruškami 2. – 3. prsta súčasne (oblasť medzistavcových priestorov C1 – Th8),",
+            "dlaňami súčasne (oblasť m. Trapezius), prsty sa dotýkajú horného uhla lopatky a dlane sa s primeraným tlakom presúvajú ventrálnym smerom až po kľúčnu kosť."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p920",
+          "kind": "text",
+          "paragraphs": [
+            "Hnetenie – vlnovité hnetenie, pretláčanie bruškami prstov súčasne.",
+            "Tepanie – šklbanie obidvoma rukami striedavo."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hnetenie",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – vlnovité hnetenie, pretláčanie bruškami prstov súčasne."
+              }
+            ],
+            [
+              {
+                "text": "Tepanie ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– šklbanie obidvoma rukami striedavo."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

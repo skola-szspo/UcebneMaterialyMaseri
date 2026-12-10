@@ -1,0 +1,3515 @@
+{
+  "id": "segmentova-technika",
+  "title": "Segmentová technika reflexnej masáže",
+  "lessons": [
+    {
+      "id": "p3089",
+      "title": "Charakteristika segmentovej techniky reflexnej masáže (STRM)",
+      "shortTitle": "Charakteristika segmentovej techniky reflexnej masáže (STRM)",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p3090",
+          "kind": "text",
+          "paragraphs": [
+            "Podstata STRM spočíva v prepracovaní reflexných zmien v koži, podkoží, na svalovej fascii, vo svaloch a na perioste vhodných kostných plôch. Základom techniky väčšiny hmatov sú špirálky. Ide o bodové zakrúženie bruškami prstov/palcom, posun/ťah prstov a palcov v rozsahu 1 – 2 centimetrov a opätovné krúženie a posun. Vzdialenosť posunu na chrbtici udávajú jednotlivé miechové segmenty. Autori tejto techniky sú Gläser a Dalicho. Odporúčajú dodržiavať sled a smer masážnych hmatov, ktoré tvoria presne vymedzený systém.",
+            "Základné princípy aplikácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podstata STRM spočíva v prepracovaní reflexných zmien v koži, podkoží, na svalovej fascii, vo svaloch a na perioste vhodných kostných plôch. Základom techniky"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "väčšiny hmatov sú "
+              },
+              {
+                "text": "špirálky.",
+                "bold": true
+              },
+              {
+                "text": " Ide o bodové zakrúženie bruškami prstov/palcom, posun/ťah prstov a palcov v rozsahu 1 – 2 centimetrov a opätovné krúženie a posun. Vzdialenosť posunu na chrbtici udávajú jednotlivé "
+              },
+              {
+                "text": "miechové segmenty. ",
+                "bold": true
+              },
+              {
+                "text": "Autori tejto techniky sú "
+              },
+              {
+                "text": "Gläser a Dalicho. ",
+                "bold": true
+              },
+              {
+                "text": "Odporúčajú dodržiavať sled a smer masážnych hmatov, ktoré tvoria presne vymedzený systém."
+              }
+            ],
+            [
+              {
+                "text": "Základné princípy aplikácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3092",
+          "kind": "text",
+          "items": [
+            "masáž začíname pozdĺž chrbtice, od koreňovej oblasti segmentov po perifériu,",
+            "najprv uvoľňujeme povrchové zmeny, potom zmeny uložené hlbšie,",
+            "sledujeme subjektívne reakcie masírovaného, ktorým podriaďujeme intenzitu tlaku/druh hmatu/trvanie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3095",
+          "kind": "text",
+          "paragraphs": [
+            "Smer masáže"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Smer masáže",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3096",
+          "kind": "text",
+          "items": [
+            "pozdĺž chrbtice od L-S segmentov kraniálnym smerom,",
+            "v periférii segmentov na trupe z prednej plochy hmaty smerujú k chrbtici,",
+            "na končatinách hmaty smerujú k srdcu (najprv proximálna, potom distálna časť končatiny)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3099",
+      "title": "Základné hmaty segmentovej techniky",
+      "shortTitle": "Základné hmaty segmentovej techniky",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p3100",
+          "kind": "text",
+          "paragraphs": [
+            "Prísuvná špirála",
+            "Poloha pacienta – ľah na bruchu, nohy prevísajú cez okraj stola, horné končatiny voľne položené pozdĺž tela. Sed na otáčavej stoličke, ruky voľne položené na stehnách, nohy sa opierajú o podložku celými plochami.",
+            "Poloha maséra – stoj na ľavej strane masážneho stola/sed na otáčavej stoličke za pacientom.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prísuvná špirála",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Poloha pacienta",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ľah na bruchu, nohy prevísajú cez okraj stola, horné končatiny voľne položené pozdĺž tela. Sed na otáčavej stoličke, ruky voľne položené na stehnách, nohy sa opierajú o podložku celými plochami."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra ",
+                "bold": true
+              },
+              {
+                "text": "– stoj na ľavej strane masážneho stola/sed na otáčavej stoličke za pacientom."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3104",
+          "kind": "text",
+          "items": [
+            "v ľahu hmat robíme bruškami prstov na pravej strane paravertebrálneho svalstva (PVS) a bruškom palca na ľavej strane PVS,",
+            "hmat začína v lumbálnej oblasti chrbtice, z laterálneho okraja PVS nahrnieme svalovú riasu a bruškami prstov ju pritláčame k chrbtici, pričom robíme malé krúžky s pritláčaním do hĺbky.",
+            "palec a tenar ruky sú položené na opačnej strane chrbtice a slúžia ako opora pre prsty. Ruky posúvame kraniálnym smerom vždy o jeden segment až po krčný stavec (C7). Počas hmatu sa svalová riasa nesmie vyšmyknúť z ruky,",
+            "na ľavej strane PVS robíme hmat bruškom palca, 2. – 5. prst sú oporou na opačnej strane chrbtice (technika hmatu/rozsah hmatu sú na oboch stranách rovnaké)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3108",
+          "kind": "text",
+          "paragraphs": [
+            "Dvojpalcový hmat (variant prísuvnej špirály)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Dvojpalcový hmat (variant prísuvnej špirály)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3109",
+          "kind": "text",
+          "items": [
+            "robíme ho na ľavej strane pri chrbtici (začíname v lumbálnej časti chrbtice a postupujeme kraniálnym smerom vždy o jeden segment),",
+            "maximálne odtiahnuté palce obidvoch rúk položíme vedľa seba rovnobežne s laterálnym okrajom PVS, ostatné prsty smerujú kolmo na chrbicu,",
+            "bruškami palcov pritláčame svalovú riasu k chrbtici, zároveň nimi robíme k chrbtici malé krúžky,",
+            "palec nižšie položenej ruky (pravej) posunieme na distálny článok palca ľavej ruky, pričom tlačíme svalovú riasu k chrbtici a palec ľavej ruky preložíme vyššie,",
+            "v sediacej polohe hmat robíme len palcami (najprv môžeme prepracovať jednu stranu PVS, potom druhú a napokon robíme hmat súčasne na obidvoch stranách),",
+            "technika hmatu v sede je rovnaká ako v ležiacej polohe."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3115",
+          "kind": "text",
+          "paragraphs": [
+            "Medzitŕňový hmat",
+            "Poloha pacienta – ľah na bruchu, nohy prevísajú cez okraj masážneho stola, horné končatiny položené voľne pozdĺž tela.",
+            "Poloha maséra – stoj na ľavej strane masážneho stola.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Medzitŕňový hmat",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Poloha pacienta",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ľah na bruchu, nohy prevísajú cez okraj masážneho stola, horné končatiny položené voľne pozdĺž tela."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra ",
+                "bold": true
+              },
+              {
+                "text": "– stoj na ľavej strane masážneho stola."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3119",
+          "kind": "text",
+          "items": [
+            "hmat robíme bruškami 2. a 3. prsta obidvoch rúk, začíname v oblasti L5 a pokračujeme k C7, nahmatáme si spinálny výbežok, mierne ohnuté prsty obidvoch rúk položíme tak, aby sa výbežok nachádzal v strede medzi štyrmi prstami",
+            "prsty prisunieme k sebe a vytvoríme kožnú riasu v tvare kríža, prsty jednej ruky sa pohybujú oproti prstom ruky druhej, prsty nižšie položenej ruky sa posunú na miesto prstov vyššej ruky a túto ruku posunieme o segment vyššie tak, aby sa spinálny výbežok opäť nachádzal medzi štyrmi prstami."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3121",
+          "kind": "text",
+          "paragraphs": [
+            "Pílový hmat",
+            "Poloha pacienta – ľah na bruchu, nohy prevísajú cez okraj masážneho stola, horné končatiny položené voľne pozdĺž tela.",
+            "Poloha maséra – stoj na ľavej strane masážneho stola.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pílový hmat",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Poloha pacienta",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ľah na bruchu, nohy prevísajú cez okraj masážneho stola, horné končatiny položené voľne pozdĺž tela."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "stoj na ľavej strane masážneho stola."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3125",
+          "kind": "text",
+          "items": [
+            "používame celé plochy rúk, ktoré položíme na oblasť lumbálnej chrbtice,",
+            "palce obidvoch rúk máme maximálne odtiahnuté a medzi rukami je vzdialenosť asi na šírku jednej dlane,",
+            "ruky posunieme k sebe, vytvoríme svalovú riasu a obidvoma rukami urobíme protismerný pohyb (podobný píleniu), to opakujeme 3 – 4 krát, posúvame sa kraniálnym smerom,",
+            "nižšie položenú ruku presunieme k vyššie položenej ruke a túto ruku posunieme vyššie o šírku jednej dlane, ruky sa opäť priblížia, a tým vytvoria riasu,",
+            "postup opakujeme až po úroveň dolného okraja lopatiek."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3130",
+          "kind": "text",
+          "paragraphs": [
+            "Posuvné chvenie",
+            "Poloha pacienta – ľah na bruchu, nohy prevísajú cez okraj masážneho stola, horné končatiny položené voľne pozdĺž tela.",
+            "Poloha maséra – stoj vedľa masážneho stola na strane masírovanej časti.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Posuvné chvenie",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Poloha pacienta",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ľah na bruchu, nohy prevísajú cez okraj masážneho stola, horné končatiny položené voľne pozdĺž tela."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "stoj vedľa masážneho stola na strane masírovanej časti."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3134",
+          "kind": "text",
+          "items": [
+            "dôležité je východiskové postavenie maséra, ak masírujeme na ľavej strane, postavíme sa na úroveň hornej časti stehna pacienta,",
+            "pravá dolná končatina je mierne ohnutá a prenášame na ňu hmotnosť celého tela, ľavá dolná končatina je vystretá, pred pravou dolnou končatinou,",
+            "súhlasnou rukou pracujeme na ľavej strane chrbta, nesúhlasnou rukou fixujeme panvu uchopením za pravé bedro (predlaktie je opreté o gluteálnu oblasť),",
+            "ľavá ruku je položená na driekovej oblasti chrbtice (prsty smerujú k dolnému uhlu lopatky),",
+            "prsty zdvihneme a tenarom si nahrnieme riasu, ktorú chvejivým pohybom posúvame po PVS kraniálnym smerom až na jeho horný okraj,",
+            "pri posune ruky prenášame hmotnosť z pravej dolnej končatiny na ľavú,",
+            "technika hmatu na druhej strane je rovnaká."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3141",
+          "kind": "text",
+          "paragraphs": [
+            "Prerušovaný ťah vidličkou",
+            "Poloha pacienta – ľah na bruchu, nohy prevísajú cez okraj masážneho stola, horné končatiny sú položené voľne pozdĺž tela.",
+            "Poloha maséra – stoj na pravej strane pri masážnom stole.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prerušovaný ťah vidličkou",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Poloha pacienta",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ľah na bruchu, nohy prevísajú cez okraj masážneho stola, horné končatiny sú položené voľne pozdĺž tela."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "stoj na pravej strane pri masážnom stole."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3145",
+          "kind": "text",
+          "items": [
+            "hmat robíme bruškami 2. a 3. prsta – položíme ich v lumbálnej oblasti chrbtice na obidve strany, medzi prstami je spinálny výbežok stavca,",
+            "druhú ruku môžeme položiť na chrbát masírujúcej ruky (zvýšenie tlaku),",
+            "prstami ťaháme riasu kraniálnym smerom, ťah prerušíme v medzistavcových priestoroch, zatlačíme do hĺbky a posunieme sa o jeden stavec vyššie,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3147-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image129.png",
+            "alt": "Obrázok z časti Základné hmaty segmentovej techniky",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p3148",
+          "kind": "text",
+          "items": [
+            "pokračujeme po úroveň Th1."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3149",
+      "title": "Základné zostavy segmentovej techniky – dorzálna zostava",
+      "shortTitle": "Základné zostavy segmentovej techniky – dorzálna zostava",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p3150",
+          "kind": "text",
+          "paragraphs": [
+            "Poloha pacienta – ľah na bruchu, horné končatiny pozdĺž tela, nohy prevísajú cez okraj masážneho stola.",
+            "Poloha maséra – stoj na boku pri masážnom stole.",
+            "Trvanie masáže 15 – 20 minút.",
+            "Zostava hmatov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poloha pacienta",
+                "bold": true
+              },
+              {
+                "text": " – ľah na bruchu, horné končatiny pozdĺž tela, nohy prevísajú cez okraj masážneho stola."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra",
+                "bold": true
+              },
+              {
+                "text": " – stoj na boku pri masážnom stole."
+              }
+            ],
+            [
+              {
+                "text": "Trvanie masáže",
+                "bold": true
+              },
+              {
+                "text": " 15 – 20 minút."
+              }
+            ],
+            [
+              {
+                "text": "Zostava hmatov",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3154",
+          "kind": "text",
+          "items": [
+            "Prísuvná špirála (variant Dvojpalcový hmat)",
+            "Medzitŕňový hmat",
+            "Pílový hmat",
+            "Posuvné chvenie",
+            "Prerušovaný ťah vidličkou",
+            "Masáž okrajov lopatky a zadnej plochy trapézového svalu",
+            "Masáž infraspinatu a supraspinatu",
+            "Plošná vibrácia chrbta"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            },
+            {
+              "level": 0,
+              "label": "6."
+            },
+            {
+              "level": 0,
+              "label": "7."
+            },
+            {
+              "level": 0,
+              "label": "8."
+            }
+          ]
+        },
+        {
+          "id": "p3162",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 67 Dorzálna zostava"
+          ]
+        },
+        {
+          "id": "p3164",
+          "kind": "text",
+          "paragraphs": [
+            "Prísuvná špirála (variant Dvojpalcový hmat)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prísuvná špirála (variant Dvojpalcový hmat)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3165",
+          "kind": "text",
+          "items": [
+            "v ľahu hmat robíme bruškami prstov na pravej strane PVS a bruškom palca na ľavej strane PVS,",
+            "hmat začína v lumbálnej oblasti chrbtice. Z laterálneho okraja PVS nahrnieme svalovú riasu a bruškami prstov ju pritláčame k chrbtici, pričom robíme malé krúžky s pritláčaním do hĺbky,",
+            "palec a tenar ruky sú položené na opačnej strane chrbtice a slúžia ako opora pre prsty,",
+            "ruky posúvame kraniálnym smerom vždy o jeden segment až po krčný stavec (C7). Počas hmatu sa svalová riasa nesmie vyšmyknúť z ruky,",
+            "na ľavej strane PVS robíme hmat bruškom palca, 2. – 5. prst sú oporou na opačnej strane chrbtice (technika/rozsah hmatu sú na oboch stranách rovnaké)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3170",
+          "kind": "text",
+          "paragraphs": [
+            "Dvojpalcový hmat (variant Prísuvnej špirály)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Dvojpalcový hmat (variant Prísuvnej špirály)",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3171",
+          "kind": "text",
+          "items": [
+            "robíme ho na ľavej strane pri chrbtici (začíname v lumbálnej časti chrbtice a postupujeme kraniálnym smerom vždy o jeden segment),",
+            "maximálne odtiahnuté palce obidvoch rúk položíme vedľa seba rovnobežne s laterálnym okrajom PVS, ostatné prsty smerujú kolmo na chrbticu,",
+            "bruškami palcov pritláčame svalovú riasu k chrbtici, zároveň nimi robíme smerom k chrbtici malé krúžky,",
+            "palec nižšie položenej ruky (pravej) posunieme na distálny článok palca ľavej ruky, pričom tlačíme svalovú riasu k chrbtici a palec ľavej ruky preložíme vyššie,",
+            "v sediacej polohe hmat robíme len palcami (najprv môžeme prepracovať jednu stranu PVS, potom druhú napokon robíme hmat súčasne na obidvoch stranách),",
+            "technika hmatu v sede je rovnaká ako v ležiacej polohe."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3177",
+          "kind": "text",
+          "paragraphs": [
+            "Medzitŕňový hmat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Medzitŕňový hmat",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3178",
+          "kind": "text",
+          "items": [
+            "hmat robíme bruškami 2. a 3. prsta obidvoch rúk, začíname v oblasti L5 a pokračujeme k C7 – nahmatáme si spinálny výbežok, mierne ohnuté prsty obidvoch rúk položíme tak, aby sa výbežok nachádzal v strede medzi štyrmi prstami,",
+            "prsty prisunieme k sebe a vytvoríme kožnú riasu v tvare kríža, prsty jednej ruky sa pohybujú oproti prstom ruky druhej,",
+            "prsty nižšie položenej ruky sa posunú na miesto prstov vyššej ruky a túto ruku posunieme o segment vyššie tak, aby sa spinálny výbežok opäť nachádzal medzi štyrmi prstami."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3181",
+          "kind": "text",
+          "paragraphs": [
+            "Pílový hmat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pílový hmat",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3182",
+          "kind": "text",
+          "items": [
+            "používame celé plochy rúk, ktoré položíme na oblasť lumbálnej chrbtice,",
+            "palce obidvoch rúk máme maximálne odtiahnuté a medzi rukami je vzdialenosť asi na šírku jednej dlane, ruky posunieme k sebe, vytvoríme svalovú riasu a obidvoma rukami urobíme protismerný pohyb (podobný píleniu), to opakujeme 3 – 4 krát, posúvame sa kraniálnym smerom,",
+            "nižšie položenú ruku presunieme k vyššie položenej ruke a túto ruku posunieme vyššie o šírku jednej dlane, ruky sa opäť priblížia, a tým vytvoria riasu,",
+            "postup opakujeme až po úroveň dolného okraja lopatiek."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3186",
+          "kind": "text",
+          "paragraphs": [
+            "Posuvné chvenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Posuvné chvenie",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3187",
+          "kind": "text",
+          "items": [
+            "dôležité je východiskové postavenie maséra. Ak masírujeme na ľavej strane, postavíme sa na úroveň hornej časti stehna pacienta,",
+            "pravá dolná končatina je mierne ohnutá a prenášame na ňu hmotnosť celého tela,",
+            "ľavá dolná končatina je vystretá, pred pravou dolnou končatinou,",
+            "súhlasnou rukou pracujeme na ľavej strane chrbta, nesúhlasnou rukou fixujeme panvu uchopením za pravé bedro (predlaktie je opreté o gluteálnu oblasť),",
+            "ľavá ruku je položená na lumbálnej oblasti chrbtice (prsty smerujú k dolnému uhlu lopatky),",
+            "prsty zdvihneme a tenarom si nahrnieme riasu, ktorú chvejivým pohybom posúvame po PVS kraniálnym smerom až na jeho horný okraj,",
+            "pri posune ruky prenášame hmotnosť z pravej dolnej končatiny na ľavú dolnú končatinu,",
+            "technika hmatu na druhej strane je rovnaká."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3195",
+          "kind": "text",
+          "paragraphs": [
+            "Prerušovaný ťah vidličkou"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prerušovaný ťah vidličkou",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3196",
+          "kind": "text",
+          "items": [
+            "hmat robíme bruškami 2. a 3. prsta. Položíme ich v lumbálnej oblasti chrbtice na obidve strany, medzi prstami je spinálny výbežok stavca,",
+            "druhú ruku môžeme položiť na chrbát masírujúcej ruky (zvýšenie tlaku),",
+            "prstami ťaháme riasu kraniálnym smerom,",
+            "ťah prerušíme v medzistavcových priestoroch, zatlačíme do hĺbky a posunieme sa o jeden stavec vyššie, pokračujeme po úroveň Th1."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3200",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž okrajov lopatky a zadnej plochy trapézového svalu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž okrajov lopatky a zadnej plochy trapézového svalu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3201",
+          "kind": "text",
+          "items": [
+            "hmat robíme súhlasnou rukou, nesúhlasnou rukou fixujeme plece spredu na masírovanej strane,",
+            "začíname v axilárnej oblasti chrbtových svalov, ktorú premasírujeme špirálkami pomocou brušiek 2. – 5. prsta, potom lopatku chytíme tak, že ukazovákom fixujeme jej axilárny okraj a palcom jej vertebrálny okraj (dolný uhol lopatky je medzi palcom a ukazovákom),",
+            "lopatku mierne potlačíme smerom nahor, axilárny okraj lopatky postupne premasírujeme špirálkami pomocou vnútorných okrajov všetkých kĺbov ukazováka (v poradí DIP, PIP a MP),",
+            "vertebrálny okraj lopatky masírujeme vnútornými okrajmi dvoch kĺbov palca a ďalej pokračujeme bruškom palca, po vertebrálnom okraji prechádzame na hrebeň lopatky (bruškom palca),",
+            "v 2/3 hrebeňa lopatky zmeníme smer hmatu a masírujeme zadnú plochu trapézového svalu,",
+            "ruka, ktorá fixovala plece spredu, teraz fixuje trapézové svalstvo na prednej strane prstami,",
+            "končíme v hornej časti trapézového svalu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3208",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž infraspinatu a supraspinatu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž infraspinatu a supraspinatu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3209",
+          "kind": "text",
+          "items": [
+            "hmat robíme súhlasnou rukou, nesúhlasnou rukou fixujeme opačné plece,",
+            "masáž špirálkami robíme pomocou brušiek 2. – 5. prsta v 4 nasadeniach, prvé tri nasadenia sa začínajú tesne pod akromionom scapulae: 1. pokračuje po axilárnom okraji lopatky smerom k dolnému uhlu, 2. smeruje cez lopatku k jej vertebrálnemu okraju a končí v strede medzi dolným uhlom lopatky a jej hrebeňom, 3. pokračuje pod hrebeň lopatky k jej vertebrálnemu okraju, 4. nasadenie sa začína tesne nad akromionom a pokračuje nad hrebeňom lopatky až po jej vertebrálny okraj."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3211",
+          "kind": "text",
+          "paragraphs": [
+            "Plošná vibrácia chrbta"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Plošná vibrácia chrbta",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3212",
+          "kind": "text",
+          "items": [
+            "hmat robíme celými plochami rúk (jednou rukou/obidvoma rukami súčasne)",
+            "vytvoríme kožnú riasu na chrbte, ktorú následne prechvejeme",
+            "hmat má 4 nasadenia (v tvare stromčeka): 1. začíname na laterálnej strane chrbta nad bedrovou kosťou a posúvame sa šikmo nahor k chrbtici, 2. začíname na laterálnej strane chrbta asi v úrovni posledného rebra,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3215",
+          "kind": "text",
+          "paragraphs": [
+            "3. o niečo vyššie, aby sme prechveli celú plochu chrbta, 4. robíme cez stred chrbta, nad chrbticou od úrovne krížovej kosti až po Th1."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "3.",
+                "bold": true
+              },
+              {
+                "text": " o niečo vyššie, aby sme prechveli celú plochu chrbta, "
+              },
+              {
+                "text": "4.",
+                "bold": true
+              },
+              {
+                "text": " robíme cez stred chrbta, nad chrbticou od úrovne krížovej kosti až po Th"
+              },
+              {
+                "text": "1.",
+                "script": "subscript"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3216",
+      "title": "Základné zostavy segmentovej techniky – zostava pre šiju a hlavu",
+      "shortTitle": "Základné zostavy segmentovej techniky – zostava pre šiju a hlavu",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p3217",
+          "kind": "text",
+          "paragraphs": [
+            "Zostava hmatov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zostava hmatov",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3217-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image130.png",
+            "alt": "Obrázok z časti Základné zostavy segmentovej techniky – zostava pre šiju a hlavu",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p3218",
+          "kind": "text",
+          "items": [
+            "Prísuvná špirála",
+            "Masáž okrajov lopatky a zadnej plochy trapézového svalu",
+            "Masáž infraspinatu a supraspinatu",
+            "Trapézový hmat",
+            "Masáž šijového svalstva",
+            "Masáž linea nuchae terminalis",
+            "Masáž čela s vytieraním cez oči",
+            "Masáž lebečnej klenby"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            },
+            {
+              "level": 0,
+              "label": "6."
+            },
+            {
+              "level": 0,
+              "label": "7."
+            },
+            {
+              "level": 0,
+              "label": "8."
+            }
+          ]
+        },
+        {
+          "id": "p3226",
+          "kind": "text",
+          "items": [
+            "Vytieranie od nadočnice po ramená"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "9."
+            }
+          ]
+        },
+        {
+          "id": "p3227",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 68 Zostava pre šiju a hlavu"
+          ]
+        },
+        {
+          "id": "p3228",
+          "kind": "text",
+          "paragraphs": [
+            "Prísuvná špirála"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prísuvná špirála",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3229",
+          "kind": "text",
+          "items": [
+            "hmat robíme len palcami: jednu stranu PVS, druhú stranu PVS a súčasne obidve strany,",
+            "technika hmatu v sede je rovnaká ako v ležiacej polohe."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3231",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž okrajov lopatky a zadnej plochy trapézového svalu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž okrajov lopatky a zadnej plochy trapézového svalu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3232",
+          "kind": "text",
+          "items": [
+            "hmat robíme súhlasnou rukou, nesúhlasnou rukou fixujeme plece spredu na masírovanej strane,",
+            "začíname v axilárnej oblasti chrbtových svalov – premasírujeme špirálkami pomocou brušiek 2. – 5. prsta,",
+            "potom lopatku chytíme tak, že ukazovákom fixujeme jej axilárny okraj a palcom jej vertebrálny okraj (dolný uhol lopatky je medzi palcom a ukazovákom),",
+            "lopatku mierne potlačíme smerom nahor, axilárny okraj lopatky postupne premasírujeme špirálkami pomocou vnútorných okrajov všetkých kĺbov ukazováka (v poradí DIP, PIP a MP),",
+            "vertebrálny okraj lopatky masírujeme vnútornými okrajmi dvoch kĺbov palca, pokračujeme bruškom palca,",
+            "po vertebrálnom okraji prechádzame na hrebeň lopatky (bruškom palca),",
+            "v 2/3 hrebeňa lopatky zmeníme smer hmatu a masírujeme zadnú plochu trapézového svalu,",
+            "ruka, ktorá fixovala plece spredu, teraz fixuje trapézový sval na prednej strane prstami,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3240",
+          "kind": "text",
+          "items": [
+            "končíme v hornej časti trapézového svalu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3242",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž infraspinatu a supraspinatu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž infraspinatu a supraspinatu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3243",
+          "kind": "text",
+          "items": [
+            "hmat robíme súhlasnou rukou, nesúhlasnou rukou fixujeme opačné plece,",
+            "masáž špirálkami robíme pomocou brušiek 2. – 5. prsta v 4 nasadeniach, prvé tri nasadenia sa začínajú tesne pod akromionom scapulae: 1. pokračuje po axilárnom okraji lopatky smerom k dolnému uhlu. 2. smeruje cez lopatku k jej vertebrálnemu okraju a končí v strede medzi dolným uhlom lopatky a jej hrebeňom. 3. pokračuje pod hrebeň lopatky k jej vertebrálnemu okraju. 4. nasadenie sa začína tesne nad akromionom a pokračuje nad hrebeňom lopatky až po jej vertebrálny okraj."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3245",
+          "kind": "text",
+          "paragraphs": [
+            "Trapézový hmat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Trapézový hmat",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3246",
+          "kind": "text",
+          "items": [
+            "hmat robíme tenarovými časťami obidvoch rúk, položíme ich na hornú časť chrbta tak, aby addukované palce vytvárali písmeno V (hrot je pri C7, prsty smerujú laterálne),",
+            "hnetenie robíme jednotlivo / súčasne a ruky posúvajú svalovú riasu smerom šikmo hore,",
+            "ak je hmat bolestivý, robíme ho len s miernym tlakom a pridáme hmat trenia a chvenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3249",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž šijového svalstva"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž šijového svalstva",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3250",
+          "kind": "text",
+          "items": [
+            "hmat robíme súhlasnou rukou, nesúhlasnou rukou fixujeme hlavu v oblasti temena (len prstami!),",
+            "pracujeme bruškami 2. – 5. prsta (sú mierne flektované), masírujeme v troch nasadeniach,",
+            "začíname na prednej časti šijového svalstva nad laterálnym okrajom kľúčnej kosti a postupuje špirálkami až po processus mastoideus,",
+            "v druhom nasadení začíname na zadnej časti šijového svalstva v oblasti akromionu a špirálky smerujú po linea nuchae terminalis,",
+            "tretie nasadenie je totožné s druhým, robí sa však nižšie od akromionu a postupuje po zadnej ploche šijového svalstva mediálne smerom k chrbtici,",
+            "v oblasti C7 prsty otočíme a smerujeme k linea nuchae terminalis."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3256",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž linea nuchae terminalis"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž linea nuchae terminalis",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3257",
+          "kind": "text",
+          "items": [
+            "stojíme na opačnej strane masírovanej časti (masírujeme súhlasnou rukou),",
+            "nesúhlasnou rukou (prstami) fixujeme hlavu v oblasti temena,",
+            "hmat robíme bruškami 2. – 5. prsta, ktoré sú položené na hlávkovom výbežku (processus mastoideus) v úrovni linea nuchae terminalis (prsty smerujú dole a dlaň hore),",
+            "špirálkami postupujeme horizontálnym smerom až k vonkajšej záhlavnej hrčke (protuberantia occipitalis externa. 2. nasadenie robíme nad 1. nasadením."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3261",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž čela s vytieraním cez oči – pacient si opiera hlavu o náš hrudník (hlava nesmie byť v záklone!) – 4 časti:",
+            "1. vytieranie od koreňa nosa k vlasatej časti lebky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž čela s vytieraním cez oči – ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "pacient si opiera hlavu o náš hrudník "
+              },
+              {
+                "text": "(hlava nesmie byť v záklone!)",
+                "italic": true
+              },
+              {
+                "text": " – 4 časti:"
+              }
+            ],
+            [
+              {
+                "text": "1. vytieranie od koreňa nosa k vlasatej časti lebky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3263",
+          "kind": "text",
+          "items": [
+            "hmat robíme bruškami 2. – 5. prsta. Dlane položíme na spánkovú oblasť lebky a prsty prikladáme postupne nad koreň nosa laterálnym smerom. Ruky striedame a prstami tlačíme pred sebou kožnú riasu, na čele pozorujeme sčervenanie/brázdu,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3264",
+          "kind": "text",
+          "paragraphs": [
+            "2. plošné vytieranie čela"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "2. plošné vytieranie čela ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3265",
+          "kind": "text",
+          "items": [
+            "ruky položíme do stredu čela (dlaňami sa dotýkajú). Vytierame laterálnym (horizontálnym) smerom, čelo vytierame dlaňami a postupne prstami. Končíme v oblasti nad ušnicami. Malíčkový okraj ruky posúvame po nadočnicových oblúkoch,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3266",
+          "kind": "text",
+          "paragraphs": [
+            "3. krížový hmat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "3. krížový hmat ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3267",
+          "kind": "text",
+          "items": [
+            "nazýva sa modifikovaný medzitŕňový hmat. Pracujeme bruškami 2. a 3. prsta (mierna flexia). Vytvárame kožnú riasu v tvare kríža a protismerný pohyb – od stredu čela laterálne k spánkovým kostiam v 2 – 3 radoch,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3268",
+          "kind": "text",
+          "paragraphs": [
+            "4. vytieranie cez oči"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "4. vytieranie cez oči ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3269",
+          "kind": "text",
+          "items": [
+            "pacient nesmie mať kontaktné šošovky (pre poškodenie očnej bulby). Vyzveme pacienta, aby zatvoril oči. Ruky položíme tak, že ukazováky sú nad nadočnicovými oblúkmi a 3. a 4. prst na očných bulboch. Vytieranie začína zatlačením prstov na očné bulby. Postupujeme laterálne k ušniciam (tlak postupne zmierňujeme). Postupným odďaľovaním dlaní a prstov ukončíme hmat. Vytieranie opakujeme 2 – 3 krát."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3270",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž lebečnej klenby"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž lebečnej klenby",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3271",
+          "kind": "text",
+          "items": [
+            "stojíme po boku pacienta na opačnej strane masírovanej časti,",
+            "hlavu fixujeme opretím o náš hrudník (hlava nesmie byť zaklonená!),",
+            "hmat robíme bruškami 2. – 5. prsta (mierne flektované, abdukované a položené oproti sebe),",
+            "vykonávame protismerný krúživý pohyb a presúvame ich tak, že ruka bližšie k čelu sa presunie k ruke, ktorá je bližšie k záhlaviu a tá sa následne presunie o 1 – 2 cm nižšie,",
+            "postupujeme od čela k okcipitálnej oblasti,",
+            "hmat má 5 nasadení: 1. začína sa v oblasti nad ušnicami, 2. začína o niečo vyššie k stredu lebky, 3. rovnaké ako 1. nasadenie, ale na druhej strane hlavy. 4. je rovnaké ako 2. nasadenie, ale na druhej strane hlavy a 5. nasadenie robíme v strede lebky."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3278",
+          "kind": "text",
+          "paragraphs": [
+            "Vytieranie od nadočnice po ramená"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vytieranie od nadočnice po ramená",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3279",
+          "kind": "text",
+          "items": [
+            "ruky položíme na oblasť temena a čela (prsty abdukované a voľne prečnievajú cez okraj nadočnice),",
+            "masírujeme miernym trením smerom k ušniciam, postupujeme na záhlavie a cez šiju pokračujeme až na plecia, hmat ukončíme krúživým pohybom v oblasti ramien."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3281",
+      "title": "Základné zostavy segmentovej techniky – torakálna zostava",
+      "shortTitle": "Základné zostavy segmentovej techniky – torakálna zostava",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p3281-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image131.png",
+            "alt": "Obrázok z časti Základné zostavy segmentovej techniky – torakálna zostava",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p3282",
+          "kind": "text",
+          "paragraphs": [
+            "Zostava hmatov",
+            "1. Prísuvná špirála",
+            "2. Masáž sterna a kľúčnej kosti",
+            "3. Masáž medzirebrových priestorov",
+            "4. Masáž okrajov lopatky a zadnej plochy trapézového svalu",
+            "5. Masáž infraspinatu a supraspinatu",
+            "6. Trapézový hmat",
+            "7. Uvoľňovanie hrudníka"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zostava hmatov",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "id": "p3290",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 69 Torakálna zostava"
+          ]
+        },
+        {
+          "id": "p3291",
+          "kind": "text",
+          "paragraphs": [
+            "Prísuvná špirála"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prísuvná špirála",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3292",
+          "kind": "text",
+          "items": [
+            "hmat robíme len palcami: jednu stranu PVS, druhú stranu PVS a súčasne obidve strany,",
+            "technika hmatu v sede je rovnaká ako v ležiacej polohe."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3294",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž sterna a kľúčnej kosti",
+            "1. časť hmatu: masírujeme sternum,"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž sterna a kľúčnej kosti",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "1. časť hmatu: ",
+                "bold": true
+              },
+              {
+                "text": "masírujeme "
+              },
+              {
+                "text": "sternum,",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3296",
+          "kind": "text",
+          "items": [
+            "tretím prstom obidvoch rúk nahrnieme kožnú riasu v oblasti mečovitého výbežku (processus xiphoideus),",
+            "druhý prst položíme o niečo vyššie a priblížením prstov k sebe vytvoríme kožnú riasu v tvare kríža (ako pri medzitŕňovom hmate) a bodovo zakrúžime,",
+            "postupujeme kraniálnym smerom až po rukoväť mostíka (manubrium sterni),",
+            "prsty prekladáme tak, že vždy posúvame najprv ukazováky a potom nižšie uložené prsty,",
+            "rozsah posunu je asi 1 – 2 centimetre."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3301",
+          "kind": "text",
+          "paragraphs": [
+            "2. časť hmatu:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "2. časť hmatu:",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3302",
+          "kind": "text",
+          "items": [
+            "ruškami 2. – 5. prsta masírujeme laterálny okraj sterna, chrupkovité úpony rebier a oblasť kľúčnej kosti,",
+            "robíme špirálky, ktoré nasadzujeme v dolnej časti sterna a postupujeme kraniálne až po sternoklavikulárny kĺb (articulatio sternoclaviculare),",
+            "ruky otočíme dlaňami nahor a pokračujeme popod kľúčne kosti laterálne až po plecia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3305",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž medzirebrových priestorov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž medzirebrových priestorov",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3306",
+          "kind": "text",
+          "items": [
+            "bruškami 2. – 5. prsta v medzirebrových priestoroch robíme troch nasadenia),",
+            "1. nasadenie: obidve ruky položíme na prednú stranu hrudníka do dolných medzirebrových priestorov (pacient má horné končatiny odtiahnuté od tela). Špirálkami postupujeme laterálnym smerom až na zadnú stranu a smerom k chrbtici. Na prednej strane hrudníka pracujeme obidvoma rukami súčasne, na zadnej strane jednou rukou fixujeme laterálnu časť hrudníka a druhou postupujeme k chrbtici (potom sa ruky vymenia),",
+            "2. nasadenie: začína sa v oblasti vyšších medzirebrových priestorov (postup je rovnaký),",
+            "3. nasadenie: je na prednej strane hrudníka. Prsty nasadzujeme v prvých medzirebrových priestoroch a postupujeme laterálne smerom k ramenám. Medzirebrové priestory vyhmatáme ľahšie, ak sa pacient nadýchne."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3310",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž okrajov lopatky a zadnej plochy trapézového svalu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž okrajov lopatky a zadnej plochy trapézového svalu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3311",
+          "kind": "text",
+          "items": [
+            "hmat robíme súhlasnou rukou, nesúhlasnou rukou fixujeme plece spredu na masírovanej strane,",
+            "začíname v axilárnej oblasti chrbtových svalov, ktorú premasírujeme špirálkami pomocou brušiek 2. – 5. prsta,",
+            "potom lopatku chytíme tak, že ukazovákom fixujeme jej axilárny okraj a palcom jej vertebrálny okraj (dolný uhol lopatky je medzi palcom a ukazovákom),",
+            "lopatku mierne potlačíme smerom nahor, axilárny okraj lopatky postupne premasírujeme špirálkami pomocou vnútorných okrajov všetkých kĺbov ukazováka (v poradí DIP, PIP a MP),",
+            "vertebrálny okraj lopatky masírujeme vnútornými okrajmi dvoch kĺbov palca a ďalej pokračujeme bruškom palca,",
+            "po vertebrálnom okraji prechádzame na hrebeň lopatky (bruškom palca),",
+            "v 2/3 hrebeňa lopatky zmeníme smer hmatu a masírujeme zadnú plochu trapézového svalu,",
+            "ruka, ktorá fixovala plece spredu, teraz fixuje trapézový sval na prednej strane prstami,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3319",
+          "kind": "text",
+          "items": [
+            "končíme v hornej časti trapézového svalu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3321",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž infraspinatu a supraspinatu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž infraspinatu a supraspinatu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3322",
+          "kind": "text",
+          "items": [
+            "hmat robíme súhlasnou rukou, nesúhlasnou rukou fixujeme opačné plece,",
+            "masáž špirálkami robíme pomocou brušiek 2. – 5. prsta v 4 nasadeniach, prvé tri nasadenia sa začínajú tesne pod akromionom scapulae,",
+            "1. pokračuje po axilárnom okraji lopatky smerom k dolnému uhlu, 2. smeruje cez lopatku k jej vertebrálnemu okraju a končí v strede medzi dolným uhlom lopatky a jej hrebeňom, 3. pokračuje pod hrebeň lopatky k jej vertebrálnemu okraju, 4. nasadenie sa začína tesne nad akromionom a pokračuje nad hrebeňom lopatky až po jej vertebrálny okraj."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3325",
+          "kind": "text",
+          "paragraphs": [
+            "Trapézový hmat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Trapézový hmat",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3326",
+          "kind": "text",
+          "items": [
+            "hmat robíme tenarovými časťami obidvoch rúk, položíme ich na hornú časť chrbta tak, aby addukované palce vytvárali písmeno V (hrot je pri C7, prsty smerujú laterálne),",
+            "hnetenie robíme jednotlivo/súčasne a ruky posúvajú svalovú riasu smerom šikmo hore,",
+            "ak je hmat bolestivý (oblasť reflexných zmien – RZ), robíme ho len s miernym tlakom a pridáme hmat trenia a chvenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3329",
+          "kind": "text",
+          "paragraphs": [
+            "Uvoľňovanie hrudníka"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Uvoľňovanie hrudníka",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3330",
+          "kind": "text",
+          "items": [
+            "pri hmate je dôležitá spolupráca maséra a masírovaného,",
+            "vsunieme popod pazuchy pacienta dlane na oblasť sterna (položíme si ruku cez ruku). Vyzveme ho, aby urobil 1 – 3 krát nádych a výdych ústami,",
+            "počas vdychovej fázy pracujeme rukami (bez pôsobenia tlaku),",
+            "vo výdychovej fáze zatlačíme na hrudník (môže mierne vibrovať),",
+            "na záver pacienta vyzveme, aby sa hlboko nadýchol a asi v 1/2 výdychu prudko uvoľníme ruky z hrudníka (nastane rýchle roztiahnutie hrudníka, pacient môže zhíknuť),",
+            "hmat podporuje výdychovú fázu (astmatickí pacienti, uvoľnenie pohrudnicových zrastov),",
+            "hmat nie je vhodný u pacientov s chorobami srdca a nahradzuje sa plošnou vibráciou chrbta v sede."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3337",
+      "title": "Základné zostavy segmentovej techniky – panvová zostava",
+      "shortTitle": "Základné zostavy segmentovej techniky – panvová zostava",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p3338",
+          "kind": "text",
+          "paragraphs": [
+            "Zostava hmatov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Zostava hmatov",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3338-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image132.png",
+            "alt": "Obrázok z časti Základné zostavy segmentovej techniky – panvová zostava",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p3339",
+          "kind": "text",
+          "paragraphs": [
+            "V ľahu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "V ľahu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3340",
+          "kind": "text",
+          "items": [
+            "Masáž krížovej kosti",
+            "Prísuvná špirála",
+            "Medzitŕňový hmat",
+            "Pílový hmat",
+            "Posuvné chvenie",
+            "Pretriasanie panvy v ľahu"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            },
+            {
+              "level": 0,
+              "label": "4."
+            },
+            {
+              "level": 0,
+              "label": "5."
+            },
+            {
+              "level": 0,
+              "label": "6."
+            }
+          ]
+        },
+        {
+          "id": "p3346",
+          "kind": "text",
+          "paragraphs": [
+            "V sede"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "V sede",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3347",
+          "kind": "text",
+          "items": [
+            "Masáž sedacích svalov",
+            "Masáž hrebeňa bedrovej kosti",
+            "Masáž iliaka",
+            "Masáž lonovej kosti a slabín",
+            "Pretriasanie panvy v sede Obrázok 70 Panvová zostava"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "7."
+            },
+            {
+              "level": 0,
+              "label": "8."
+            },
+            {
+              "level": 0,
+              "label": "9."
+            },
+            {
+              "level": 0,
+              "label": "10."
+            },
+            {
+              "level": 0,
+              "label": "11."
+            }
+          ]
+        },
+        {
+          "id": "p3352",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž krížovej kosti"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž krížovej kosti",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3353",
+          "kind": "text",
+          "items": [
+            "hmat začíname vždy na hrote krížovej kosti,",
+            "robíme ho bruškami 2.-5. prsta v 5 nasadeniach: 1. smeruje od hrotu krížovej kosti cez jej stred až na horný okraj (kraniálne), 2. postupujeme laterálnejšie, 3. robíme špirálky na laterálnom okraji krížovej kosti, smerujeme na jej horný okraj a odtiaľ k chrbtici, 4. a 5. robíme na druhej strane krížovej kosti rovnako ako 2. a 3. nasadenie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3355",
+          "kind": "text",
+          "paragraphs": [
+            "Prísuvná špirála"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prísuvná špirála",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3356",
+          "kind": "text",
+          "items": [
+            "v ľahu hmat robíme bruškami prstov na pravej strane PVS a bruškom palca na ľavej strane PVS,",
+            "hmat začína v lumbálnej oblasti chrbtice – z laterálneho okraja PVS nahrnieme svalovú riasu a bruškami prstov ju pritláčame k chrbtici, pričom robíme malé krúžky s pritláčaním do hĺbky,",
+            "palec a tenar ruky sú položené na opačnej strane chrbtice a slúžia ako opora pre prsty,",
+            "ruky posúvame kraniálnym smerom vždy o jeden segment až po krčný stavec (C7),",
+            "počas hmatu sa svalová riasa nesmie vyšmyknúť z ruky,",
+            "na ľavej strane PVS robíme hmat bruškom palca, 2. – 5. prst sú oporou na opačnej strane chrbtice (technika/rozsah hmatu sú na oboch stranách rovnaké),",
+            "Špirálky môžeme robiť aj bruškom palca. Na zvýšenie tlaku pri hmate môžeme využiť tlak druhej ruky (ruka cez ruku)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3363",
+          "kind": "text",
+          "paragraphs": [
+            "Medzitŕňový hmat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Medzitŕňový hmat",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3364",
+          "kind": "text",
+          "items": [
+            "hmat robíme bruškami 2. a 3. prsta obidvoch rúk, začíname v oblasti L5 a pokračujeme k C7 – nahmatáme si spinálny výbežok,",
+            "mierne ohnuté prsty obidvoch rúk položíme tak, aby sa výbežok nachádzal v strede medzi štyrmi prstami,",
+            "prsty prisunieme k sebe, vytvoríme kožnú riasu v tvare kríža, prsty jednej ruky sa pohybujú oproti prstom druhej, prsty nižšie položenej ruky sa posunú na miesto prstov vyššej ruky a túto ruku posunieme o segment vyššie tak, aby sa spinálny výbežok opäť nachádzal medzi štyrmi prstami."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3367",
+          "kind": "text",
+          "paragraphs": [
+            "Pílový hmat"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pílový hmat",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3368",
+          "kind": "text",
+          "items": [
+            "používame celé plochy rúk, ktoré položíme na oblasť lumbálnej chrbtice,",
+            "palce obidvoch rúk máme maximálne odtiahnuté a medzi rukami je vzdialenosť asi na šírku jednej dlane,",
+            "ruky posunieme k sebe, vytvoríme svalovú riasu a obidvoma rukami urobíme protismerný pohyb (podobný píleniu), to opakujeme 3 – 4 krát, posúvame sa kraniálnym smerom,",
+            "nižšie položenú ruku presunieme k vyššie položenej ruke, potom ju posunieme vyššie o šírku jednej dlane,",
+            "ruky sa opäť priblížia, a tým vytvoria riasu, postup opakujeme až po úroveň dolného okraja lopatiek."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3373",
+          "kind": "text",
+          "paragraphs": [
+            "Posuvné chvenie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Posuvné chvenie",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3374",
+          "kind": "text",
+          "items": [
+            "dôležité je východiskové postavenie maséra. Ak masírujeme na ľavej strane, postavíme sa na úroveň hornej časti stehna pacienta,",
+            "pravá dolná končatina je mierne ohnutá a prenášame na ňu hmotnosť celého tela, ľavá dolná končatina je vystretá, pred pravou dolnou končatinou,",
+            "súhlasnou rukou pracujeme na ľavej strane chrbta, nesúhlasnou rukou fixujeme panvu uchopením za pravé bedro (predlaktie je opreté o gluteálnu oblasť),",
+            "ľavá ruku je položená na lumbálnej oblasti chrbtice (prsty smerujú k dolnému uhlu lopatky),",
+            "prsty zdvihneme a tenarom si nahrnieme riasu, ktorú chvejivým pohybom posúvame po PVS kraniálnym smerom až na jeho horný okraj,",
+            "pri posune ruky prenášame hmotnosť z pravej dolnej končatiny na ľavú dolnú končatinu",
+            "technika hmatu na druhej strane je rovnaká."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3381",
+          "kind": "text",
+          "paragraphs": [
+            "Pretriasanie panvy v ľahu"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pretriasanie panvy v ľahu",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3382",
+          "kind": "text",
+          "items": [
+            "obidve ruky položíme dlaňami na brucho, prsty smerujú k pupku a palce sú pritiahnuté (ležia nad lopatami bedrových kostí), dlane odtiahneme od bočnej časti trupu (vytvoríme tzv. krídla),",
+            "chvejivým pohybom smerujeme k chrbtici."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3384",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž sedacích svalov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž sedacích svalov",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3385",
+          "kind": "text",
+          "items": [
+            "hmat robíme bruškami 2. – 5. prsta na súhlasnej strane sedacieho svalstva,",
+            "druhou rukou fixujeme panvu na opačnej strane,",
+            "masér sa opiera lakťom masírujúcej ruky o svoje stehno, ruka je pri hmate otočená dlaňou hore a vytvára mištičku,",
+            "tri nasadenia: 1. začína sa spod bedrového kĺbu, pokračuje ponad hrboľ sedacej kosti (tuber ossis ischii) a smeruje šikmo ku krížovej kosti. 2. začína sa nad bedrovým kĺbom a špirálkami smeruje mediálne ku krížovej kosti. 3. má rovnaký začiatok ako 2. nasadenie, špirálky však smerujú k hornému prednému bedrovému tŕňu (spína iliaca anterior superior) popod hrebeň bedrovej kosti mediálne ku krížovej kosti."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3389",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž hrebeňa bedrovej kosti"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž hrebeňa bedrovej kosti",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3390",
+          "kind": "text",
+          "items": [
+            "obidve ruky položíme celými plochami na laterálnu časť bedrových kostí (palce sú abdukované),",
+            "potom ruky posunieme vyššie (radiálnym okrajom rúk na hrebeň bedrových kostí),",
+            "robíme špirálkový pohyb radiálnym okrajom rúk po hrebeni bedrových kostí smerom k chrbtici (mediálne)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3393",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž iliaka"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž iliaka",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3394",
+          "kind": "text",
+          "items": [
+            "hmat sa robí v oblasti odstupu bedrového svalu (musculus iliacus) na vnútornej ploche lopaty bedrovej kosti, masírujeme súhlasnou rukou na príslušnej strane, nesúhlasnou fixujeme panvu na opačnej strane,",
+            "ruku položíme celou plochou na laterálnu stranu bedrovej kosti, prsty sú pri spina iliaca anterior superior (SIAS) a zabárajú sa na vnútornú stranu lopaty bedrovej kosti,",
+            "bruškami 2. – 5. prsta (sú mierne ohnuté) robíme špirálky v oblasti odstupu musculus iliacus,",
+            "hmat sa aplikuje v krátkom rozsahu a masírovaný musí mať pri ňom uvoľnené brušné svaly."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3398",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž lonovej kosti a slabín"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž lonovej kosti a slabín",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3399",
+          "kind": "text",
+          "items": [
+            "masér sedí tesne za masírovaným, hmat robíme bruškami 2. – 5. prsta,",
+            "obidve ruky sú vytočené dlaňami nahor a ukazováky sú položené na symfýze,",
+            "špirálkami postupujeme laterálnym smerom cez slabiny až po spina iliaca anterior."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3402",
+          "kind": "text",
+          "paragraphs": [
+            "Pretriasanie panvy v sede"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pretriasanie panvy v sede",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3403",
+          "kind": "text",
+          "items": [
+            "technika hmatu je rovnaká ako pri pretriasaní panvy v ľahu, odlišná je len poloha pacienta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3404",
+      "title": "Doplnkové zostavy – horná končatina",
+      "shortTitle": "Doplnkové zostavy – horná končatina",
+      "level": 2,
+      "number": 7,
+      "blocks": [
+        {
+          "id": "p3405",
+          "kind": "text",
+          "paragraphs": [
+            "Poloha pacienta – sed na otáčavej stoličke, dolné končatiny v kolenných a členkových kĺboch ohnuté (900 flexia, stupaje sú na podložke), nemasírovaná horná končatina je spustená voľne vedľa tela.",
+            "Poloha maséra – stoj po boku pacienta, alebo oproti nemu.",
+            "Trvanie masáže – 5 – 10 minút.",
+            "Zostava hmatov",
+            "1. Masáž okrajov musculus (m.) deltoideus",
+            "2. Masáž axilárnej časti musculus pectoralis major",
+            "3. Masáž okraja musculus trapezius a musculus latissimus dorsi",
+            "4. Masáž musculus triceps brachii"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poloha pacienta ",
+                "bold": true
+              },
+              {
+                "text": "– sed na otáčavej stoličke, dolné končatiny v kolenných a členkových kĺboch ohnuté (90"
+              },
+              {
+                "text": "0",
+                "script": "superscript"
+              },
+              {
+                "text": " flexia, stupaje sú na podložke), nemasírovaná horná končatina je spustená voľne vedľa tela."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "stoj po boku pacienta, alebo oproti nemu."
+              }
+            ],
+            [
+              {
+                "text": "Trvanie masáže ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "5 – 10 minút."
+              }
+            ],
+            [
+              {
+                "text": "Zostava hmatov",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "id": "p3413",
+          "kind": "text",
+          "paragraphs": [
+            "5. Masáž svalstva radiálneho okraja",
+            "Masáž okrajov musculus deltoideus"
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "Masáž okrajov musculus deltoideus",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3415",
+          "kind": "text",
+          "items": [
+            "masáž robíme bruškami palcov, začíname ju v oblasti úponu m. deltoideus (asi v 1/3 os humerus – tuberositas deltoidea humeri),",
+            "jedným palcom prepracujeme lopatkový okraj m. deltoideus, druhým palcom robíme špirálky v jeho klavikulárnej časti."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3417",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž axilárnej časti m. pectoralis major"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž axilárnej časti m. pectoralis major",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3418",
+          "kind": "text",
+          "items": [
+            "robíme špirálky palcom súhlasnej ruky, nesúhlasnou rukou fixujeme rameno,",
+            "horná končatina pacienta je v abdukcii a opiera sa o plece maséra,",
+            "pracujeme na prednej strane axily v smere od ramena k hrudníku."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3421",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž okraja m. trapezius a m. latissimus dorsi"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž okraja m. trapezius a m. latissimus dorsi",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3422",
+          "kind": "text",
+          "items": [
+            "technika a poloha pacienta je rovnaká ako pri predchádzajúcom hmate,",
+            "mení sa len ruka, ktorou robíme hmat – masírujeme nesúhlasnou rukou,",
+            "začíname na zadnej strane pazuchy a postupujeme v smere od ramena po hrudník."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3425",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž m. triceps brachii"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž m. triceps brachii",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3426",
+          "kind": "text",
+          "items": [
+            "pacient má hornú končatinu ohnutú v lakťovom kĺbe a položená na stehne,",
+            "masér sedí/stojí a súhlasnou rukou fixuje pacientove predlaktie,",
+            "robíme špirálky 2. – 5. prstom v oblasti m. triceps brachii,",
+            "masírujeme v dvoch nasadeniach: 1. začíname mediálne od olecranon ulnae a postupujeme proximálne a 2. začíname laterálne od olecranon ulnae a postupujeme zhodne až po okraj m. deltoideus."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3430",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž svalstva radiálneho okraja"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž svalstva radiálneho okraja",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3431",
+          "kind": "text",
+          "items": [
+            "sedíme oproti pacientovi a súhlasnou rukou fixujeme jeho ruku, robíme špirálky palcom nesúhlasnej ruky,",
+            "masírujeme v dvoch postaveniach predlaktia: 1. pronácia a 2. stredné postavenie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3433",
+      "title": "Doplnkové zostavy – dolná končatina",
+      "shortTitle": "Doplnkové zostavy – dolná končatina",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p3434",
+          "kind": "text",
+          "paragraphs": [
+            "Poloha pacienta – ľah na bruchu, horné končatiny položené pozdĺž tela, dolné končatiny v miernej abdukcii a nohy prevísajú cez okraj stola.",
+            "Poloha maséra – stoj na boku masážneho stola.",
+            "Trvanie masáže – 5 – 10 minút.",
+            "Zostava hmatov",
+            "1. Masáž adduktorov stehna",
+            "2. Masáž laterálnej strany stehna v priebehu fascia lata",
+            "3. Masáž tuber ossis ischii",
+            "4. Vytieranie gluteálnej ryhy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poloha pacienta",
+                "bold": true
+              },
+              {
+                "text": " – ľah na bruchu, horné končatiny položené pozdĺž tela, dolné končatiny v miernej abdukcii a nohy prevísajú cez okraj stola."
+              }
+            ],
+            [
+              {
+                "text": "Poloha maséra",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "stoj na boku masážneho stola."
+              }
+            ],
+            [
+              {
+                "text": "Trvanie masáže ",
+                "bold": true
+              },
+              {
+                "text": "– 5 – 10 minút."
+              }
+            ],
+            [
+              {
+                "text": "Zostava hmatov",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "id": "p3442",
+          "kind": "text",
+          "paragraphs": [
+            "5. Vytieranie fossa poplitea",
+            "6. Masáž okrajov m. soleus a m. gastrocnemius",
+            "7. Masáž tibiálnej skupiny svalov",
+            "Masáž adduktorov stehna"
+          ],
+          "paragraphRuns": [
+            [],
+            [],
+            [],
+            [
+              {
+                "text": "Masáž adduktorov stehna",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3446",
+          "kind": "text",
+          "items": [
+            "masér stojí vedľa masírovanej končatiny a pracuje nesúhlasnou rukou,",
+            "robíme špirálky bruškami 2. – 5. prsta v dvoch nasadeniach: mediálna strana stehna a zadná strana stehna,",
+            "začíname v oblasti nad kolenom a postupujeme proximálne až po hornú časť stehna."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3449",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž laterálnej strany stehna v priebehu fascia lata"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž laterálnej strany stehna v priebehu fascia lata",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3450",
+          "kind": "text",
+          "items": [
+            "technika je rovnaká ako pri predchádzajúcom hmate, rozdiel je v tom, že masér stojí na opačnej strane masírovanej končatiny,",
+            "hmat robíme súhlasnou rukou, pracujeme na laterálnej strane stehna v oblasti priebehu m. tensor fasciae latae (TFL)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3453",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž tuber ossis ischii"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž tuber ossis ischii",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3454",
+          "kind": "text",
+          "items": [
+            "stojíme vedľa masírovanej dolnej končatiny, dlaňou vyhmatáme hrboľ sedacej kosti – tuber ossis ischii,",
+            "masírujeme krúživými pohybmi dlaňou a pätkou dlane."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3456",
+          "kind": "text",
+          "paragraphs": [
+            "Vytieranie gluteálnej ryhy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vytieranie gluteálnej ryhy",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3457",
+          "kind": "text",
+          "items": [
+            "vytierame abdukovaným palcom a tenarom, postupujeme v smere od mediálnej časti laterálne."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3458",
+          "kind": "text",
+          "paragraphs": [
+            "Vytieranie fossa poplitea"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vytieranie fossa poplitea ",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3459",
+          "kind": "text",
+          "items": [
+            "používame rovnaké hmaty ako pri klasickej masáži v oblasti zákolennej jamy,",
+            "vytieranie okrajov fossa poplitea robíme palcami súčasne, pätkou dlane, atď."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3461",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž okrajov m. soleus a m. gastrocnemius"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž okrajov m. soleus a m. gastrocnemius",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3462",
+          "kind": "text",
+          "items": [
+            "robíme špirálky bruškami palcov obidvoch rúk súčasne,",
+            "začíname na dolných okrajoch Achillovej šľachy, postupujeme proximálnym smerom k okrajom mediálnej a laterálnej hlavy lýtkového svalu – m. gastrocnemius."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p3464",
+          "kind": "text",
+          "paragraphs": [
+            "Masáž tibiálnej skupiny svalov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masáž tibiálnej skupiny svalov",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p3465",
+          "kind": "text",
+          "items": [
+            "technika je rovnaká ako pri prvých dvoch hmatoch zostavy,",
+            "začíname na mediálnej strane predkolenia nad členkom a postupujeme proximálnym smerom po koleno."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3467",
+      "title": "Doplnkové zostavy – brucho",
+      "shortTitle": "Doplnkové zostavy – brucho",
+      "level": 2,
+      "number": 9,
+      "blocks": [
+        {
+          "id": "p3468",
+          "kind": "text",
+          "paragraphs": [
+            "Pri masáži sa používajú sa hmaty z klasickej masáže a prispôsobuje sa výskytu reflexných zmien. Rešpektuje sa smer peristaltiky hrubého čreva. Hmaty robíme jemne a pomaly."
+          ]
+        }
+      ]
+    }
+  ]
+}

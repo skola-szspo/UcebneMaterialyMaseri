@@ -1,0 +1,140 @@
+{
+  "id": "ucebny-plan-1",
+  "title": "Učebný plán 1. ročník",
+  "lessons": [
+    {
+      "id": "p47-text",
+      "title": "Učebný plán 1. ročník",
+      "shortTitle": "Učebný plán 1. ročník",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p47",
+          "kind": "text",
+          "paragraphs": [
+            "1. ročník",
+            "Ciele výchovy a vzdelávania"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "1. ročník",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Ciele výchovy a vzdelávania",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p49",
+          "kind": "text",
+          "items": [
+            "Definovať základné pojmy a systematické rozdelenie fyzikálnej terapie podľa druhu energie a jej miesto v rehabilitácii."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p50",
+          "kind": "text",
+          "items": [
+            "Vysvetliť fyzikálnu podstatu, fyziologické účinky, indikácie a kontraindikácie klasickej masáže na ľudský organizmus.",
+            "Prakticky zvládnuť techniku a metodický postup sústavy masážnych hmatov klasickej masáže s dodržiavaním zásad hygieny a bezpečnosti práce (BOZP).",
+            "Uplatňovať správnu odbornú terminológiu, morálne správanie, empatiu a zásady profesijnej komunikácie vo vzťahu k pacientovi."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p53",
+          "kind": "text",
+          "paragraphs": [
+            "Rozpracované vzdelávacie štandardy zo ŠVP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rozpracované vzdelávacie štandardy zo ŠVP ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-4",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "Tematický celok",
+              "Počet\nhodín",
+              "Obsahový štandard",
+              "Výkonový štandard"
+            ],
+            "rows": [
+              [
+                "Úvod do fyzikálnej terapie",
+                "17",
+                "Rehabilitácia ako medicínsky odbor\nCharakteristika a rozdelenie fyzikálnej terapie\nHistória fyzikálnej terapie\nFyzikálny podnet\nÚčinky fyzikálnych podnetov na orgány a systémy ľudského tela\nÚčinky fyzikálnej terapie\nIndikácie a kontraindikácie fyzikálnej terapie\nVšeobecné a špeciálne účinky fyzikálnej terapie\nHyperémia\nZásady a princípy aplikácie procedúr fyzikálnej terapie\nZásady bezpečnosti pri procedúrach fyzikálnej terapie\nPredpis a dokumentácia fyzikálnej terapie\nJednotlivé úseky rehabilitačného oddelenia\nOrganizácia práce na Fyziatricko-rehabilitačnom oddelení (FRO) v nemocniciach\nOrganizácia práce na Fyziatricko-rehabilitačnom oddelení (FRO) v kúpeľných zariadeniach\nOsobnosť maséra v tíme zdravotníckych pracovníkov\nProfesie zdravotníckych pracovníkov v procese liečebnej rehabilitácie",
+                "Charakterizovať rehabilitáciu. Charakterizovať fyzikálnu terapiu. Opísať rozdelenie fyzikálnej terapie. Zostaviť historický prehľad fyzikálnej terapie. Definovať fyzikálny podnet. Vysvetliť účinky fyzikálnych podnetov na ľudský organizmus. Určiť všeobecné účinky podnetov fyzikálnej terapie. Vymenovať indikácie a kontraindikácie fyzikálnej terapie. Popísať všeobecné a špeciálne účinky fyzikálnej terapie. Vysvetliť význam účinkov hyperémie. Opísať zásady a princípy aplikácie procedúr fyzikálnej terapie. Poznať zásady bezpečnosti pri aplikácii procedúr fyzikálnej terapie. Poznať dokumentáciu pri aplikovaní fyzikálnej terapie u pacienta. Popísať jednotlivé úseky rehabilitačného oddelenia. Popísať organizáciu práce na FRO v nemocniciach, kúpeľných a rehabilitačných zariadeniach. Preukázať znalosť vyhľadávať efektívne spotrebný materiál, pomôcky a vybavenie pri práci maséra. Navrhnúť vybavenie FRO zariadenia pomôckami a prístrojmi na základe učiteľom stanoveného rozpočtu. Orientovať sa v základnom materiálnom vybavení. Charakterizovať jednotlivé profesie zdravotníckych pracovníkov podieľajúcich sa na procese liečebnej rehabilitácie. Vymedziť osobnosť maséra a jeho profesionálne činnosti v tíme zdravotníckych pracovníkov."
+              ],
+              [
+                "Mechanoterapia",
+                "15",
+                "Charakteristika mechanoterapie\nMechanické podnety využívané vo fyzikálnej terapii\nIndikácie a kontraindikácie mechanoterapie\nRozdelenie mechanoterapie\nAplikačné techniky mechanoterapie\nZákladná charakteristika vybraných procedúr mechanoterapie\nVákuová terapia a vákuum kompresívna terapia\nTerapia rázovou vlnou\nTrakcie a polohovanie\nUltrazvuková terapia\nFormy a aplikácia ultrazvuku, indikácie a kontraindikácie\nPodstata a význam masáže, delenie masáží podľa jednotlivých kritérií\nCharakteristika jednotlivých druhov masáží, indikácie a kontraindikácie klasickej masáže\nHistorický vývoj masáže\nÚčinky liečebnej masáže na telo",
+                "Definovať mechanoterapiu. Vymenovať mechanické podnety vo fyzikálnej terapii. Vymenovať indikácie a kontraindikácie mechanoterapie. Rozdeliť mechanoterapiu. Charakterizovať jednotlivé procedúry mechanoterapie (vákuová terapia, vákuum kompresívna terapia, terapia rázovou vlnou, trakcie, polohovanie). Charakterizovať procedúru mechanoterapie – ultrazvuk. Vysvetliť podstatu aplikácie ultrazvuku. Popísať formy aplikácie ultrazvuku. Vymedziť indikácie a kontraindikácie ultrazvuku. Definovať masáž ako jednu z možností terapie. Opísať delenie masáží podľa jednotlivých kritérií. Charakterizovať jednotlivé druhy masáží. Vymedziť indikácie a kontraindikácie masáží. Zostaviť historický vývoj masáže. Vysvetliť podstatu a význam masáže. Opísať účinky liečebnej masáže."
+              ],
+              [
+                "Klasická masáž",
+                "18",
+                "Charakteristika klasickej masáže\nCieľ klasickej masáže\nRozdelenie klasickej masáže\nFyziologické účinky masáže\nZákladné princípy aplikácie masáže\nDávkovanie, intenzita, dĺžka trvania a spôsob masáže (vzostupný, zostupný)\nZostavy klasickej masáže – masážna zostava dolná končatina\nZostavy klasickej masáže – masážna zostava – chrbát, brucho\nZostavy klasickej masáže – masážna zostava – horná končatina, šija a plecia\nZostavy klasickej masáže – masážna zostava – hrudník, tvár a hlava\nSmery účinného pôsobenia masážnych hmatov\nPoradie a sled hmatov\nMetodika klasickej masáže\nMasážne prostriedky a ich účinky\nRehabilitačné pomôcky\nAntisepsa pri aplikácii masáže\nIndikácie klasickej masáže\nKontraindikácie klasickej masáže",
+                "Definovať klasickú masáž. Popísať pôsobenie klasickej masáže na ľudský organizmus. Popísať cieľ klasickej masáže. Rozdeliť klasickú masáž. Popísať fyziologické účinky klasickej masáže na jednotlivé orgány a systémy. Vysvetliť princípy aplikácie klasickej masáže – dávkovanie, intenzita, dĺžka trvania, spôsob masáže (vzostupný, zostupný). Poznať zostavy klasickej masáže. Vysvetliť a teoreticky opísať smery účinného pôsobenia masážnych hmatov. Uviesť poradie a sled hmatov. Charakterizovať metodiku klasickej masáže. Vymedziť zásady prípravy na masáž – miestnosť, pacient, masér. Uviesť príklady masážnych prostriedkov a vysvetliť ich účinky. Vysvetliť použitie rehabilitačných pomôcok. Zdôvodniť antisepsu pri aplikácii masáže. Načrtnúť možnosti a formy antisepsy pri aplikácii masáže. Vymedziť indikácie klasickej masáže. Vymedziť kontraindikácie klasickej masáže."
+              ],
+              [
+                "Jednotlivé masážne hmaty klasickej masáže",
+                "10",
+                "Masážne hmaty klasickej masáže\nCharakteristika masážnych hmatov klasickej masáže\nRozdelenie masážnych hmatov klasickej masáže\nMechanizmus pôsobenia jednotlivých masážnych hmatov\nZákladný hmat klasickej masáže – trenie\nZákladný hmat klasickej masáže – vytieranie, roztieranie\nZákladný hmat klasickej masáže – hnetenie\nZákladný hmat klasickej masáže – tepanie\nZákladný hmat klasickej masáže – chvenie\nModifikované hmaty",
+                "Charakterizovať masážne hmaty klasickej masáže. Vysvetliť mechanizmus pôsobenia jednotlivých hmatov klasickej masáže – trenie, vytieranie, roztieranie, hnetenie, tepanie, chvenie, modifikované hmaty."
+              ],
+              [
+                "Športová masáž, automasáž",
+                "6",
+                "Charakteristika športovej masáže\nRozdelenie športovej masáže\nZákladné zostavy športovej masáže\nIndikácie a kontraindikácie športovej masáže\nCharakteristika automasáže\nZákladné účinky a aplikácia automasáže",
+                "Charakterizovať športovú masáž. Uviesť rozdiely medzi klasickou a športovou masážou. Rozdeliť športovú masáž. Opísať základné zostavy športovej masáže. Vymedziť indikácie a kontraindikácie športovej masáže. Charakterizovať význam a cieľ automasáže. Popísať aplikačnú techniku automasáže."
+              ],
+              [
+                "Spolu",
+                "66",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

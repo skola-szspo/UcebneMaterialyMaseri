@@ -1,0 +1,150 @@
+{
+  "id": "ucebny-plan-3",
+  "title": "Učebný plán 3. ročník",
+  "lessons": [
+    {
+      "id": "p2976-text",
+      "title": "Učebný plán 3. ročník",
+      "shortTitle": "Učebný plán 3. ročník",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p2976",
+          "kind": "text",
+          "paragraphs": [
+            "3. ročník",
+            "Ciele výchovy a vzdelávania"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "3. ročník",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Ciele výchovy a vzdelávania",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2978",
+          "kind": "text",
+          "items": [
+            "Charakterizovať anatómiu mäkkých štruktúr pohybového aparátu, ovládať ich vyšetrenie (aspekciou a palpáciou) a prakticky aplikovať techniky a hmaty ich odborného ošetrenia."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2979",
+          "kind": "text",
+          "items": [
+            "Vysvetliť fyzikálnu podstatu, formy, mechanizmus účinku na ľudský organizmus, indikácie a kontraindikácie hydroterapie (vrátane Kneippovej hydroterapie a špeciálnych kúpeľov).",
+            "Definovať princípy, formy a účinky termoterapie s využitím peloidov, parafínu a prírodných liečivých vôd či klimatických faktorov.",
+            "Prakticky zvládnuť nácvik, techniku aplikácie a metodický postup jednotlivých vodoliečebných, tepelných a balneologických procedúr.",
+            "Dodržiavať prísne predpisy bezpečnosti a ochrany zdravia pri práci (BOZP), zásady hygieny práce, správne manipulovať s prístrojovou technikou a pomôckami pri hydro- a termoterapii.",
+            "Sledovať a posudzovať celkové reakcie a účinky aplikovaných termických a hydroterapeutických podnetov na organizmus pacienta."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2984",
+          "kind": "text",
+          "paragraphs": [
+            "Rozpracované vzdelávacie štandardy zo ŠVP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rozpracované vzdelávacie štandardy zo ŠVP ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "table-10",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "Tematický celok",
+              "Počet\nhodín",
+              "Obsahový štandard",
+              "Výkonový štandard"
+            ],
+            "rows": [
+              [
+                "Ošetrenie mäkkých štruktúr pohybového aparátu",
+                "5",
+                "Charakteristika a vyšetrenie\nmäkkých štruktúr pohybového aparátu\nAplikačná technika ošetrenia mäkkých štruktúr pohybového aparátu\nZákladné hmaty pri ošetrení mäkkých štruktúr pohybového aparátu\nZostavy a miesta aplikácie pri ošetrení mäkkých štruktúr pohybového aparátu\nIndikácie a kontraindikácie ošetrenia mäkkých štruktúr pohybového aparátu",
+                "Charakterizovať mäkké štruktúry pohybového aparátu. Popísať vyšetrenie pacienta/klienta aspekciou a palpáciou z pohľadu maséra. Popísať aplikačnú techniku ošetrenia mäkkých štruktúr. Charakterizovať jednotlivé druhy hmatov. Popísať zostavy a miesta aplikácie pri ošetrení mäkkých štruktúr pohybového aparátu. Poznať indikácie a kontraindikácie ošetrenia mäkkých štruktúr pohybového aparátu."
+              ],
+              [
+                "Segmentová technika reflexnej masáže",
+                "15",
+                "Charakteristika segmentovej techniky reflexnej masáže\nZákladné princípy aplikácie segmentovej techniky\nZákladné hmaty segmentovej techniky – prísuvná špirála\nZákladné hmaty segmentovej techniky – medzitŕňový hmat\nZákladné hmaty segmentovej techniky – pílový hmat\nZákladné hmaty segmentovej techniky – posuvné chvenie\nZákladné hmaty segmentovej techniky – prerušovaný ťah vidličkou\nZákladné zostavy segmentovej techniky\nDorzálna zostava\nZostava pre šiju a hlavu\nTorakálna zostava\nPanvová zostava\nDoplnková zostava segmentovej techniky reflexnej masáže pre hornú končatinu\nDoplnková zostava segmentovej techniky reflexnej masáže pre dolnú končatinu\nDoplnková zostava segmentovej techniky reflexnej masáže pre brucho",
+                "Charakterizovať segmentovú techniku reflexnej masáže. Popísať spôsob vykonania jednotlivých hmatov segmentovej techniky. Vysvetliť aplikáciu jednotlivých zostáv segmentovej techniky. Charakterizovať a opísať dorzálnu zostavu segmentovej techniky reflexnej masáže. Charakterizovať a opísať zostavu pre šiju a hlavu segmentovej techniky reflexnej masáže. Charakterizovať a opísať torakálnu zostavu segmentovej techniky reflexnej masáže. Charakterizovať a opísať panvovú zostavu segmentovej techniky reflexnej masáže. Charakterizovať a opísať doplnkové zostavy segmentovej techniky reflexnej masáže."
+              ],
+              [
+                "Manuálna lymfodrenáž",
+                "16",
+                "Lymfatický systém\nCharakteristika manuálnej lymfodrenáže\nAnatomicko-fyziologické aspekty liečby lymfedémov\nDruhy lymfedému\nCharakteristika a liečba lymfedému\nPrincípy aplikácie a metodika manuálnej lymfodrenáže\nJednotlivé hmaty manuálnej lymfodrenáže\nZostava manuálnej lymfodrenáže pre krk – ventrálna a dorzálna strana\nZostava manuálnej lymfodrenáže pre hornú končatinu\nZostava manuálnej lymfodrenáže pre dolnú končatinu z ventrálnej strany\nZostava manuálnej lymfodrenáže pre dolnú končatinu z dorzálnej strany\nZostava manuálnej lymfodrenáže pre hrudník a chrbát\nZostava manuálnej lymfodrenáže drieku a sedacej časti a pre brucho\nZostava manuálnej lymfodrenáže pre tvár a hlavu\nIndikácie a kontraindikácie manuálnej lymfodrenáže\nPrístrojová lymfodrenáž",
+                "Vyjadriť znalosti z anatómie a fyziológie lymfatického systému. Popísať stavbu a funkciu lymfatického systému. Charakterizovať manuálnu lymfodrenáž. Definovať lymfedém. Vysvetliť príčiny vzniku lymfedému. Definovať podstatu vzniku lymfedému. Uviesť príznaky lymfedému. Popísať jednotlivé druhy lymfedému. Popísať zásady komplexnej liečby lymfedému. Popísať správnu životosprávu a dodržiavanie denného režimu pri lymfedéme. Vysvetliť zásady a princípy aplikácie manuálnej lymfodrenáže. Reprodukovať zásady bezpečnosti a hygieny práce pri lymfodrenáži. Stanoviť správny psychologický prístup k pacientom s lymfedémom. Objasniť metodiku manuálnej lymfodrenáže. Vysvetliť účinky manuálnej lymfodrenáže. Určiť hmaty a zostavy manuálnej lymfodrenáže. Vysvetliť indikácie a kontraindikácie manuálnej lymfodrenáže. Charakterizovať prístrojovú lymfodrenáž. Porovnať jednotlivé lymfodrenážne prístroje z hľadiska ceny, funkcií a efektivity nákupu."
+              ],
+              [
+                "Termoterapia",
+                "12",
+                "Podstata termoregulácie\nMechanizmy odovzdávania tepla medzi organizmom a prostredím\nCharakteristika, delenie termoterapie\nMetodika termoterapie\nTepelné podnety a ich účinky na orgány a systémy\nPozitívna termoterapia\nSpôsoby aplikácie celkovej pozitívnej termoterapie\nSpôsoby aplikácie lokálnej pozitívnej termoterapie\nNegatívna termoterapia\nSpôsoby aplikácie celkovej negatívnej termoterapie\nSpôsoby aplikácie lokálnej negatívnej termoterapie\nIndikácie a kontraindikácie termoterapie",
+                "Objasniť problematiku termoregulácie. Vysvetliť podstatu tvorby tepla v organizme. Charakterizovať mechanizmy odovzdávania tepla medzi organizmom a prostredím. Vysvetliť vplyv tepelných podnetov na jednotlivé orgány a systémy. Definovať termoterapiu. Usporiadať a rozdeliť termoterapiu. Objasniť metodiku termoterapie. Zdôvodniť delenie pozitívnej a negatívnej termoterapie. Vysvetliť účinky pozitívnej a negatívnej termoterapie. Popísať spôsoby aplikácie pozitívnej a negatívnej termoterapie. Vysvetliť indikácie a kontraindikácie termoterapie."
+              ],
+              [
+                "Hydroterapia",
+                "12",
+                "Charakteristika a delenie hydroterapie\nZákladné princípy aplikácie hydroterapie\nMalá vodoliečba\nVeľká vodoliečba\nFormy hydroterapie\nÚčinky hydroterapie na ľudský organizmus\nIndikácie hydroterapie\nKontraindikácie hydroterapie\nZásady bezpečnosti pri práci a ochrane zdravia pri hydroterapii\nKneippova hydroterapia, podvodná masáž\nVírivé kúpele, perličkový kúpeľ\nUhličitý kúpeľ, prísadový kúpeľ",
+                "Definovať hydroterapiu a uviesť jej rozdelenie. Popísať pojmy malá a veľká vodoliečba. Stanoviť správne pomôcky na hydroterapiu na základe finančných možností zariadení. Vysvetliť jednotlivé formy hydroterapie. Vymenovať princípy aplikácie hydroterapeutických procedúr. Opísať aplikačnú techniku jednotlivých hydroterapeutických procedúr. Reprodukovať účinky hydroterapie na ľudský organizmus. Ovládať indikácie a kontraindikácie hydroterapie. Ovládať zásady bezpečnosti pri práci a ochrane zdravia pri hydroterapii. Charakterizovať jednotlivé hydroterapeutické procedúry (Kneippova hydroterapia, podvodná masáž, vírivé kúpele, perličkový kúpeľ, uhličitý kúpeľ, prísadové kúpele)."
+              ],
+              [
+                "Spolu",
+                "60",
+                "",
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1865 @@
+{
+  "id": "reflexna-masaz",
+  "title": "Reflexná masáž",
+  "lessons": [
+    {
+      "id": "p2148",
+      "title": "Charakteristika reflexnej masáže",
+      "shortTitle": "Charakteristika reflexnej masáže",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p2149",
+          "kind": "text",
+          "paragraphs": [
+            "Reflexná terapia sú liečebné zásahy, ktoré ovplyvňujú chorobné procesy prostredníctvom nervových spojov (v oblasti zvolených reflexných oblúkov).",
+            "Metódy reflexnej terapie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reflexná terapia ",
+                "bold": true
+              },
+              {
+                "text": "sú liečebné zásahy, ktoré ovplyvňujú chorobné procesy prostredníctvom nervových spojov (v oblasti zvolených reflexných oblúkov)."
+              }
+            ],
+            [
+              {
+                "text": "Metódy",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "reflexnej terapie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2151",
+          "kind": "text",
+          "items": [
+            "reflexná masáž,",
+            "akupunktúra,",
+            "akupresúra,",
+            "niektoré druhy elektroterapie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2155",
+          "kind": "text",
+          "paragraphs": [
+            "Historický pohľad na reflexnú masáž"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Historický pohľad na reflexnú masáž",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2156",
+          "kind": "text",
+          "items": [
+            "1898: prvá publikácia o RM, autor H. Head (zmeny kožnej citlivosti pri chorobách vnút. orgánov) – miesta s najväčšou kožnou citlivosťou „maximálne body“ tzv. Headove zóny,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2157",
+          "kind": "text",
+          "items": [
+            "1909: Cornelius sa pokúsil masážou v miestach kožných prejavov ovplyvniť chorý orgán (trenie a chvenie z KM)",
+            "1911: Berczewski vydal príručku o RM (podobnú masáž odporúčal aj lekár van Veen),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2159",
+          "kind": "text",
+          "items": [
+            "Kohlrausch: objavil zmeny vo svalstve vzniknuté na základe ochorení vnút. orgánov (zatvrdliny, svalové napätie a myogelózy = neboli pozdĺž celého svalu), kniha Masáž v reflexnej zóne,"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2160",
+          "kind": "text",
+          "items": [
+            "A. Dickeová a H. Teirichová-Leubeová masáž pri liečbe reumatických och. a vnút. och. (tzv. masáž vo väzive),",
+            "1952: Gläser a Dalicho vydali publikáciu Segmentová masáž,",
+            "1953: Vogler a Krauss vytvorili tzv. Masáž periostu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2163",
+          "kind": "text",
+          "paragraphs": [
+            "Reflexná masáž je manuálny liečebný zásah na povrchu tela. Aplikuje sa v miestach druhotných zmien reflexne vyvolaných ochorení. Miestom zásahu nie je primárne postihnuté tkanivo/vnútorný orgán.",
+            "Základné techniky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reflexná masáž ",
+                "bold": true
+              },
+              {
+                "text": "je manuálny liečebný zásah na povrchu tela. Aplikuje sa v miestach "
+              },
+              {
+                "text": "druhotných zmien ",
+                "bold": true
+              },
+              {
+                "text": "reflexne vyvolaných ochorení. Miestom zásahu "
+              },
+              {
+                "text": "nie je ",
+                "bold": true
+              },
+              {
+                "text": "primárne postihnuté tkanivo/vnútorný orgán."
+              }
+            ],
+            [
+              {
+                "text": "Základné techniky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2165",
+          "kind": "text",
+          "items": [
+            "väzivová,",
+            "segmentová,",
+            "periostová."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2168",
+      "title": "Anatomicko-fyziologická podstata reflexnej masáže",
+      "shortTitle": "Anatomicko-fyziologická podstata reflexnej masáže",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p2168-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image82.jpg",
+            "alt": "Студопедия — Полисинаптические рефлекторные дуги",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2169",
+          "kind": "text",
+          "paragraphs": [
+            "Nervová sústava umožňuje človeku vnímať podráždenie a reagovať na zmeny vo vonkajšom/vnútornom prostredí organizmu. Tvorí funkčnú jednotu organizmu ako celku, podieľa sa na koordinácii jednotlivých systémov a schopnosti prispôsobovať sa zmenám vonkajšieho prostredia. Nervové tkamivo tvoria nervové bunky (neuróny), ktoré prenášajú vzruchy (podnety, impulzy, informácie) zo zmyslových buniek do nervových centier (aferentné neuróny) a pokyny k výkonným orgánom (eferentné neuróny)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nervová sústava",
+                "bold": true
+              },
+              {
+                "text": " umožňuje človeku vnímať podráždenie a reagovať na zmeny vo vonkajšom/vnútornom prostredí organizmu. Tvorí funkčnú jednotu organizmu ako celku, podieľa sa na koordinácii jednotlivých systémov a schopnosti prispôsobovať sa zmenám vonkajšieho prostredia"
+              },
+              {
+                "text": ". Nervové tkamivo",
+                "bold": true
+              },
+              {
+                "text": " tvoria "
+              },
+              {
+                "text": "nervové bunky ",
+                "bold": true
+              },
+              {
+                "text": "(neuróny), ktoré prenášajú vzruchy (podnety, impulzy, informácie) zo zmyslových buniek do nervových centier (aferentné neuróny) a pokyny k výkonným orgánom (eferentné neuróny)."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2170",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 24 Prenos nervových vzruchov"
+          ]
+        },
+        {
+          "id": "p2171",
+          "kind": "text",
+          "paragraphs": [
+            "Receptory sú špeciálne zmyslové bunky ktoré zabezpečujú príjem informácií z vonkajšieho a vnútorného prostredia organizmu. Podnety z vonkajšieho prostredia zachytávajú exteroreceptory, z vnútorného interoreceptory."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Receptory",
+                "bold": true
+              },
+              {
+                "text": " sú špeciálne zmyslové bunky ktoré zabezpečujú príjem informácií z vonkajšieho a vnútorného prostredia organizmu. Podnety z vonkajšieho prostredia zachytávajú "
+              },
+              {
+                "text": "exteroreceptory",
+                "bold": true
+              },
+              {
+                "text": ", z vnútorného "
+              },
+              {
+                "text": "interoreceptory. ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2172-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image83-crop-1842-3849-1907-54782.png",
+            "alt": "Senzorický receptor – WikiSkripta",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2172-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image83-crop-1842-55307-1907-3559.png",
+            "alt": "Senzorický receptor – WikiSkripta",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2173",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 25 Nervové zakončenia – receptory"
+          ]
+        },
+        {
+          "id": "p2174",
+          "kind": "text",
+          "paragraphs": [
+            "Reflex – odpoveď organizmu na podnet."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reflex",
+                "bold": true
+              },
+              {
+                "text": " – odpoveď organizmu na podnet."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2174-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image84-crop-6345-4841-4002-3983.jpg",
+            "alt": "Regulcia ivochov 9 ronk Vznam regulanch procesov zabezpeuj",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2175",
+          "kind": "text",
+          "paragraphs": [
+            "Reflexný oblúk je súbor štruktúr zapojených do realizácie reflexu.",
+            "Skladá sa z"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Reflexný oblúk",
+                "bold": true
+              },
+              {
+                "text": " je súbor štruktúr zapojených do realizácie reflexu. "
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p2177",
+          "kind": "text",
+          "items": [
+            "receptora,",
+            "dostredivej (aferentnej) dráhy,",
+            "centra,",
+            "odstredivej (eferentnej) dráhy,",
+            "efektora – výkonného orgánu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2182",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 26 Reflexný oblúk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2184",
+      "title": "Mechanizmus pôsobenia. Reflexné prejavy a reflexné zmeny",
+      "shortTitle": "Mechanizmus pôsobenia. Reflexné prejavy a reflexné zmeny",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p2185",
+          "kind": "text",
+          "paragraphs": [
+            "Nervová sústava",
+            "1) Centrálna nervová sústava zabezpečuje najvyššiu formu riadenia v organizme. Je funkciou je regulovať, koordinovať a integrovať funkcie jednotlivých orgánových systémov (orgánov). Skladá sa z:"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Nervová sústava",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "1) Centrálna nervová sústava ",
+                "bold": true
+              },
+              {
+                "text": "zabezpečuje najvyššiu formu riadenia v organizme. Je funkciou je regulovať, koordinovať a integrovať funkcie jednotlivých orgánových systémov (orgánov). Skladá sa z: "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2187",
+          "kind": "text",
+          "items": [
+            "mozgu (encephalon, cerebrum),",
+            "miechy (medulla spinalis)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2189",
+          "kind": "text",
+          "paragraphs": [
+            "2) Periférna nervová sústava má dve skupiny nervov – mozgovomiechové (cerebrospinálne) a vegetatívne (útrobné/autonómne). Obsahuje súbor dostredivých (aferentných) a odstredivých (eferentných) nervových vláken."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "2) Periférna nervová sústava ",
+                "bold": true
+              },
+              {
+                "text": "má dve skupiny nervov – "
+              },
+              {
+                "text": "mozgovomiechové ",
+                "bold": true
+              },
+              {
+                "text": "(cerebrospinálne) a "
+              },
+              {
+                "text": "vegetatívne ",
+                "bold": true
+              },
+              {
+                "text": "(útrobné/autonómne). Obsahuje súbor dostredivých (aferentných) a odstredivých (eferentných) nervových vláken."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2190",
+          "kind": "text",
+          "items": [
+            "Dostredivé/aferentné",
+            "senzitívne vlákna: podnety bolesti, tlaku a tepla,",
+            "senzorické vlákna: podnety zo zmyslových orgánov.",
+            "Odstredivé/eferentné",
+            "motorické vlákna: z CNS k priečne pruhovaného kostrového salstva,",
+            "autonómne vlákna: vedú podnety k žľazám, hl. svalstvu, myokardu,",
+            "+ 12 hlavových nervov a 32 párov miechových nervov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2197",
+          "kind": "text",
+          "paragraphs": [
+            "Hlavové nervy (nervi craniales) sú párové, vystupujú z mozgu – senzitívne, motorické a zmiešané.",
+            "Miechové nervy (nervi spinales) – motorické, senzitívne a autonómne nervové vlákna = zmiešané nervy."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hlavové nervy ",
+                "bold": true
+              },
+              {
+                "text": "(nervi craniales)"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "sú párové, vystupujú z mozgu – senzitívne, motorické a zmiešané."
+              }
+            ],
+            [
+              {
+                "text": "Miechové nervy ",
+                "bold": true
+              },
+              {
+                "text": "(nervi spinales)"
+              },
+              {
+                "text": " – ",
+                "bold": true
+              },
+              {
+                "text": "motorické, senzitívne a autonómne"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "nervové vlákna = zmiešané nervy."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2199",
+          "kind": "text",
+          "items": [
+            "motorické vlákna – predné miechové korene,",
+            "senzitívne vlákna – zadné miechové korene (v ich priebehu sú zhluky B – miechové uzliny – ganglion spinale),"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2201",
+          "kind": "text",
+          "paragraphs": [
+            "Ich spojením vzniká jednotný miechový nerv (vystupuje cez medzistavcové otvory, príp. z krížovej kosti).",
+            "3) Vegetatívna nervová sústava (autonómny, viscerálny, „nevôľový“ systém)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Ich spojením vzniká "
+              },
+              {
+                "text": "jednotný miechový nerv ",
+                "bold": true
+              },
+              {
+                "text": "(vystupuje cez medzistavcové otvory, príp. z krížovej kosti)."
+              }
+            ],
+            [
+              {
+                "text": "3) Vegetatívna nervová sústava ",
+                "bold": true
+              },
+              {
+                "text": "(autonómny, viscerálny, „nevôľový“ systém)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2203",
+          "kind": "text",
+          "items": [
+            "zjednocuje vnútorné prostredie (homeostáza), zabezpečuje chod životne dôležitých procesov,",
+            "regulácia činnosti viscerálnych orgánov nezávisle od vôle,",
+            "prenos senzitívnych podnetov z vnútorností do CNS a inervácia žliaz, hladkého sv. a myokardu,",
+            "rozdeľuje sa na sympatikovú a parasympatikovú časť."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2207",
+          "kind": "text",
+          "paragraphs": [
+            "Sympatiková časť – uplatňuje sa pri zvýšených nárokoch na organizmus, v tzv. núdzových situáciách (útok/útek).",
+            "Parasympatiková časť – uplatňuje sa v pokojových podmienkach (odpočinok, regenerácia).",
+            "Do každého vegetatívneho orgánu vstupujú obidva druhy autonómnych nervových vláken – sympatikus aj parasympatikus."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Sympatiková časť ",
+                "bold": true
+              },
+              {
+                "text": "– uplatňuje sa pri zvýšených nárokoch na organizmus, v tzv. núdzových situáciách (útok/útek). "
+              }
+            ],
+            [
+              {
+                "text": "Parasympatiková časť ",
+                "bold": true
+              },
+              {
+                "text": "– uplatňuje sa v pokojových podmienkach (odpočinok, regenerácia)."
+              }
+            ],
+            []
+          ]
+        },
+        {
+          "id": "p2209-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image85-crop-0-3710-54481-3093.png",
+            "alt": "Obrázok z časti Mechanizmus pôsobenia. Reflexné prejavy a reflexné zmeny",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2209-obr2",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image86-crop-55170-3710-0-3093.png",
+            "alt": "Obrázok z časti Mechanizmus pôsobenia. Reflexné prejavy a reflexné zmeny",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2210",
+          "kind": "text",
+          "paragraphs": [
+            "Vegetatívne orgány = antagonistická inervácia. Napr.:",
+            "Činnosť srdca: S → zrýchlenie PS → spomalenie",
+            "Pohyby čriev: S → pohyby spomaľuje PS → zrýchľuje"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2213",
+      "title": "Reflexná projekcia jednotlivých orgánov na povrch tela",
+      "shortTitle": "Reflexná projekcia jednotlivých orgánov na povrch tela",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p2214",
+          "kind": "text",
+          "paragraphs": [
+            "Miechový segment – úsek ohraničený výstupom dvoch susedných párov miechových nervov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Miechový segment ",
+                "bold": true
+              },
+              {
+                "text": "– úsek ohraničený výstupom dvoch susedných párov miechových nervov"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2215",
+          "kind": "text",
+          "items": [
+            "8 cervikálnych,",
+            "12 torakálnych,",
+            "5 lumbálnych,",
+            "5 sakrálnych."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2219",
+          "kind": "text",
+          "paragraphs": [
+            "Kožná projekcia koreňového zásobenia sa graficky znázorňuje do schém (podľa Hansena)."
+          ]
+        },
+        {
+          "id": "p2220",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 27 Miechový segment"
+          ]
+        },
+        {
+          "id": "p2221",
+          "kind": "text",
+          "paragraphs": [
+            "Koreňové oblasti"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Koreňové oblasti",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2222",
+          "kind": "text",
+          "items": [
+            "periférny nerv sa začína v určitom miechovom segmente."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2223",
+          "kind": "text",
+          "paragraphs": [
+            "Koreňová oblasť: vymedzená inervácia všetkých tkanív a orgánov jedného miechového segmentu, vytvárajú ju"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Koreňová oblasť:",
+                "bold": true
+              },
+              {
+                "text": " vymedzená inervácia všetkých tkanív a orgánov jedného miechového segmentu, vytvárajú ju "
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2224",
+          "kind": "text",
+          "items": [
+            "dermatómy – vytvárajú na povrchu tela pásy,",
+            "myotómy – v svalovine,",
+            "enterotómy – rovnaké koreň. zásobenie vnútorných orgánov."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2227",
+          "kind": "text",
+          "paragraphs": [
+            "Z jedného miechového segmentu idú nervové vlákna k enterotómu, myotómu a dermatómu = funkčná jednotka z hľadiska inervácie – podráždenie určitej KO môže vyvolať odpoveď v inej oblasti, ak inervačne patrí tej istej funkčnej jednotke, napr. ochorenia žlčníka môže vyvolať bolesti pod pravou lopatkou.",
+            "Reflexné prejavy"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Z jedného miechového segmentu idú nervové vlákna k enterotómu, myotómu a dermatómu = funkčná jednotka z hľadiska inervácie – "
+              },
+              {
+                "text": "podráždenie určitej KO môže vyvolať odpoveď v inej oblasti, ak inervačne patrí tej istej funkčnej jednotke, ",
+                "bold": true
+              },
+              {
+                "text": "napr."
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ochorenia žlčníka môže vyvolať bolesti pod pravou lopatkou."
+              }
+            ],
+            [
+              {
+                "text": "Reflexné prejavy",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2229",
+          "kind": "text",
+          "items": [
+            "Viscerokutánny: podráždenie vo vnútornom orgáne sa prejaví na koži.",
+            "Visceromotorický: podráždenie vo vnút. orgáne sa prejaví vo svalovine.",
+            "Kutiviscerálny: podráždenie povrchu tela – rekacia na vnútornom orgáne.",
+            "Visceroviscerálny: z vnútorného orgánu na iný vnútorný orgán."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2233",
+          "kind": "text",
+          "paragraphs": [
+            "Terapeuticky sa využívajú kultiviscerálne reflexné cesty."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Terapeuticky sa využívajú kultiviscerálne reflexné cesty.",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2233-obr1",
+          "kind": "figure",
+          "figure": {
+            "src": "./assets/source/image87.png",
+            "alt": "Obrázok z časti Reflexná projekcia jednotlivých orgánov na povrch tela",
+            "caption": ""
+          }
+        },
+        {
+          "id": "p2234",
+          "kind": "caption",
+          "paragraphs": [
+            "Tabuľka 4 Koreňové oblasti označené podľa časti inervácie miechového segmentu"
+          ]
+        },
+        {
+          "id": "table-8",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "SEGMENTY"
+            ],
+            "rows": [
+              [
+                "8 cervikálnych",
+                "C1-C8"
+              ],
+              [
+                "12 torakálnych",
+                "Th1-Th12"
+              ],
+              [
+                "5 lumbálnych",
+                "L1-L5"
+              ],
+              [
+                "5 sakrálnych",
+                "S1-S5"
+              ]
+            ],
+            "spans": [
+              {
+                "row": 0,
+                "col": 0,
+                "colspan": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "p2235",
+          "kind": "caption",
+          "paragraphs": [
+            "Tabuľka 5 Reflexná projekcia podľa miechových úsekov"
+          ]
+        },
+        {
+          "id": "table-9",
+          "kind": "table",
+          "table": {
+            "headers": [
+              "REFLEXNÁ PROJEKCIA PODĽA MIECHOVÝCH ÚSEKOV"
+            ],
+            "rows": [
+              [
+                "1.",
+                "Srdce a aorta",
+                "Th1-Th8 vľavo"
+              ],
+              [
+                "2.",
+                "Pľúca a priedušky",
+                "Th3-Th9 obojstranne"
+              ],
+              [
+                "3.",
+                "Žalúdok",
+                "Th5-Th9 vľavo"
+              ],
+              [
+                "4.",
+                "Dvanástnik, pečeň, žlčník",
+                "Th6-Th10 vpravo"
+              ],
+              [
+                "5.",
+                "Slepé črevo, vstupná časť hrubého čreva",
+                "Th10-L1 vpravo"
+              ],
+              [
+                "6.",
+                "Priečna a zostupná časť HČ",
+                "Th11-Th12 vľavo"
+              ],
+              [
+                "7.",
+                "Esovitá časť hrubého čreva, konečník",
+                "L1-L2 vľavo"
+              ],
+              [
+                "8.",
+                "Obličky, močovody, močový mechúr",
+                "Th10-S3 obojstranne"
+              ],
+              [
+                "9.",
+                "Pohlavné ústroje",
+                "Th11-S3 obojstranne"
+              ]
+            ],
+            "spans": [
+              {
+                "row": 0,
+                "col": 0,
+                "colspan": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "p2237",
+          "kind": "caption",
+          "paragraphs": [
+            "Obrázok 28 Koreňové oblasti/miechové segmenty"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Obrázok 28 Koreňové oblasti/miechové segmenty",
+                "bold": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2238",
+      "title": "Základné princípy aplikácie reflexnej masáže",
+      "shortTitle": "Základné princípy aplikácie reflexnej masáže",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p2239",
+          "kind": "text",
+          "paragraphs": [
+            "Lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu, trvanie. Liečebná kúra – 5 – 6 masáží, 2 – 3 krát v priebehu týždňa – každý druhý deň/každý deň. Procedúra spolu s vyšetrovacím postupom trvá 20 – 30 minút.",
+            "Predpis procedúry je pre maséra záväzný!"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Lekár ordinuje",
+                "bold": true
+              },
+              {
+                "text": " aplikačnú techniku, dávkovanie, intenzitu, trvanie. "
+              },
+              {
+                "text": "Liečebná kúra ",
+                "bold": true
+              },
+              {
+                "text": "– 5 – 6 masáží, 2 – 3 krát v priebehu týždňa – každý druhý deň/každý deň. Procedúra spolu s vyšetrovacím postupom trvá 20 – 30 minút."
+              }
+            ],
+            [
+              {
+                "text": "Predpis procedúry je pre maséra záväzný!",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2241",
+          "kind": "text",
+          "items": [
+            "rovnomerné zosilňovanie intenzity hmatu s postupným prenikaním do hlbších vrstiev,",
+            "v povrchovejších hyperalgických zónach (Headove zóny) má byť masáž jemnejšia ako v hlbších svalových zónach (Mackenzieho zóny),",
+            "priebeh masáže, jej účinky a subjektívne pocity pac. po aplikácii masér zaznamenáva do dokumentácie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2244",
+          "kind": "text",
+          "paragraphs": [
+            "Masér musí pri RM zohľadňovať faktory"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masér musí pri RM zohľadňovať faktory",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2245",
+          "kind": "text",
+          "items": [
+            "druh, štádium a trvanie ochorenia, klinický stav (bez vyvolania B, na hranici B, s prekročením povrch. B),",
+            "vnímavosť organizmu (stav podráždenia),",
+            "pohlavie, vek pacienta, stavba tela (konštitučný typ) – pyknický, astenický, atletický, zamestnanie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2248",
+          "kind": "text",
+          "paragraphs": [
+            "Masér musí pri RM prispôsovbovať"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Masér musí pri RM prispôsovbovať",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2249",
+          "kind": "text",
+          "items": [
+            "intenzitu tlaku rúk, rozsah každého hmatu, počet opakovaní hmatov,",
+            "fyzikálne podnety pri RM môžu za určitých okolností vyvolávať odlišné/protichodné/škodlivé reakcie = predráždenie organizmu,",
+            "VNS pri zvyšnom množstve podnetov môže vyvolať dvojaký – často protichodný efekt – Bipolárny efekt (poškodzujúci organizmus)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2252",
+      "title": "Presuny reflexov",
+      "shortTitle": "Presuny reflexov",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p2253",
+          "kind": "text",
+          "items": [
+            "nesprávne dávkovanie RM môže vyvolať na základe bipolárneho efektu negatívnu odpoveď – prejavuje sa počas/po skončení masáže v miestach RZ,",
+            "Gläser označil takéto javy ako presuny reflexov,",
+            "odstraňujú sa pomocou modifikovaných hmatov z KM (najmä trenie a vytieranie), napr: masáž v okolí hrboľa sedacej kosti,",
+            "môžu vzniknúť bolesti diskogénneho charakteru v L oblasti,",
+            "odstránenie: masážou v tejto oblasti, napr: masáž šijového svalstva,",
+            "môže vyprovokovať bolesť hlavy, závrat, pocit úzkosti až mdlobu,",
+            "odstránenie: vytieranie cez viečka a pozdĺž svalových snopcov čelového svalu (m. frontalis)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2260",
+      "title": "Diagnostické hmaty",
+      "shortTitle": "Diagnostické hmaty",
+      "level": 2,
+      "number": 7,
+      "blocks": [
+        {
+          "id": "p2261",
+          "kind": "text",
+          "paragraphs": [
+            "Vyšetrovací postup pred reflexnou masážou"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vyšetrovací postup pred reflexnou masážou",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2262",
+          "kind": "text",
+          "items": [
+            "Vyšetrenie pohľadom (aspekcia) – vyšetrujú sa povrchové štruktúry a zhodnotia sa viditeľné zmeny:"
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1)"
+            }
+          ]
+        },
+        {
+          "id": "p2263",
+          "kind": "text",
+          "items": [
+            "vyblednuté miesta, sčervenené oblasti, turgor kože, opuchy a lesk kože,",
+            "anatomické nerovnosti (zakrivenie chrbtice, symetrickosť PVS...),",
+            "jazvy, znamienka, poranenia kože, svalové napätie – tonus (znížený/zvýšený)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2267",
+          "kind": "text",
+          "items": [
+            "Vyšetrenie pohmatom (palpácia) – diagnostickými hmatmi prenikáme do podkožia, svaloviny až na periost – vyhmatávame reflexné zmeny (napr. myogelózy, algické miesta...) – hodnotíme – druh, rozsah (veľkosť), lokalizáciu (miesto výskytu), intenzitu bolesti."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "2)"
+            }
+          ]
+        },
+        {
+          "id": "p2268",
+          "kind": "text",
+          "paragraphs": [
+            "Poloha pri diagnostických hmatoch"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Poloha pri diagnostických hmatoch",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2269",
+          "kind": "text",
+          "items": [
+            "pacient leží na bruchu, nohy mu prevísajú cez okraj masážneho stola, HKK má voľne položené pozdĺž tela,",
+            "masér stojí po ľavom boku pacienta,",
+            "pacient sedí na otáčavej stoličke, nohy má položené celými plochami na podložke a ruky na stehnách,",
+            "masér stojí za ním."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2273",
+          "kind": "text",
+          "paragraphs": [
+            "Hmat Dickeovej – Leubeovej – vykonávame ho v oblasti PVS"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Hmat Dickeovej – Leubeovej – ",
+                "bold": true
+              },
+              {
+                "text": "vykonávame ho v oblasti "
+              },
+              {
+                "text": "PVS",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2274",
+          "kind": "text",
+          "items": [
+            "začína sa v oblasti L5 a končí v oblasti C7,",
+            "na pravej strane PVS robíme hmat bruškami 3. a 4. prsta pravej ruky – ukazovák je mierne abdukovaný a prechádza ponad chrbticu,",
+            "na ľavej strane bruškami 2. a 3. prsta pravej ruky, 4. prst je mierne abdukovaný a prechádza ponad chrbticu,",
+            "Cieľ hmatu: posúvanie kožnej riasy kraniálnym smerom."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2278",
+          "kind": "text",
+          "paragraphs": [
+            "Kiblerova riasa – vykonávame ho v oblasti PVS"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kiblerova riasa ",
+                "bold": true
+              },
+              {
+                "text": "– vykonávame ho v oblasti "
+              },
+              {
+                "text": "PVS",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2279",
+          "kind": "text",
+          "items": [
+            "bruškami obidvoch palcov a bruškami 2. a 3. prsta, resp. 2. – 5. prsta,",
+            "vytvoríme kožnú riasu: priložíme brušká obidvoch palcov v úrovni driekovej časti chrbtice (L5),",
+            "ostatné prsty nahŕňajú riasu na palce,",
+            "hmat vykonávame na obidvoch stranách PVS kraniálnym smerom a potom priečne – laterálne/mediálne."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2283",
+      "title": "Indikácie a kontraindikácie reflexnej masáže",
+      "shortTitle": "Indikácie a kontraindikácie reflexnej masáže",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p2284",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – funkčné a chronické ochorenia vnútorných orgánov, pri ktorých nachádzame typické RZ v charakteristických oblastiach.",
+            "Ochorenia srdca – stenokardie, stavy po IM, po operáciách srdca.",
+            "Ochorenia dýchacieho systému – chronická tracheobronchitída, spastická bronchitída, asthma bronchiale, pokojové štádium, bez záchvatov), pľúcny emfyzém, stavy po zápaloch a operáciách pľúc.",
+            "Ochorenia žalúdka a tenkého čreva – poruchy sekrécie žalúdočných štiav bez organických príčin, chronická gastritída, ochabnutie a pokles žalúdka, vredová choroba žalúdka a dvanástnika, po operáciách žalúdka a dvanástnika.",
+            "Ochorenia hrubého čreva – zápcha spastického a atonického typu, stavy po operáciách HČ.",
+            "Ochorenia pečene, žlčových ciest a žlčníka – sťažený pohyb žlče v žlčových cestách, cholecystolitiáza, stavy po operáciách žlčníka, stavy po vyliečenej infekčnej hepatitíde.",
+            "Neurologické ochorenia – neurasténie, vertebrogénne syndrómy, postkomočné syndrómy.",
+            "Ochorenia vylučovacieho systému – zápalové, degeneratívne a funkčné poruchy (zápal močového mechúra, prostaty), urolitiáza, inkontinencia moču, stavy po operáciách močových ciest."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– funkčné a chronické ochorenia vnútorných orgánov, pri ktorých nachádzame typické RZ v charakteristických oblastiach."
+              }
+            ],
+            [
+              {
+                "text": "Ochorenia srdca ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "stenokardie, stavy po IM, po operáciách srdca."
+              }
+            ],
+            [
+              {
+                "text": "Ochorenia dýchacieho systému ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– chronická tracheobronchitída, spastická bronchitída, asthma bronchiale, pokojové štádium, bez záchvatov), pľúcny emfyzém, stavy po zápaloch a operáciách pľúc."
+              }
+            ],
+            [
+              {
+                "text": "Ochorenia žalúdka a tenkého čreva",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – poruchy sekrécie žalúdočných štiav bez organických príčin, chronická gastritída, ochabnutie a pokles žalúdka, vredová choroba žalúdka a dvanástnika, po operáciách žalúdka a dvanástnika."
+              }
+            ],
+            [
+              {
+                "text": "Ochorenia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "hrubého čreva ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– zápcha spastického a atonického typu, stavy po operáciách HČ."
+              }
+            ],
+            [
+              {
+                "text": "Ochorenia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pečene, žlčových ciest a žlčníka",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – sťažený pohyb žlče v žlčových cestách, cholecystolitiáza, stavy po operáciách žlčníka, stavy po vyliečenej infekčnej hepatitíde."
+              }
+            ],
+            [
+              {
+                "text": "Neurologické ochorenia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – neurasténie, vertebrogénne syndrómy, postkomočné syndrómy."
+              }
+            ],
+            [
+              {
+                "text": "Ochorenia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "vylučovacieho systému",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – zápalové, degeneratívne a funkčné poruchy (zápal močového mechúra, prostaty), urolitiáza, inkontinencia moču, stavy po operáciách močových ciest."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2292",
+          "kind": "text",
+          "paragraphs": [
+            "Gynekologické ochorenia – dysmenorea, sekundárna amenorea, funkčné poruchy, hypoplázie, stavy po gynekologických operáciách.",
+            "Ochorenia ciev – funkčné poruchy prekrvenia, artérioskleróza, zmeny pri dne, diabetes mellitus, lymfostáza.",
+            "Funkčné, degeneratívne a niektoré chronické reumatické choroby chrbtice a kĺbov – funkčné poruchy chrbtice, spondylartritídy, stavy po diskopatiách, cervikálna migréna, CCS, CBS, LIS, reumatoidná artritída..",
+            "Pooperačné a poúrazové stavy, vegetatívne a endokrinné dysregulácie.",
+            "Kontraindikácie – absolútne"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Gynekologické",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "ochorenia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – ",
+                "italic": true
+              },
+              {
+                "text": "dysmenorea, sekundárna amenorea, funkčné poruchy, hypoplázie, stavy po gynekologických operáciách."
+              }
+            ],
+            [
+              {
+                "text": "Ochorenia ciev",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – funkčné poruchy prekrvenia, artérioskleróza, zmeny pri dne, diabetes mellitus, lymfostáza."
+              }
+            ],
+            [
+              {
+                "text": "Funkčné, degeneratívne a niektoré chronické reumatické choroby chrbtice a kĺbov ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– funkčné poruchy chrbtice, spondylartritídy, stavy po diskopatiách, cervikálna migréna, CCS, CBS, LIS, reumatoidná artritída.."
+              }
+            ],
+            [
+              {
+                "text": "Pooperačné a poúrazové stavy, vegetatívne a endokrinné dysregulácie.",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie – absolútne ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2297",
+          "kind": "text",
+          "items": [
+            "akútne zápaly tkanív/orgánov, kt. si vyžadujú chirurgické riešenie,",
+            "stavy, ktoré si vyžadujú pokoj na lôžku (akútna dna, IM, respiračná insuficiencia...),",
+            "horúčkové stavy, infekčné ochorenia, nádory, akútne zápaly v povrchových tkanivách."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2300",
+          "kind": "text",
+          "paragraphs": [
+            "Kontraindikácie – relatívne sú limitované stavom/štádiom ochorenia, vynecháme niektoré zostavy/hmaty"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kontraindikácie – relatívne ",
+                "bold": true
+              },
+              {
+                "text": "sú limitované stavom/štádiom ochorenia, vynecháme niektoré zostavy/hmaty"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p2301",
+          "kind": "text",
+          "items": [
+            "gravidita a menštruácia (vynecháme panvovú zostavu),",
+            "resekcia rebier, pneumotorax, pokročilé štádiá Bechterevovej choroby,",
+            "ťažké kardiovaskulárne ochorenia (vynecháme uvoľňovanie hrudníka)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p2304",
+          "kind": "text",
+          "paragraphs": [
+            "Metodika reflexnej masáže",
+            "Príprava pacienta – oboznámenie pacienta so základnými informáciami masáže – význam, postup, hmaty, miesto aplikácie – vhodná komunikácia a profesionálne vystupovanie.",
+            "Miestnosť – dobre osvetlená, denné svetlo, vyvetraná (22 – 24°C), rozmery 3,0 x 3,5 m.",
+            "Vybavenie miestnosti – masážny stôl, dve otáčavé stoličky, pomôcky na polohovanie, umývadlo, skrinky na čistú bielizeň, kôš na špinavú bielizeň.",
+            "Masážne lôžko – výškovo nastaviteľné, mäkký a nepremokavý povrch, prekrýva sa bavlnenou plachtou.",
+            "Masážne prostriedky sa nepoužívajú (identifikácia RZ), pokožka pacienta má byť úplne suchá."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Metodika reflexnej masáže",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Príprava pacienta ",
+                "bold": true
+              },
+              {
+                "text": "– oboznámenie pacienta so základnými informáciami masáže – význam, postup, hmaty, miesto aplikácie – vhodná komunikácia a profesionálne vystupovanie."
+              }
+            ],
+            [
+              {
+                "text": "Miestnosť",
+                "bold": true
+              },
+              {
+                "text": " – dobre osvetlená, denné svetlo, vyvetraná (22 – 24°C), rozmery 3,0 x 3,5 m. "
+              }
+            ],
+            [
+              {
+                "text": "Vybavenie",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "miestnosti",
+                "bold": true
+              },
+              {
+                "text": " – masážny stôl, dve otáčavé stoličky, pomôcky na polohovanie, umývadlo, skrinky na čistú bielizeň, kôš na špinavú bielizeň."
+              }
+            ],
+            [
+              {
+                "text": "Masážne lôžko",
+                "bold": true
+              },
+              {
+                "text": " – výškovo nastaviteľné, mäkký a nepremokavý povrch, prekrýva sa bavlnenou plachtou."
+              }
+            ],
+            [
+              {
+                "text": "Masážne prostriedky ",
+                "bold": true
+              },
+              {
+                "text": "sa "
+              },
+              {
+                "text": "nepoužívajú ",
+                "bold": true
+              },
+              {
+                "text": "(identifikácia RZ), pokožka pacienta má byť úplne suchá."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="sk" data-root="../" data-page="kapitoly/periostova-technika.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Digitálna učebnica fyzikálnej terapie pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Periostová technika reflexnej masáže | FYT</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.chapter-nav h2 {
+  margin: .55rem 0 .65rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 1.7rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.cover {
+  padding: clamp(1.45rem, 5vw, 3.1rem);
+  border-top: 6px solid #7dd8be;
+  border-radius: .62rem;
+  background: var(--navy);
+  color: var(--white);
+}
+.cover-kicker { margin: 0 0 .72rem; color: #b9e8db; font-size: .95rem; font-weight: 650; }
+.cover h1 { margin: 0; max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4.2rem); letter-spacing: -.035em; line-height: 1.06; }
+.cover-meta { margin: 1rem 0 .7rem; color: #daf1eb; font-size: .98rem; }
+.cover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: #d7ffe9;
+  font-weight: 700;
+}
+.cover-link:focus-visible { outline-color: #96eed1; }
+
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+#search-dialog {
+  max-width: 100%;
+  width: min(39rem, calc(100% - 1.5rem));
+  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
+  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search {
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  padding: .58rem .75rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+}
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
+.result-title { display: block; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .cover-link, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .cover { padding: 0 0 1rem; border: 0; background: none; color: #000; }
+  .cover-kicker, .cover-meta { color: #000; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+
+.catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
+.catalog h2 { margin: 0 0 .85rem; }
+.year-nav ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.15rem; padding: 0; list-style: none; }
+.year-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .3rem .7rem;
+  border: 1px solid #acc7c2;
+  border-radius: .4rem;
+  background: #e5f1ee;
+  font-weight: 700;
+}
+.year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
+.year-section h3 { margin: 0 0 .45rem; }
+.catalog-links { margin: 0; padding: 0; list-style: none; }
+.catalog-links li + li { border-top: 1px solid var(--line); }
+.catalog-links a {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .53rem .15rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.catalog-number {
+  flex: 0 0 1.3rem;
+  color: var(--subtle);
+  font-size: .85rem;
+  text-align: center;
+}
+.catalog .supplements { max-width: var(--text-width); }
+.intro-chapter {
+  margin-top: 3rem;
+  padding: .85rem 0 1rem;
+  border-block: 1px solid #9db8b3;
+}
+.intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
+.intro-chapter h2 { margin: 0; }
+.chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.block figure { margin-top: .4rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--teal); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.wide-table { min-width: 35rem; table-layout: auto; }
+.wide-table th { width: auto; }
+.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+#show-more { margin-top: .75rem; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid #a76b16;
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media (max-width: 40rem) {
+  .year-grid { grid-template-columns: 1fr; }
+  .table-hint { display: block; }
+}
+@media print {
+  .catalog, .chapter-pager, .table-hint { display: none; }
+  .wide-table { min-width: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html"><strong>FYT</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p2616"><span class="nav-index">11.1</span><span>Charakteristika periostovej techniky</span></a></li><li><a href="#p2625"><span class="nav-index">11.2</span><span>Účinky a prejavy periostovej techniky</span></a></li><li><a href="#p2628"><span class="nav-index">11.3</span><span>Princípy aplikácie periostovej techniky</span></a></li><li><a href="#p2636"><span class="nav-index">11.4</span><span>Masážne hmaty periostovej techniky</span></a></li><li><a href="#p2646"><span class="nav-index">11.5</span><span>Miesta aplikácie periostovej techniky</span></a></li><li><a href="#p2714"><span class="nav-index">11.6</span><span>Indikácie a kontraindikácie periostovej techniky</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
+        <h2 id="desktop-nav-title">Obsah</h2>
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p2616"><span class="nav-index">11.1</span><span>Charakteristika periostovej techniky</span></a></li><li><a href="#p2625"><span class="nav-index">11.2</span><span>Účinky a prejavy periostovej techniky</span></a></li><li><a href="#p2628"><span class="nav-index">11.3</span><span>Princípy aplikácie periostovej techniky</span></a></li><li><a href="#p2636"><span class="nav-index">11.4</span><span>Masážne hmaty periostovej techniky</span></a></li><li><a href="#p2646"><span class="nav-index">11.5</span><span>Miesta aplikácie periostovej techniky</span></a></li><li><a href="#p2714"><span class="nav-index">11.6</span><span>Indikácie a kontraindikácie periostovej techniky</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="cover"><p class="cover-kicker">2. ročník / Kapitola 11</p><h1>Periostová technika reflexnej masáže</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
+<section class="lesson" id="p2616" aria-labelledby="p2616-heading">
+<h2 id="p2616-heading" tabindex="-1"><span class="lesson-index">11.1</span> Charakteristika periostovej techniky</h2>
+<div class="block block-figure" id="p2616-p2616-obr1" tabindex="-1">
+<figure><img src="../assets/source/image120.png" alt="Obrázok 59 Stavba kosti" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image120.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2616-p2617" tabindex="-1">
+<p>Aplikácia periostovej techniky<strong> </strong>vyžaduje dokonalé poznanie kostry a stavby kostí. Kosť sa skladá z <em>okostice, kostného tkaniva, kostnej drene.</em></p>
+</div>
+<div class="block block-caption" id="p2616-p2618" tabindex="-1">
+<p>Obrázok 59 Stavba kosti</p>
+</div>
+<div class="block block-text" id="p2616-p2619" tabindex="-1">
+<p><strong>Okostica – periost </strong>je <em><strong>väzivová blana,</strong></em><strong> </strong>bohato zásobená krvnými cievami a nervami. Pokrýva celú kosť (okrem kĺbových plôch s vrstvičkou chrupky).</p>
+<p><strong>Periostová technika </strong>je vhodná na masáž kostí a kostných plôch. Vyznačuje sa <strong>bodovým, rytmicky aplikovaným tlakom. </strong>Pôsobíme dvojakým spôsobom:</p>
+</div>
+<div class="block block-figure" id="p2616-p2620-obr1" tabindex="-1">
+<figure><img src="../assets/source/image121.png" alt="Obrázok 60 Periostová technika" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image121.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2616-p2621" tabindex="-1">
+<ol class="word-list"><li><span class="list-label">1.</span> spôsob – proximálnym medzičlánkovým kĺbom 2., 3. prsta,</li><li><span class="list-label">2.</span> spôsob – bruškami 2., 3. prsta – pri väčšom tlaku si pomôžeme vedľajším prstom.</li></ol>
+</div>
+<div class="block block-caption" id="p2616-p2623" tabindex="-1">
+<p>Obrázok 60 Periostová technika</p>
+</div>
+<div class="block block-figure" id="p2616-p2623-obr1" tabindex="-1">
+<figure><img src="../assets/source/image122.png" alt="Obrázok 61 Periostová technika bruškami prstov" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image122.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-caption" id="p2616-p2624" tabindex="-1">
+<p>Obrázok 61 Periostová technika bruškami prstov</p>
+</div>
+<section class="review" aria-labelledby="p2616-review">
+<h3 id="p2616-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2616-otazka-1"><summary data-search-title>Čo je periost a ktorú časť kosti nepokrýva?</summary><div class="answer"><p>Periost, čiže okostica, je väzivová blana bohato zásobená cievami a nervami. Nepokrýva kĺbové plochy s vrstvičkou chrupky.</p></div></details>
+<details class="question" id="p2616-otazka-2"><summary data-search-title>Čím sa vyznačuje tlak pri periostovej technike?</summary><div class="answer"><p>Je bodový a aplikuje sa rytmicky.</p></div></details>
+<details class="question" id="p2616-otazka-3"><summary data-search-title>Ktoré tri časti kosti uvádza učivo?</summary><div class="answer"><p>Okosticu, kostné tkanivo a kostnú dreň.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p2625" aria-labelledby="p2625-heading">
+<h2 id="p2625-heading" tabindex="-1"><span class="lesson-index">11.2</span> Účinky a prejavy periostovej techniky</h2>
+<div class="block block-text" id="p2625-p2626" tabindex="-1">
+<p><strong>Miestny </strong>– zlepšenie výživy periostu a okolitého kostného tkaniva.</p>
+<p><strong>Vzdialený </strong>– ovplyvnenie orgánov s rovnakým nervovým zásobením ako kosť, časť kosti – sú reflexne prepojené.</p>
+</div>
+<section class="review" aria-labelledby="p2625-review">
+<h3 id="p2625-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2625-otazka-1"><summary data-search-title>Aký miestny účinok má podľa učiva periostová technika?</summary><div class="answer"><p>Zlepšenie výživy periostu a okolitého kostného tkaniva.</p></div></details>
+<details class="question" id="p2625-otazka-2"><summary data-search-title>Na ktoré orgány sa vzťahuje vzdialený účinok v opise periostovej techniky?</summary><div class="answer"><p>Na orgány s rovnakým nervovým zásobením ako kosť alebo jej časť, ktoré sú s ňou reflexne prepojené.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p2628" aria-labelledby="p2628-heading">
+<h2 id="p2628-heading" tabindex="-1"><span class="lesson-index">11.3</span> Princípy aplikácie periostovej techniky</h2>
+<div class="block block-rule" id="p2628-p2629" tabindex="-1">
+<span class="kind-label">Pravidlo</span>
+<p><strong>Základné princípy aplikácie</strong></p>
+</div>
+<div class="block block-text" id="p2628-p2630" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> masáž prispôsobujeme intenzite bolesti a citlivosti pacienta, sledujeme jeho reakcie,</li><li><span class="list-label">•</span> po masáži vytrieme masírované miesto palcom,</li><li><span class="list-label">•</span> tlak pôsobiaci na periost je 2 – 15 kg/cm2 – podľa vnímavosti pacienta,</li><li><span class="list-label">•</span> začína sa miernym tlakom, ten sa stupňuje až na hranicu znesiteľnej bolesti,</li><li><span class="list-label">•</span> so stúpajúcim tlakom sa robí pomalé krúženie, akoby sme tkanivo rozhŕňali (nie „vŕtali“ do hĺbky),</li><li><span class="list-label">•</span> nesmú vzniknúť modriny!</li></ul>
+</div>
+<section class="review" aria-labelledby="p2628-review">
+<h3 id="p2628-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2628-otazka-1"><summary data-search-title>Podľa čoho sa prispôsobuje periostová masáž počas aplikácie?</summary><div class="answer"><p>Podľa intenzity bolesti, citlivosti pacienta a jeho reakcií.</p></div></details>
+<details class="question" id="p2628-otazka-2"><summary data-search-title>Ktorý prejav pri periostovej technike podľa učiva nesmie vzniknúť?</summary><div class="answer"><p>Pri periostovej technike nesmú vzniknúť modriny.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p2636" aria-labelledby="p2636-heading">
+<h2 id="p2636-heading" tabindex="-1"><span class="lesson-index">11.4</span> Masážne hmaty periostovej techniky</h2>
+<div class="block block-text" id="p2636-p2637" tabindex="-1">
+<p><strong>Periostová technika reflexnej masáže</strong> (PTRM) nemá presne určené<strong> </strong>zostavy, poradie hmatov a ich postup.</p>
+<p><strong>Poloha pacienta </strong>– v ľahu, menej v sede (určuje ju masér podľa potreby), pacient nesmie byť uvoľnený, tlaku kladie odpor (nemal by uhýbať).</p>
+<p><strong>Poloha maséra </strong>– stojí tak, aby mohol prenášať váhu celého tela a meniť intenzitu tlaku.</p>
+<p><strong>Pomôcky </strong>– stolička s operadlom, lôžko s pevnou podložkou a otvorom na tvár, pevná podložka.</p>
+<p><strong>Trvanie masáže</strong>: <strong>2 – 5 minút </strong>na jednom mieste, <strong>20 – 30 minút </strong>celkovo.</p>
+<p><strong>POSTUP</strong></p>
+</div>
+<div class="block block-text" id="p2636-p2643" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> na začiatku tvrdou palpáciou vyhľadáme RZ na perioste,</li><li><span class="list-label">•</span> masáž aplik. na miesta s najväčšou citlivosťou až bolestivosťou (začneme periférnejšie, posúvame sa do centra),</li><li><span class="list-label">•</span> miesto masážneho zásahu je miesto, ktoré patrí inervačne k rovnakému segmentu ako choré tkanivo (orgán).</li></ul>
+</div>
+<section class="review" aria-labelledby="p2636-review">
+<h3 id="p2636-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2636-otazka-1"><summary data-search-title>Má periostová technika určené zostavy a pevné poradie hmatov?</summary><div class="answer"><p>Nemá presne určené zostavy, poradie hmatov ani ich postup.</p></div></details>
+<details class="question" id="p2636-otazka-2"><summary data-search-title>Aký vzťah má podľa textu miesto masážneho zásahu k chorému tkanivu alebo orgánu?</summary><div class="answer"><p>Inervačne patrí k rovnakému segmentu ako choré tkanivo alebo orgán.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p2646" aria-labelledby="p2646-heading">
+<h2 id="p2646-heading" tabindex="-1"><span class="lesson-index">11.5</span> Miesta aplikácie periostovej techniky</h2>
+<div class="block block-figure" id="p2646-p2646-obr1" tabindex="-1">
+<figure><img src="../assets/source/image123.png" alt="Obrázok z časti Miesta aplikácie periostovej techniky" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image123.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-figure" id="p2646-p2646-obr2" tabindex="-1">
+<figure><img src="../assets/source/image124.png" alt="Obrázok z časti Miesta aplikácie periostovej techniky" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image124.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2646-p2647" tabindex="-1">
+<p><strong>Lebka </strong><em><strong>(cranium)</strong></em></p>
+<p><strong>Hlávkový výbežok</strong> – Processus mastoideus</p>
+<p><strong>Horná a dolná šijová čiara</strong> – Linea nuchae superior, Linea nuchae inferior</p>
+<p><strong>Kosti nosa </strong>–<strong> </strong>Ossa nasalia</p>
+</div>
+<div class="block block-caption" id="p2646-p2651" tabindex="-1">
+<p>Obrázok 62 Lebka (cranium) – mozgová/tvárová časť</p>
+</div>
+<div class="block block-figure" id="p2646-p2651-obr1" tabindex="-1">
+<figure><img src="../assets/source/image125.png" alt="Obrázok z časti Miesta aplikácie periostovej techniky" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image125.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2646-p2652" tabindex="-1">
+<p><strong>Stavce </strong><em><strong>(vertebrae)</strong></em></p>
+</div>
+<div class="block block-text" id="p2646-p2653" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> krčné</li><li><span class="list-label">•</span> hrudníkové</li><li><span class="list-label">•</span> driekové</li><li><span class="list-label">•</span> krížová kosť – Os sacrum</li><li><span class="list-label">•</span> priečne výbežky – Processus transversus</li></ul>
+</div>
+<div class="block block-caption" id="p2646-p2658" tabindex="-1">
+<p>Obrázok 63 Chrbtica</p>
+</div>
+<div class="block block-text" id="p2646-p2659" tabindex="-1">
+<p><strong>Krčné stavce – </strong>aplikácia je dosť bolestivá – používame bruško prsta, najlepší prístup je z ventro-laterálnej strany (s odsunutím okrajov m. trapezius), poloha: ľah na bruchu, sed s opretím hlavy (šijové sv. uvoľnené).</p>
+<p><strong>Hrudníkové stavce </strong>–<strong> </strong>masáž robíme medzičlánkovým kĺbom prsta, masírujeme miesto laterálne od tŕňov – miesto v rebrovom uhle, PVS v hornej časti hrudníka odsúvame laterálne a pod úrovňou lopatky smerom k chrbtici.</p>
+<p><strong>Driekové stavce</strong></p>
+</div>
+<div class="block block-figure" id="p2646-p2662-obr1" tabindex="-1">
+<figure><img src="../assets/source/image126.png" alt="Obrázok z časti Miesta aplikácie periostovej techniky" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image126.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2646-p2663" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> používame proximálny medzičlánkový kĺb ukazováka (ruka je v supinácii),</li><li><span class="list-label">•</span> brucho je podložené tvrdou podložkou,</li><li><span class="list-label">•</span> vyhľadávame bočné plôšky priečnych výbežkov (najmä L2 – L3).</li></ul>
+</div>
+<div class="block block-text" id="p2646-p2666" tabindex="-1">
+<p><strong>Rebrá </strong><em><strong>(Costae)</strong></em></p>
+<p><strong>VII. rebro </strong>– costa VII.</p>
+<p><strong>XII. rebro </strong>– costa XII. (masíruje sa rovnako ako lumbálne stavce)   <strong>Obrázok 64 Rebrá</strong></p>
+<p><strong>Dolná končatina </strong><em><strong>(Membrum inferius)</strong></em></p>
+<p><strong>Kosti nohy </strong><em>– Ossa pedis</em></p>
+<p><strong>Klinovitá kosť </strong>– <em>Os cuneiforme</em> – vnútorná plocha</p>
+<p><strong>Drsnatina člnkovitej kosti </strong>– <em>Tuberositas ossis navicularis</em></p>
+<p><strong>Päta</strong> – <em>Calcaneus</em> – bočné plochy</p>
+</div>
+<div class="block block-text" id="p2646-p2674" tabindex="-1">
+<p><strong>Vnútorný a vonkajší členok </strong>–<strong> </strong><em>Malleolus medialis et lateralis</em></p>
+<p><strong>Kosti predkolenia </strong><em><strong>(Ossa cruris)</strong></em></p>
+<p><strong>Ihlica </strong>– <em>Fibula</em> (pod hlavicou, v dolnej ⅓)</p>
+<p><strong>Píšťala </strong>– <em>Tibia</em> (ventro-mediálna časť) </p>
+<p><strong>Kolenný kĺb </strong><em><strong>(Articulatio genus)</strong></em></p>
+<p><strong>Bočná a prístredná hlavica femuru </strong>– <em>Condylus lateralis et medialis femoris</em></p>
+<p><strong>Bočná a prístredná hlavica píšťaly </strong>– <em>Condylus lateralis et medialis tibiae</em></p>
+<p><strong>Hlava ihlice</strong> – <em>Capitulum fibulae</em></p>
+</div>
+<div class="block block-text" id="p2646-p2682" tabindex="-1">
+<p><strong>Drsnatina píšťaly </strong>– <em>Tubrositas tibiae</em></p>
+<p><strong>Panvová kosť </strong><em><strong>(Os coxae)</strong></em></p>
+<p><strong>Bedrový hrebeň </strong>– <em>Crista iliaca</em></p>
+</div>
+<div class="block block-text" id="p2646-p2685" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> jej najdorzálnejšia časť sa masíruje rovnako ako XII. rebro</li><li><span class="list-label">•</span> masér je otočený čelom k nohám ležiaceho pacienta</li><li><span class="list-label">•</span> niektoré časti masírujeme iba u chudých pacientov</li></ul>
+</div>
+<div class="block block-text" id="p2646-p2688" tabindex="-1">
+<p><strong>Krížová kosť </strong>– <em>Os sacrum</em></p>
+</div>
+<div class="block block-figure" id="p2646-p2688-obr1" tabindex="-1">
+<figure><img src="../assets/source/image127.png" alt="Obrázok z časti Miesta aplikácie periostovej techniky" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image127.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2646-p2689" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> masírujeme všetky dorzálne a laterálne plochy</li></ul>
+</div>
+<div class="block block-text" id="p2646-p2690" tabindex="-1">
+<p><strong>Krížovo-bedrový kĺb</strong> – <em>Articulatio sacroiliaca</em></p>
+<p><strong>Krídlo bedrovej kosti</strong> – <em>Ala ossis ilii</em> – nad kĺbovou jamou</p>
+<p><strong>Horné rameno lonovej kosti </strong>–<em>Ramus superior ossis pubis</em></p>
+<p><strong>Horná končatina </strong><em><strong>(Membrum superius</strong></em><em>)</em></p>
+<p><strong>Kosti ruky </strong>–<strong> </strong><em>Ossa manus</em></p>
+<p><strong>Záprstné kosti 1.-5. prstov z chrbtovej strany</strong> – <em>Ossa metacarpi I.-V. dorsalis</em></p>
+<p><strong>Hrášková kosť </strong>– <em>Os pisiforme                         </em><strong>Obrázok 65 Kosti ruky</strong></p>
+</div>
+<div class="block block-text" id="p2646-p2697" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> periartikulárne kostné plochy sa masírujú len pod kĺbovou štrbinou a nad kĺbovou štrbinou</li></ul>
+</div>
+<div class="block block-text" id="p2646-p2698" tabindex="-1">
+<p><strong>Lakťová kosť</strong> – <em>Ulnae</em></p>
+</div>
+<div class="block block-text" id="p2646-p2699" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> dolný (distálny) koniec ulny</li><li><span class="list-label">•</span> horný (proximálny) koniec ulny</li><li><span class="list-label">•</span> lakťová kosť v celom rozsahu</li><li><span class="list-label">•</span> lakťový výbežok – Olecranon ulnae</li></ul>
+</div>
+<div class="block block-text" id="p2646-p2703" tabindex="-1">
+<p><strong>Vretenná kosť </strong>–<strong> </strong><em>Radius</em></p>
+</div>
+<div class="block block-figure" id="p2646-p2703-obr1" tabindex="-1">
+<figure><img src="../assets/source/image128.png" alt="Obrázok z časti Miesta aplikácie periostovej techniky" loading="lazy" decoding="async"><figcaption> <a class="figure-open" href="../assets/source/image128.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="p2646-p2704" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> distálny koniec vretennej kosti</li></ul>
+</div>
+<div class="block block-text" id="p2646-p2705" tabindex="-1">
+<p><strong>Ramenná kosť </strong>–<strong> </strong><em>Humerus</em></p>
+</div>
+<div class="block block-text" id="p2646-p2706" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> veľký a malý hrboľ ramennej kosti (Tuberculum major et minor)</li><li><span class="list-label">•</span> v celom rozsahu od nadhlavice po drsnatinu deltového svalu (Tuberositas deltoidea)</li><li><span class="list-label">•</span> bočná a prístredná nadhlavica (Epicondylus medialis et lateralis)</li></ul>
+</div>
+<div class="block block-text" id="p2646-p2709" tabindex="-1">
+<p><strong>Lopatka</strong> – <em>Scapula</em></p>
+</div>
+<div class="block block-text" id="p2646-p2710" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> nadplecok (Acromion) – laterálna časť</li><li><span class="list-label">•</span> hrebeň lopatky (Spina scapulae) – laterálna časť</li><li><span class="list-label">•</span> zobákovitý výbežok (Processus coracoideus)</li></ul>
+</div>
+<div class="block block-caption" id="p2646-p2713" tabindex="-1">
+<p>Obrázok 66 Lopatka (scapula)</p>
+</div>
+<section class="review" aria-labelledby="p2646-review">
+<h3 id="p2646-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2646-otazka-1"><summary data-search-title>Ktoré miesta na lebke uvádza prehľad periostovej techniky?</summary><div class="answer"><p>Hlávkový výbežok (processus mastoideus), hornú a dolnú šijovú čiaru a kosti nosa.</p></div></details>
+<details class="question" id="p2646-otazka-2"><summary data-search-title>Ktoré orientačné miesta uvádza učivo pri lopatke?</summary><div class="answer"><p>Laterálnu časť nadplecka (acromion), laterálnu časť hrebeňa lopatky (spina scapulae) a zobákovitý výbežok (processus coracoideus).</p></div></details>
+<details class="question" id="p2646-otazka-3"><summary data-search-title>Ktoré miesta zaradené k oblasti kolenného kĺbu text pomenúva?</summary><div class="answer"><p>Bočnú a prístrednú hlavicu stehnovej kosti a píšťaly, hlavu ihlice a drsnatinu píšťaly.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p2714" aria-labelledby="p2714-heading">
+<h2 id="p2714-heading" tabindex="-1"><span class="lesson-index">11.6</span> Indikácie a kontraindikácie periostovej techniky</h2>
+<div class="block block-text" id="p2714-p2715" tabindex="-1">
+<p><strong>Indikácie</strong></p>
+</div>
+<div class="block block-text" id="p2714-p2716" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> chronické reumatické a neurologické choroby,</li><li><span class="list-label">•</span> ochorenia srdca – aplikácia na ľavej polovici hrudníka; rebrá z dorzálnej, laterálnej a ventrálnej strany; v mieste úponu rebier, mostíka a ľavej lopatky,</li><li><span class="list-label">•</span> ochorenia dýchacieho systému – aplikácia na stred a okraje sterna; rebrá spredu, zboku a zozadu; lopatky a časti rebier pod lopatkou,</li><li><span class="list-label">•</span> vredová choroba žalúdka a dvanástnika – aplikácia na rebrách – na dolnej hrane pozdĺž pravého rebrového oblúka; na bočných výbežkoch stavcov; bodovanie na rebrách po stranách chrbtice,</li><li><span class="list-label">•</span> ochorenia pečene a žlčníka – aplikácia na pravej polovici hrudníka (zadná časť rebier pri chrbtici),</li><li><span class="list-label">•</span> poúrazové stavy,</li><li><span class="list-label">•</span> funkčné a organické poškodenia periférnych ciev.</li></ul>
+</div>
+<div class="block block-alert" id="p2714-p2723" tabindex="-1">
+<span class="kind-label">Klinické upozornenie</span>
+<p><strong>Kontraindikácie</strong></p>
+</div>
+<div class="block block-text" id="p2714-p2724" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> akútne zápalové procesy,</li><li><span class="list-label">•</span> reumatické choroby v akútnom štádiu,</li><li><span class="list-label">•</span> miesta výstupu nervov.</li></ul>
+</div>
+<div class="block block-text" id="p2714-p2727" tabindex="-1">
+<p><strong>PTRM sa nerobí na</strong></p>
+</div>
+<div class="block block-text" id="p2714-p2728" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> tŕňových výbežkoch stavcov</li><li><span class="list-label">•</span> na lebke (okrem linea nuchae, processus mastoideus a os nasale)</li><li><span class="list-label">•</span> na jabĺčku a na kľúčnej kosti (neposkytujú pevný podklad – pružia)</li><li><span class="list-label">•</span> na kostiach, ktoré sú kryté vysokou vrstvou tuku / svaloviny (hrozí pomliaždenie tkanív)</li><li><span class="list-label">•</span> na kostiach, kde sa nedá pôsobiť na zvolené plochy kolmo (hrozí skĺznutie a poškodenie tkaniva)</li></ul>
+</div>
+<section class="review" aria-labelledby="p2714-review">
+<h3 id="p2714-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p2714-otazka-1"><summary data-search-title>Ako učivo rozlišuje reumatické ochorenia medzi indikáciami a kontraindikáciami periostovej techniky?</summary><div class="answer"><p>Chronické reumatické choroby uvádza medzi indikáciami, reumatické choroby v akútnom štádiu medzi kontraindikáciami.</p></div></details>
+<details class="question" id="p2714-otazka-2"><summary data-search-title>Ktoré kostné miesta učivo vylučuje pre pružný podklad?</summary><div class="answer"><p>Jabĺčko a kľúčnu kosť, pretože pružia a neposkytujú pevný podklad.</p></div></details>
+<details class="question" id="p2714-otazka-3"><summary data-search-title>Aký problém uvádza text pri kostiach krytých hrubou vrstvou tuku alebo svaloviny?</summary><div class="answer"><p>Pri masáži hrozí pomliaždenie tkanív, preto takéto miesta uvádza medzi vylúčenými.</p></div></details>
+</section>
+</section>
+<nav class="chapter-pager" aria-label="Prechod medzi kapitolami"><a href="../kapitoly/vazivova-technika.html"><span>Predchádzajúca kapitola</span>Väzivová technika reflexnej masáže</a><a href="../kapitoly/reflexna-masaz-nohy.html"><span>Nasledujúca kapitola</span>Reflexná masáž nohy</a></nav>
+      <footer class="footer">
+        <p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p>
+        <p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="search-panel">
+      <div class="search-heading">
+        <h2 id="search-title">Hľadať v učebnici</h2>
+        <form method="dialog">
+          <button type="submit" class="tool-button close-search">Zavrieť</button>
+        </form>
+      </div>
+      <label class="sr-only" for="search">Hľadaný výraz</label>
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+      <ol class="search-results" id="search-results"></ol>
+      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    </div>
+  </dialog>
+  <script>
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const searchButton = document.querySelector('[data-open-search]');
+  const searchInput = document.querySelector('#search');
+  const searchStatus = document.querySelector('#search-status');
+  const searchResults = document.querySelector('#search-results');
+  const showMore = document.querySelector('#show-more');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
+  const normalize = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('sk')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    anchor.focus({ preventScroll: true });
+    anchor.scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function openLinkedQuestion() {
+    const target = targetFrom(location.hash);
+    if (!target?.matches('details')) return;
+    target.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  window.addEventListener('hashchange', openLinkedQuestion);
+  openLinkedQuestion();
+
+  let navigationFrame = null;
+  let activeSection = null;
+
+  function markCurrentSection() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > line) break;
+      active = section;
+    }
+    if (activeSection === active) return;
+    activeSection = active;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleCurrentSection() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentSection);
+  }
+
+  window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+  window.addEventListener('resize', scheduleCurrentSection);
+  scheduleCurrentSection();
+
+  if (typeof dialog.showModal !== 'function') return;
+
+  const pageSize = 24;
+  let entries;
+  let loading = false;
+  let searchError = false;
+  let lastQuery = undefined;
+  let hits = [];
+  let drawn = 0;
+
+  function loadSearch() {
+    if (entries || loading) return;
+    loading = true;
+    searchError = false;
+    const indexScript = document.createElement('script');
+    function fail() {
+      loading = false;
+      searchError = true;
+      indexScript.remove();
+      renderSearch();
+    }
+    indexScript.src = doc.dataset.searchSrc;
+    indexScript.onerror = fail;
+    indexScript.onload = () => {
+      if (!Array.isArray(window.fytSearchIndex)) {
+        fail();
+        return;
+      }
+      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
+        page, id, title, text, kind, context,
+        titleKey: normalize(title),
+        textKey: normalize(title + ' ' + text + ' ' + aliases),
+      }));
+      delete window.fytSearchIndex;
+      loading = false;
+      renderSearch();
+    };
+    document.head.append(indexScript);
+  }
+
+  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+
+  function rank(entry, query, words) {
+    if (!words.every(word => entry.textKey.includes(word))) return -1;
+    const weight = kindWeights[entry.kind];
+    if (entry.kind !== 'passage') {
+      if (entry.titleKey === query) return 40 + weight;
+      if (entry.titleKey.startsWith(query)) return 30 + weight;
+      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
+    }
+    if (entry.textKey.includes(query)) return 10 + weight;
+    return weight;
+  }
+
+  function excerpt(text, query) {
+    const key = normalize(text);
+    const exact = key.indexOf(query);
+    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
+    const start = Math.max(0, hit - 34);
+    const end = Math.min(text.length, start + 140);
+    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+
+  function drawNextPage(query) {
+    const end = Math.min(drawn + pageSize, hits.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of hits.slice(drawn, end)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
+      link.href = path + '#' + entry.id;
+      const type = document.createElement('span');
+      type.className = 'result-type';
+      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
+      const title = document.createElement('strong');
+      title.className = 'result-title';
+      title.textContent = entry.title;
+      link.append(type, title);
+      if (entry.text) {
+        const snippet = document.createElement('span');
+        snippet.className = 'result-snippet';
+        snippet.textContent = excerpt(entry.text, query);
+        link.append(snippet);
+      }
+      row.append(link);
+      fragment.append(row);
+    }
+    searchResults.append(fragment);
+    drawn = end;
+    showMore.hidden = drawn === hits.length;
+    searchStatus.textContent = hits.length
+      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
+      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+  }
+
+  function renderSearch() {
+    const query = normalize(searchInput.value);
+    if (lastQuery === query) return;
+    searchResults.replaceChildren();
+    showMore.hidden = true;
+    drawn = 0;
+    if (query.length < 2) {
+      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      searchStatus.textContent = searchError
+        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
+        : 'Načítavam vyhľadávanie…';
+      return;
+    }
+    lastQuery = query;
+    const words = query.split(' ');
+    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
+      .filter(hit => hit.rank >= 0)
+      .sort((a, b) => b.rank - a.rank);
+    drawNextPage(query);
+  }
+
+  function updateSearchViewport() {
+    const viewport = window.visualViewport;
+    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
+  }
+
+  searchButton.hidden = false;
+  searchButton.addEventListener('click', () => {
+    mobileContents.open = false;
+    updateSearchViewport();
+    dialog.showModal();
+    searchInput.focus();
+    searchInput.select();
+    loadSearch();
+    renderSearch();
+  });
+  window.visualViewport?.addEventListener('resize', updateSearchViewport);
+  searchInput.addEventListener('input', () => {
+    lastQuery = undefined;
+    renderSearch();
+  });
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      searchResults.querySelector('a')?.click();
+    }
+  });
+  showMore.addEventListener('click', () => {
+    const previouslyDrawn = drawn;
+    drawNextPage(lastQuery);
+    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+})();
+  </script>
+</body>
+</html>

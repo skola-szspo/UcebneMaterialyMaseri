@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="sk" data-root="../" data-page="kapitoly/bioklimatoterapia.html" data-search-src="../vyhladavanie.js?v=0290e91aa7">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Digitálna učebnica fyzikálnej terapie pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Bioklimatoterapia | FYT</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.chapter-nav h2 {
+  margin: .55rem 0 .65rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 1.7rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.cover {
+  padding: clamp(1.45rem, 5vw, 3.1rem);
+  border-top: 6px solid #7dd8be;
+  border-radius: .62rem;
+  background: var(--navy);
+  color: var(--white);
+}
+.cover-kicker { margin: 0 0 .72rem; color: #b9e8db; font-size: .95rem; font-weight: 650; }
+.cover h1 { margin: 0; max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4.2rem); letter-spacing: -.035em; line-height: 1.06; }
+.cover-meta { margin: 1rem 0 .7rem; color: #daf1eb; font-size: .98rem; }
+.cover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: #d7ffe9;
+  font-weight: 700;
+}
+.cover-link:focus-visible { outline-color: #96eed1; }
+
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+#search-dialog {
+  max-width: 100%;
+  width: min(39rem, calc(100% - 1.5rem));
+  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
+  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search {
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  padding: .58rem .75rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+}
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
+.result-title { display: block; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .cover-link, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .cover { padding: 0 0 1rem; border: 0; background: none; color: #000; }
+  .cover-kicker, .cover-meta { color: #000; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+
+.nav-home { font-weight: 750; margin-bottom: .45rem; }
+.chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
+.chapter-nav .nav-sub a { min-height: 2.8rem; font-size: .84rem; }
+
+.catalog { margin-top: clamp(2.2rem, 5vw, 3.2rem); }
+.catalog h2 { margin: 0 0 .85rem; }
+.year-nav ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.15rem; padding: 0; list-style: none; }
+.year-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .3rem .7rem;
+  border: 1px solid #acc7c2;
+  border-radius: .4rem;
+  background: #e5f1ee;
+  font-weight: 700;
+}
+.year-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.year-section { padding: .95rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--white); }
+.year-section h3 { margin: 0 0 .45rem; }
+.catalog-links { margin: 0; padding: 0; list-style: none; }
+.catalog-links li + li { border-top: 1px solid var(--line); }
+.catalog-links a {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .53rem .15rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.catalog-number {
+  flex: 0 0 1.3rem;
+  color: var(--subtle);
+  font-size: .85rem;
+  text-align: center;
+}
+.catalog .supplements { max-width: var(--text-width); }
+.intro-chapter {
+  margin-top: 3rem;
+  padding: .85rem 0 1rem;
+  border-block: 1px solid #9db8b3;
+}
+.intro-chapter + .lesson { margin-top: 1.5rem; border-top: 0; }
+.intro-chapter h2 { margin: 0; }
+.chapter-kicker { color: var(--teal); margin-top: 0; font-size: .93rem; font-weight: 700; }
+.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson > h3 { font-size: 1.34rem; }
+.block-caption > p { color: var(--subtle); font-size: .93rem; }
+.block figure { margin-top: .4rem; }
+.word-list { list-style: none; }
+.list-label { color: var(--teal); font-weight: 700; }
+.list-level-1 { margin-left: .65rem; }
+.list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
+.wide-table { min-width: 35rem; table-layout: auto; }
+.wide-table th { width: auto; }
+.table-hint { display: none; color: var(--subtle); font-size: .88rem; }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
+#show-more { margin-top: .75rem; }
+.block:target, .question:target, .term:target, .timeline li:target {
+  outline: 2px solid #a76b16;
+  outline-offset: .26rem;
+  border-radius: .22rem;
+}
+@media (max-width: 40rem) {
+  .year-grid { grid-template-columns: 1fr; }
+  .table-hint { display: block; }
+}
+@media print {
+  .catalog, .chapter-pager, .table-hint { display: none; }
+  .wide-table { min-width: 0; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html"><strong>FYT</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah">
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p5349"><span class="nav-index">22.1</span><span>Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</span></a></li><li><a href="#p5359"><span class="nav-index">22.2</span><span>Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</span></a></li><li><a href="#p5363"><span class="nav-index">22.3</span><span>Mechanizmus účinku meteorologických faktorov</span></a></li><li><a href="#p5389"><span class="nav-index">22.4</span><span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
+        <h2 id="desktop-nav-title">Obsah</h2>
+<ul><li><a class="nav-home" href="../index.html#kapitoly">Všetky kapitoly</a></li><li><a href="#p5349"><span class="nav-index">22.1</span><span>Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</span></a></li><li><a href="#p5359"><span class="nav-index">22.2</span><span>Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</span></a></li><li><a href="#p5363"><span class="nav-index">22.3</span><span>Mechanizmus účinku meteorologických faktorov</span></a></li><li><a href="#p5389"><span class="nav-index">22.4</span><span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li><li><a class="glossary-link" href="../index.html#glossary">Slovník pojmov</a></li></ul>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+<header class="cover"><p class="cover-kicker">4. ročník / Kapitola 22</p><h1>Bioklimatoterapia</h1><a class="cover-link" href="../index.html#kapitoly">Všetky kapitoly</a></header>
+<section class="lesson" id="p5349" aria-labelledby="p5349-heading">
+<h2 id="p5349-heading" tabindex="-1"><span class="lesson-index">22.1</span> Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</h2>
+<div class="block block-definition" id="p5349-p5350" tabindex="-1">
+<span class="kind-label">Definícia</span>
+<p><strong>Klimatoterapia</strong> využíva účinné faktory klímy pri udržiavaní a podpore zdravia <em>(prevencia)</em>, pri <em>liečbe</em> ochorení a patologických stavov, obnovení stratených funkcií a schopností <em>(prinavrátenie zdravia).</em></p>
+<p><strong>Liečivá klíma </strong>– komplex priaznivých fyzikálnych faktorov, ktoré pôsobia na ľudský organizmus.</p>
+<p><em><strong>Znaky </strong></em>klimaticky priaznivých miest – mierne výkyvy teplôt, malé množstvo alergénov, dostatok slnečného svitu, čistý vzduch, zvýšená hodnota atmosferickej elektriny, dostatok aorosólov (vodné toky a ihličnaté porasty).</p>
+<p><strong>Delenie klimatoterapie</strong> podľa faktorov, ktoré majú hlavný podiel na jej liečebnom účinku:</p>
+<p><em><strong>Helioterapia</strong></em> – liečba s využitím slnečného žiarenia.</p>
+<p><em><strong>Talasoterapia</strong></em> – liečba s využitím morskej klímy, základom je aeroterapia.</p>
+<p><em><strong>Aeroterapia </strong></em>– pobyt na čerstvom vzduchu – základ klimatoterapie; <em>pokojová</em> liečba sa strieda s <em>pobybom </em>na čerstvom vzduchu – kinezioterpia.</p>
+<p><em><strong>Speleoterapia </strong></em>– liečba s využitím klimatických podmienok v jaskyni.</p>
+</div>
+<div class="block block-text" id="p5349-p5358" tabindex="-1">
+<p><strong>Umelá klíma </strong>sa<strong> </strong>v<strong> </strong>súčasnosti využíva v tzv. klimatických komorách. Presne sa definuje: <em>presne určená teplota, parciálny tlak plynov, vlhkosť vzduchu.</em></p>
+</div>
+<section class="review" aria-labelledby="p5349-review">
+<h3 id="p5349-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5349-otazka-1"><summary data-search-title>Čo využíva klimatoterapia a na aké účely?</summary><div class="answer"><p>Účinné faktory klímy pri prevencii, liečbe ochorení a obnove stratených funkcií či schopností.</p></div></details>
+<details class="question" id="p5349-otazka-2"><summary data-search-title>Ktorý hlavný faktor využívajú helioterapia, talasoterapia, aeroterapia a speleoterapia?</summary><div class="answer"><p>Helioterapia slnečné žiarenie, talasoterapia morskú klímu, aeroterapia čerstvý vzduch a speleoterapia klímu jaskyne.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5359" aria-labelledby="p5359-heading">
+<h2 id="p5359-heading" tabindex="-1"><span class="lesson-index">22.2</span> Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</h2>
+<div class="block block-text" id="p5359-p5360" tabindex="-1">
+<p>Účinnosť klimatickej liečby: charakter klímy musí byť <em>odlišný</em> od podnebia v stálom bydlisku. Meteorologické vplyvy pôsobia najmä na receptory v koži, sliznicu dýchacích ciest a zmyslové orgány.</p>
+</div>
+<div class="block block-caption" id="p5359-p5361" tabindex="-1">
+<p>Tabuľka 7 Reakcia receptorov na jednotlivé podnety klímy</p>
+</div>
+<div class="block block-table" id="p5359-table-13" tabindex="-1">
+<div class="table-wrap"><table aria-labelledby="p5359-heading"><thead><tr><th scope="col">RECEPTOR</th><th scope="col">PODNETY KLÍMY</th></tr></thead><tbody><tr><th scope="row">Koža</th><td>tepelné, mechanické, vlhkostné, elektromagnetické</td></tr><tr><th scope="row">Sliznica dýchacích ciest</th><td>plynné súčasti, aerosoly<br>ióny morskej vody, alegény, prachové častice rozptýlené vo vzduchu</td></tr><tr><th scope="row">Zmyslové orgány</th><td>čuchové, akustické, zrakové podnety<br>ticho, svetelný šum – smog, svetlo – elektromagnetické vlnenie...</td></tr></tbody></table></div>
+</div>
+<div class="block block-text" id="p5359-p5362" tabindex="-1">
+<p>Klimatoterapiu ordinuje lekár, prihliada na zdravotný stav pacienta, charakter klímy v danom mieste, vhodnosť terapie v ročnom období, výber klimatického miesta (vysokohorské podnebie, nížiny...). Počas celej liečby sa sledujú účinky jednotlivých faktorov na pacienta na podľa toho sa ďalej klimatoterapia prispôsobuje.</p>
+</div>
+<section class="review" aria-labelledby="p5359-review">
+<h3 id="p5359-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5359-otazka-1"><summary data-search-title>Na ktoré štruktúry pôsobia meteorologické vplyvy predovšetkým?</summary><div class="answer"><p>Na receptory v koži, sliznicu dýchacích ciest a zmyslové orgány.</p></div></details>
+<details class="question" id="p5359-otazka-2"><summary data-search-title>Čo lekár zohľadňuje pri ordinovaní klimatoterapie?</summary><div class="answer"><p>Zdravotný stav pacienta, charakter klímy v danom mieste, vhodnosť ročného obdobia a výber klimatického miesta.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5363" aria-labelledby="p5363-heading">
+<h2 id="p5363-heading" tabindex="-1"><span class="lesson-index">22.3</span> Mechanizmus účinku meteorologických faktorov</h2>
+<div class="block block-text" id="p5363-p5364" tabindex="-1">
+<p><strong>Počasie</strong> – momentálny fyzikálny stav atmosféry na určitom mieste, ktorý sa mení v priebehu dňa a roka.</p>
+<p><strong>Meteorológia </strong>– vedný odbor, ktorý sa zaoberá podstatou a zmenami počasia.</p>
+<p><strong>Klíma/podnebie </strong>–<strong> </strong>dlhoročný charakter počasia na určitom mieste. Závisí od slnečného žiarenia, fyzikálnych a geologických podmienok, pomerov atmosferickej cirkulácie. </p>
+<p><strong>Klíma </strong>je určená zemepisnou šírkou a nadmorskou výškou.<strong> </strong></p>
+<p><em><strong>Podľa zemepisnej šírky </strong></em>–<strong> </strong><em>tropická, subtropická, mierna, subarktická, arktická.</em></p>
+<p><em><strong>Podľa nadmorskej výšky (SR)</strong></em></p>
+</div>
+<div class="block block-text" id="p5363-p5370" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> nížinná (do 400 m.n.m.)</li><li><span class="list-label">•</span> podhorská (400 – 800 m.n.m.)</li><li><span class="list-label">•</span> horská (800 – 1 200 m.n.m.)</li><li><span class="list-label">•</span> vysokohorská (1 200 – 2 500 m.n.m.)</li><li><span class="list-label">•</span> veľhorská (nad 2 500 m.n.m.)</li></ul>
+</div>
+<div class="block block-text" id="p5363-p5375" tabindex="-1">
+<p><strong>Charakter podnebia je daný faktormi</strong></p>
+</div>
+<div class="block block-text" id="p5363-p5376" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> slnečné žiarenie – intenzita ultrafialového žiarenia, dĺžka slnečného svitu, celkové tepelné žiarenie,</li><li><span class="list-label">•</span> teplota ovzdušia – ovplyvňuje ju intenzita a dĺžka slnečného žiarenia,</li><li><span class="list-label">•</span> barometrický tlak – súvisí s ním parciálny tlak kyslíka,</li><li><span class="list-label">•</span> vlhkosť vzduchu – obsah vodných pár,</li><li><span class="list-label">•</span> pohyb vzduchu, ionizácia vzduchu, smer vetra, prítomnosť prachových častíc a baktérií,</li><li><span class="list-label">•</span> zloženie pôdy, vegetácia, hustota osídlenia.</li></ul>
+</div>
+<div class="block block-text" id="p5363-p5382" tabindex="-1">
+<p><strong>Klimatické komory </strong>sú umelo zostrojené (obdoba skleníkov), dajú sa v regulavať jednotlivé faktory: tlak vzduchu, vlhkosť, teplota a iné parametre, slúžia na analýzu/terapiu (napr. bronchiálna astma).</p>
+<p><strong>Komplexy faktorov podnebia </strong>– faktory podnebia nepôsobia na ľudský organizmus izolovane, ale v synergickom spojení ostatných meteorologických prvkov, ľudský organizmus sa s nimi vyrovnáva pomocou adaptačných a regulačných mechanizmov.</p>
+<p><strong>Delenie atmosférických komplexov podľa Flacha a Pfleiderera</strong></p>
+<p><em><strong>Fotoaktinický komplex</strong></em><strong> </strong>– zahŕňa vplyvy slnečného žiarenia (oblačnosť, podiel ultrafialového žiarenia, dĺžka slnečného svitu...).</p>
+<p><em><strong>Termický komplex</strong></em><strong> </strong>– tepelné vplyvy (priemerná teplota, rýchlosť prúdenia vzduchu, vlkosť vzduchu...).</p>
+<p><em><strong>Aerochemický komlex</strong></em><strong> </strong>– parciálny tlak kyslíka, stopové množstvá tzv. vzdušných vitamínov, ozónu, oxidov dusíka, éterických olejov, aerosólov, priemyselných exhalátov (negatívne).</p>
+<p><em><strong>Neurotropný komplex</strong></em><strong> </strong>– priemerný a momentálny atmosférický tlak vzduchu, prechod fronty, elektrické vlastnosti atmosféry.</p>
+</div>
+<section class="review" aria-labelledby="p5363-review">
+<h3 id="p5363-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5363-otazka-1"><summary data-search-title>Aký je rozdiel medzi počasím a klímou?</summary><div class="answer"><p>Počasie je momentálny fyzikálny stav atmosféry na mieste. Klíma je dlhoročný charakter počasia na tom mieste.</p></div></details>
+<details class="question" id="p5363-otazka-2"><summary data-search-title>Ktoré atmosférické komplexy uvádza rozdelenie podľa Flacha a Pfleiderera?</summary><div class="answer"><p>Fotoaktinický, termický, aerochemický a neurotropný.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="p5389" aria-labelledby="p5389-heading">
+<h2 id="p5389-heading" tabindex="-1"><span class="lesson-index">22.4</span> Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</h2>
+<div class="block block-text" id="p5389-p5390" tabindex="-1">
+<p>Popisujú sa štyri skupiny miest, v ktorých sa aplikuje klimatoterapia.</p>
+</div>
+<div class="block block-text" id="p5389-p5391" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> skupina 0 – šetriaca klíma – nížiny – malé termoregulačné nároky, primeraný parciálny tlak kyslíka – kardiovaskulárne ochorenia, nešpecifické respiračné ochorenia, reumatické ochorenia – Trenčianske Teplice, Piešťany, Bardejov.</li><li><span class="list-label">•</span> skupina 1 – mierne tonizujúca klíma – slabo prospievajúce deti, rekonvalescencia, neurózy, respiračné ochorenia – Lučivná, Lúčky, Ľubochňa, Štós.</li><li><span class="list-label">•</span> skupina 2 – tonizujúci účinok vyššej polohy – anémie, alergie, znížená imunita, tuberkulóza – Tatranská Polianka, Tatranská Lomnica, Starý/Nový Smokovec, Vyšné Hágy.</li><li><span class="list-label">•</span> skupina 3 – vystupňovaná tonizujúca klíma – výrazný schladzovací účinok, znížený parciálny tlak kyslíka, vysoká intenzita slnečného žiarenia – alergie, anémie, respiračné ochorenia – Štrbské Pleso (1 330 m. n. m.)</li></ul>
+</div>
+<div class="block block-text" id="p5389-p5395" tabindex="-1">
+<p><strong>Klimatoerapia</strong> sa odporúča ako súčasť komplexnej kúpeľnej liečby. Jednotlivé indikácie rešpektujú charakter príslušnej klímy, pre dosiahnutie efektu je potrebné absolvovať minimálne 4 týždne.</p>
+<p><strong>Aklimatizácia – zmena klímy</strong> – organizmus sa musí prispôsobiť novým podmienkam pre udržanie stabilného vnútorného prostredia – musí sa aklimatizovať. Pri aklimatizácii hľadáme rovnováhu medzi vnútorným a vonkajším prostredím. Je to stav/proces prebiehajúci vo fázach</p>
+<p><strong>1. fáza: adaptácia </strong>začína sa v prvých sekundách, trvá niekoľko minút, hodín až dní, najviac sa ovplyvňuje dýchací a kardiovaskulárny systém, metabolizmus a endokrinné žľazy.</p>
+<p><strong>2. fáza: habituácia </strong>– organizmus účelovo a správne reaguje na zmenené prostredie, jednotlivé funkcie v organizme sa stabilizujú.</p>
+<p><strong>3. fáza: optimálne ustálenie funkcií</strong> – dokončenie aklimatizácie – optimálne fungovanie organizmu v nových (zmenených) podmienkach.</p>
+<p><strong>Proces aklimatizácie</strong> trvá najmenej 4 týždne, pri prechode do extrémnych podmienok aj niekoľko mesiacov alebo rokov. <em><strong>Slovensko</strong></em><strong> </strong>sa rozprestiera pozdĺž rovnobežiek a v smere poludníkov, preto nemá výrazné klimatické rozdiely, ide tu skôr o výškovú aklimatizáciu.</p>
+<p><strong>Všeobecné indikácie</strong> – respiračné ochorenia, kožné ochorenia, reumatické ochorenia, stavy po infarkte myokardu (doplnková liečba po 2 mesiacoch), anémie, rekonvalescencia po infekčných ochorenia, operáciách, chemoterapii.</p>
+<p><strong>Kontraindikácie</strong> – dekompenzované kardiovaskulárne ochorenia, oslabení rekonvalescenti, štrukturálny emfyzém.</p>
+</div>
+<div class="block block-text" id="p5389-p5403" tabindex="-1">
+<p><strong>Meteorosenzitívni ľudia</strong> reagujú na zmeny počasia veľmi intenzívne (asi 10 % celkovej populácie) Príčinou je zvýšená vnímavosť nervovej sústavy.</p>
+<p><strong>Meteorotropizmus</strong> sú rozličné ťažkosti a chorobné stavy, ktoré súvisia so zmenami počasia. Patria tu reumatické bolesti, bolesti po amputáciách, kardiovaskulárne poruchy, alergické ochorenia (senná nádcha, bronchiálna astma), ekzémy, pooperačné jazvy. Počasie môže ovplyvňovať aj psychický stav (samovraždy, úrazy, kriminálne činy). Pri <em><strong>zmenách meteorologickej situácie</strong></em><strong> </strong>sa môže objaviť zvýšená únava, bolesti hlavy, náladovosť, nespavosť. <em><strong>Zníženie meteorosenzitivity</strong></em> – systematické, pomalé a dlhodobé otužovanie. Posilní sa mechanická imunita<strong> </strong>(podľa Pavlova) – zvýši sa odolnosť organizmu proti fyzikálnym faktorom.</p>
+<p><strong>Helioterapia </strong>– liečebné využitie dráždivého účinku slnečného žiarenia. Terapia účinná v horách, kde je ultrafialové<strong> </strong>žiarenie intenzívnejšie, vo vyšších nadmorských výškach (bez prehriatia organizmu – nižšia dávka infračerveného žiarenia). Súčasťou je aj <em><strong>aeroterapia</strong></em><strong> </strong>– pobyt na čerstvom vzduchu, kde hlavný účinok spočívav otužovaní organizmu.</p>
+<p><strong>Indikácie</strong> – znížená imunita organizmu, rekonvalescencia po operáciách a ochoreniach, astma bronchiale, psoriáza, recidivujúce bronchitídy, neurovegetatívne dystónie, tuberkulóza pohybového systému a lymfatických uzlín.</p>
+<p><strong>Kontraindikácie </strong>– akútne horúčkové stavy, exsudatívna pľúcna tuberkulóza, vredová choroba žalúdka, epilepsia, hypertyreóza, lupus erythomatodes, fotodermatózy.</p>
+<p><strong>Speleoterapia </strong>– liečba s využitím klimatických podmienok v jaskyni. Dominuje <em>liečebnými faktormi</em></p>
+</div>
+<div class="block block-text" id="p5389-p5409" tabindex="-1">
+<ul class="word-list"><li><span class="list-label">•</span> je bez alergénov, bez prachových častíc vo vzduchu, má malé množstvo baktérií,</li><li><span class="list-label">•</span> v jaskyni je rovnaká teplota celý rok, pH relatívne nízke, vysoký stupeň ionizácie vzduchu,</li><li><span class="list-label">•</span> malé prúdenie vzduchu, akustický pokoj.</li></ul>
+</div>
+<section class="review" aria-labelledby="p5389-review">
+<h3 id="p5389-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="p5389-otazka-1"><summary data-search-title>Aké štyri skupiny klímy podľa intenzity účinku opisuje podkapitola?</summary><div class="answer"><p>Šetriacu klímu, mierne tonizujúcu klímu, tonizujúci účinok vyššej polohy a vystupňovanú tonizujúcu klímu.</p></div></details>
+<details class="question" id="p5389-otazka-2"><summary data-search-title>Ako za sebou nasledujú fázy aklimatizácie?</summary><div class="answer"><p>Adaptácia, habituácia a optimálne ustálenie funkcií.</p></div></details>
+<details class="question" id="p5389-otazka-3"><summary data-search-title>Ktoré vlastnosti jaskynného prostredia sa uvádzajú pri speleoterapii?</summary><div class="answer"><p>Stála teplota, malé prúdenie vzduchu, vysoká ionizácia, akustický pokoj, nízky počet baktérií a neprítomnosť alergénov a prachových častíc.</p></div></details>
+</section>
+</section>
+<nav class="chapter-pager" aria-label="Prechod medzi kapitolami"><a href="../kapitoly/balneoterapia.html"><span>Predchádzajúca kapitola</span>Balneoterapia</a></nav>
+      <footer class="footer">
+        <p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p>
+        <p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="search-panel">
+      <div class="search-heading">
+        <h2 id="search-title">Hľadať v učebnici</h2>
+        <form method="dialog">
+          <button type="submit" class="tool-button close-search">Zavrieť</button>
+        </form>
+      </div>
+      <label class="sr-only" for="search">Hľadaný výraz</label>
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo trakcia" autocomplete="off" enterkeyhint="search">
+      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+      <ol class="search-results" id="search-results"></ol>
+      <button type="button" id="show-more" class="tool-button" hidden>Zobraziť viac výsledkov</button>
+    </div>
+  </dialog>
+  <script>
+(() => {
+  const doc = document.documentElement;
+  const dialog = document.querySelector('#search-dialog');
+  const searchButton = document.querySelector('[data-open-search]');
+  const searchInput = document.querySelector('#search');
+  const searchStatus = document.querySelector('#search-status');
+  const searchResults = document.querySelector('#search-results');
+  const showMore = document.querySelector('#show-more');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a[href^="#"]')];
+  const sections = [...document.querySelectorAll('.lesson, .glossary, .catalog')];
+  const normalize = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('sk')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    anchor.focus({ preventScroll: true });
+    anchor.scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+
+  function openLinkedQuestion() {
+    const target = targetFrom(location.hash);
+    if (!target?.matches('details')) return;
+    target.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  window.addEventListener('hashchange', openLinkedQuestion);
+  openLinkedQuestion();
+
+  let navigationFrame = null;
+  let activeSection = null;
+
+  function markCurrentSection() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > line) break;
+      active = section;
+    }
+    if (activeSection === active) return;
+    activeSection = active;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleCurrentSection() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentSection);
+  }
+
+  window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+  window.addEventListener('resize', scheduleCurrentSection);
+  scheduleCurrentSection();
+
+  if (typeof dialog.showModal !== 'function') return;
+
+  const pageSize = 24;
+  let entries;
+  let loading = false;
+  let searchError = false;
+  let lastQuery = undefined;
+  let hits = [];
+  let drawn = 0;
+
+  function loadSearch() {
+    if (entries || loading) return;
+    loading = true;
+    searchError = false;
+    const indexScript = document.createElement('script');
+    function fail() {
+      loading = false;
+      searchError = true;
+      indexScript.remove();
+      renderSearch();
+    }
+    indexScript.src = doc.dataset.searchSrc;
+    indexScript.onerror = fail;
+    indexScript.onload = () => {
+      if (!Array.isArray(window.fytSearchIndex)) {
+        fail();
+        return;
+      }
+      entries = window.fytSearchIndex.map(([page, id, title, text, kind, context, aliases]) => ({
+        page, id, title, text, kind, context,
+        titleKey: normalize(title),
+        textKey: normalize(title + ' ' + text + ' ' + aliases),
+      }));
+      delete window.fytSearchIndex;
+      loading = false;
+      renderSearch();
+    };
+    document.head.append(indexScript);
+  }
+
+  const kindWeights = { term: 4, chapter: 3, lesson: 2, text: 1, question: 0, passage: 0 };
+
+  function rank(entry, query, words) {
+    if (!words.every(word => entry.textKey.includes(word))) return -1;
+    const weight = kindWeights[entry.kind];
+    if (entry.kind !== 'passage') {
+      if (entry.titleKey === query) return 40 + weight;
+      if (entry.titleKey.startsWith(query)) return 30 + weight;
+      if (words.every(word => entry.titleKey.includes(word))) return 20 + weight;
+    }
+    if (entry.textKey.includes(query)) return 10 + weight;
+    return weight;
+  }
+
+  function excerpt(text, query) {
+    const key = normalize(text);
+    const exact = key.indexOf(query);
+    const hit = exact >= 0 ? exact : key.indexOf(query.split(' ')[0]);
+    const start = Math.max(0, hit - 34);
+    const end = Math.min(text.length, start + 140);
+    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+
+  function drawNextPage(query) {
+    const end = Math.min(drawn + pageSize, hits.length);
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of hits.slice(drawn, end)) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      const path = entry.page === doc.dataset.page ? '' : doc.dataset.root + entry.page;
+      link.href = path + '#' + entry.id;
+      const type = document.createElement('span');
+      type.className = 'result-type';
+      type.textContent = entry.kind === 'question' ? 'Otázka na zopakovanie · ' + entry.context : entry.context;
+      const title = document.createElement('strong');
+      title.className = 'result-title';
+      title.textContent = entry.title;
+      link.append(type, title);
+      if (entry.text) {
+        const snippet = document.createElement('span');
+        snippet.className = 'result-snippet';
+        snippet.textContent = excerpt(entry.text, query);
+        link.append(snippet);
+      }
+      row.append(link);
+      fragment.append(row);
+    }
+    searchResults.append(fragment);
+    drawn = end;
+    showMore.hidden = drawn === hits.length;
+    searchStatus.textContent = hits.length
+      ? 'Počet výsledkov: ' + hits.length + (drawn < hits.length ? ' · zobrazených ' + drawn : '')
+      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+  }
+
+  function renderSearch() {
+    const query = normalize(searchInput.value);
+    if (lastQuery === query) return;
+    searchResults.replaceChildren();
+    showMore.hidden = true;
+    drawn = 0;
+    if (query.length < 2) {
+      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    if (!entries) {
+      searchStatus.textContent = searchError
+        ? 'Vyhľadávanie sa nenačítalo. Skús ho znovu otvoriť.'
+        : 'Načítavam vyhľadávanie…';
+      return;
+    }
+    lastQuery = query;
+    const words = query.split(' ');
+    hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
+      .filter(hit => hit.rank >= 0)
+      .sort((a, b) => b.rank - a.rank);
+    drawNextPage(query);
+  }
+
+  function updateSearchViewport() {
+    const viewport = window.visualViewport;
+    if (viewport) dialog.style.setProperty('--visual-height', viewport.height + 'px');
+  }
+
+  searchButton.hidden = false;
+  searchButton.addEventListener('click', () => {
+    mobileContents.open = false;
+    updateSearchViewport();
+    dialog.showModal();
+    searchInput.focus();
+    searchInput.select();
+    loadSearch();
+    renderSearch();
+  });
+  window.visualViewport?.addEventListener('resize', updateSearchViewport);
+  searchInput.addEventListener('input', () => {
+    lastQuery = undefined;
+    renderSearch();
+  });
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      searchResults.querySelector('a')?.click();
+    }
+  });
+  showMore.addEventListener('click', () => {
+    const previouslyDrawn = drawn;
+    drawNextPage(lastQuery);
+    searchResults.children[previouslyDrawn]?.querySelector('a').focus();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+})();
+  </script>
+</body>
+</html>

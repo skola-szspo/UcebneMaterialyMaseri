@@ -1,0 +1,2770 @@
+{
+  "id": "balneoterapia",
+  "title": "Balneoterapia",
+  "lessons": [
+    {
+      "id": "p5095",
+      "title": "Charakteristika balneoterapie. Ciele a úlohy balneoterapie",
+      "shortTitle": "Charakteristika balneoterapie. Ciele a úlohy balneoterapie",
+      "level": 2,
+      "number": 1,
+      "blocks": [
+        {
+          "id": "p5096",
+          "kind": "text",
+          "paragraphs": [
+            "Balneológia (balneum – kúpeľ, logos – veda), interdisciplinárny, ktorý sa zaoberá vznikom, výskytom, analýzou, úpravou a využitím prírodných liečivých zdrojov na liečebné účely. Moderná kúpeľná liečba je komplexná. Využíva prostriedky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Balneológia ",
+                "bold": true
+              },
+              {
+                "text": "("
+              },
+              {
+                "text": "balneum",
+                "italic": true
+              },
+              {
+                "text": " – kúpeľ, "
+              },
+              {
+                "text": "logos",
+                "italic": true
+              },
+              {
+                "text": " – veda), interdisciplinárny, ktorý sa zaoberá vznikom, výskytom, analýzou, úpravou a využitím "
+              },
+              {
+                "text": "prírodných liečivých zdrojov na liečebné účely. ",
+                "bold": true
+              },
+              {
+                "text": "Moderná kúpeľná liečba je komplexná. Využíva prostriedky",
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5097",
+          "kind": "text",
+          "items": [
+            "balneoterapie,",
+            "klimatoterapie,",
+            "fyzikálnej terapie (termoT, hydroT, fotoT, elektroT a mechanoT),",
+            "kinezioterapie,",
+            "farmakoterapie a psychoterapie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5102",
+          "kind": "text",
+          "paragraphs": [
+            "Významnú úlohu má samotný kúpeľný režim.",
+            "Balneoterapia – liečebné postupy, pri ktorých sa používajú prírodné liečivé prostriedky, viazané na určité miesto, resp. špecifické pre určité miesto. Aplikuje sa v rámci komplexnej kúpeľnej liečby.",
+            "Využitie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Významnú úlohu má samotný kúpeľný režim.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Balneoterapia ",
+                "bold": true
+              },
+              {
+                "text": "– liečebné postupy, pri ktorých sa používajú prírodné liečivé prostriedky, viazané na určité miesto, resp. špecifické pre určité miesto. Aplikuje sa v rámci komplexnej kúpeľnej liečby."
+              }
+            ],
+            [
+              {
+                "text": "Využitie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5105",
+          "kind": "text",
+          "items": [
+            "udržiavanie a podpora zdravia (prevencia),",
+            "liečba ochoreení a patologických stavov,",
+            "obnova stratených funkcií a schopností."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5108",
+          "kind": "text",
+          "paragraphs": [
+            "Podstata liečby spočíva v preladení organizmu vplyvom série nových podnetov v novom prostredí – tzv. kúpeľná reakcia, ktorá prebieha v piatich fázach:",
+            "1. vstupná kúpeľná reakcia (3 – 4 dni) – prechod z domova do kúpeľov, prechod psychickej a fyzickej záťaže pred nástupom, zážitky z nového prostredia.",
+            "2. aklimatizačná fáza (7 – 12 dní) – prispôsobovanie sa novému prostrediu a liečbe, nastáva tu prvý reaktívno – kritický vrchol.",
+            "3. záťažová fáza (8 – 22 dní) – druhý reaktívno – kritický vrchol (nie tak výrazný).",
+            "4. koncová fáza – stav na konci kúpeľnej liečby.",
+            "5. reaklimatizačná fáza – efekt návratu domov."
+          ],
+          "paragraphRuns": [
+            [],
+            [
+              {
+                "text": "1. vstupná kúpeľná reakcia",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " (3 – 4 dni) – prechod z domova do kúpeľov, prechod psychickej a fyzickej záťaže pred nástupom, zážitky z nového prostredia."
+              }
+            ],
+            [
+              {
+                "text": "2. aklimatizačná fáza",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(7 – 12 dní) – prispôsobovanie sa novému prostrediu a liečbe, nastáva tu prvý reaktívno – kritický vrchol."
+              }
+            ],
+            [
+              {
+                "text": "3. záťažová fáza",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "(8 – 22 dní) – druhý reaktívno – kritický vrchol (nie tak výrazný)."
+              }
+            ],
+            [
+              {
+                "text": "4. koncová fáza ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– ",
+                "italic": true
+              },
+              {
+                "text": "stav na konci kúpeľnej liečby."
+              }
+            ],
+            [
+              {
+                "text": "5. reaklimatizačná fáza ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– efekt návratu domov."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5114",
+      "title": "Účinky prírodných liečivých zdrojov",
+      "shortTitle": "Účinky prírodných liečivých zdrojov",
+      "level": 2,
+      "number": 2,
+      "blocks": [
+        {
+          "id": "p5115",
+          "kind": "text",
+          "paragraphs": [
+            "Prírodné liečivé zdroje",
+            "1. Liečivé vody.",
+            "2. Liečivé peloidy (kašoviny).",
+            "3. Liečivé plyny.",
+            "4. Liečivá klíma – klimatoterapia.",
+            "Pôsobenie prírodných liečivých zdrojov na ľudský organizmus",
+            "Nozotropný účinok – ovplyvňuje priamo postihnutý orgán a uplatňuje sa bezprostredne po aplikácii podnetu (hyperémia po aplik. tepla), má optimálnu dĺžku pobytu (vymedzená je odstránením/pozitívnym ovplyvnením chorobného prejavu), má špecifický charakter v rámci jednotlivých prírodných liečivých zdrojov.",
+            "Astenotropný účinok je podmienený opakovanými dráždivými podnetmi priaznivo ovplyvňuje adaptačné a regulačné procesy v organizme, má optimálnu dĺžku pobytu (4 týždne), má nešpecifický charakter."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Prírodné liečivé zdroje",
+                "bold": true
+              }
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              {
+                "text": "Pôsobenie prírodných liečivých zdrojov na ľudský organizmus",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Nozotropný účinok ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "ovplyvňuje priamo postihnutý orgán a uplatňuje sa bezprostredne po aplikácii podnetu (hyperémia po aplik. tepla), má optimálnu dĺžku pobytu (vymedzená je odstránením/pozitívnym ovplyvnením chorobného prejavu), má "
+              },
+              {
+                "text": "špecifický ",
+                "italic": true
+              },
+              {
+                "text": "charakter v rámci jednotlivých prírodných liečivých zdrojov."
+              }
+            ],
+            [
+              {
+                "text": "Astenotropný účinok ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "je podmienený opakovanými dráždivými podnetmi priaznivo ovplyvňuje adaptačné a regulačné procesy v organizme, má optimálnu dĺžku pobytu (4 týždne), má "
+              },
+              {
+                "text": "nešpecifický",
+                "italic": true
+              },
+              {
+                "text": " charakter."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5123",
+          "kind": "text",
+          "paragraphs": [
+            "Liečivé vody a peloidy sa používajú na liečenie pri"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Liečivé vody a peloidy sa používajú na liečenie pri",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5124",
+          "kind": "text",
+          "items": [
+            "vonkajšej balneoterapii – kúpele, obklady, výplachy, polievanie...",
+            "vnútornej balneoterapii – pitná liečba, inhalácie..."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5126",
+      "title": "Miesta výskytu prírodných liečivých zdrojov na Slovensku",
+      "shortTitle": "Miesta výskytu prírodných liečivých zdrojov na Slovensku",
+      "level": 2,
+      "number": 3,
+      "blocks": [
+        {
+          "id": "p5127",
+          "kind": "text",
+          "paragraphs": [
+            "Kúpeľná starostlivosť v mestách na Slovensku"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Kúpeľná starostlivosť v mestách na Slovensku",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5128",
+          "kind": "text",
+          "items": [
+            "Bardejovské kúpele",
+            "Bojnice – pohyb. sústava",
+            "Brusno – tráviaca sústava",
+            "Číž – pohyb. sústava",
+            "Dudince – srdcovo-cievne ochorenia, pohybová sústava",
+            "Korytnica – tráviaca sústava",
+            "Kováčová",
+            "Lučivná"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5136",
+          "kind": "text",
+          "items": [
+            "Lúčky – gynekologické poruchy a ochorenia",
+            "Nimnica – dýchacie cesty, pohybová sústava",
+            "Nový Smokovec – dýchacie cesty",
+            "Piešťany – pohybová sústava",
+            "Rajecké Teplice – pohybová sústava",
+            "Sklené Teplice – pohybová sústava",
+            "Sliač – srdcovo-cievne ochorenia",
+            "Smrdáky – kožné ochorenia"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5144",
+          "kind": "text",
+          "items": [
+            "Štós",
+            "Štrbské pleso – dýchacie cesty",
+            "Tatranské Matliare",
+            "Trenčianske Teplice – pohybová sústava",
+            "Turčianske Teplice – pohybová sústava, močové cesty",
+            "Vyšné Ružbachy – nervový systém"
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5150",
+      "title": "Aplikačné techniky jednotlivých balneoterapeutických procedúr",
+      "shortTitle": "Aplikačné techniky jednotlivých balneoterapeutických procedúr",
+      "level": 2,
+      "number": 4,
+      "blocks": [
+        {
+          "id": "p5151",
+          "kind": "text",
+          "paragraphs": [
+            "Plynný uhličitý kúpeľ"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Plynný uhličitý kúpeľ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5152",
+          "kind": "text",
+          "items": [
+            "celotelový sa aplikuje v uzavretých vaniach, v ktorých je otvor pre hlavu utesnený, resorpcia CO2 závisí od vlhkosti pokožky,",
+            "čiastkový sa aplikuje v uzavretých polyetylénových vreckách, v sklených valcoch na končatiny alebo v plynnom bazéne (CO2 siaha do výšky 50 – 60cm)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5154",
+          "kind": "text",
+          "paragraphs": [
+            "Pomôcky – vodný kúpeľ s teplotou (indikuje lekár), osušky, uteráky, plachty a deky na relaxačnú fázu.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pomôcky ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "vodný kúpeľ s teplotou (indikuje lekár), osušky, uteráky, plachty a deky na relaxačnú fázu."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5156",
+          "kind": "text",
+          "items": [
+            "pacient sa osprchuje a vymočí (CO2 má vplyv na diurézu),",
+            "opatrne si sadá, aby nezvíril vodu a CO2 predčasne nevyprchal,",
+            "sedí pokojne s hlavou nad okrajom vane, vaňa sa prekryje nepriedušnou plachtou až po krk,",
+            "CO2 sa usadzuje na koži v podobe plynných bubliniek – vzniká masívna vazodilatácia,",
+            "kúpeľ trvá 10 – 20 minút."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5161",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – ICHS a končatín, hypertenzia, angina pectoris, algodystrofický syndróm (pri hojení zlomeniny), všetky kožné defekty spojené so zlou výživou kože (dekubity, trofické vredy na DKK...).",
+            "Kontraindikácie – všeobecné kontraindikácie kúpeľa, sklon ku kolapsom, ťažká hypertenzia, čerstvý akútny IM, vrodené srdcové chyby ťažkého stupňa.",
+            "Sírny kúpeľ sa pripravuje",
+            "1. z prírodnej sírnej vody (Smrdáky, Piešťany, Dudince, Trenčianske Teplice),",
+            "2. umelo: sírna voda ako prísada sulfuridu Solfatanu.",
+            "Vodný kúpeľ – celotelový alebo čiastkový.",
+            "Pomôcky – vodný kúpeľ s teplotou (indikuje lekár = 36 – 40°C, 100 g Solfatanu na jednu vaňu, osušky, uteráky, plachty, deky na relaxačnú fázu.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – ICHS a končatín, hypertenzia, angina pectoris, algodystrofický syndróm (pri hojení zlomeniny), všetky kožné defekty spojené so zlou výživou kože (dekubity, trofické vredy na DKK...)."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " – všeobecné kontraindikácie kúpeľa, sklon ku kolapsom, ťažká hypertenzia, čerstvý akútny IM, vrodené srdcové chyby ťažkého stupňa. "
+              }
+            ],
+            [
+              {
+                "text": "Sírny kúpeľ ",
+                "bold": true
+              },
+              {
+                "text": "sa pripravuje"
+              }
+            ],
+            [
+              {
+                "text": " "
+              },
+              {
+                "text": "1. z prírodnej sírnej vody ",
+                "bold": true
+              },
+              {
+                "text": "(Smrdáky, Piešťany, Dudince, Trenčianske Teplice),"
+              }
+            ],
+            [
+              {
+                "text": " "
+              },
+              {
+                "text": "2. umelo:",
+                "bold": true
+              },
+              {
+                "text": " sírna voda ako prísada sulfuridu Solfatanu."
+              }
+            ],
+            [
+              {
+                "text": "Vodný kúpeľ",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "celotelový",
+                "italic": true
+              },
+              {
+                "text": " alebo "
+              },
+              {
+                "text": "čiastkový.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Pomôcky ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– vodný kúpeľ s teplotou (indikuje lekár = 36 – 40°C, 100 g Solfatanu na jednu vaňu, osušky, uteráky, plachty, deky na relaxačnú fázu."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5169",
+          "kind": "text",
+          "items": [
+            "pacient sa osprchuje a vymočí, kúpeľ trvá 20-30 minút, po skončení kúpeľa = suchý zábal,",
+            "po skončení sa pacient nemá aspoň 2 hodiny sprchovať – resorpcia síry kožou."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5171",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – subakútne a chronické kĺbové zápalové procesy, degeneratívne ochorenia, deformácie chrbtice, ochorenia svalstva, stavy po úrazoch a operáciách na kostiach a kĺboch, chronické zápaly dýchacích ciest.",
+            "Kontraindikácie – všeobecné kontraindikácie celkového a čiastkového kúpeľa.",
+            "Jódový kúpeľ sa pripravuje z prírodnej jódovej vody (kúpele Číž) alebo umelo ako prísadový kúpeľ.",
+            "Pomôcky – vodný kúpeľ s teplotou okolo 37°C, do vane pridáme 15 g jodidu draselného (KJ) a 7,5 g benzénchlóramínu, osušky, uteráky, plachty, deky na relaxačnú fázu.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– subakútne a chronické kĺbové zápalové procesy, degeneratívne ochorenia, deformácie chrbtice, ochorenia svalstva, stavy po úrazoch a operáciách na kostiach a kĺboch, chronické zápaly dýchacích ciest."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie ",
+                "bold": true
+              },
+              {
+                "text": "– všeobecné kontraindikácie celkového a čiastkového kúpeľa."
+              }
+            ],
+            [
+              {
+                "text": "Jódový kúpeľ ",
+                "bold": true
+              },
+              {
+                "text": "sa pripravuje z prírodnej jódovej vody (kúpele Číž) alebo umelo ako prísadový kúpeľ."
+              }
+            ],
+            [
+              {
+                "text": "Pomôcky ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "vodný kúpeľ s teplotou okolo 37°C, do vane pridáme 15 g jodidu draselného (KJ) a 7,5 g benzénchlóramínu, osušky, uteráky, plachty, deky na relaxačnú fázu."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5176",
+          "kind": "text",
+          "items": [
+            "pacient sa osprchuje a vymočí, kúpeľ trvá 20 – 30 minút, po skončení = suchý zábal."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5177",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – hypertenzia I. a II. stupňa, tuberkulóza kostí a kĺbov, artérioskleróza, chronická bronchitída, ochorenia svalstva."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie",
+                "bold": true
+              },
+              {
+                "text": " – hypertenzia I. a II. stupňa, tuberkulóza kostí a kĺbov, artérioskleróza, chronická bronchitída, ochorenia svalstva."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5178",
+      "title": "Indikácie a kontraindikácie jednotlivých balneoterapeutických procedúr",
+      "shortTitle": "Indikácie a kontraindikácie jednotlivých balneoterapeutických procedúr",
+      "level": 2,
+      "number": 5,
+      "blocks": [
+        {
+          "id": "p5179",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – kardiovaskulárne ochorenia, ochorenia dýchacieho systému, obličiek a močových ciest, neurologické ochorenia, ochorenia tráviaceho systému, poruchy výživy a metabolizmu, ochorenia pohybového systému, duševné choroby, kožné choroby a stavy po popáleninách, gynekologické ochorenia, preventívne pobyty.",
+            "Kontraindikácie – prenosné, epidemiologicky závažné ochorenia, bacilonosičstvo, všeobecne ochorenia v akútnom štádiu, epilepsia (konzultácia neurológa), obehová nedostatočnosť, opakované závažné krvácanie rôzneho typu, narkománia a alkoholizmus, nádorový proces, gravidita, stavy po hlbokej trombóze (do 3 mesiacov po odznení ochorenia), stavy po povrchovej tromboflebitíde (do 6 týždňov po odznení ochenia)."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "kardiovaskulárne ochorenia, ochorenia dýchacieho systému, obličiek a močových ciest, neurologické ochorenia, ochorenia tráviaceho systému, poruchy výživy a metabolizmu, ochorenia pohybového systému, duševné choroby, kožné choroby a stavy po popáleninách, gynekologické ochorenia, preventívne pobyty."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie",
+                "bold": true
+              },
+              {
+                "text": " –"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "prenosné, epidemiologicky závažné ochorenia, bacilonosičstvo, všeobecne ochorenia v akútnom štádiu, epilepsia (konzultácia neurológa), obehová nedostatočnosť, opakované závažné krvácanie rôzneho typu, narkománia a alkoholizmus, nádorový proces, gravidita, stavy po hlbokej trombóze (do 3 mesiacov po odznení ochorenia), stavy po povrchovej tromboflebitíde (do 6 týždňov po odznení ochenia)."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5181",
+      "title": "Liečba liečivými vodami",
+      "shortTitle": "Liečba liečivými vodami",
+      "level": 2,
+      "number": 6,
+      "blocks": [
+        {
+          "id": "p5182",
+          "kind": "text",
+          "paragraphs": [
+            "Slovensko je bohaté na minerálne pramene – takmer 1 500 minerálnych prameňov. Pri niektorých vznikli kúpele, voda z iných sa plní do fliaš.",
+            "Liečivé vody – všetky vody, ktoré sa vyskytujú v prírode a majú vedecky dokázaný liečivý účinok, podmienený chemickým zložením a fyzikálnymi vlastnosťami.",
+            "Minerálny vody – prírodné – vyskytujú sa v prírode a pri prameni obsahujú minimálne 1 000 mg pevných látok v jednom litri vody. Odlišujú sa"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Slovensko je bohaté na minerálne pramene – takmer "
+              },
+              {
+                "text": "1 500 minerálnych prameňov",
+                "italic": true
+              },
+              {
+                "text": "."
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "Pri niektorých vznikli kúpele, voda z iných sa plní do fliaš."
+              }
+            ],
+            [
+              {
+                "text": "Liečivé vody ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "všetky vody, ktoré sa vyskytujú v prírode a majú vedecky dokázaný liečivý účinok, podmienený chemickým zložením a fyzikálnymi vlastnosťami."
+              }
+            ],
+            [
+              {
+                "text": "Minerálny vody ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "prírodné – vyskytujú sa v prírode a pri prameni obsahujú minimálne 1 000 mg pevných látok v jednom litri vody. Odlišujú sa"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5185",
+          "kind": "text",
+          "items": [
+            "prirodzenou teplotou,",
+            "celkovou mineralizáciou,",
+            "prevládajúcimi iónovými zložkami,",
+            "osmotickým tlakom,",
+            "obsahom rozpustených plynov,",
+            "aktuálnou reakciou – hodnotou pH."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5191",
+          "kind": "text",
+          "paragraphs": [
+            "Účinky liečivých vôd spočívajú v pôsobení"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "liečivých vôd"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "spočívajú v pôsobení"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5192",
+          "kind": "text",
+          "items": [
+            "tepelných,",
+            "tlakových,",
+            "chemických podnetov, ktoré sa navzájom ovplyvňujú (zvyšujú),",
+            "dôležitý je analgetický efekt, ktorý je významným účinkom liečivých vôd."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5196",
+          "kind": "text",
+          "paragraphs": [
+            "Rozdelenie liečivých vôd",
+            "Podľa prirodzenej teploty pri prameni = voda"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rozdelenie liečivých vôd",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Podľa prirodzenej teploty pri prameni = voda",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5198",
+          "kind": "text",
+          "items": [
+            "termálna = nad 20°C,",
+            "studená = do 20°C,",
+            "vlažná = 20 – 35°C,",
+            "teplá = 35 – 42°C,",
+            "horúca = nad 42°C."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5203",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa celkovej mineralizácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa celkovej mineralizácie ",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5204",
+          "kind": "text",
+          "items": [
+            "jednoduché – celkový obsah rozpustených pevných látok v 1 litri vody je 1 000 mg,",
+            "slabo mineralizované – 1 000 mg – 4 000 mg,",
+            "stredne mineralizované – 4 000 – 15 000 mg,",
+            "silne mineralizované – viac ako 15 000 mg."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1)"
+            },
+            {
+              "level": 0,
+              "label": "2)"
+            },
+            {
+              "level": 0,
+              "label": "3)"
+            },
+            {
+              "level": 0,
+              "label": "4)"
+            }
+          ]
+        },
+        {
+          "id": "p5208",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa prevládajúcich iónových zložiek",
+            "1. Pri zaraďovaní do tried je rozhodujúcim kritériom obsah prevládajúceho aniónu – chloridové, síranové, uhličitanové, hydrogénuličitanové.",
+            "2. Pri zaraďovaní do skupín je rozhodujúci obsah prevládajúceho katiónu – sodné, horečnaté, vápenaté, draslíkové, železité,"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa prevládajúcich iónových zložiek",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "1. Pri zaraďovaní do tried je rozhodujúcim kritériom obsah prevládajúceho aniónu ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "chloridové, síranové, uhličitanové, hydrogénuličitanové."
+              }
+            ],
+            [
+              {
+                "text": "2. Pri zaraďovaní do skupín je rozhodujúci obsah prevládajúceho katiónu ",
+                "bold": true
+              },
+              {
+                "text": "– sodné, horečnaté, vápenaté, draslíkové, železité,"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5211",
+          "kind": "text",
+          "items": [
+            "obsah aniónov a katiónov sa vyjadruje v milimóloch (mmol),",
+            "označenie vôd sa uvádzajú v poradí od najvyššieho obsahu najprv anióny, potok katióny (síranovo-horečnatá voda, síranovo chloridová voda, hydrogénuhličitanová voda, vápenato-horečnatá voda)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5213",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa osmotického tlaku rozlišujeme vody (vyjadruje sa miliosmoloch na 1liter – mOsm/1 l/)"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa osmotického tlaku rozlišujeme vody ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "(vyjadruje sa miliosmoloch na 1liter – mOsm/1 l/)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5214",
+          "kind": "text",
+          "items": [
+            "Hypotonické – osmotický tlak do 280 mOsm/l,",
+            "Izotonické – 280 – 350 mOsm/l,",
+            "Hypertonické – nad 350 mOsm/l."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            },
+            {
+              "level": 0,
+              "label": "c)"
+            }
+          ]
+        },
+        {
+          "id": "p5217",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa obsahu rozpustených plynov rozlišujeme vody",
+            "1. Uhličité (kyselky) – jeden liter vody obsahuje najmenej 1 000 mg rozpusteného oxidu uhličitého (CO2),",
+            "2. Sírne – jeden liter vody obsahuje najmenej jeden mg sírovodíka (sulfánu H2S).",
+            "Podľa farmakodynamických súčastí rozdeľujeme vody"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa obsahu rozpustených plynov rozlišujeme vody",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "1. Uhličité",
+                "italic": true
+              },
+              {
+                "text": " (kyselky) – jeden liter vody obsahuje najmenej 1 000 mg rozpusteného oxidu uhličitého (CO"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": "),"
+              }
+            ],
+            [
+              {
+                "text": "2. Sírne",
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "jeden liter vody obsahuje najmenej jeden mg sírovodíka (sulfánu H"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": "S)."
+              }
+            ],
+            [
+              {
+                "text": "Podľa farmakodynamických súčastí rozdeľujeme vody",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5221",
+          "kind": "text",
+          "items": [
+            "Sírne – obsahujú najmenej jeden mg titrovateľnej síry v jednom litri vody – H2S, SH-, S2O32- atď.,",
+            "Jódové – obsahujú najmenej 5 mg jodidového katiónu v jednom litri vody – J,",
+            "Železité – obsahujú najmenej 10 mg železnatého iónu v jednom litri vody – Fe2+,",
+            "Vody so zvýšeným obsahom iónov (fluóru, medi, zinku, lítia...)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5225",
+          "kind": "text",
+          "paragraphs": [
+            "Podľa aktuálnej reakcie – hodoty pH"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Podľa aktuálnej reakcie – hodoty pH",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5226",
+          "kind": "text",
+          "items": [
+            "kyslé vody (pH pod 7,4),",
+            "zásadité vody (pH nad 7,4)."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1)"
+            },
+            {
+              "level": 0,
+              "label": "2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5228",
+      "title": "Peloidy",
+      "shortTitle": "Peloidy",
+      "level": 2,
+      "number": 7,
+      "blocks": [
+        {
+          "id": "p5229",
+          "kind": "text",
+          "paragraphs": [
+            "Peloidy = kašoviny sú látky, ktoré vznikli v prírode geologickými procesmi. V balneoterapii sa aplikujú v zmesi s vodou = uplatňuje sa termofyzikálny efekt. Pri každom peloide sa okrem chemického zloženia hodnotí"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Peloidy = kašoviny ",
+                "bold": true
+              },
+              {
+                "text": "sú látky, ktoré vznikli v prírode geologickými procesmi. V balneoterapii sa aplikujú v zmesi s vodou = uplatňuje sa termofyzikálny efekt. Pri každom peloide sa okrem chemického zloženia hodnotí"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5230",
+          "kind": "text",
+          "items": [
+            "schopnosť viazať vodu (vodná kapacita),",
+            "schopnosť udržiavať teplo (tepelná kapacita),",
+            "schladzovacia veličina."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5233",
+          "kind": "text",
+          "paragraphs": [
+            "Rozdelenie",
+            "1 Pravé peloidy sa v prírode sa nachádzajú v drobnozrnitej štruktúre, bez väčších úprav sa môžu používať na liečbu (napr.: rašelina, slatina, bahná...).",
+            "2. Nepravé peloidy – pred aplikáciou je potrebné ich upraviť – pomlieť, rozdrviť (napr.: sadrovec, tuf, fenolit...).",
+            "Účinky liečivých peloidov"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rozdelenie",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "1 Pravé peloidy ",
+                "bold": true
+              },
+              {
+                "text": "sa v prírode sa nachádzajú v drobnozrnitej štruktúre, bez väčších úprav sa môžu používať na liečbu (napr.: rašelina, slatina, bahná...)."
+              }
+            ],
+            [
+              {
+                "text": "2. Nepravé peloidy ",
+                "bold": true
+              },
+              {
+                "text": "– pred aplikáciou je potrebné ich upraviť – pomlieť, rozdrviť (napr.: sadrovec, tuf, fenolit...)."
+              }
+            ],
+            [
+              {
+                "text": "Účinky ",
+                "bold": true
+              },
+              {
+                "text": "liečivých peloidov"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5237",
+          "kind": "text",
+          "items": [
+            "nešpecifické (principiálne sa nelíšia od charakteristických účinkov termoT procedúr),",
+            "špecifické (závisia aj od chemického zloženia aplik. peloidu a množstva resorbovaných častí kožou)."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "a)"
+            },
+            {
+              "level": 0,
+              "label": "b)"
+            }
+          ]
+        },
+        {
+          "id": "p5239",
+          "kind": "text",
+          "paragraphs": [
+            "Rašelina – patrí medzi pravé peloidy, obsahuje viac ako 90 % organických látok, jej pH (3 – 4,5) je nižšie ako pH kože (lokálna hyperémia), pre nízke pH má aj bakteriostatické účinky, má aj protizápalový účinok.",
+            "Slatiny patria medzi pravé peloidy, obsahujú 50 – 95 % organických látok, pH 6 – 6,5, majú výborné termofyzikálne vlastnosti."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Rašelina ",
+                "bold": true
+              },
+              {
+                "text": "– patrí medzi "
+              },
+              {
+                "text": "pravé peloidy, ",
+                "bold": true
+              },
+              {
+                "text": "obsahuje viac ako "
+              },
+              {
+                "text": "90 % organických látok, ",
+                "bold": true
+              },
+              {
+                "text": "jej "
+              },
+              {
+                "text": "pH (3 – 4,5)",
+                "bold": true
+              },
+              {
+                "text": " je nižšie ako pH kože (lokálna hyperémia), pre nízke pH má aj "
+              },
+              {
+                "text": "bakteriostatické",
+                "bold": true
+              },
+              {
+                "text": " účinky, má aj "
+              },
+              {
+                "text": "protizápalový",
+                "bold": true
+              },
+              {
+                "text": " účinok."
+              }
+            ],
+            [
+              {
+                "text": "Slatiny ",
+                "bold": true
+              },
+              {
+                "text": "patria medzi "
+              },
+              {
+                "text": "pravé peloidy, ",
+                "bold": true
+              },
+              {
+                "text": "obsahujú "
+              },
+              {
+                "text": "50 – 95 % organických látok, pH 6 – 6,5, ",
+                "bold": true
+              },
+              {
+                "text": "majú výborné "
+              },
+              {
+                "text": "termofyzikálne",
+                "bold": true
+              },
+              {
+                "text": " vlastnosti."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5240-pozn8",
+          "kind": "text",
+          "paragraphs": [
+            "(Poznámka 8 v zdroji: Slatinisko: močaristá plocha vzniknutá zarastením vodnej plochy v nízkych polohách)"
+          ]
+        },
+        {
+          "id": "p5241",
+          "kind": "text",
+          "paragraphs": [
+            "Bahná majú termofyzikálny účinok, podľa miesta výskytu sú riečne, jazerné, morské (liečivý účinok + chemické zloženie), limanové, krenogénne.",
+            "Nepravé peloidy – obohacujú sa o minerály, extrakty rastlín, oleje, účinky: termofyzikálne a farmakobiologické.",
+            "Metodika balneoterapie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Bahná ",
+                "bold": true
+              },
+              {
+                "text": "majú "
+              },
+              {
+                "text": "termofyzikálny",
+                "bold": true
+              },
+              {
+                "text": " účinok, podľa "
+              },
+              {
+                "text": "miesta výskytu ",
+                "bold": true
+              },
+              {
+                "text": "sú "
+              },
+              {
+                "text": "riečne, jazerné, morské",
+                "italic": true
+              },
+              {
+                "text": " (liečivý účinok + chemické zloženie), "
+              },
+              {
+                "text": "limanové, krenogénne.",
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Nepravé peloidy ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "obohacujú sa o minerály, extrakty rastlín, oleje, účinky: "
+              },
+              {
+                "text": "termofyzikálne",
+                "bold": true
+              },
+              {
+                "text": " a "
+              },
+              {
+                "text": "farmakobiologické.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Metodika balneoterapie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5244",
+          "kind": "text",
+          "items": [
+            "lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu, dĺžku procedúr,",
+            "masér je zodpovedný za vykonanie procedúr, počas procedúry musí byť s pacientom v nepretržitom kontakte, informácie zaznamenáva do RHB dokumentácie,",
+            "pred aplikáciou masér posúdi stav kože pacienta,",
+            "poškodenie celistvosti kožného krytu v mieste aplikácie je všeobecnou kontraindikáciou,",
+            "sleduje lokálne a celkové účinky procedúr, o nežiaducich reakciách informuje lekára,",
+            "dodržiava hygienické predpisy, technické normy, zásady BOZP."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5250",
+          "kind": "text",
+          "paragraphs": [
+            "Vonkajšia balneoterapia – používajú sa"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vonkajšia balneoterapia ",
+                "bold": true
+              },
+              {
+                "text": "– používajú sa"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5251",
+          "kind": "text",
+          "items": [
+            "uhličité, jódové, sírne a síranové vody,",
+            "prírodné/umelo mineralizované peloidy."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5253",
+          "kind": "text",
+          "paragraphs": [
+            "Aplikačná technika – uhličitý kúpeľ",
+            "Oxid uhličitý CO2 = má špecifické a priame účinky na kapiláry a receptory",
+            "Aplikácia – vodný kúpeľ – celotelový / čiastkový a plynný kúpeľ – celotelový / čiastkový.",
+            "Optimálny liečebný účinok závisí od"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aplikačná technika – uhličitý kúpeľ",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Oxid uhličitý CO",
+                "bold": true
+              },
+              {
+                "text": "2 ",
+                "bold": true,
+                "script": "subscript"
+              },
+              {
+                "text": "= má špecifické a priame účinky na kapiláry a receptory"
+              }
+            ],
+            [
+              {
+                "text": "Aplikácia ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "vodný kúpeľ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – celotelový / čiastkový a "
+              },
+              {
+                "text": "plynný kúpeľ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " – celotelový / čiastkový."
+              }
+            ],
+            [
+              {
+                "text": "Optimálny liečebný účinok závisí od",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5257",
+          "kind": "text",
+          "items": [
+            "koncentrácie CO2 (prahová dávka = 400 mg CO2/l, až do 1 400, vyššia nemá terapeutické opodstatnenie),",
+            "aplikačnej teploty = 33 – 35°C (nad 37°C CO2 vyprcháva),",
+            "veľkosti aplikačnej plochy,",
+            "trvania aplikácie ( minimálne 20 minút, optimálne 30),",
+            "celkového počtu aplikácii a ich frekvencie."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5262",
+          "kind": "text",
+          "paragraphs": [
+            "Vodný uhličitý kúpeľ – prírodné uhličité vody (Brusno, Sliač, Vyšné Ružbachy, Bardejovské Kúpele) a umelo pripravené – miešanie studenej H20 v saturátore s CO2 = zmieša sa s teplou H20."
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Vodný uhličitý kúpeľ ",
+                "bold": true
+              },
+              {
+                "text": "– "
+              },
+              {
+                "text": "prírodné uhličité vody",
+                "italic": true
+              },
+              {
+                "text": " (Brusno, Sliač, Vyšné Ružbachy, Bardejovské Kúpele) a "
+              },
+              {
+                "text": "umelo pripravené",
+                "italic": true
+              },
+              {
+                "text": " – miešanie studenej H"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": "0 v saturátore s CO"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": " = zmieša sa s teplou H"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": "0."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5263",
+      "title": "Oxygenoterapia",
+      "shortTitle": "Oxygenoterapia",
+      "level": 2,
+      "number": 8,
+      "blocks": [
+        {
+          "id": "p5264",
+          "kind": "text",
+          "paragraphs": [
+            "Oxygenoterapia (podľa Ardenna)"
+          ]
+        },
+        {
+          "id": "p5265",
+          "kind": "text",
+          "items": [
+            "regeneračná kyslíková liečba,",
+            "celková dĺžka: 36 hodín,",
+            "zvyčajne sa aplikuje v 2 – hodinových sedeniach 18 dní,",
+            "pacient vdychuje vzduch maskou/sondou,",
+            "vzduch obsahuje 45 % kyslíka."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5270",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie – rekonvalescencia (podpora regenerácie), ochorenia CNS (poruchy prekrvenia mozgu, akútne prejavy ischémie), ochorenia KVS (ICHS, prevencia IM, predoperačná liečba).",
+            "Kontraindikácie – akútne infekcie, tuberkulóza, dekompenzovaná ICHS, autoimunitné ochorenia, munosupresívna liečba.",
+            "POSTUP"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "– rekonvalescencia (podpora regenerácie), ochorenia CNS (poruchy prekrvenia mozgu, akútne prejavy ischémie), ochorenia KVS (ICHS, prevencia IM, predoperačná liečba)."
+              }
+            ],
+            [
+              {
+                "text": "Kontraindikácie ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "akútne infekcie, tuberkulóza, dekompenzovaná ICHS, autoimunitné ochorenia, munosupresívna liečba."
+              }
+            ],
+            [
+              {
+                "text": "POSTUP",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5273",
+          "kind": "text",
+          "items": [
+            "krok: 30 minút pred začiatkom sedenia sa podá prípravok Oxygenabudd,",
+            "krok: inhalácia kyslíka dve hodiny s objemom 4 l/minútu (počas procedúry sa odporúča duševná práca každých 20 minút dvoj minútové telesné cvičenie),",
+            "krok: medzi jednotlivými sedeniami sa odporúča pohybová aktivita."
+          ],
+          "ordered": true,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "1."
+            },
+            {
+              "level": 0,
+              "label": "2."
+            },
+            {
+              "level": 0,
+              "label": "3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5276",
+      "title": "Pitná liečba",
+      "shortTitle": "Pitná liečba",
+      "level": 2,
+      "number": 9,
+      "blocks": [
+        {
+          "id": "p5277",
+          "kind": "text",
+          "paragraphs": [
+            "Pitná liečba spočíva v pravidelnom pití liečivej vody niekoľko týždňov. Patrí medzi nešpecifické podnetové procedúry. Používajú sa všetky typy vôd v"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pitná liečba spočíva v pravidelnom "
+              },
+              {
+                "text": "pití liečivej vody ",
+                "bold": true
+              },
+              {
+                "text": "niekoľko týždňov. Patrí medzi nešpecifické podnetové procedúry. Používajú sa všetky typy vôd v"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5278",
+          "kind": "text",
+          "items": [
+            "malých dávkach (10 ml/kg/24 h),",
+            "stredných dávkach (15 ml/kg/24 h),",
+            "veľkých dávkach (20 ml/kg/24 h),",
+            "veľkých dávkach (25 ml/kg/24 h) – výnimočne."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 4,
+              "label": "•"
+            },
+            {
+              "level": 4,
+              "label": "•"
+            },
+            {
+              "level": 4,
+              "label": "•"
+            },
+            {
+              "level": 4,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5282",
+          "kind": "text",
+          "paragraphs": [
+            "Množstvo 100 ml u človeka s hmotnosťou 70 kg = dávka s farmakodynamickým efektom.",
+            "Dávkovanie a dĺžku terapie určuje lekár"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Množstvo 100 ml u človeka s hmotnosťou 70 kg = dávka s farmakodynamickým efektom.",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Dávkovanie a dĺžku terapie ",
+                "bold": true
+              },
+              {
+                "text": "určuje lekár"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5284",
+          "kind": "text",
+          "items": [
+            "celodenná dávka je rozdelená do niekoľkých porcií,",
+            "takmer všetky minerálne vody sa pijú nalačno (okrem železitých vôd),",
+            "jedna dávka sa pije malými dúškami 3 – 5 až 8 minút,",
+            "medzi jednotlivými pohármi treba dodržať prestávku 10 – 15 minút s pohybom = podpora transportu minerálnych látok,",
+            "pri ochoreniach tráviaceho systému trvá min. 21 dní."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5289",
+          "kind": "text",
+          "paragraphs": [
+            "Indikácie závisia od farmakodynamických súčasti prírodnej liečivej vody.",
+            "Pitná liečba s CO2 – spomalená peristaltika, nechuť do jedenia, pri urologických ochoreniach na podporu diurézy...",
+            "Minerálne vody vo voľnom predaji",
+            "KORYTNICA"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Indikácie ",
+                "bold": true
+              },
+              {
+                "text": "závisia od farmakodynamických súčasti prírodnej liečivej vody."
+              }
+            ],
+            [
+              {
+                "text": "Pitná liečba s CO"
+              },
+              {
+                "text": "2",
+                "script": "subscript"
+              },
+              {
+                "text": " – spomalená peristaltika, nechuť do jedenia, pri urologických ochoreniach na podporu diurézy..."
+              }
+            ],
+            [
+              {
+                "text": "Minerálne vody vo voľnom predaji",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "KORYTNICA",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5293",
+          "kind": "text",
+          "items": [
+            "ochorenia tráviaceho systému a pečene,",
+            "Diabetes mellitus, ochorenia KVS,",
+            "ochorenia kostí (nedostatok vápnika),",
+            "poruchy látkovej výmeny, obezita spojená s poruchami metabolizmu."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5297",
+          "kind": "text",
+          "paragraphs": [
+            "MITICKÁ"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "MITICKÁ",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5298",
+          "kind": "text",
+          "items": [
+            "poruchy tráviaceho systému,",
+            "zápalové ochorenia močových ciest,",
+            "doplnenie dennej potreby Ca a Mg."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5301",
+          "kind": "text",
+          "paragraphs": [
+            "BUDIŠ – obsahuje zvýšené množstvo sodíka"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "BUDIŠ ",
+                "bold": true
+              },
+              {
+                "text": "– obsahuje zvýšené množstvo sodíka"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5302",
+          "kind": "text",
+          "items": [
+            "žalúdočné ochorenia, tvorba kameňov,",
+            "katary horných dýchacích ciest,",
+            "Diabetes mellitus."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5305",
+          "kind": "text",
+          "paragraphs": [
+            "FATRA – má vysoký obsah alkalických zložiek"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "FATRA ",
+                "bold": true
+              },
+              {
+                "text": "– má vysoký obsah alkalických zložiek"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5306",
+          "kind": "text",
+          "items": [
+            "trávenie, tráviace poruchy, zvýšeny obsahu žalúdočnej kyseliny, žlčníkových kameňoch,",
+            "Diabetes mellitus."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5308",
+          "kind": "text",
+          "paragraphs": [
+            "BALDOVSKÁ – pomáha uvoľňovať škodlivé látky z tela.",
+            "CIGEĽKA"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "BALDOVSKÁ ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "pomáha uvoľňovať škodlivé látky z tela."
+              }
+            ],
+            [
+              {
+                "text": "CIGEĽKA",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5310",
+          "kind": "text",
+          "items": [
+            "ťažkosti tráviaceho systému s prebytkom kyselín, ochorenia látkovej výmeny",
+            "ochorenia lymfatického systému, ochorenia dýchacích ciest."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5312",
+      "title": "Inhalácie",
+      "shortTitle": "Inhalácie",
+      "level": 2,
+      "number": 10,
+      "blocks": [
+        {
+          "id": "p5313",
+          "kind": "text",
+          "paragraphs": [
+            "Inhalácia je zámerné aktívne vdychovanie plynov, pár, hmlovín pod umelo zmeneným tlakom / pri nezmenenom tlaku. Cieľom je liečiť ochorenia dýchacieho systému (+ prevencia).",
+            "Inhalátory"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Inhalácia ",
+                "bold": true
+              },
+              {
+                "text": "je zámerné aktívne vdychovanie plynov, pár, hmlovín pod umelo zmeneným tlakom / pri nezmenenom tlaku. "
+              },
+              {
+                "text": "Cieľom ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "je liečiť ochorenia dýchacieho systému (+ prevencia)."
+              }
+            ],
+            [
+              {
+                "text": "Inhalátory",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5315",
+          "kind": "text",
+          "items": [
+            "dýzový,",
+            "ultrazvukový,",
+            "odstredivý,",
+            "tlakový,",
+            "príručný dávkovací."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5320",
+          "kind": "text",
+          "paragraphs": [
+            "Inhalácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Inhalácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5321",
+          "kind": "text",
+          "items": [
+            "aerodisperzoidné,",
+            "pneumatické,",
+            "elektroinhalácie (inhalačná látka obsahuje viac elektricky nabitých častíc = veľký elektrický náboj, vzduch obohatený o ióny)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5324",
+          "kind": "text",
+          "paragraphs": [
+            "Aerodisperzoidná inhalácia – vdychovanie častíc kvapalných/tuhých látok rozptýlených vo vzduchu alebo inom dýchateľnom plynnom prostredí. Podľa veľkosti kvapôčiek rozlišujeme aerosóly a spreje.",
+            "Aerosóly – rozmer častíc nepresahuje 10 µm (1 milióntina metra), ľahko prenikajú do dolných dýchacích ciest a usádzajú sa v nich: (priedušky, priedušničky, pľúcne mechúriky).",
+            "Spreje – rozmer častíc presahuje 10 µm, usadzujú sa prevažne v horných dýchacích cestách (ústa, nosohltan, hrtan, priedušnica, priedušky).",
+            "Na inhaláciu sa používajú látky s farmakodynamickým účinkom",
+            "Minerálne vody"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Aerodisperzoidná inhalácia ",
+                "bold": true
+              },
+              {
+                "text": "– vdychovanie častíc kvapalných/tuhých látok rozptýlených vo vzduchu alebo inom dýchateľnom plynnom prostredí. Podľa "
+              },
+              {
+                "text": "veľkosti kvapôčiek",
+                "bold": true
+              },
+              {
+                "text": " rozlišujeme "
+              },
+              {
+                "text": "aerosóly",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "a "
+              },
+              {
+                "text": "spreje.",
+                "bold": true,
+                "italic": true
+              }
+            ],
+            [
+              {
+                "text": "Aerosóly ",
+                "bold": true
+              },
+              {
+                "text": "–"
+              },
+              {
+                "text": " rozmer",
+                "bold": true
+              },
+              {
+                "text": " častíc nepresahuje 10 µm (1 milióntina metra), ľahko prenikajú do "
+              },
+              {
+                "text": "dolných dýchacích ciest ",
+                "bold": true
+              },
+              {
+                "text": "a usádzajú sa v nich: (priedušky, priedušničky, pľúcne mechúriky)."
+              }
+            ],
+            [
+              {
+                "text": "Spreje",
+                "bold": true
+              },
+              {
+                "text": " – "
+              },
+              {
+                "text": "rozmer",
+                "bold": true
+              },
+              {
+                "text": " častíc presahuje 10 µm, usadzujú sa prevažne v horných dýchacích cestách (ústa, nosohltan, hrtan, priedušnica, priedušky)."
+              }
+            ],
+            [
+              {
+                "text": "Na inhaláciu sa používajú látky s farmakodynamickým účinkom",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Minerálne vody",
+                "bold": true,
+                "italic": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5329",
+          "kind": "text",
+          "items": [
+            "alkalické,",
+            "soľné-chloridosodné,",
+            "alkalicko-salinické,",
+            "alkalicko-zemité."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5333",
+          "kind": "text",
+          "paragraphs": [
+            "Expektorancia a mukolytiká – látky, ktoré znižujú povrchové napätie tekutín a zrieďujú sekrét sliznice dých. ciest.",
+            "Bronchodilatanciá – antiastmatické prípravky vyrábané v tlakových nádobách.",
+            "Dĺžka inhalácie"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Expektorancia a mukolytiká ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– látky, ktoré znižujú povrchové napätie tekutín a zrieďujú sekrét sliznice dých. ciest."
+              }
+            ],
+            [
+              {
+                "text": "Bronchodilatanciá ",
+                "bold": true,
+                "italic": true
+              },
+              {
+                "text": "– antiastmatické prípravky vyrábané v tlakových nádobách."
+              }
+            ],
+            [
+              {
+                "text": "Dĺžka inhalácie",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5336",
+          "kind": "text",
+          "items": [
+            "vysokoúčinné látky, ktoré pôsobia proti spazmom priedušiek, sa inhalujú z príručného dávkovacieho inhalátora iba 1 – 2 vdychmi,",
+            "prístrojová inh. týchto látok trvá 0,5 – 2 minúty / 3 krát po 30 sekúnd s troj minitovými prestávkami",
+            "bežná individuálna prístrojová inh. zvyčajne nepresahuje 10 – 15 minút,",
+            "skupinová priestorová inh. trvá 30 minút až 3 hodiny (inhalácia v stane)."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 0,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5340",
+          "kind": "text",
+          "paragraphs": [
+            "Frekvencia inhalácií"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Frekvencia inhalácií",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5341",
+          "kind": "text",
+          "items": [
+            "prístrojová = 1 – 6 krát denne,",
+            "priestorová = 1 krát denne."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 1,
+              "label": "•"
+            },
+            {
+              "level": 1,
+              "label": "•"
+            }
+          ]
+        },
+        {
+          "id": "p5343",
+          "kind": "text",
+          "paragraphs": [
+            "Pneumatická inhalácia (plynová) – vdychovanie vzduchu/inej dýchateľnej zmesi pod zmeneným tlakom – pri zvýšenom/zníženom barometrickom tlaku vzduchu/pri zvýšenom parciálnom tlaku jedného plynu v plynovej sústave.",
+            "Pneumatické inhalačné techniky"
+          ],
+          "paragraphRuns": [
+            [
+              {
+                "text": "Pneumatická inhalácia (plynová) ",
+                "bold": true
+              },
+              {
+                "text": "– vdychovanie vzduchu/inej dýchateľnej zmesi pod zmeneným tlakom"
+              },
+              {
+                "text": " ",
+                "bold": true
+              },
+              {
+                "text": "– pri zvýšenom/zníženom barometrickom tlaku vzduchu/pri zvýšenom parciálnom tlaku jedného plynu v plynovej sústave."
+              }
+            ],
+            [
+              {
+                "text": "Pneumatické inhalačné techniky",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "id": "p5345",
+          "kind": "text",
+          "items": [
+            "oxygeno,",
+            "pneumatické komory,",
+            "dýchacie prístroje."
+          ],
+          "ordered": false,
+          "listMeta": [
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            },
+            {
+              "level": 2,
+              "label": "•"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

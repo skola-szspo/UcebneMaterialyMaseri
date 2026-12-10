@@ -1,0 +1,1034 @@
+{
+  "p2989": [
+    {
+      "id": "1",
+      "question": "Ktoré tkanivá sa v učive zaraďujú medzi mäkké tkanivá pohybového aparátu?",
+      "answer": "Koža, podkožie, fascie, svaly a periost."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa môže prejaviť hyperalgetická kožná zóna (HAZ)?",
+      "answer": "Zvýšenou citlivosťou a bolestivosťou pri dotyku, zvýšeným trením, potivosťou a začervenaním. Pacient môže udávať pálenie alebo štipľavú bolesť."
+    },
+    {
+      "id": "3",
+      "question": "Čím sa líši spúšťový bod od bolestivého úponového bodu?",
+      "answer": "Palpácia spúšťového bodu môže vyvolať miestnu aj vyžarujúcu bolesť a svalový zášklb. Tender point je bolestivý bod pri začiatku alebo úpone šľachy."
+    }
+  ],
+  "p3002": [
+    {
+      "id": "1",
+      "question": "Čo je aspekcia a čo je palpácia?",
+      "answer": "Aspekcia je vyšetrenie pohľadom. Palpácia je vyšetrenie pohmatom."
+    },
+    {
+      "id": "2",
+      "question": "Aké podmienky sa uvádzajú pri posudzovaní farby kože aspekciou?",
+      "answer": "Vhodná poloha pre pacienta aj maséra a dostatočné osvetlenie, ktoré neskresľuje farby."
+    },
+    {
+      "id": "3",
+      "question": "Aký odpor kladú pri palpácii kontraktilné a nekontraktilné štruktúry?",
+      "answer": "Pri kontraktilných štruktúrach je odpor pružný a elastický. Pri nekontraktilných štruktúrach, napríklad kostiach a meniskoch, je tuhý."
+    }
+  ],
+  "p3012": [
+    {
+      "id": "1",
+      "question": "Aký rozdiel v pretiahnuteľnosti kože sa uvádza v mieste HAZ?",
+      "answer": "Koža v mieste HAZ je menej pretiahnuteľná a kladie vyšší odpor pri pretiahnutí."
+    },
+    {
+      "id": "2",
+      "question": "Čo sa pri vyšetrení hlbokých fascií posudzuje predovšetkým?",
+      "answer": "Vzájomná posunlivosť jednotlivých vrstiev tkanív."
+    },
+    {
+      "id": "3",
+      "question": "Podľa čoho učivo rozlišuje štyri štádiá jazvy?",
+      "answer": "Podľa prítomnosti stehov, zápalových prejavov a opuchu, zrastenia a veku jazvy. Štvrté štádium opisuje jazvu starú rok alebo viac."
+    }
+  ],
+  "p3062": [
+    {
+      "id": "1",
+      "question": "Ako sa odlišuje fyziologická bariéra od patologickej?",
+      "answer": "Fyziologickú bariéru možno dopružiť a jej odpor je elastický a postupný. Patologická bariéra nepruží a odpor je náhly a ostrý."
+    },
+    {
+      "id": "2",
+      "question": "Čo označuje fenomén topenia (release fenomén)?",
+      "answer": "Postupné uvoľnenie až praktický rozpad bariéry pri predpätí a vyčkaní na jej uvoľnenie."
+    }
+  ],
+  "p3073": [
+    {
+      "id": "1",
+      "question": "Ktoré príklady indikácií ošetrenia mäkkých štruktúr sú v texte?",
+      "answer": "Svalové a úponové bolesti, príprava pred ďalšími úkonmi, starostlivosť o preťažené svaly alebo športové zranenia a zníženie napätia svalov a tkanív."
+    },
+    {
+      "id": "2",
+      "question": "Ako učivo zaraďuje horúčku, akútne poškodenie kože a krvácavé ochorenia?",
+      "answer": "Horúčkové stavy, narušená celistvosť kože a krvácavé ochorenia sú uvedené medzi kontraindikáciami."
+    }
+  ],
+  "p3089": [
+    {
+      "id": "1",
+      "question": "Kto je autorom segmentovej techniky reflexnej masáže a čo tvorí základ väčšiny hmatov?",
+      "answer": "Gläser a Dalicho. Základom väčšiny hmatov sú špirálky."
+    },
+    {
+      "id": "2",
+      "question": "Aké poradie má prepracovanie reflexných zmien z hľadiska hĺbky?",
+      "answer": "Najprv sa uvoľňujú povrchové zmeny, potom hlbšie uložené."
+    },
+    {
+      "id": "3",
+      "question": "Ktorým smerom postupuje zostava pozdĺž chrbtice a na končatinách?",
+      "answer": "Pozdĺž chrbtice od lumbosakrálnych segmentov kraniálne. Na končatinách smerujú hmaty k srdcu, najprv v proximálnej a potom v distálnej časti."
+    }
+  ],
+  "p3099": [
+    {
+      "id": "1",
+      "question": "S ktorým základným hmatom sa spája dvojpalcový variant?",
+      "answer": "S prísuvnou špirálou."
+    },
+    {
+      "id": "2",
+      "question": "Pri ktorom hmate vzniká kožná riasa v tvare kríža?",
+      "answer": "Pri medzitŕňovom hmate."
+    },
+    {
+      "id": "3",
+      "question": "Čím je charakteristický pohyb oboch rúk pri pílovom hmate?",
+      "answer": "Ruky vytvoria svalovú riasu a pohybujú sa protismerne, podobne ako pri pílení."
+    }
+  ],
+  "p3149": [
+    {
+      "id": "1",
+      "question": "Aká je východisková poloha pacienta pri dorzálnej zostave?",
+      "answer": "Ľah na bruchu s hornými končatinami pozdĺž tela a s nohami prevísajúcimi cez okraj masážneho stola."
+    },
+    {
+      "id": "2",
+      "question": "Ako za sebou nasledujú prvé tri hmaty dorzálnej zostavy?",
+      "answer": "Prísuvná špirála (alebo dvojpalcový variant), medzitŕňový hmat a pílový hmat."
+    }
+  ],
+  "p3216": [
+    {
+      "id": "1",
+      "question": "Ktoré hmaty tvoria záver zostavy pre šiju a hlavu?",
+      "answer": "Masáž čela s vytieraním cez oči, masáž lebečnej klenby a vytieranie od nadočnice po ramená."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré hmaty na svaloch šije a ramenného pletenca predchádzajú masáži čela?",
+      "answer": "Masáž okrajov lopatky a zadnej plochy trapézového svalu, masáž infraspinatu a supraspinatu, trapézový hmat a masáž šijového svalstva. Nasleduje ešte masáž linea nuchae terminalis."
+    }
+  ],
+  "p3281": [
+    {
+      "id": "1",
+      "question": "Ktorý hmat nasleduje po masáži sterna a kľúčnej kosti v torakálnej zostave?",
+      "answer": "Masáž medzirebrových priestorov."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré hmaty uzatvárajú torakálnu zostavu?",
+      "answer": "Masáž infraspinatu a supraspinatu, trapézový hmat a uvoľňovanie hrudníka."
+    }
+  ],
+  "p3337": [
+    {
+      "id": "1",
+      "question": "Ktoré hmaty začínajú a končia časť panvovej zostavy v ľahu?",
+      "answer": "Začína ju masáž krížovej kosti a končí pretriasanie panvy v ľahu."
+    },
+    {
+      "id": "2",
+      "question": "Ako je panvová zostava rozdelená z hľadiska polohy pacienta?",
+      "answer": "Zostava má časť v ľahu a časť v sede. V sede sa začína masážou sedacích svalov."
+    }
+  ],
+  "p3404": [
+    {
+      "id": "1",
+      "question": "Akú polohu má pacient pri doplnkovej zostave pre hornú končatinu?",
+      "answer": "Sedí na otáčavej stoličke s chodidlami na podložke. Nemasírovaná horná končatina voľne visí vedľa tela."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré oblasti sa masírujú ako prvá a ako posledná v doplnkovej zostave hornej končatiny?",
+      "answer": "Prvou je okraj deltového svalu (musculus deltoideus), poslednou svalstvo radiálneho okraja."
+    }
+  ],
+  "p3433": [
+    {
+      "id": "1",
+      "question": "Ako sú uložené dolné končatiny pacienta na začiatku doplnkovej zostavy?",
+      "answer": "Pacient leží na bruchu. Dolné končatiny sú v miernom odtiahnutí a nohy prevísajú cez okraj stola."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré hmaty v doplnkovej zostave dolnej končatiny sa označujú ako vytieranie?",
+      "answer": "Vytieranie gluteálnej ryhy a vytieranie fossa poplitea."
+    }
+  ],
+  "p3467": [
+    {
+      "id": "1",
+      "question": "Odkiaľ pochádzajú hmaty doplnkovej zostavy pre brucho a čomu sa prispôsobujú?",
+      "answer": "Pochádzajú z klasickej masáže a prispôsobujú sa výskytu reflexných zmien."
+    },
+    {
+      "id": "2",
+      "question": "Aký smer a aký charakter hmatov uvádza učivo pri zostave pre brucho?",
+      "answer": "Rešpektuje sa smer peristaltiky hrubého čreva. Hmaty sú jemné a pomalé."
+    }
+  ],
+  "p3471": [
+    {
+      "id": "1",
+      "question": "Akú cestu prechádza lymfa z periférie organizmu?",
+      "answer": "Lymfatický systém ju odvádza z periférie cez lymfatické uzliny do krvného obehu."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré zložky lymfatického systému uvádza podkapitola?",
+      "answer": "Lymfoidné tkanivo, sústavu lymfatických ciev a uzlín, lymfatické orgány a lymfu."
+    }
+  ],
+  "p3532": [
+    {
+      "id": "1",
+      "question": "Čo je manuálna lymfodrenáž a akému rytmu sa prispôsobuje?",
+      "answer": "Špeciálna hmatová technika zameraná na lymfatický systém. Má byť v súlade s rytmom lymfatík a nemá byť agresívna."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré ciele manuálnej lymfodrenáže sa týkajú toku a vstrebávania lymfy?",
+      "answer": "Uľahčiť odtok lymfy z tkaniva bez zvýšenia prítoku krvi, zvýšiť transportnú kapacitu, aktivovať lymfatické kolektory a zvyšovať resorpciu lymfy do krvi."
+    }
+  ],
+  "p3556": [
+    {
+      "id": "1",
+      "question": "Z čoho vzniká lymfa a kde lymfatický systém ústi do krvného riečiska?",
+      "answer": "Zdrojom lymfy je tkanivový mok. Veľké zberné cievy vyúsťujú do krvného riečiska v angulus venosus."
+    },
+    {
+      "id": "2",
+      "question": "Čo pomáha pohybu lymfy a čo určuje smer jej toku?",
+      "answer": "Pohybu pomáhajú tkanivové pohyby a vonkajšia svalová pumpa. Smer toku určujú chlopne lymfatických ciev a fyziologicky je dostredivý."
+    }
+  ],
+  "p3563": [
+    {
+      "id": "1",
+      "question": "Ako učebný text definuje lymfedém?",
+      "answer": "Bielkovinový opuch spôsobený zmenšenou transportnou a proteolytickou kapacitou lymfatického systému. Ide o chronické postihnutie."
+    },
+    {
+      "id": "2",
+      "question": "Aké možnosti okrem manuálnej lymfatickej drenáže spomína učivo?",
+      "answer": "Napríklad kompresívnu terapiu bandážou alebo kompresívnym oblečením a prístrojovú lymfodrenáž."
+    }
+  ],
+  "p3616": [
+    {
+      "id": "1",
+      "question": "Čím sa odlišuje primárny lymfedém od sekundárneho?",
+      "answer": "Primárny vzniká bez známej príčiny alebo je vrodený či dedičný. Sekundárny je získaný a jeho vyvolávajúce faktory sú mimo lymfatického systému."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa mení schopnosť vytvoriť jamku tlakom prsta s postupom lymfedému?",
+      "answer": "Vo včasnom štádiu sa jamka vytvorí ľahko. V pokročilom štádiu sa vytvára ťažšie pre fibrotizáciu tkaniva."
+    },
+    {
+      "id": "3",
+      "question": "V ktorých uvedených klinických štádiách je Stemmerov znak negatívny alebo pozitívny?",
+      "answer": "Pri 1. stupni (latentný lymfedém) je negatívny. Pri 3. stupni (ireverzibilný lymfedém) je pozitívny."
+    }
+  ],
+  "p3646": [
+    {
+      "id": "1",
+      "question": "Prečo sa pri manuálnej lymfodrenáži podľa učiva najprv ošetruje proximálna oblasť?",
+      "answer": "Vyprázdnenie proximálnej časti lymfatického riečiska zabezpečuje priechodnosť pre lymfu prichádzajúcu z distálnych úsekov."
+    },
+    {
+      "id": "2",
+      "question": "Ktorým bazálnym ošetrením sa podľa zásad začína každé ošetrenie?",
+      "answer": "Bazálnym ošetrením krku."
+    },
+    {
+      "id": "3",
+      "question": "Aký pohyb a aké tempo majú hmaty podľa opísaných zásad?",
+      "answer": "Pomalé a plynulé veľkoplošné kruhové a špirálové pohyby."
+    }
+  ],
+  "p3657": [
+    {
+      "id": "1",
+      "question": "Kto určuje aplikačnú techniku a parametre manuálnej lymfodrenáže?",
+      "answer": "Lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu a dĺžku pôsobenia."
+    },
+    {
+      "id": "2",
+      "question": "Čo masér zaznamenáva do rehabilitačnej dokumentácie a koho informuje pri nežiaducich reakciách?",
+      "answer": "Zaznamenáva priebeh, účinky a subjektívne pocity pacienta počas lymfodrenáže. Pri nežiaducej reakcii informuje lekára."
+    }
+  ],
+  "p3666": [
+    {
+      "id": "1",
+      "question": "Aké skupiny kontraindikácií manuálnej lymfodrenáže rozlišuje kapitola?",
+      "answer": "Absolútne, relatívne a lokálne kontraindikácie."
+    },
+    {
+      "id": "2",
+      "question": "V ktorej skupine kontraindikácií sú uvedené akútne infekcie a v ktorej kompenzovaná srdcová insuficiencia?",
+      "answer": "Akútne infekcie patria medzi absolútne kontraindikácie. Kompenzovaná srdcová insuficiencia patrí medzi relatívne kontraindikácie."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré príklady stavov po zákroku alebo úraze patria v texte medzi indikácie?",
+      "answer": "Pooperačné a poúrazové stavy."
+    }
+  ],
+  "p3689": [
+    {
+      "id": "1",
+      "question": "Ktoré základné hmaty vymenúva úvod k zostavám manuálnej lymfodrenáže?",
+      "answer": "Stojace kruhy, pumpovací hmat, špirálový hmat a rotačný hmat. Zoznam uvádza aj kombinovaný hmat."
+    },
+    {
+      "id": "2",
+      "question": "K akým uzlinám smeruje nulová fáza základného hmatu stojacich kruhov?",
+      "answer": "K spádovým lymfatickým uzlinám, napríklad k axilárnym alebo inguinálnym."
+    }
+  ],
+  "p4096": [
+    {
+      "id": "1",
+      "question": "Ako vzniká tlaková vlna pri prístrojovej lymfodrenáži?",
+      "answer": "Riadeným postupným plnením čiastočne sa prekrývajúcich komôr návleku vzduchom."
+    },
+    {
+      "id": "2",
+      "question": "Aký vzťah má podľa textu prístrojová kompresia k manuálnej lymfodrenáži?",
+      "answer": "Má podporný význam a vykonáva sa až po manuálnej lymfodrenáži."
+    }
+  ],
+  "p4114": [
+    {
+      "id": "1",
+      "question": "Čo označuje indiferentný tepelný bod?",
+      "answer": "Teplotu látky, ktorú človek nevníma ako teplú ani studenú."
+    },
+    {
+      "id": "2",
+      "question": "Ktorý mechanizmus tvorby tepla je u človeka hlavným zdrojom a ktoré ďalšie sa uvádzajú?",
+      "answer": "Hlavným zdrojom je neustála premena energie v bunkách. Ďalšími sú svalová práca, chladová triaška a u novorodencov zvýšenie metabolizmu v tukovom tkanive."
+    }
+  ],
+  "p4125": [
+    {
+      "id": "1",
+      "question": "Akými štyrmi procesmi si telo vymieňa teplo s prostredím?",
+      "answer": "Vedením (kondukcia), prúdením (konvekcia), vyžarovaním (radiácia) a vyparovaním (evaporácia)."
+    },
+    {
+      "id": "2",
+      "question": "V čom sa líši telesné jadro a telesný obal z hľadiska teploty?",
+      "answer": "Jadro tvoria vnútorné orgány a má konštantnú teplotu. Obal tvoria koža, podkožie a koncové časti končatín, jeho teplota závisí od vonkajšieho prostredia."
+    },
+    {
+      "id": "3",
+      "question": "Aký je účel termoregulácie?",
+      "answer": "Udržať telesnú teplotu v rozmedzí potrebnom na fungovanie organizmu, prostredníctvom rovnováhy medzi tvorbou a výdajom tepla."
+    }
+  ],
+  "p4199": [
+    {
+      "id": "1",
+      "question": "Medzi ktorými bodmi leží aplikačná teplota pozitívnej termoterapie?",
+      "answer": "Medzi indiferentným tepelným bodom a bodom tolerancie tepla."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa pozitívna termoterapia člení podľa rozsahu a akými médiami sa môže aplikovať?",
+      "answer": "Na celkovú a lokálnu. Používa sa voda, vzduch, peloid, parafín a kompres."
+    },
+    {
+      "id": "3",
+      "question": "Ako sa podľa učiva pri hypertermii mení svalový tonus, pružnosť väziva a potenie?",
+      "answer": "Svalový tonus sa znižuje, pružnosť väzivových tkanív sa zvyšuje a zvyšuje sa vylučovanie potu."
+    }
+  ],
+  "p4283": [
+    {
+      "id": "1",
+      "question": "Čo znamená kryoterapia a ako sa delí podľa rozsahu?",
+      "answer": "Liečbu chladom, pri ktorej sa odoberá tepelná energia z organizmu. Môže byť celková a lokálna."
+    },
+    {
+      "id": "2",
+      "question": "Od čoho závisí reakcia organizmu na odoberanie tepla?",
+      "answer": "Od rýchlosti a trvania odoberania tepla a od veľkosti plochy, z ktorej sa teplo odoberá."
+    },
+    {
+      "id": "3",
+      "question": "Aký účinok má chlad podľa učiva na vodivosť nervovej sústavy?",
+      "answer": "Spomaľuje ju."
+    }
+  ],
+  "p4322": [
+    {
+      "id": "1",
+      "question": "Čo je hydroterapia a ako sa nazýva, keď je spojená s pohybovou liečbou?",
+      "answer": "Hydroterapia je aplikácia vody na povrch tela. V spojení s kinezioterapiou sa nazýva hydrokinezioterapia."
+    },
+    {
+      "id": "2",
+      "question": "Aké tri druhy podnetov môže vyvolať voda pri hydroterapii?",
+      "answer": "Mechanický podnet, napríklad hydrostatickým tlakom, tepelný podnet a chemický podnet pri použití prísad."
+    }
+  ],
+  "p4335": [
+    {
+      "id": "1",
+      "question": "Čím sa líši malá a veľká vodoliečba z hľadiska pracoviska?",
+      "answer": "Malá nevyžaduje osobitnú úpravu miestnosti ani technické vybavenie. Veľká ich vyžaduje."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré fázy veľkej vodoliečby sa uvádzajú a v akom poradí?",
+      "answer": "Predhrievacia, iritačná a relaxačná fáza."
+    }
+  ],
+  "p4341": [
+    {
+      "id": "1",
+      "question": "Ako sa vodoliečebné procedúry rozdeľujú podľa teploty vody?",
+      "answer": "Na izotermické, hypotermické a hypertermické."
+    },
+    {
+      "id": "2",
+      "question": "Ako pôsobia hypotermické a hypertermické procedúry na teplotu tela?",
+      "answer": "Hypotermické ju znižujú a hypertermické zvyšujú. Obe možno aplikovať miestne aj celkovo."
+    }
+  ],
+  "p4346": [
+    {
+      "id": "1",
+      "question": "Ako vplýva plocha aplikácie a trvanie procedúry na silu vodoliečebného podnetu?",
+      "answer": "Podnet je väčší pri väčšej aplikačnej ploche a dlhšom trvaní."
+    },
+    {
+      "id": "2",
+      "question": "Ako spolu v texte súvisia výška vodnej hladiny a záťaž srdca?",
+      "answer": "Čím vyššia je hladina, tým väčšia je záťaž srdca."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré vlastnosti tepelného, chemického a mechanického podnetu zosilňujú účinok hydroterapie?",
+      "answer": "Väčšia odchýlka teploty vody od indiferentnej teploty, vyššia koncentrácia chemickej látky a intenzívnejšie mechanické dráždenie."
+    }
+  ],
+  "p4369": [
+    {
+      "id": "1",
+      "question": "Ako sa pri hydroterapii delí zodpovednosť medzi lekára a maséra?",
+      "answer": "Lekár ordinuje aplikačnú techniku, dávkovanie, intenzitu a trvanie. Masér zodpovedá za vykonanie podľa záväzného predpisu."
+    },
+    {
+      "id": "2",
+      "question": "Čo masér posudzuje pred procedúrou a čo sleduje počas nej?",
+      "answer": "Pred procedúrou posudzuje stav kože a jej zmeny. Počas nej zostáva v nepretržitom kontakte s pacientom, sleduje lokálne a celkové účinky a pri nežiaducej reakcii informuje lekára."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré údaje o hydroterapeutickej procedúre patria do rehabilitačnej dokumentácie?",
+      "answer": "Priebeh procedúry, jej účinky a subjektívne pocity pacienta."
+    }
+  ],
+  "p4381": [
+    {
+      "id": "1",
+      "question": "Ktoré aplikačné techniky učivo zaraďuje do malej vodoliečby?",
+      "answer": "Napríklad omývanie, škótske striedavé omývanie, otieranie, kefovanie, oviny, zábaly, obklady a polievanie."
+    },
+    {
+      "id": "2",
+      "question": "Aká pomôcka sa používa pri omývaní a ktorá časť tela sa odkrýva?",
+      "answer": "Používa sa špongia alebo hubka namočená vo vode. Odkrýva sa iba časť tela potrebná na omývanie."
+    }
+  ],
+  "p4477": [
+    {
+      "id": "1",
+      "question": "Ktorých päť terapeutických prístupov zahŕňal Kneippov systém?",
+      "answer": "Režimovú liečbu, dietoterapiu, pohybovú liečbu, fytoterapiu a vodoliečbu."
+    },
+    {
+      "id": "2",
+      "question": "Ako Kneipp rozdelil procedúry podľa sily podnetu?",
+      "answer": "Na slabé, stredne silné a silné. Príkladmi sú čiastkové otieranie, šliapanie vody a studené polevy v tomto poradí."
+    },
+    {
+      "id": "3",
+      "question": "Čím sa odlišuje ovin, obklad a zábal podľa rozsahu prikrytia?",
+      "answer": "Ovin obopína celý obvod časti tela, obklad je na nej položený plocho a zábal pokrýva viac než polovicu plochy tela."
+    }
+  ],
+  "p4489": [
+    {
+      "id": "1",
+      "question": "Ktoré postupy sa zaraďujú do veľkej vodoliečby?",
+      "answer": "Patria sem napríklad sprchy, streky, perličkový kúpeľ, podvodná masáž, Hubbardov kúpeľ, vírivý kúpeľ a prísadové kúpele."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa v učive delia sprchy podľa teploty a podľa dopadu vody?",
+      "answer": "Podľa teploty na studené, teplé, striedavé a zostupné. Podľa dopadu vody na celkové a sedacie."
+    }
+  ],
+  "p4530": [
+    {
+      "id": "1",
+      "question": "Ktoré dva parametre dopadu prúdu vody menia intenzitu podvodnej masáže?",
+      "answer": "Vzdialenosť trysky od tela a uhol dopadu prúdu vody."
+    },
+    {
+      "id": "2",
+      "question": "Čo označuje Hubbardov kúpeľ a čím je typická jeho vaňa?",
+      "answer": "Masáž celého tela pod vodou vo vani v tvare motýľa."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré časti tela sú v texte označené za kontraindikované pri podvodnej masáži?",
+      "answer": "Oblasť hlavy, srdca a prsníkov."
+    }
+  ],
+  "p4536": [
+    {
+      "id": "1",
+      "question": "Čo zabezpečuje vírenie vody a ktoré podnety sa využívajú pri vírivom kúpeli?",
+      "answer": "Vírenie zabezpečuje elektrické čerpadlo s tryskami. Využíva sa tepelný podnet a jemná masáž víriacou vodou."
+    },
+    {
+      "id": "2",
+      "question": "Kde sa aplikuje lokálny a kde celkový vírivý kúpeľ?",
+      "answer": "Lokálny sa aplikuje na končatiny v tvarovaných vaničkách. Celkový sa aplikuje na celé telo v Hubbardovom kúpeli."
+    }
+  ],
+  "p4575": [
+    {
+      "id": "1",
+      "question": "Ako sa pri perličkovom kúpeli vytvárajú bublinky?",
+      "answer": "Kompresor privádza stlačený vzduch do plastového perličkového roštu ponoreného vo vode."
+    },
+    {
+      "id": "2",
+      "question": "Na akú plochu pôsobí perličková masáž a čím sa môže obohatiť kúpeľ?",
+      "answer": "Masáž pôsobí na celý povrch tela. Kúpeľ možno obohatiť pridaním éterického oleja."
+    }
+  ],
+  "p4579": [
+    {
+      "id": "1",
+      "question": "V akých formách môže prebiehať uhličitý kúpeľ podľa spôsobu aplikácie CO₂ a rozsahu?",
+      "answer": "Ako vodný alebo plynný kúpeľ. Oba môžu byť celotelové alebo čiastkové."
+    },
+    {
+      "id": "2",
+      "question": "Prečo sa pri vodnom uhličitom kúpeli zdôrazňuje bezpečnosť práce s oxidom uhličitým?",
+      "answer": "Oxid uhličitý je ťažší ako vzduch a môže sa hromadiť nad vodnou hladinou."
+    },
+    {
+      "id": "3",
+      "question": "Čo ovplyvňuje liečebný účinok uhličitého kúpeľa podľa textu?",
+      "answer": "Koncentrácia CO₂, teplota, veľkosť aplikačnej plochy, trvanie, počet aplikácií a frekvencia."
+    }
+  ],
+  "p4601": [
+    {
+      "id": "1",
+      "question": "Ktoré príklady rastlinných prísad do kúpeľa uvádza učivo?",
+      "answer": "Napríklad smrekové ihličie, dubovú kôru, seno, harmanček, rozmarín, tymián, prasličku, levanduľu a medovku."
+    },
+    {
+      "id": "2",
+      "question": "Aký účinok text pripisuje citrónu, levanduli a ihličiu?",
+      "answer": "Citrón tonizuje a podporuje aktivitu, levanduľa upokojuje a ihličie osviežuje."
+    }
+  ],
+  "p4635": [
+    {
+      "id": "1",
+      "question": "Kto pri ochoreniach srdca ordinuje a dávkuje segmentovú techniku reflexnej masáže?",
+      "answer": "Lekár. Posudzuje stav pacienta a jeho pohybový režim a určuje dávkovanie reflexnej masáže."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa v učive rozlišuje infarkt myokardu podľa štádia vo vzťahu k STRM?",
+      "answer": "Infarkt myokardu je uvedený ako kontraindikácia. Stav po infarkte v štádiu uzdravovania je v texte medzi indikáciami."
+    },
+    {
+      "id": "3",
+      "question": "Na ktorej strane zadnej časti hrudníka sa uvádzajú reflexné zmeny pri ochoreniach srdca?",
+      "answer": "Vľavo, napríklad pozdĺž rebrového oblúka, pri dolnom uhle lopatky a medzi jej okrajom a chrbticou."
+    }
+  ],
+  "p4659": [
+    {
+      "id": "1",
+      "question": "Čo má podľa učiva segmentová technika ovplyvniť na svaloch hrudníka a bránici?",
+      "answer": "Uvoľňuje zvýšené napätie a stuhnutie svalov hrudníka a aktivizuje činnosť bránice."
+    },
+    {
+      "id": "2",
+      "question": "V akom štádiu bronchiálnej astmy uvádza text použitie STRM?",
+      "answer": "V štádiu bez záchvatov."
+    }
+  ],
+  "p4688": [
+    {
+      "id": "1",
+      "question": "Na ktorej strane trupu sa uvádzajú reflexné zmeny pri ochorení žalúdka a pri ochorení proximálnej časti tenkého čreva?",
+      "answer": "Pri ochorení žalúdka vľavo a pri ochorení proximálnej časti tenkého čreva vpravo."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré vybrané poruchy tráviaceho systému sú v texte uvedené medzi indikáciami?",
+      "answer": "Napríklad chronický zápal žalúdka, vredová choroba žalúdka a dvanástnika a neinfekčné zápaly čreva."
+    }
+  ],
+  "p4734": [
+    {
+      "id": "1",
+      "question": "Ktoré stavy močového ústrojenstva uvádza učivo medzi príkladmi indikácií?",
+      "answer": "Funkčné ťažkosti a ťažkosti pri močení, zápalové a degeneratívne ochorenia obličiek a močových ciest, zápal prostaty a komplexnú pooperačnú starostlivosť."
+    },
+    {
+      "id": "2",
+      "question": "Kde sa nachádzajú dva z uvedených predných nálezov reflexných zmien pri ochoreniach močových ústrojov?",
+      "answer": "Nad lonovou sponou (L1) a šikmo po okraji priameho brušného svalu (L1 – Th11)."
+    }
+  ],
+  "p4761": [
+    {
+      "id": "1",
+      "question": "Čo znamenajú skratky CCS, CBS a LIS?",
+      "answer": "Cervikokraniálny, cervikobrachiálny a lumboischiadický syndróm."
+    },
+    {
+      "id": "2",
+      "question": "Kde sa podľa učiva vyskytujú reflexné zmeny pri vertebrogénnych ochoreniach?",
+      "answer": "V povrchových tkanivách chrbta aj vo svaloch. Časté sú pozdĺž chrbtice."
+    },
+    {
+      "id": "3",
+      "question": "Aké bolesti hlavy opisuje podkapitola pri cervikokraniálnom syndróme?",
+      "answer": "Tupé, ostré alebo migrenózne, ktoré môžu vyžarovať do záhlavia."
+    }
+  ],
+  "p4832": [
+    {
+      "id": "1",
+      "question": "Akými ťažkosťami môže byť podľa textu sprevádzaná bolestivá menštruácia?",
+      "answer": "Nauzeou, vracaním a hnačkou."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré reflexné zmeny sa uvádzajú na zadnej strane pri gynekologických ochoreniach?",
+      "answer": "Pod hrebeňmi lopát bedrových kostí (L3 – L2), v krížovej zóne od chrbtice do strán (L2 – L1) a na vnútornej ploche stehien (S2 – S3)."
+    }
+  ],
+  "p4852": [
+    {
+      "id": "1",
+      "question": "Aký je účel vyrovnávacích hmatov pri presunoch reflexov?",
+      "answer": "Uvoľniť ťažkosti, bolesti alebo nepríjemné pocity, ktoré sa môžu objaviť pri masírovaní reflexných zmien."
+    },
+    {
+      "id": "2",
+      "question": "Akými pocitmi v hornej končatine sa môže podľa príkladu prejaviť presun reflexu pri masáži axilárneho okraja hrebeňa lopatky?",
+      "answer": "Mravenčením a slabosťou hornej končatiny s vyžarovaním až do ruky."
+    }
+  ],
+  "p4869": [
+    {
+      "id": "1",
+      "question": "Ktoré skupiny stavov patria medzi príklady všeobecných indikácií segmentovej techniky reflexnej masáže?",
+      "answer": "Napríklad poruchy prekrvenia, niektoré funkčné, degeneratívne a chronické reumatické ochorenia chrbtice a kĺbov a poúrazové či pooperačné stavy."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré príklady sa uvádzajú medzi kontraindikáciami a ktoré sú výslovne miestne?",
+      "answer": "Medzi kontraindikáciami sú napríklad akútny zápal tkanív, horúčkovité a infekčné ochorenia. Miestne sa uvádza napríklad oblasť nad nádorom alebo panvová zostava pri gravidite a menštruácii."
+    }
+  ],
+  "p4875": [
+    {
+      "id": "1",
+      "question": "Čo je fototerapia a ktoré časti elektromagnetického spektra využíva?",
+      "answer": "Liečba svetlom, ktorá používa elektromagnetické žiarenie vo viditeľnej aj neviditeľnej časti spektra."
+    },
+    {
+      "id": "2",
+      "question": "Čím sa podľa textu líši polarizované a nepolarizované svetlo?",
+      "answer": "Lúč polarizovaného svetla kmitá v jednej rovine. Pri nepolarizovanom svetle kmitá lúč všetkými smermi okolo svojej osi."
+    },
+    {
+      "id": "3",
+      "question": "Ako sa delia fototerapeutické procedúry podľa rozsahu aplikácie?",
+      "answer": "Na celkové, lokálne a políčkové."
+    }
+  ],
+  "p4891": [
+    {
+      "id": "1",
+      "question": "Ako sa podľa fyzikálneho rozdelenia v učive odlišujú UV, viditeľné a IR žiarenie podľa vlnovej dĺžky?",
+      "answer": "Ultrafialové žiarenie je do 400 nm, viditeľné svetlo v rozsahu 400 – 760 nm a infračervené žiarenie nad 760 nm."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa mení energia fotónov so zmenšovaním vlnovej dĺžky?",
+      "answer": "Zvyšuje sa."
+    }
+  ],
+  "p4902": [
+    {
+      "id": "1",
+      "question": "Ktoré pásma UV žiarenia učivo rozlišuje a ako ich zoraďuje podľa vlnovej dĺžky?",
+      "answer": "UV A je dlhovlnné, UV B strednovlnné a UV C krátkovlnné pásmo."
+    },
+    {
+      "id": "2",
+      "question": "Kde vyvoláva UV žiarenie zmeny predovšetkým a ako sa jeho fotóny líšia od fotónov viditeľného svetla?",
+      "answer": "Zmeny vyvoláva najmä v povrchových vrstvách kože. Fotóny UV žiarenia majú kratšiu vlnovú dĺžku a vyššiu energiu než fotóny viditeľného svetla."
+    }
+  ],
+  "p4948": [
+    {
+      "id": "1",
+      "question": "Ktorý účinok IR žiarenia sa využíva po jeho pohltení tkanivom?",
+      "answer": "Tepelný účinok, pri ktorom sa tkanivá prehrievajú."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré pásmo IR sa v učive opisuje ako pásmo prenikavej radiácie?",
+      "answer": "Krátkovlnné IR A s vlnovou dĺžkou 760 – 1 400 nm."
+    }
+  ],
+  "p4973": [
+    {
+      "id": "1",
+      "question": "Od čoho závisia fyziologické a biologické účinky fototerapie?",
+      "answer": "Od energie fotónov, intenzity žiarenia a času expozície, absorpcie v tkanivách a individuálnej reaktivity organizmu."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré faktory ovplyvňujú citlivosť organizmu na fototerapiu?",
+      "answer": "Vek, pigmentácia, ročné obdobie, ožarovaná časť tela a hrúbka zrohovatenej vrstvy kože."
+    }
+  ],
+  "p4990": [
+    {
+      "id": "1",
+      "question": "Ako sa podľa učiva líši svetlo biolampy od lúča lasera?",
+      "answer": "Biolampa vytvára polarizované svetlo, ktoré nemá iba jednu vlnovú dĺžku a nekmitá v jednej fáze. Laserový lúč má jednu vlnovú dĺžku a jeho svetlo kmitá v jednej fáze."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa rozlišuje statická a dynamická aplikačná technika pri laseroterapii?",
+      "answer": "Statická je bodová, dynamická je plošná."
+    },
+    {
+      "id": "3",
+      "question": "Kto podľa učiva aplikuje laseroterapiu a od čoho závisia bezpečnostné opatrenia?",
+      "answer": "Aplikuje ju lekár alebo fyzioterapeut. Bezpečnostné opatrenia závisia od triedy zariadenia a pokynov výrobcu."
+    }
+  ],
+  "p5013": [
+    {
+      "id": "1",
+      "question": "Čo je elektroterapia a ktorý fyzikálny podnet sa pri nej uplatňuje?",
+      "answer": "Metóda fyzikálnej terapie využívajúca elektrické prúdy alebo impulzy ako fyzikálne podnety."
+    },
+    {
+      "id": "2",
+      "question": "Aké druhy účinkov môže mať elektrický prúd na tkanivá podľa typu prúdu?",
+      "answer": "Elektrochemický, tepelný a dráždivý účinok. Záleží aj na tkanive, ktorým prúd prechádza, a na smere jeho prechodu."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré účinky elektroterapie sa v texte uvádzajú?",
+      "answer": "Analgetický, myorelaxačný, antiedematózny a trofotropný. Ďalšie účinky sú viazané na hyperémiu."
+    }
+  ],
+  "p5030": [
+    {
+      "id": "1",
+      "question": "Kedy je elektrický náboj kladný a kedy záporný? Aká je jeho jednotka?",
+      "answer": "Nedostatok elektrónov zodpovedá kladnému a prebytok zápornému náboju. Jednotkou je coulomb (C)."
+    },
+    {
+      "id": "2",
+      "question": "Ako je definovaný elektrický prúd a akú jednotku učivo uvádza?",
+      "answer": "Usporiadaný pohyb elektrického náboja. Jeho jednotkou je ampér (A)."
+    }
+  ],
+  "p5060": [
+    {
+      "id": "1",
+      "question": "Čo odlišuje kontaktnú elektroterapiu od bezkontaktnej?",
+      "answer": "Pri kontaktnej sa prúd privádza pomocou elektród. Pri bezkontaktnej pôsobí elektromagnetické pole bez vodivého kontaktu s kožou."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré skupiny elektrických prúdov učivo rozlišuje podľa frekvencie?",
+      "answer": "Galvanický prúd bez frekvencie, nízkofrekvenčné prúdy do 1 000 Hz, strednofrekvenčné od 1 001 do 100 000 Hz a vysokofrekvenčné nad 100 000 Hz."
+    }
+  ],
+  "p5070": [
+    {
+      "id": "1",
+      "question": "Aký prúd a aké elektródy používa galvanoterapia?",
+      "answer": "Kontinuálny jednosmerný prúd s frekvenciou 0 Hz a kontaktné elektródy."
+    },
+    {
+      "id": "2",
+      "question": "V čom spočíva ionoforéza podľa učebného textu?",
+      "answer": "Kombinuje účinky elektrického prúdu a aplikovaného liečiva."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré ďalšie aplikácie galvanoterapie učivo uvádza?",
+      "answer": "Hĺbkovú galvanizáciu, končatinový galvanický kúpeľ a elektroliečebnú vaňu."
+    }
+  ],
+  "p5086": [
+    {
+      "id": "1",
+      "question": "Na ktoré formy energie sa podľa podkapitoly premieňa elektrická energia pri ultrazvukovej terapii?",
+      "answer": "Na mechanickú a tepelnú energiu."
+    },
+    {
+      "id": "2",
+      "question": "Aký spôsob aplikácie je uvedený pri ultrazvukovej terapii?",
+      "answer": "Kontaktná aplikácia."
+    }
+  ],
+  "p5089": [
+    {
+      "id": "1",
+      "question": "Účinky ktorej zložky elektromagnetického poľa využíva magnetoterapia?",
+      "answer": "Biologické účinky magnetickej zložky."
+    },
+    {
+      "id": "2",
+      "question": "Ako je v texte klasifikovaný spôsob aplikácie magnetoterapie?",
+      "answer": "Ako bezkontaktný."
+    }
+  ],
+  "p5092": [
+    {
+      "id": "1",
+      "question": "Ktoré dva spôsoby aplikácie elektroterapie opisuje predchádzajúca podkapitola „Druhy elektrických prúdov“?",
+      "answer": "Kontaktnú aplikáciu pomocou elektród a bezkontaktnú aplikáciu elektromagnetickým poľom bez vodivého kontaktu s kožou."
+    }
+  ],
+  "p5095": [
+    {
+      "id": "1",
+      "question": "Čím sa zaoberá balneológia a čo označuje balneoterapia?",
+      "answer": "Balneológia sa zaoberá vznikom, výskytom, analýzou, úpravou a liečebným využitím prírodných zdrojov. Balneoterapia označuje liečebné postupy využívajúce prírodné liečivé prostriedky viazané na určité miesto."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré ďalšie prostriedky okrem balneoterapie využíva komplexná kúpeľná liečba?",
+      "answer": "Klimatoterapiu, ďalšie metódy fyzikálnej terapie, kinezioterapiu, farmakoterapiu a psychoterapiu. Súčasťou je aj kúpeľný režim."
+    }
+  ],
+  "p5114": [
+    {
+      "id": "1",
+      "question": "Ktoré štyri skupiny prírodných liečivých zdrojov učivo uvádza?",
+      "answer": "Liečivé vody, peloidy, plyny a liečivú klímu."
+    },
+    {
+      "id": "2",
+      "question": "Aký je rozdiel medzi nozotropným a astenotropným účinkom?",
+      "answer": "Nozotropný účinok pôsobí bezprostredne a špecificky na postihnutý orgán. Astenotropný účinok vyplýva z opakovaných podnetov, ktoré nešpecificky ovplyvňujú adaptačné a regulačné procesy."
+    }
+  ],
+  "p5126": [
+    {
+      "id": "1",
+      "question": "Ktoré miesta z prehľadu sa uvádzajú napríklad pri ochoreniach pohybovej sústavy?",
+      "answer": "Napríklad Bojnice, Číž, Dudince, Piešťany, Rajecké Teplice, Sklené Teplice a Trenčianske Teplice."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré oblasti starostlivosti uvádza prehľad pri Brusne, Sliači, Lúčkach a Smrdákoch?",
+      "answer": "Brusno pri tráviacej sústave, Sliač pri srdcovo-cievnych ochoreniach, Lúčky pri gynekologických ochoreniach a Smrdáky pri kožných ochoreniach."
+    }
+  ],
+  "p5150": [
+    {
+      "id": "1",
+      "question": "Ktoré možnosti uvádza text pri čiastkovom plynnom uhličitom kúpeli?",
+      "answer": "Uzavreté polyetylénové vrecká, sklenené valce na končatiny alebo plynný bazén."
+    },
+    {
+      "id": "2",
+      "question": "Aké dva spôsoby prípravy jódového kúpeľa sa uvádzajú?",
+      "answer": "Z prírodnej jódovej vody, napríklad v kúpeľoch Číž, alebo umelo ako prísadový kúpeľ."
+    },
+    {
+      "id": "3",
+      "question": "Ktorá vlastnosť pokožky ovplyvňuje resorpciu CO₂ pri celotelovom plynnom uhličitom kúpeli?",
+      "answer": "Vlhkosť pokožky."
+    }
+  ],
+  "p5178": [
+    {
+      "id": "1",
+      "question": "Ktoré príklady indikácií balneoterapeutických procedúr učivo uvádza?",
+      "answer": "Napríklad ochorenia pohybového, dýchacieho a tráviaceho systému, kardiovaskulárne, kožné alebo gynekologické ochorenia a preventívne pobyty."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa v prehľade posudzujú prenosné ochorenia a ochorenia v akútnom štádiu?",
+      "answer": "Prenosné a epidemiologicky závažné ochorenia aj ochorenia v akútnom štádiu sú uvedené medzi kontraindikáciami."
+    }
+  ],
+  "p5181": [
+    {
+      "id": "1",
+      "question": "Čo podľa textu podmieňuje liečivý účinok prírodnej vody?",
+      "answer": "Jej chemické zloženie a fyzikálne vlastnosti."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré vlastnosti odlišujú minerálne vody?",
+      "answer": "Napríklad prirodzená teplota, celková mineralizácia, prevládajúce ióny, osmotický tlak, rozpustené plyny a pH."
+    }
+  ],
+  "p5228": [
+    {
+      "id": "1",
+      "question": "Čo sú peloidy a ako vznikajú?",
+      "answer": "Sú to kašoviny tvorené v prírode geologickými procesmi."
+    },
+    {
+      "id": "2",
+      "question": "Čím sa líšia pravé a nepravé peloidy?",
+      "answer": "Pravé majú prirodzene drobnozrnitú štruktúru a nevyžadujú väčšiu úpravu. Nepravé treba pred použitím upraviť, napríklad pomlieť alebo rozdrviť."
+    },
+    {
+      "id": "3",
+      "question": "Čo sa hodnotí pri peloidoch popri ich chemickom zložení?",
+      "answer": "Schopnosť viazať vodu, schopnosť udržiavať teplo a schladzovacia veličina."
+    }
+  ],
+  "p5263": [
+    {
+      "id": "1",
+      "question": "Čo označuje oxygenoterapia podľa Ardenna v učebnom texte?",
+      "answer": "Regeneračnú kyslíkovú liečbu. Pacient vdychuje vzduch obohatený o kyslík cez masku alebo sondu."
+    },
+    {
+      "id": "2",
+      "question": "Aký obsah kyslíka má vdychovaný vzduch v opise tejto metódy?",
+      "answer": "Podľa textu 45 %."
+    }
+  ],
+  "p5276": [
+    {
+      "id": "1",
+      "question": "V čom spočíva pitná liečba a kto určuje jej dávkovanie a dĺžku?",
+      "answer": "Je to pravidelné pitie liečivej vody počas niekoľkých týždňov. Dávkovanie a dĺžku určuje lekár."
+    },
+    {
+      "id": "2",
+      "question": "Ako sa podľa učiva rozdeľuje celodenná dávka liečivej vody a ktorá voda je výnimkou pri pití nalačno?",
+      "answer": "Celodenná dávka sa rozdeľuje na niekoľko porcií. Výnimkou pri pití nalačno sú železité vody."
+    }
+  ],
+  "p5312": [
+    {
+      "id": "1",
+      "question": "Čo je inhalácia a aké tri druhy inhalácií sa uvádzajú?",
+      "answer": "Zámerné aktívne vdychovanie plynov, pár alebo hmlovín. Učivo rozlišuje aerodisperzoidné inhalácie, pneumatické inhalácie a elektroinhalácie."
+    },
+    {
+      "id": "2",
+      "question": "Čím sa podľa učiva líšia aerosóly a spreje veľkosťou častíc a miestom usadenia?",
+      "answer": "Pri aerosóloch častice nepresahujú 10 µm a ľahko prenikajú do dolných dýchacích ciest. Spreje obsahujú väčšie častice, ktoré sa usadzujú prevažne v horných dýchacích cestách."
+    }
+  ],
+  "p5349": [
+    {
+      "id": "1",
+      "question": "Čo využíva klimatoterapia a na aké účely?",
+      "answer": "Účinné faktory klímy pri prevencii, liečbe ochorení a obnove stratených funkcií či schopností."
+    },
+    {
+      "id": "2",
+      "question": "Ktorý hlavný faktor využívajú helioterapia, talasoterapia, aeroterapia a speleoterapia?",
+      "answer": "Helioterapia slnečné žiarenie, talasoterapia morskú klímu, aeroterapia čerstvý vzduch a speleoterapia klímu jaskyne."
+    }
+  ],
+  "p5359": [
+    {
+      "id": "1",
+      "question": "Na ktoré štruktúry pôsobia meteorologické vplyvy predovšetkým?",
+      "answer": "Na receptory v koži, sliznicu dýchacích ciest a zmyslové orgány."
+    },
+    {
+      "id": "2",
+      "question": "Čo lekár zohľadňuje pri ordinovaní klimatoterapie?",
+      "answer": "Zdravotný stav pacienta, charakter klímy v danom mieste, vhodnosť ročného obdobia a výber klimatického miesta."
+    }
+  ],
+  "p5363": [
+    {
+      "id": "1",
+      "question": "Aký je rozdiel medzi počasím a klímou?",
+      "answer": "Počasie je momentálny fyzikálny stav atmosféry na mieste. Klíma je dlhoročný charakter počasia na tom mieste."
+    },
+    {
+      "id": "2",
+      "question": "Ktoré atmosférické komplexy uvádza rozdelenie podľa Flacha a Pfleiderera?",
+      "answer": "Fotoaktinický, termický, aerochemický a neurotropný."
+    }
+  ],
+  "p5389": [
+    {
+      "id": "1",
+      "question": "Aké štyri skupiny klímy podľa intenzity účinku opisuje podkapitola?",
+      "answer": "Šetriacu klímu, mierne tonizujúcu klímu, tonizujúci účinok vyššej polohy a vystupňovanú tonizujúcu klímu."
+    },
+    {
+      "id": "2",
+      "question": "Ako za sebou nasledujú fázy aklimatizácie?",
+      "answer": "Adaptácia, habituácia a optimálne ustálenie funkcií."
+    },
+    {
+      "id": "3",
+      "question": "Ktoré vlastnosti jaskynného prostredia sa uvádzajú pri speleoterapii?",
+      "answer": "Stála teplota, malé prúdenie vzduchu, vysoká ionizácia, akustický pokoj, nízky počet baktérií a neprítomnosť alergénov a prachových častíc."
+    }
+  ]
+}
