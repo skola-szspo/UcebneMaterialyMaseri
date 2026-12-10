@@ -122,7 +122,11 @@
       "title": "Ciele a vzdelávacie štandardy",
       "year": 0,
       "file": "ciele-vzdelavania.json",
-      "kind": "appendix"
+      "kind": "appendix",
+      "yearAnchors": {
+        "3": "rocnik-3",
+        "4": "rocnik-4"
+      }
     }
   ]
 }

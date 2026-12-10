@@ -11,6 +11,7 @@
   const chapterField = dialog.querySelector('#search-chapter');
   const typeField = dialog.querySelector('#search-type');
   const status = dialog.querySelector('#search-status');
+  const broadenButton = dialog.querySelector('#broaden-search');
   const results = dialog.querySelector('#search-results');
   const moreButton = dialog.querySelector('#show-more');
   const retryButton = dialog.querySelector('#retry-search');
@@ -105,6 +106,7 @@
         const label = subject.code ? `${subject.code} · ${subject.title}` : subject.title;
         return new Option(label, subject.id);
       }));
+      if (multipleSubjects && bySubject.has(doc.dataset.subject)) subjectField.value = doc.dataset.subject;
       updateYearOptions();
       updateChapterOptions();
       render();
@@ -305,6 +307,7 @@
     matches = [];
     results.replaceChildren();
     moreButton.hidden = true;
+    broadenButton.hidden = true;
     retryButton.hidden = loadState !== 'error';
     if (loadState === 'error') {
       status.textContent = 'Vyhľadávanie sa nenačítalo.';
@@ -335,6 +338,7 @@
     }
     matches.sort((a, b) => b.rank - a.rank);
     drawPage(query, words);
+    broadenButton.hidden = !!matches.length || !subject || subjects.length < 2;
   }
 
   function scheduleRender() {
@@ -374,10 +378,19 @@
     queryField.focus();
     render();
   });
-  subjectField.addEventListener('change', () => {
+  function updateSubjectScope() {
     updateYearOptions();
     updateChapterOptions();
     render();
+  }
+
+  subjectField.addEventListener('change', updateSubjectScope);
+  broadenButton.addEventListener('click', () => {
+    subjectField.value = '';
+    yearField.value = '';
+    chapterField.value = '';
+    updateSubjectScope();
+    status.focus({ preventScroll: true });
   });
   yearField.addEventListener('change', () => {
     updateChapterOptions();
