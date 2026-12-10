@@ -215,8 +215,7 @@ def render_review(lesson, questions, heading):
     lesson_id = escape(lesson["id"])
     text = [
         f'<section class="review" id="{lesson_id}-review" aria-labelledby="{lesson_id}-review-heading">',
-        f'<{heading} id="{lesson_id}-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</{heading}>',
-        "<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>",
+        f'<{heading} class="review-heading" id="{lesson_id}-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</{heading}>',
     ]
     for question in questions:
         text.append(
@@ -416,6 +415,12 @@ def safe_slug(value):
 
 def load_book(spec):
     subject_id = safe_slug(spec["id"])
+    cover = spec.get("cover", "")
+    if cover:
+        asset = (ROOT / cover).resolve()
+        if not asset.is_relative_to(ROOT / "assets") or not asset.is_file():
+            raise ValueError(f"Chýbajúca alebo neplatná obálka učebnice: {cover}")
+        cover = asset.relative_to(ROOT).as_posix()
     catalog = read_data(spec["catalog"])
     directory = (DATA / spec["catalog"]).resolve().parent
     captions = read_data(spec["figurePresentation"], directory) if spec.get("figurePresentation") else None
@@ -460,6 +465,7 @@ def load_book(spec):
     return {
         "id": subject_id,
         "code": spec["code"],
+        "cover": cover,
         "title": catalog["title"],
         "source": catalog["source"],
         "catalogue": [meta for meta, _ in chapters],
@@ -501,7 +507,8 @@ def write_book(template, book):
         is_chapter = meta["kind"] == "chapter"
         render = render_chapter if is_chapter else render_resource
         main, local_nav = render(book, meta, data, prefix)
-        nav = render_book_nav(book, prefix, active_year=meta.get("year")) + local_nav
+        book_nav = render_book_nav(book, prefix, active_year=meta.get("year"))
+        nav = local_nav + book_nav if is_chapter else book_nav + local_nav
         write_page(template, page, meta["title"], main, nav, "chapter" if is_chapter else "resource", book)
         if book["legacy"] and meta["id"] != "uvod":
             write_if_changed(ROOT / "kapitoly" / f'{meta["id"]}.html',

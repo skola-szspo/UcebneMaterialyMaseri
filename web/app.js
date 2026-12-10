@@ -30,7 +30,7 @@
   }
 
   function focusTarget(target) {
-    const anchor = target.querySelector(
+    const anchor = target.matches('[data-chapter-section]') ? target : target.querySelector(
       ':scope > [data-search-title], :scope > h2, :scope > .lesson-heading > :is(h2,h3,h4)'
     ) || target;
     anchor.focus({ preventScroll: true });

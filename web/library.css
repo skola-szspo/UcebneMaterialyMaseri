@@ -1,11 +1,10 @@
 [data-view="library"] .layout {
   display: block;
-  max-width: 62rem;
+  max-width: 70rem;
 }
 [data-view="library"] .sidebar,
 [data-view="library"] .mobile-contents { display: none; }
 [data-view="library"] main { margin-inline: auto; }
-.brand strong { width: auto; min-width: 2.8rem; max-width: 6rem; padding-inline: .5rem; }
 
 .crumbs { margin-bottom: .65rem; }
 .crumbs ol {
@@ -30,98 +29,187 @@
   display: inline-flex;
   align-items: center;
   min-height: 2rem;
-  color: var(--teal);
+  color: var(--accent);
   font-size: .9rem;
-  font-weight: 700;
+  font-weight: 650;
 }
 .library-heading {
-  margin-bottom: 1.4rem;
-  padding-block: .2rem .8rem;
-  border-bottom: 1px solid #9db8b3;
+  margin-bottom: 1.6rem;
+  padding-block: .2rem .85rem;
+  border-bottom: 1px solid var(--line);
 }
 .library-heading h1 {
   max-width: 28ch;
   margin: 0;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
   font-size: clamp(2rem, 5vw, 3.5rem);
-  line-height: 1.12;
+  font-weight: 500;
+  line-height: 1.08;
   letter-spacing: -.025em;
 }
-.library-kicker {
-  margin-block: 0 .36rem;
-  color: var(--teal);
-  font-size: .92rem;
-  font-weight: 750;
+.library-kicker, .library-code {
+  margin-block: 0 .28rem;
+  color: var(--accent);
+  font-size: .95rem;
+  font-weight: 700;
 }
 [data-view="library"] .library-heading {
-  margin-top: .55rem;
-  padding: clamp(1.15rem, 4vw, 2.4rem);
+  max-width: 59rem;
+  margin-top: clamp(.85rem, 4vw, 2.8rem);
+  margin-bottom: clamp(1.75rem, 4vw, 3.3rem);
+  padding: 0;
   border: 0;
-  border-radius: .55rem;
-  background: var(--navy);
-  color: var(--white);
 }
-[data-view="library"] .library-kicker { color: #b9e8db; }
-.library-section + .library-section { margin-top: 1.65rem; }
-.library-section h2 { margin: 0 0 .7rem; font-size: clamp(1.45rem, 4vw, 2rem); }
-.library-grid {
+[data-view="library"] .library-heading h1 {
+  max-width: 19ch;
+  font-size: clamp(2.6rem, 6.7vw, 5.3rem);
+  line-height: .99;
+  letter-spacing: -.045em;
+}
+.library-section + .library-section { margin-top: clamp(1.7rem, 3vw, 2.5rem); }
+.library-section h2 {
+  margin: 0 0 .6rem;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(1.55rem, 3.4vw, 2.15rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+.library-shelf {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
   gap: .65rem;
-  max-width: var(--text-width);
+  max-width: 58rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-[data-view="library"] .library-grid { max-width: none; }
-.library-grid li { min-width: 0; }
-.library-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  gap: .24rem;
-  height: 100%;
-  min-height: 3.7rem;
-  padding: .8rem 1rem;
-  border: 1px solid #bdd0cd;
-  border-left: .28rem solid #48978a;
-  border-radius: .45rem;
-  background: var(--white);
-  color: var(--navy);
-  text-decoration: none;
-}
-.library-card:hover, .year-chapters a:hover { background: #e8f4f0; }
-.library-card-title { font-weight: 750; line-height: 1.35; }
-.library-card-detail { color: var(--subtle); font-size: .9rem; }
-.library-code { color: var(--teal); font-size: .83rem; font-weight: 800; }
-.year-chapters {
+.library-shelf li { min-width: 0; }
+.shelf-book {
   display: grid;
-  gap: .4rem;
+  align-items: center;
+  min-height: 8rem;
+  border: 1px solid var(--line);
+  border-inline-start: .28rem solid var(--navy);
+  border-radius: .16rem;
+  background: var(--white);
+  color: var(--navy);
+  text-decoration: none;
+}
+.shelf-book.has-cover { grid-template-columns: minmax(0, 1fr) clamp(9rem, 24vw, 16rem); }
+.shelf-copy { min-width: 0; padding: clamp(.95rem, 3.5vw, 2.25rem); }
+.shelf-copy > span { display: block; }
+.shelf-title {
+  margin-bottom: .24rem;
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(1.75rem, 4.7vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -.024em;
+}
+.library-detail { display: block; color: var(--subtle); font-size: .9rem; line-height: 1.4; }
+.cover-plate {
+  --plate-inset: clamp(.65rem, 3vw, 1.8rem);
+  position: relative;
+  display: block;
+  inline-size: 100%;
+  min-inline-size: 0;
+  aspect-ratio: 1.1;
+  isolation: isolate;
+  background: var(--wash, #edf2fa);
+}
+.cover-plate img {
+  position: absolute;
+  inset: var(--plate-inset);
+  width: calc(100% - var(--plate-inset) * 2);
+  height: calc(100% - var(--plate-inset) * 2);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.shelf-book .cover-plate { align-self: stretch; }
+.shelf-book:hover .shelf-title { color: var(--accent); text-decoration: underline; text-decoration-thickness: .055em; }
+
+.subject-heading { max-width: 55rem; padding-bottom: 1rem; }
+.subject-masthead { padding-block: clamp(.55rem, 2.8vw, 1.65rem); }
+.subject-masthead.has-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(9rem, 20vw, 15.5rem);
+  gap: clamp(.75rem, 4vw, 2.7rem);
+  align-items: center;
+}
+.subject-masthead h1 { font-size: clamp(2.2rem, 6.2vw, 4.75rem); line-height: 1; letter-spacing: -.043em; }
+.subject-identity { min-width: 0; }
+.subject-masthead .cover-plate { border: 1px solid var(--line); }
+[data-view="year"] .library-heading { max-width: var(--text-width); }
+[data-view="year"] .library-heading h1 {
+  margin-block: .12em .08em;
+  font-size: clamp(2.6rem, 6.3vw, 4.7rem);
+  font-variant-numeric: lining-nums;
+  letter-spacing: -.045em;
+}
+.contents-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: .85rem;
+  max-width: var(--text-width);
+  margin-bottom: .3rem;
+}
+.contents-heading h2 { margin: 0; }
+.year-worksheet {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  align-self: center;
+  font-weight: 650;
+}
+.contents-list {
   max-width: var(--text-width);
   margin: 0;
   padding: 0;
+  border-top: 1px solid var(--line);
   list-style: none;
 }
-.year-chapters a {
-  display: flex;
-  align-items: baseline;
-  gap: .75rem;
-  min-height: 2.8rem;
-  padding: .6rem .8rem;
-  border: 1px solid #bdd0cd;
-  border-radius: .38rem;
-  background: var(--white);
+.contents-list li { margin: 0; border-bottom: 1px solid var(--line); }
+.contents-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .8rem;
+  min-height: 3rem;
+  padding: .56rem .2rem;
   color: var(--navy);
-  line-height: 1.45;
   text-decoration: none;
+  line-height: 1.35;
 }
-.year-chapter-number {
-  flex: 0 0 1.32rem;
-  color: var(--teal);
-  font-size: .88rem;
-  font-weight: 750;
+.contents-link::after {
+  width: .43rem;
+  height: .43rem;
+  margin-inline-end: .27rem;
+  border: solid var(--accent);
+  border-width: 1.5px 1.5px 0 0;
+  transform: rotate(45deg);
+  content: "";
 }
-.year-worksheet { margin-bottom: 1.15rem; }
+.contents-link:hover { color: var(--accent); background: var(--wash, #edf2fa); }
+.contents-tools strong { font-weight: 650; }
+.contents-tools .library-detail { margin-top: .11rem; }
+.year-link, .chapter-link:has(.year-chapter-number) { grid-template-columns: 2.4rem minmax(0, 1fr) auto; }
+.year-link { min-height: 3.65rem; }
+.year-link strong { font-size: 1.12rem; font-weight: 650; }
+.year-number, .year-chapter-number {
+  justify-self: start;
+  color: var(--accent);
+  font-family: var(--display, Georgia, serif);
+  font-size: 1.56rem;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1;
+}
+.chapter-link { padding-block: .72rem; }
+.chapter-link-title { font-weight: 650; }
+.year-chapter-number { font-size: 1.29rem; }
+
 .standalone-glossary { margin-top: 1rem; padding-top: 0; border-top: 0; }
 .chapter-nav .nav-category-links {
   display: grid;
@@ -137,11 +225,21 @@
 }
 
 @media (max-width: 40rem) {
-  .library-grid--years { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .crumbs a { min-height: 2.75rem; }
   .library-heading { padding-top: 0; }
+  .shelf-book.has-cover { grid-template-columns: minmax(0, 1fr) clamp(6.8rem, 32vw, 9.5rem); }
+  .subject-masthead.has-cover { grid-template-columns: minmax(0, 1fr) clamp(6.75rem, 31vw, 9.5rem); }
+  .library-detail { font-size: .84rem; }
+  .year-link, .chapter-link:has(.year-chapter-number) { grid-template-columns: 1.8rem minmax(0, 1fr) auto; }
+}
+@media (max-width: 22rem) {
+  [data-view="library"] .library-heading h1 { font-size: 2.48rem; }
+  .subject-masthead h1 { font-size: 2.05rem; }
+  .contents-heading .year-worksheet { padding-inline: 0; }
 }
 @media print {
-  .crumbs { display: none; }
+  .crumbs, .cover-plate { display: none; }
+  .subject-masthead.has-cover, .shelf-book.has-cover { display: block; }
+  .shelf-book { min-height: 0; }
   [data-view="library"] .library-heading { background: #fff; color: #000; }
 }

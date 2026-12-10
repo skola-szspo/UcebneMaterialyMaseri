@@ -248,15 +248,17 @@ def render_chapter_sections(meta, lessons, reviews, prefix, render_block, render
     for category, label in available:
         heading = f"{category}-heading"
         html.extend([
-            f'<section class="chapter-content-section" data-chapter-section id="{category}" aria-labelledby="{heading}">',
+            f'<section class="chapter-content-section" data-chapter-section id="{category}" aria-labelledby="{heading}" tabindex="-1">',
             f'<h2 id="{heading}" data-search-title tabindex="-1">{label}</h2>',
         ])
         if category == PROCEDURES and any(section == ALERTS for section, _ in available):
             html.append('<a class="review-jump section-related" href="#upozornenia">Upozornenia v kapitole</a>')
-        if category == REVIEW and worksheet_href:
-            html.append(
-                f'<a class="review-jump section-related" href="{escape(worksheet_href)}">Vytvoriť pracovný list</a>'
-            )
+        if category == REVIEW:
+            html.append('<p class="review-instructions">Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>')
+            if worksheet_href:
+                html.append(
+                    f'<a class="review-jump section-related" href="{escape(worksheet_href)}">Vytvoriť pracovný list</a>'
+                )
         if sum(category in topic["available"] for topic in topics) > 1 or any(
             category in child["available"] for topic in topics for child in topic["children"]
         ):

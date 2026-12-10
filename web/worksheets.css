@@ -1,14 +1,18 @@
 .worksheet-page {
-  max-width: 46rem;
+  max-width: var(--text-width, 46rem);
   overflow-wrap: anywhere;
 }
-.worksheet-page h2 { margin: 0 0 .45rem; }
+.worksheet-page h2 { margin: 0 0 .45rem; color: var(--navy); }
 .worksheet-page .tool-button { white-space: normal; }
 .worksheet-page .tool-button:disabled { opacity: .58; cursor: default; }
 .worksheet-page .worksheet-primary:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--white);
+}
+.worksheet-page .worksheet-primary:not(:disabled):hover {
   border-color: var(--navy);
   background: var(--navy);
-  color: var(--white);
 }
 .worksheet-filters {
   display: grid;
@@ -32,8 +36,8 @@
   min-width: 0;
   min-height: 2.8rem;
   padding: .5rem .65rem;
-  border: 1px solid #809c98;
-  border-radius: .38rem;
+  border: 1px solid #8493ad;
+  border-radius: .34rem;
   background: var(--white);
   color: var(--ink);
   font: inherit;
@@ -45,29 +49,25 @@
   position: sticky;
   z-index: 2;
   top: var(--topbar-height);
-  margin-bottom: .95rem;
-  padding: .65rem .75rem .75rem;
-  border: 1px solid #b5cbc7;
-  border-radius: .45rem;
-  background: #e8f2ef;
+  margin-bottom: .85rem;
+  padding: .55rem .65rem .64rem;
+  border-block: 1px solid var(--line);
+  background: var(--wash, #edf2fa);
 }
-.worksheet-count { margin: 0 0 .47rem; color: var(--navy); font-size: .94rem; font-weight: 750; }
+.worksheet-count { margin: 0 0 .38rem; color: var(--navy); font-size: .94rem; font-weight: 700; }
 .worksheet-actions, .worksheet-toolbar { display: flex; flex-wrap: wrap; gap: .42rem; }
 .worksheet-actions .tool-button, .worksheet-toolbar .tool-button { justify-content: center; text-align: center; }
 .worksheet-notice { margin: .65rem 0; color: var(--subtle); }
 .worksheet-selected {
-  margin-bottom: 1.1rem;
-  padding: 0 .75rem .65rem;
-  border: 1px solid var(--line);
-  border-radius: .38rem;
-  background: var(--white);
+  margin-bottom: .95rem;
+  border-block-end: 1px solid var(--line);
 }
-.worksheet-selected:not([open]) { padding-bottom: 0; }
+.worksheet-selected[open] { padding-bottom: .65rem; }
 .worksheet-selected summary {
   min-height: 2.75rem;
-  padding-block: .52rem;
-  color: var(--navy);
-  font-weight: 750;
+  padding-block: .48rem;
+  color: var(--accent);
+  font-weight: 700;
 }
 .worksheet-selected ul { margin: 0 0 .6rem; padding: 0; list-style: none; }
 .worksheet-selected li {
@@ -80,13 +80,15 @@
 }
 .worksheet-selected li strong, .worksheet-topic-context { display: block; }
 .worksheet-topic-context { color: var(--subtle); font-size: .83rem; }
-.worksheet-topics-list { display: grid; gap: 1.05rem; }
+.worksheet-topics-list { display: grid; gap: 1.2rem; }
 .worksheet-chapter-group { min-width: 0; margin: 0; padding: 0; border: 0; }
 .worksheet-chapter-group legend {
-  margin: 0 0 .35rem;
-  padding: 0;
-  color: var(--teal);
-  font-weight: 750;
+  inline-size: 100%;
+  margin: 0;
+  padding: .1rem 0 .4rem;
+  border-block-end: 1px solid var(--line);
+  color: var(--accent);
+  font-weight: 700;
   line-height: 1.35;
 }
 .worksheet-topic {
@@ -95,20 +97,21 @@
   align-items: start;
   gap: .6rem;
   min-height: 2.85rem;
-  padding: .58rem .7rem;
-  border: 1px solid var(--line);
-  border-radius: .36rem;
-  background: var(--white);
+  padding: .55rem .55rem;
+  border-block-end: 1px solid var(--line);
   cursor: pointer;
   scroll-margin-block: 6rem 1rem;
 }
-.worksheet-topic + .worksheet-topic { margin-top: .33rem; }
-.worksheet-topic:has(input:checked) { border-color: #438778; background: #e8f4ef; }
+.worksheet-topic:hover, .worksheet-topic:has(input:focus-visible) { background: var(--wash, #edf2fa); }
+.worksheet-topic:has(input:checked) {
+  background: var(--wash, #edf2fa);
+  box-shadow: inset .17rem 0 var(--accent);
+}
 .worksheet-topic input {
   width: 1.18rem;
   height: 1.18rem;
   margin: .16rem 0 0;
-  accent-color: var(--teal);
+  accent-color: var(--accent);
   scroll-margin-block: 6rem 1rem;
 }
 .worksheet-topic strong { display: block; color: var(--navy); line-height: 1.4; }
@@ -123,11 +126,11 @@
 }
 .worksheet-sheet-heading > p:first-child {
   margin: 0 0 .2rem;
-  color: var(--teal);
+  color: var(--accent);
   font-size: .88rem;
-  font-weight: 750;
+  font-weight: 700;
 }
-.worksheet-sheet-heading h2 { color: var(--navy); line-height: 1.2; }
+.worksheet-sheet-heading h2 { font-family: var(--display, Georgia, serif); line-height: 1.2; }
 .worksheet-sheet-heading { margin-bottom: 1rem; }
 .worksheet-identity {
   display: grid;
@@ -140,7 +143,7 @@
 .worksheet-identity span::after {
   display: block;
   height: 1.1rem;
-  border-bottom: 1px solid #718487;
+  border-bottom: 1px solid #8493ad;
   content: "";
 }
 .worksheet-instructions { margin: 0; font-size: .9rem; }
@@ -154,10 +157,10 @@
 .worksheet-sheet-context h3 { margin: 0; color: var(--navy); font-size: 1.05rem; line-height: 1.38; }
 .worksheet-questions { margin: 0; padding-inline-start: 1.55rem; }
 .worksheet-questions li { margin-bottom: .65rem; padding-inline-start: .22rem; }
-.worksheet-questions li::marker { color: var(--navy); font-weight: 750; }
+.worksheet-questions li::marker { color: var(--accent); font-weight: 700; }
 .worksheet-questions li p { margin: 0; white-space: pre-wrap; }
 .worksheet-question { font-weight: 650; }
-.worksheet-questions .worksheet-answer { margin-top: .3rem; padding-inline-start: .65rem; border-inline-start: .19rem solid #a6c5bd; }
+.worksheet-questions .worksheet-answer { margin-top: .3rem; padding-inline-start: .68rem; border-inline-start: .17rem solid var(--line); }
 .worksheet-writing-space span { display: block; height: 1.2rem; border-bottom: 1px solid var(--line); }
 @media (max-width: 38rem) {
   .worksheet-filters { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: .43rem; }
@@ -179,6 +182,8 @@
   #worksheet-retry { display: none !important; }
   .worksheet-page { max-width: none; }
   .worksheet-sheet { padding: 0; border: 0; border-radius: 0; }
+  .worksheet-sheet :is(h2, h3, p), .worksheet-questions li::marker { color: #000; }
+  .worksheet-questions .worksheet-answer, .worksheet-identity span::after { border-color: #979797; }
   .worksheet-sheet-heading, .worksheet-questions li { break-inside: avoid; }
   .worksheet-sheet-context { break-after: avoid-page; }
   .worksheet-writing-space span { height: 7mm; border-color: #979797; }
