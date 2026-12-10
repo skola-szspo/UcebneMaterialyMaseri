@@ -330,15 +330,18 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 @media (max-width: 38rem) {
   .glossary dl { grid-template-columns: 1fr; }
   .topbar-inner {
+    column-gap: .5rem;
     padding-inline: max(min(var(--gutter), 5vw), env(safe-area-inset-left))
                     max(min(var(--gutter), 5vw), env(safe-area-inset-right));
   }
+  .brand { gap: .45rem; }
+  .topbar-tools { gap: .35rem; }
   .topbar-tools .tool-button { padding-inline: min(.8rem, 3vw); }
   table { font-size: .95rem; }
   th, td { padding: .52rem; }
 }
-@media (max-width: 25rem) {
-  .brand span { display: none; }
+@media (max-width: 22rem) {
+  .topbar-tools .search-icon { display: none; }
 }
 @media print {
   :root { font-size: 11pt; }

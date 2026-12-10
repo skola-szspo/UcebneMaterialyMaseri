@@ -100,9 +100,13 @@
       if (link.hash === '#' + topicId) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
-    const href = active?.dataset.review || defaultReview;
+    const topicReview = active?.dataset.review;
+    const reviewLabel = topicReview === '#' + topicId + '-review'
+      ? 'Otázky k tejto téme'
+      : 'Otázky k tematickému celku';
     for (const link of reviewLinks) {
-      if (href) link.setAttribute('href', href);
+      link.setAttribute('href', topicReview || defaultReview);
+      link.textContent = topicReview ? reviewLabel : 'Otázky v kapitole';
     }
   }
 

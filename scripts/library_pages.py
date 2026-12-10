@@ -66,7 +66,7 @@ def library_main(title, books):
         overview_header("./", None, title, "Digitálna knižnica")
         + '<section class="continue-reading" data-reading-resume="" hidden></section>'
         + '<section class="library-section" aria-labelledby="subjects-heading">'
-        + '<h2 id="subjects-heading">Predmety</h2>'
+        + '<h2 id="subjects-heading" tabindex="-1">Predmety</h2>'
         + '<ul class="library-grid">' + "".join(entries) + "</ul></section>"
     )
 
@@ -160,6 +160,7 @@ def render_book_nav(book, prefix, active_year=None, active_page=""):
         '<div class="nav-book">',
         '<p class="nav-label">Predmet</p>',
         f'<a class="nav-home" href="{prefix}{book_path}">{escape(book["title"])}</a>',
+        f'<a href="{prefix}index.html#subjects-heading">Všetky predmety</a>',
         '<ul class="nav-years">',
     ]
     for year in subject_years(book):
@@ -226,7 +227,7 @@ def legacy_library_router(book):
                 for i, _ in enumerate(block.get("timeline", []), 1):
                     anchors.add(f"{base}-udalost-{i}")
             anchors.update(f'{lesson["id"]}-otazka-{q["id"]}' for q in lesson.get("questions", []))
-            for anchor in anchors:
+            for anchor in sorted(anchors):
                 targets[anchor] = f'{meta["page"]}#{anchor}'
     return f"""  <script>
     (() => {{

@@ -268,7 +268,7 @@ def render_glossary(book, prefix):
         terms.append(
             f'<div class="term" id="{item_id}">'
             f'<dt data-search-title tabindex="-1">{term}</dt><dd>{lines(entry["definition"])} '
-            f'<a href="{prefix}{page}#{target}">Prejsť na výklad</a></dd></div>'
+            f'<a href="{prefix}{page}#{target}">Prejsť na súvisiace učivo</a></dd></div>'
         )
     terms.append("</dl>")
     return (
@@ -287,12 +287,10 @@ def render_chapter_outline(meta, lessons, reviews, sections):
         f'<li><a href="#{escape(section_id)}" data-section-link>{escape(label)}</a></li>'
         for section_id, label in sections
     ]
-    first_review = next((lesson for lesson in lessons if questions_for(lesson, reviews)), None)
     review = ""
-    if first_review:
+    if any(questions_for(lesson, reviews) for lesson in lessons):
         review = (
-            f'<a class="nav-review" href="#{escape(first_review["id"])}-review"'
-            f' data-current-review>Otázky v aktuálnom celku</a>'
+            '<a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a>'
         )
     links = []
     for lesson in top:
@@ -383,6 +381,10 @@ def source_footer(book):
 def write_page(template, page, title, main, nav, view, book=None, early_script=""):
     prefix = root_prefix(page)
     worksheet = view == "worksheets"
+    brand = book["code"] if book else "SZŠ"
+    brand_text = "Učebnica" if book else "Učebnice"
+    brand_home = subject_path(book["id"]) if book else "index.html"
+    brand_label = f'{brand} {brand_text} – {book["title"]}' if book else f"{brand} {brand_text} – Knižnica"
     replacements = {
         "ROOT": prefix,
         "PAGE": escape(page),
@@ -390,8 +392,11 @@ def write_page(template, page, title, main, nav, view, book=None, early_script="
         "SUBJECT": escape(book["id"]) if book else "",
         "SEARCH_SRC": prefix + template["search_src"],
         "EARLY_SCRIPT": early_script,
-        "HOME": prefix + "index.html" if page != "index.html" else "#obsah",
-        "BRAND": escape(book["code"]) if book else "SZŠ",
+        "HOME": prefix + brand_home if page != brand_home else "#obsah",
+        "BRAND": escape(brand),
+        "BRAND_TEXT": brand_text,
+        "BRAND_LABEL": escape(brand_label),
+        "MENU_TEXT": "Obsah" if view == "chapter" else "Menu",
         "TITLE": escape(f'{title} | {book["code"]}' if book else title),
         "CSS": template["css"] + ("\n" + template["worksheets_css"] if worksheet else ""),
         "SCRIPT": template["script"] + ("\n" + template["worksheets_script"] if worksheet else ""),

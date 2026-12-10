@@ -59,7 +59,7 @@
       const label = showSubject ? `${chapter.title} (${chapter.subject.code || chapter.subject.title})` : chapter.title;
       return new Option(label, chapter.id);
     });
-    setOptions(chapterField, 'Všetky kapitoly', options);
+    setOptions(chapterField, 'Všetky kapitoly a podklady', options);
   }
 
   function loadIndex() {
@@ -253,7 +253,13 @@
     meta.className = 'search-result-meta';
     const type = document.createElement('span');
     type.className = 'result-type';
-    type.textContent = types[entry.type];
+    if (entry.type === 'chapter' && entry.chapter.kind !== 'chapter') {
+      type.textContent = entry.chapter.kind === 'plan' ? 'Učebný plán' : 'Podklad';
+    } else if (entry.type === 'lesson' && entry.chapter.kind !== 'chapter') {
+      type.textContent = 'Časť podkladu';
+    } else {
+      type.textContent = types[entry.type];
+    }
     const trail = document.createElement('span');
     trail.textContent = displayTrail(entry);
     meta.append(type, trail);
