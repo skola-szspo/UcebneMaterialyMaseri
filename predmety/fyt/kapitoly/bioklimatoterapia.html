@@ -132,8 +132,20 @@ img { max-width: 100%; }
   font-weight: 700;
 }
 .tool-button:hover, .mobile-contents[open] > summary { background: var(--wash); }
-.topbar .tool-button { border-color: transparent; background: transparent; }
+.topbar .tool-button { border-color: var(--line); background: var(--white); }
 .topbar .tool-button:hover, .topbar .mobile-contents[open] > summary { background: var(--wash); }
+.mobile-contents summary:has(.menu-section:not([hidden])) {
+  display: inline-grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0;
+  line-height: 1.15;
+}
+.menu-section {
+  color: var(--accent);
+  font-size: .72rem;
+  font-weight: 650;
+}
 .search-icon {
   position: relative;
   width: .85rem;
@@ -380,7 +392,6 @@ figcaption {
 }
 
 .nav-book { flex: 0 0 auto; }
-[data-view="chapter"] .nav-book { margin-block-start: 1rem; padding-block-start: .65rem; border-block-start: 1px solid var(--line); }
 .nav-home { font-weight: 750; }
 .chapter-nav .nav-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
 .chapter-nav .nav-years li { margin: 0; }
@@ -436,13 +447,21 @@ figcaption {
 @media print {
   .chapter-pager { display: none; }
 }
-[data-view="library"] .layout {
+[data-view="library"] .layout,
+[data-view="subject"] .layout,
+[data-view="year"] .layout {
   display: block;
-  max-width: 70rem;
+  max-width: 63rem;
 }
 [data-view="library"] .sidebar,
-[data-view="library"] .mobile-contents { display: none; }
-[data-view="library"] main { margin-inline: auto; }
+[data-view="library"] .mobile-contents,
+[data-view="subject"] .sidebar,
+[data-view="subject"] .mobile-contents,
+[data-view="year"] .sidebar,
+[data-view="year"] .mobile-contents { display: none; }
+[data-view="library"] main,
+[data-view="subject"] main,
+[data-view="year"] main { margin-inline: auto; }
 
 .crumbs { margin-bottom: .65rem; }
 .crumbs ol {
@@ -466,7 +485,7 @@ figcaption {
 .crumbs a {
   display: inline-flex;
   align-items: center;
-  min-height: 2rem;
+  min-height: 2.75rem;
   color: var(--accent);
   font-size: .9rem;
   font-weight: 650;
@@ -494,16 +513,16 @@ figcaption {
 }
 [data-view="library"] .library-heading {
   max-width: 59rem;
-  margin-top: clamp(.85rem, 4vw, 2.8rem);
-  margin-bottom: clamp(1.75rem, 4vw, 3.3rem);
+  margin-top: clamp(.55rem, 1.8vw, 1.35rem);
+  margin-bottom: clamp(.85rem, 2vw, 1.4rem);
   padding: 0;
   border: 0;
 }
 [data-view="library"] .library-heading h1 {
-  max-width: 19ch;
-  font-size: clamp(2.6rem, 6.7vw, 5.3rem);
-  line-height: .99;
-  letter-spacing: -.045em;
+  max-width: none;
+  font-size: clamp(1.8rem, 3.8vw, 3.05rem);
+  line-height: 1.08;
+  letter-spacing: -.032em;
 }
 .library-section + .library-section { margin-top: clamp(1.7rem, 3vw, 2.5rem); }
 .library-section h2 {
@@ -513,6 +532,13 @@ figcaption {
   font-size: clamp(1.55rem, 3.4vw, 2.15rem);
   font-weight: 500;
   line-height: 1.15;
+}
+[data-view="library"] #subjects-heading {
+  margin-bottom: .48rem;
+  color: var(--subtle);
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 650;
 }
 .library-shelf {
   display: grid;
@@ -526,26 +552,49 @@ figcaption {
 .shelf-book {
   display: grid;
   align-items: center;
-  min-height: 8rem;
-  border: 1px solid var(--line);
-  border-inline-start: .28rem solid var(--navy);
-  border-radius: .16rem;
-  background: var(--white);
-  color: var(--navy);
+  min-height: 13.5rem;
+  border: 1px solid var(--navy);
+  border-radius: .34rem;
+  background: var(--navy);
+  color: var(--white);
   text-decoration: none;
 }
-.shelf-book.has-cover { grid-template-columns: minmax(0, 1fr) clamp(9rem, 24vw, 16rem); }
-.shelf-copy { min-width: 0; padding: clamp(.95rem, 3.5vw, 2.25rem); }
+.shelf-book.has-cover { grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); }
+.shelf-copy { min-width: 0; padding: clamp(1rem, 4vw, 2.6rem); }
 .shelf-copy > span { display: block; }
+.shelf-copy .library-code { color: #d3e2fb; }
 .shelf-title {
-  margin-bottom: .24rem;
+  margin-bottom: .34rem;
   font-family: var(--display, Georgia, serif);
-  font-size: clamp(1.75rem, 4.7vw, 3.5rem);
+  font-size: clamp(2.15rem, 5.6vw, 4.55rem);
   font-weight: 500;
-  line-height: 1.04;
-  letter-spacing: -.024em;
+  line-height: .98;
+  letter-spacing: -.035em;
 }
 .library-detail { display: block; color: var(--subtle); font-size: .9rem; line-height: 1.4; }
+.shelf-copy .library-detail { color: #e0e9fa; }
+.shelf-copy > .shelf-action {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 2.75rem;
+  margin-top: clamp(.9rem, 2.4vw, 1.35rem);
+  padding: .49rem .85rem;
+  border-radius: .26rem;
+  background: var(--white);
+  color: var(--navy);
+  font-size: 1rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+.shelf-action::after {
+  flex: 0 0 .4rem;
+  height: .4rem;
+  border: solid var(--accent);
+  border-width: 1.6px 1.6px 0 0;
+  transform: rotate(45deg);
+  content: "";
+}
 .cover-plate {
   --plate-inset: clamp(.65rem, 3vw, 1.8rem);
   position: relative;
@@ -564,20 +613,22 @@ figcaption {
   object-fit: contain;
   mix-blend-mode: multiply;
 }
-.shelf-book .cover-plate { align-self: stretch; }
-.shelf-book:hover .shelf-title { color: var(--accent); text-decoration: underline; text-decoration-thickness: .055em; }
+.shelf-book .cover-plate {
+  align-self: stretch;
+  border-radius: 0 .28rem .28rem 0;
+}
+.shelf-book:hover .shelf-action { background: var(--wash); text-decoration: underline; }
 
-.subject-heading { max-width: 55rem; padding-bottom: 1rem; }
-.subject-masthead { padding-block: clamp(.55rem, 2.8vw, 1.65rem); }
+.subject-heading { max-width: 55rem; padding-bottom: 0; border-bottom: 0; }
+.subject-masthead { border-inline-start: .24rem solid var(--navy); background: var(--wash); }
 .subject-masthead.has-cover {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(9rem, 20vw, 15.5rem);
-  gap: clamp(.75rem, 4vw, 2.7rem);
+  grid-template-columns: minmax(0, 1fr) clamp(7rem, 19vw, 12.5rem);
   align-items: center;
 }
-.subject-masthead h1 { font-size: clamp(2.2rem, 6.2vw, 4.75rem); line-height: 1; letter-spacing: -.043em; }
-.subject-identity { min-width: 0; }
-.subject-masthead .cover-plate { border: 1px solid var(--line); }
+.subject-masthead h1 { font-size: clamp(2rem, 5.1vw, 4.25rem); line-height: 1; letter-spacing: -.035em; }
+.subject-identity { min-width: 0; padding: clamp(.75rem, 3vw, 1.85rem); }
+.subject-masthead .cover-plate { --plate-inset: clamp(.5rem, 2vw, 1.15rem); }
 [data-view="year"] .library-heading { max-width: var(--text-width); }
 [data-view="year"] .library-heading h1 {
   margin-block: .12em .08em;
@@ -633,10 +684,17 @@ figcaption {
 .contents-link:hover { color: var(--accent); background: var(--wash, #edf2fa); }
 .contents-tools strong { font-weight: 650; }
 .contents-tools .library-detail { margin-top: .11rem; }
-.year-link, .chapter-link:has(.year-chapter-number) { grid-template-columns: 2.4rem minmax(0, 1fr) auto; }
-.year-link { min-height: 3.65rem; }
-.year-link strong { font-size: 1.12rem; font-weight: 650; }
-.year-number, .year-chapter-number {
+.chapter-link:has(.year-chapter-number) { grid-template-columns: 2.4rem minmax(0, 1fr) auto; }
+.year-link { min-height: 3.65rem; grid-template-columns: minmax(0, 1fr) auto auto; }
+.year-link strong { font-size: 1.16rem; font-weight: 650; }
+.year-link strong, .chapter-link-title {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+.year-link .library-detail { white-space: nowrap; }
+.year-chapter-number {
   justify-self: start;
   color: var(--accent);
   font-family: var(--display, Georgia, serif);
@@ -649,36 +707,25 @@ figcaption {
 .year-chapter-number { font-size: 1.29rem; }
 
 .standalone-glossary { margin-top: 1rem; padding-top: 0; border-top: 0; }
-.chapter-nav .nav-category-links {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .22rem;
-}
-.chapter-nav .nav-category-links li { margin: 0; }
-.chapter-nav .nav-category-links a { justify-content: center; padding-inline: .2rem; }
-.chapter-nav .nav-category-links a[aria-current] {
-  border-color: var(--navy);
-  background: var(--navy);
-  color: var(--white);
-}
-
 @media (max-width: 40rem) {
-  .crumbs a { min-height: 2.75rem; }
   .library-heading { padding-top: 0; }
-  .shelf-book.has-cover { grid-template-columns: minmax(0, 1fr) clamp(6.8rem, 32vw, 9.5rem); }
-  .subject-masthead.has-cover { grid-template-columns: minmax(0, 1fr) clamp(6.75rem, 31vw, 9.5rem); }
+  .shelf-book.has-cover { grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr); }
+  .shelf-copy .shelf-action { padding-inline: .62rem; }
+  .subject-masthead.has-cover { grid-template-columns: minmax(0, 1fr) clamp(6.25rem, 29vw, 9.5rem); }
   .library-detail { font-size: .84rem; }
-  .year-link, .chapter-link:has(.year-chapter-number) { grid-template-columns: 1.8rem minmax(0, 1fr) auto; }
+  .chapter-link:has(.year-chapter-number) { grid-template-columns: 1.8rem minmax(0, 1fr) auto; }
 }
-@media (max-width: 22rem) {
-  [data-view="library"] .library-heading h1 { font-size: 2.48rem; }
-  .subject-masthead h1 { font-size: 2.05rem; }
-  .contents-heading .year-worksheet { padding-inline: 0; }
+@media (max-width: 22.5rem) {
+  .shelf-book.has-cover { grid-template-columns: minmax(0, 1fr); }
+  .shelf-book .cover-plate { aspect-ratio: 1.65; border-radius: 0 0 .28rem .28rem; }
+  .subject-masthead h1 { font-size: 1.85rem; }
 }
 @media print {
   .crumbs, .cover-plate { display: none; }
   .subject-masthead.has-cover, .shelf-book.has-cover { display: block; }
-  .shelf-book { min-height: 0; }
+  .shelf-book, .subject-masthead { min-height: 0; background: #fff; color: #000; }
+  .shelf-copy .library-code, .shelf-copy .library-detail { color: #000; }
+  .shelf-copy > .shelf-action { display: none; }
   [data-view="library"] .library-heading { background: #fff; color: #000; }
 }
 .book-table-wrap { margin-block-start: 1rem; }
@@ -875,38 +922,72 @@ figcaption {
   letter-spacing: -.033em;
   line-height: 1.04;
 }
-[data-view="chapter"] .library-kicker { font-variant-numeric: tabular-nums; }
+[data-view="chapter"] .library-kicker {
+  margin-block: .7rem .18rem;
+  font-variant-numeric: tabular-nums;
+}
 
 .chapter-section-nav {
   max-width: var(--text-width);
   margin-block: .9rem 1.25rem;
-  border-block-end: 1px solid var(--line);
+  padding: .23rem;
+  border: 1px solid var(--line);
+  border-radius: .46rem;
+  background: var(--wash);
 }
-.chapter-section-nav ul {
+.chapter-section-nav ul, .chapter-nav .nav-category-links {
   display: flex;
   flex-wrap: wrap;
-  column-gap: clamp(.55rem, 2.4vw, 1.65rem);
+  gap: .2rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.chapter-section-nav a {
+.chapter-section-nav li, .chapter-nav .nav-category-links li {
+  flex: 1 1 auto;
+  margin: 0;
+}
+.chapter-section-nav a, .chapter-nav .nav-category-links a {
   display: flex;
   align-items: center;
+  justify-content: center;
   min-height: 2.8rem;
-  margin-block-end: -1px;
-  padding-inline: .12rem;
-  border-block-end: .18rem solid transparent;
-  color: var(--subtle);
+  padding: .43rem .45rem;
+  border: 0;
+  border-radius: .27rem;
+  color: var(--navy);
   font-weight: 650;
+  text-align: center;
   text-decoration: none;
 }
-.chapter-section-nav a:hover { color: var(--accent); }
-.chapter-section-nav a[aria-current]:not([aria-current="false"]) {
-  border-color: var(--accent);
-  color: var(--accent);
+.chapter-section-nav a:hover { background: var(--white); }
+.chapter-section-nav a[aria-current], .chapter-nav .nav-category-links a[aria-current] {
+  background: var(--navy);
+  color: var(--white);
   font-weight: 750;
 }
+.chapter-nav .nav-category-links {
+  padding: .2rem;
+  border-radius: .38rem;
+  background: var(--wash);
+}
+.chapter-nav .nav-category-links a { font-size: .87rem; }
+.nav-section-label {
+  margin: .55rem .55rem .15rem;
+  color: var(--subtle);
+  font-size: .86rem;
+  font-weight: 700;
+}
+.chapter-nav .nav-chapters-back {
+  flex: 0 0 auto;
+  margin-top: .5rem;
+  border-block-start: 1px solid var(--line);
+  color: var(--accent);
+  font-weight: 700;
+}
+.mobile-nav .nav-review[href="#otazky"],
+[data-view="chapter"]:has(.chapter-section-nav [aria-current]) .mobile-nav .nav-section-label,
+[data-view="chapter"]:has(.chapter-section-nav a[href="#otazky"][aria-current]) .nav-review { display: none; }
 
 .chapter-content-section { max-width: var(--text-width); }
 .chapter-content-section > h2 {
@@ -945,41 +1026,6 @@ figcaption {
 .chapter-topic.sublesson > .lesson-heading > h4 { margin: 0; font-size: 1.17rem; }
 .chapter-topic > .lesson-heading > .review-jump { margin-top: .1rem; }
 
-.chapter-topic-jumps { max-width: var(--text-width); border-block-end: 1px solid var(--line); }
-.chapter-topic-jumps > summary {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  min-height: 2.8rem;
-  padding: .3rem .2rem .3rem 0;
-  color: var(--navy);
-  font-size: .95rem;
-  font-weight: 700;
-  list-style: none;
-}
-.chapter-topic-jumps > summary::-webkit-details-marker { display: none; }
-.chapter-topic-jumps > summary::after {
-  width: .44rem;
-  height: .44rem;
-  border-inline-end: 2px solid currentColor;
-  border-block-end: 2px solid currentColor;
-  transform: translateY(-.1rem) rotate(45deg);
-  content: "";
-}
-.chapter-topic-jumps[open] > summary::after { transform: translateY(.1rem) rotate(225deg); }
-.chapter-topic-jumps nav { padding-block: 0 .45rem; }
-.chapter-topic-jumps ul { margin: 0; padding: 0; list-style: none; }
-.chapter-topic-jumps ul ul { margin-inline-start: .65rem; padding-inline-start: .55rem; border-inline-start: 1px solid var(--line); }
-.chapter-topic-jumps a {
-  display: flex;
-  align-items: center;
-  gap: .55rem;
-  min-height: 2.8rem;
-  padding: .3rem .25rem;
-  line-height: 1.35;
-}
-.chapter-topic-jumps .lesson-index { display: inline; margin: 0; }
-
 @media screen {
   [data-view="chapter"]:has(.chapter-section-nav [aria-current]) .chapter-content-section > h2:not(:focus):not(:target),
   .review-heading:not(:focus):not(:target) {
@@ -994,18 +1040,16 @@ figcaption {
   }
 }
 @media (min-width: 55.001rem) {
-  .desktop-nav .nav-category-links, .chapter-topic-jumps { display: none; }
+  .chapter-nav.desktop-nav .nav-category-links { display: none; }
 }
 @media (max-width: 36rem) {
   .chapter-section-nav { margin-block: .55rem .6rem; }
-  .chapter-section-nav ul { column-gap: .35rem; }
-  .chapter-section-nav li { flex: 1 0 auto; }
-  .chapter-section-nav a { justify-content: center; padding-inline: .1rem; font-size: .92rem; }
+  .chapter-section-nav a, .chapter-nav .nav-category-links a { padding-inline: .24rem; font-size: .89rem; }
   .chapter-topic > .lesson-heading { margin-bottom: .52rem; }
   .chapter-topic > .lesson-heading > h3:has(> .lesson-index) { column-gap: .55rem; }
 }
 @media print {
-  .chapter-section-nav, .chapter-topic-jumps { display: none; }
+  .chapter-section-nav { display: none; }
   .chapter-content-section[hidden] { display: block !important; }
   .chapter-content-section + .chapter-content-section { margin-top: 1.8rem; }
 }
@@ -1168,21 +1212,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       <a class="brand" href="../../../predmety/fyt/index.html" aria-label="FYT Učebnica – Fyzikálna terapia"><strong>FYT</strong><span>Učebnica</span></a>
       <div class="topbar-tools">
         <details id="mobile-contents" class="mobile-contents">
-          <summary class="tool-button">Obsah</summary>
+          <summary class="tool-button"><span>Obsah</span> <span class="menu-section" data-current-section hidden></span></summary>
           <nav class="chapter-nav mobile-nav" aria-label="Navigácia v učebnici">
-<div class="nav-local"><p class="nav-label">V tejto kapitole</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><ul><li><a href="#p5349"><span class="nav-index">22.1</span><span>Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</span></a></li><li><a href="#p5359"><span class="nav-index">22.2</span><span>Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</span></a></li><li><a href="#p5363"><span class="nav-index">22.3</span><span>Mechanizmus účinku meteorologických faktorov</span></a></li><li><a href="#p5389"><span class="nav-index">22.4</span><span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li></ul></div></div><div class="nav-book">
-<p class="nav-label">Predmet</p>
-<a class="nav-home" href="../../../predmety/fyt/index.html">Fyzikálna terapia</a>
-<a href="../../../index.html#subjects-heading">Všetky predmety</a>
-<ul class="nav-years">
-<li><a href="../../../predmety/fyt/rocnik-1.html">1. ročník</a></li>
-<li><a href="../../../predmety/fyt/rocnik-2.html">2. ročník</a></li>
-<li><a href="../../../predmety/fyt/rocnik-3.html">3. ročník</a></li>
-<li><a href="../../../predmety/fyt/rocnik-4.html" aria-current="true">4. ročník</a></li>
-</ul>
-<a href="../../../predmety/fyt/slovnik.html">Slovník pojmov</a>
-<a href="../../../predmety/fyt/pracovne-listy.html">Pracovné listy</a>
-</div>
+<div class="nav-local"><p class="nav-label">Témy kapitoly</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><div data-topic-outline="vyklad"><p class="nav-section-label">Výklad</p><ul><li><a href="#p5349"><span class="nav-index">22.1</span> <span>Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</span></a></li><li><a href="#p5359"><span class="nav-index">22.2</span> <span>Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</span></a></li><li><a href="#p5363"><span class="nav-index">22.3</span> <span>Mechanizmus účinku meteorologických faktorov</span></a></li><li><a href="#p5389"><span class="nav-index">22.4</span> <span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li></ul></div><div data-topic-outline="upozornenia"><p class="nav-section-label">Upozornenia</p><ul><li><a href="#upozornenia-p5389"><span class="nav-index">22.4</span> <span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li></ul></div><div data-topic-outline="otazky"><p class="nav-section-label">Otázky</p><ul><li><a href="#otazky-p5349"><span class="nav-index">22.1</span> <span>Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</span></a></li><li><a href="#otazky-p5359"><span class="nav-index">22.2</span> <span>Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</span></a></li><li><a href="#otazky-p5363"><span class="nav-index">22.3</span> <span>Mechanizmus účinku meteorologických faktorov</span></a></li><li><a href="#otazky-p5389"><span class="nav-index">22.4</span> <span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li></ul></div></div><a class="nav-chapters-back" href="../../../predmety/fyt/rocnik-4.html#kapitoly">Kapitoly ročníka</a></div>
           </nav>
         </details>
         <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
@@ -1195,19 +1227,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   <div class="layout">
     <aside class="sidebar">
       <nav class="chapter-nav desktop-nav" aria-label="Navigácia v učebnici">
-<div class="nav-local"><p class="nav-label">V tejto kapitole</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><ul><li><a href="#p5349"><span class="nav-index">22.1</span><span>Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</span></a></li><li><a href="#p5359"><span class="nav-index">22.2</span><span>Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</span></a></li><li><a href="#p5363"><span class="nav-index">22.3</span><span>Mechanizmus účinku meteorologických faktorov</span></a></li><li><a href="#p5389"><span class="nav-index">22.4</span><span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li></ul></div></div><div class="nav-book">
-<p class="nav-label">Predmet</p>
-<a class="nav-home" href="../../../predmety/fyt/index.html">Fyzikálna terapia</a>
-<a href="../../../index.html#subjects-heading">Všetky predmety</a>
-<ul class="nav-years">
-<li><a href="../../../predmety/fyt/rocnik-1.html">1. ročník</a></li>
-<li><a href="../../../predmety/fyt/rocnik-2.html">2. ročník</a></li>
-<li><a href="../../../predmety/fyt/rocnik-3.html">3. ročník</a></li>
-<li><a href="../../../predmety/fyt/rocnik-4.html" aria-current="true">4. ročník</a></li>
-</ul>
-<a href="../../../predmety/fyt/slovnik.html">Slovník pojmov</a>
-<a href="../../../predmety/fyt/pracovne-listy.html">Pracovné listy</a>
-</div>
+<div class="nav-local"><p class="nav-label">Témy kapitoly</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><div data-topic-outline="vyklad"><p class="nav-section-label">Výklad</p><ul><li><a href="#p5349"><span class="nav-index">22.1</span> <span>Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</span></a></li><li><a href="#p5359"><span class="nav-index">22.2</span> <span>Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</span></a></li><li><a href="#p5363"><span class="nav-index">22.3</span> <span>Mechanizmus účinku meteorologických faktorov</span></a></li><li><a href="#p5389"><span class="nav-index">22.4</span> <span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li></ul></div><div data-topic-outline="upozornenia"><p class="nav-section-label">Upozornenia</p><ul><li><a href="#upozornenia-p5389"><span class="nav-index">22.4</span> <span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li></ul></div><div data-topic-outline="otazky"><p class="nav-section-label">Otázky</p><ul><li><a href="#otazky-p5349"><span class="nav-index">22.1</span> <span>Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</span></a></li><li><a href="#otazky-p5359"><span class="nav-index">22.2</span> <span>Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</span></a></li><li><a href="#otazky-p5363"><span class="nav-index">22.3</span> <span>Mechanizmus účinku meteorologických faktorov</span></a></li><li><a href="#otazky-p5389"><span class="nav-index">22.4</span> <span>Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</span></a></li></ul></div></div><a class="nav-chapters-back" href="../../../predmety/fyt/rocnik-4.html#kapitoly">Kapitoly ročníka</a></div>
       </nav>
     </aside>
     <main id="obsah" tabindex="-1">
@@ -1218,10 +1238,6 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </ul></nav>
 <section class="chapter-content-section" data-chapter-section id="vyklad" aria-labelledby="vyklad-heading" tabindex="-1">
 <h2 id="vyklad-heading" data-search-title tabindex="-1">Výklad</h2>
-<details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
-<nav aria-label="Témy v tejto časti">
-<ul><li><a href="#p5349"><span class="lesson-index">22.1</span> Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</a></li><li><a href="#p5359"><span class="lesson-index">22.2</span> Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</a></li><li><a href="#p5363"><span class="lesson-index">22.3</span> Mechanizmus účinku meteorologických faktorov</a></li><li><a href="#p5389"><span class="lesson-index">22.4</span> Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</a></li></ul>
-</nav></details>
 <section class="lesson chapter-topic" id="p5349" aria-labelledby="p5349-heading" data-original-lesson="p5349" data-review="#p5349-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="p5349-heading" tabindex="-1"><span class="lesson-index">22.1</span> Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</h3><a class="review-jump" href="#p5349-review">Otázky na zopakovanie<span class="review-count" aria-hidden="true">2</span></a></header>
 <div class="block block-definition" id="p5349-p5350" tabindex="-1">
@@ -1330,10 +1346,6 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <h2 id="otazky-heading" data-search-title tabindex="-1">Otázky</h2>
 <p class="review-instructions">Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <a class="review-jump section-related" href="../../../predmety/fyt/pracovne-listy.html?kapitola=bioklimatoterapia">Vytvoriť pracovný list</a>
-<details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
-<nav aria-label="Témy v tejto časti">
-<ul><li><a href="#otazky-p5349"><span class="lesson-index">22.1</span> Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</a></li><li><a href="#otazky-p5359"><span class="lesson-index">22.2</span> Činitele ovplyvňujúce charakter podnebia. Vplyv klímy na ľudský organizmus</a></li><li><a href="#otazky-p5363"><span class="lesson-index">22.3</span> Mechanizmus účinku meteorologických faktorov</a></li><li><a href="#otazky-p5389"><span class="lesson-index">22.4</span> Liečivé využitie klimatických zmien. Klimatické faktory ovplyvňujúce liečebný účinok</a></li></ul>
-</nav></details>
 <section class="lesson chapter-topic" id="otazky-p5349" aria-labelledby="otazky-p5349-heading" data-original-lesson="p5349" data-review="#p5349-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p5349-heading" tabindex="-1"><span class="lesson-index">22.1</span> Definícia klimatoterapie a jej delenie. Ciele a úlohy klimatoterapie</h3></header>
 <section class="review" id="p5349-review" aria-labelledby="p5349-review-heading">
@@ -1544,6 +1556,8 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   const topbar = document.querySelector('.topbar');
   const mobileContents = document.querySelector('#mobile-contents');
   const mobileSummary = mobileContents.querySelector('summary');
+  const menuSection = mobileSummary.querySelector('[data-current-section]');
+  const outlines = [...document.querySelectorAll('[data-topic-outline]')];
   const chapterLinks = [...document.querySelectorAll('.nav-scroll a[href^="#"]')];
   const topics = [...document.querySelectorAll('.lesson')];
   const panels = [...document.querySelectorAll('[data-chapter-section]')];
@@ -1563,10 +1577,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     if (!panel || panel === activePanel) return;
     activePanel = panel;
     for (const candidate of panels) candidate.hidden = candidate !== panel;
+    for (const outline of outlines) outline.hidden = outline.dataset.topicOutline !== panel.id;
     for (const link of panelLinks) {
       if (link.hash === '#' + panel.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
+    menuSection.textContent = panelNav.querySelector('[aria-current]').textContent;
+    menuSection.hidden = false;
     scheduleCurrentTopic();
   }
 
@@ -1638,7 +1655,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     }
     const topicId = active?.dataset.originalLesson || active?.id;
     for (const link of chapterLinks) {
-      if (link.hash === '#' + topicId) link.setAttribute('aria-current', 'location');
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
     const topicReview = active?.dataset.review;

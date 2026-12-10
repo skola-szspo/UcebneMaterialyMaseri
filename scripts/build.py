@@ -7,7 +7,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from chapter_sections import prepare_section_blocks, render_chapter_sections
+from chapter_sections import REVIEW, prepare_section_blocks, render_chapter_sections
 from lesson_presentation import list_item_class, prepare_lessons, prepare_table_captions, render_paragraph
 from library_pages import (
     breadcrumb, chapter_path, legacy_library_router, legacy_page, library_main, overview_header,
@@ -194,10 +194,6 @@ def render_block(lesson_id, block, prefix, heading, lesson_title, first_block):
     return "\n".join(filter(None, text))
 
 
-def lesson_number(meta, lesson):
-    return f'{meta["number"]}.{lesson["number"]}' if meta.get("number") and lesson.get("number") else ""
-
-
 def group_lessons(lessons):
     children = defaultdict(list)
     top = []
@@ -278,35 +274,30 @@ def render_glossary(book, prefix):
     )
 
 
-def render_chapter_outline(meta, lessons, reviews, sections):
+def render_chapter_outline(book, meta, sections, prefix):
     if not sections:
         return ""
-    top, children = group_lessons(lessons)
     shortcuts = [
         f'<li><a href="#{escape(section_id)}" data-section-link>{escape(label)}</a></li>'
-        for section_id, label in sections
+        for section_id, label, _ in sections
     ]
     review = ""
-    if any(questions_for(lesson, reviews) for lesson in lessons):
+    if any(section_id == REVIEW for section_id, _, _ in sections):
         review = (
             '<a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a>'
         )
-    links = []
-    for lesson in top:
-        key = escape(lesson["id"])
-        title = escape(lesson.get("shortTitle") or lesson["title"])
-        number = lesson_number(meta, lesson)
-        label = f'<span class="nav-index">{number}</span>' if number else ""
-        sub = "".join(
-            f'<li><a href="#{escape(child["id"])}">{escape(child.get("shortTitle") or child["title"])}</a></li>'
-            for child in children[lesson["id"]]
-        )
-        nested = f'<ul class="nav-sub">{sub}</ul>' if sub else ""
-        links.append(f'<li><a href="#{key}">{label}<span>{title}</span></a>{nested}</li>')
+    outlines = "".join(
+        f'<div data-topic-outline="{escape(section_id)}"><p class="nav-section-label">{escape(label)}</p>{links}</div>'
+        for section_id, label, links in sections
+    )
+    year = meta.get("year")
+    catalogue = year_path(book["id"], year) if year else subject_path(book["id"])
+    back_label = "Kapitoly ročníka" if year else "Prehľad učebnice"
     return (
-        '<div class="nav-local"><p class="nav-label">V tejto kapitole</p>'
+        '<div class="nav-local"><p class="nav-label">Témy kapitoly</p>'
         f'<ul class="nav-category-links">{"".join(shortcuts)}</ul>{review}'
-        f'<div class="nav-scroll"><ul>{"".join(links)}</ul></div></div>'
+        f'<div class="nav-scroll">{outlines}</div>'
+        f'<a class="nav-chapters-back" href="{prefix}{catalogue}#kapitoly">{back_label}</a></div>'
     )
 
 
@@ -341,7 +332,7 @@ def render_chapter(book, meta, data, prefix):
     header = overview_header(prefix, chapter_parents(book, meta), meta["title"], label)
     return (
         header + content + render_chapter_pager(meta, book, prefix),
-        render_chapter_outline(meta, data["lessons"], book["reviews"], sections),
+        render_chapter_outline(book, meta, sections, prefix),
     )
 
 
@@ -507,8 +498,7 @@ def write_book(template, book):
         is_chapter = meta["kind"] == "chapter"
         render = render_chapter if is_chapter else render_resource
         main, local_nav = render(book, meta, data, prefix)
-        book_nav = render_book_nav(book, prefix, active_year=meta.get("year"))
-        nav = local_nav + book_nav if is_chapter else book_nav + local_nav
+        nav = local_nav if is_chapter else render_book_nav(book, prefix, active_year=meta.get("year")) + local_nav
         write_page(template, page, meta["title"], main, nav, "chapter" if is_chapter else "resource", book)
         if book["legacy"] and meta["id"] != "uvod":
             write_if_changed(ROOT / "kapitoly" / f'{meta["id"]}.html',

@@ -79,6 +79,7 @@ def shelf_book(book):
         f'<span class="library-code">{escape(book["code"])}</span>'
         f'<span class="shelf-title">{escape(book["title"])}</span>'
         f'<span class="library-detail">{escape(detail)}</span>'
+        '<span class="shelf-action">Otvoriť učebnicu</span>'
         f'</span>{plate}</a></li>'
     )
 
@@ -110,9 +111,8 @@ def year_link(book, prefix, year):
     route = year_path(book["id"], year)
     return (
         f'<li><a class="contents-link year-link" href="{prefix}{route}">'
-        f'<span class="year-number">{year}.</span> '
-        '<span><strong>ročník</strong>'
-        f'<span class="library-detail">{chapter_count(book, year)}</span></span></a></li>'
+        f'<strong>{year}. ročník</strong>'
+        f'<span class="library-detail">{chapter_count(book, year)}</span></a></li>'
     )
 
 
@@ -120,6 +120,8 @@ def subject_main(book):
     prefix = root_prefix(subject_path(book["id"]))
     years = "".join(year_link(book, prefix, year) for year in subject_years(book))
     supplements = [tool_link(prefix, book["glossary_page"], "Slovník pojmov")] if book["glossary"] else []
+    if book["worksheet_page"]:
+        supplements.append(tool_link(prefix, book["worksheet_page"], "Pracovné listy"))
     supplements.extend(
         tool_link(prefix, meta["page"], meta["title"])
         for meta, _ in book["chapters"] if meta["kind"] not in {"chapter", "plan"}
@@ -128,23 +130,16 @@ def subject_main(book):
         supplements.append(tool_link(prefix, f'predmety/{book["id"]}/ucebne-plany.html', "Učebné plány"))
     references = (
         '<section class="library-section" aria-labelledby="references-heading">'
-        '<h2 id="references-heading">Podklady</h2>'
-        '<ul class="contents-list contents-tools">' + "".join(supplements) + "</ul></section>"
+        '<h2 id="references-heading" tabindex="-1">Podklady</h2>'
+        '<ul id="study-tools-heading" class="contents-list contents-tools" tabindex="-1">' + "".join(supplements) + "</ul></section>"
     ) if supplements else ""
-    worksheets = (
-        '<section class="library-section" aria-labelledby="study-tools-heading">'
-        '<h2 id="study-tools-heading">Nástroje na učenie</h2>'
-        '<ul class="contents-list contents-tools">'
-        + tool_link(prefix, book["worksheet_page"], "Pracovné listy", detail="Otázky z vybraných tém a hárok odpovedí")
-        + '</ul></section>'
-    ) if book["worksheet_page"] else ""
     return (
         subject_masthead(book, prefix)
         + f'<section class="continue-reading" data-reading-resume="{escape(book["id"])}" hidden></section>'
         + '<section class="library-section" id="kapitoly" aria-labelledby="years-heading">'
         + '<h2 id="years-heading" tabindex="-1">Ročníky</h2>'
         + f'<ul class="contents-list book-years">{years}</ul></section>'
-        + worksheets + references
+        + references
     )
 
 
