@@ -1,0 +1,23 @@
+ios/Ucebnice/TextbookView.swift
+  s_a400b8f59761cf::t_5377f6fda37507 22-26,63-79
+  s_a400b8f59761cf::t_4be25327c56fb8 80-82
+assets/ios/textbook.css
+  s_a400b8f59761cf::t_e20e3cc0ff2a01 1-147,149-216
+  s_a400b8f59761cf::t_6f168f4bbb059d 148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "590bb8c02783be99c54182dfad70c822281cb48a",
+  "prompts": {},
+  "sessions": {
+    "s_a400b8f59761cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a260ac-3e28-7201-8561-693eb489d51a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Michal Kovacik <michal.kovacik@telekom.com>"
+    }
+  }
+}
