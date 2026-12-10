@@ -142,6 +142,7 @@
 				"$(PROJECT_DIR)/../predmety",
 				"$(PROJECT_DIR)/../kapitoly",
 				"$(PROJECT_DIR)/../assets",
+				"$(PROJECT_DIR)/../aplikacia",
 			);
 			name = "Package the offline textbook";
 			outputPaths = (

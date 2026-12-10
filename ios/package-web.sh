@@ -17,9 +17,9 @@ if [[ "$bundle" != "${WRAPPER_NAME:-}" || "$bundle" != *.app || "$build_dir" != 
 fi
 
 files=(index.html vyhladavanie.js)
-directories=(predmety kapitoly assets)
+directories=(predmety kapitoly assets aplikacia)
 sources=()
-for index in 1 2 3 4 5; do
+for ((index = 1; index <= ${#files[@]} + ${#directories[@]}; index++)); do
     input_variable="SCRIPT_INPUT_FILE_${index}"
     input_path="${!input_variable}"
     if [[ -L "$input_path" || "$input_path" != /* ]]; then
@@ -28,14 +28,14 @@ for index in 1 2 3 4 5; do
     fi
     sources+=("$input_path")
 done
-for index in 0 1; do
+for index in "${!files[@]}"; do
     if [[ ! -f "${sources[index]}" || "${sources[index]##*/}" != "${files[index]}" ]]; then
         printf 'error: Missing built textbook file: %s\n' "${files[index]}" >&2
         exit 1
     fi
 done
-for index in 0 1 2; do
-    input_path="${sources[index + 2]}"
+for index in "${!directories[@]}"; do
+    input_path="${sources[index + ${#files[@]}]}"
     if [[ ! -d "$input_path" || "${input_path##*/}" != "${directories[index]}" ]]; then
         printf 'error: Missing built textbook directory: %s\n' "${directories[index]}" >&2
         exit 1

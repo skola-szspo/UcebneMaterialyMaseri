@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 from chapter_sections import REVIEW, prepare_section_blocks, render_chapter_sections
 from lesson_presentation import list_item_class, prepare_lessons, prepare_table_captions, render_paragraph
 from library_pages import (
-    breadcrumb, chapter_path, legacy_library_router, legacy_page, library_main, overview_header,
+    APP_PAGES, app_links, breadcrumb, chapter_path, legacy_library_router, legacy_page, library_main, overview_header,
     plans_main, render_book_nav, root_prefix, subject_main, subject_path, subject_years, year_main, year_path,
 )
 from render_tables import render_table
@@ -371,6 +371,11 @@ def write_page(template, page, title, main, nav, view, book=None, early_script="
     prefix = root_prefix(page)
     source = source or (book["source"] if book else None)
     worksheet = view == "worksheets"
+    css = template["css"]
+    if worksheet:
+        css += "\n" + template["worksheets_css"]
+    if view in {"library", "app-info"}:
+        css += "\n" + template["app_info_css"]
     brand = book["code"] if book else "SZŠ"
     brand_text = "Učebnica" if book else "Učebnice"
     brand_home = subject_path(book["id"]) if book else "index.html"
@@ -388,9 +393,10 @@ def write_page(template, page, title, main, nav, view, book=None, early_script="
         "BRAND_LABEL": escape(brand_label),
         "MENU_TEXT": "Obsah" if view == "chapter" else "Menu",
         "TITLE": escape(f'{title} | {book["code"]}' if book else title),
-        "CSS": template["css"] + ("\n" + template["worksheets_css"] if worksheet else ""),
+        "CSS": css,
         "SCRIPT": template["script"] + ("\n" + template["worksheets_script"] if worksheet else ""),
         "NAV": nav,
+        "CONTENTS_HIDDEN": " hidden" if view == "app-info" else "",
         "MAIN": main,
         "FOOTER": source_footer(source) if source else "",
     }
@@ -506,6 +512,18 @@ def write_book(template, book):
                              legacy_page(f"../{page}", meta["title"]))
 
 
+def write_app_pages(template):
+    for page, (title, _) in APP_PAGES.items():
+        prefix = root_prefix(page)
+        content = (WEB / "aplikacia" / Path(page).name).read_text(encoding="utf-8").rstrip()
+        main = (
+            overview_header(prefix, [], title)
+            + app_links(prefix, page)
+            + f'<div class="app-info-content">{content}</div>'
+        )
+        write_page(template, page, title, main, "", "app-info")
+
+
 def build():
     library = read_data("subjects.json")
     books = [load_book(spec) for spec in library["subjects"]]
@@ -532,9 +550,11 @@ def build():
                              for file in ("reading-progress.js", "app.js", "search.js")),
         "worksheets_css": (WEB / "worksheets.css").read_text(encoding="utf-8").rstrip(),
         "worksheets_script": (WEB / "worksheets.js").read_text(encoding="utf-8").rstrip(),
+        "app_info_css": (WEB / "app-info.css").read_text(encoding="utf-8").rstrip(),
     }
     write_page(template, "index.html", library["title"], library_main(library["title"], books),
                "", "library", early_script=legacy_library_router(legacy[0]) if legacy else "")
+    write_app_pages(template)
     for book in books:
         write_book(template, book)
 
