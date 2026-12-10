@@ -254,12 +254,11 @@
           "id": "table-2",
           "kind": "table",
           "table": {
-            "headers": [],
+            "headers": [
+              "Vrcholový šport",
+              "Rekreačný šport"
+            ],
             "rows": [
-              [
-                "Vrcholový šport",
-                "Rekreačný šport"
-              ],
               [
                 "príprava na výkon",
                 "prínos pre človeka"
