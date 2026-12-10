@@ -1,7 +1,6 @@
 """Shared paths and navigation for the library and each subject."""
 import json
 from html import escape
-from pathlib import Path
 
 
 def root_prefix(page):
@@ -42,73 +41,116 @@ def overview_header(prefix, parents, title, kicker=""):
     )
 
 
-def card_link(prefix, href, title, code="", detail=""):
-    code_html = f'<span class="library-code">{escape(code)}</span>' if code else ""
-    detail_html = f'<span class="library-card-detail">{escape(detail)}</span>' if detail else ""
+def cover_plate(book, prefix):
+    cover = book.get("cover")
+    if not cover:
+        return ""
+    src = escape(prefix + cover)
+    return f'<span class="cover-plate" aria-hidden="true"><img src="{src}" alt="" decoding="async"></span>'
+
+
+def term_count(count, one, few, many):
+    return f"{count} {one if count == 1 else few if 2 <= count <= 4 else many}"
+
+
+def chapter_count(book, year=None):
+    count = sum(meta["kind"] == "chapter" and (year is None or meta["year"] == year) for meta, _ in book["chapters"])
+    return term_count(count, "kapitola", "kapitoly", "kapitol")
+
+
+def tool_link(prefix, href, title, detail=""):
+    description = f'<span class="library-detail">{escape(detail)}</span>' if detail else ""
     return (
-        f'<li><a class="library-card" href="{prefix}{escape(href)}">'
-        f'{code_html}<span class="library-card-title">{escape(title)}</span>{detail_html}</a></li>'
+        f'<li><a class="contents-link" href="{prefix}{escape(href)}">'
+        f'<span><strong>{escape(title)}</strong>{description}</span></a></li>'
+    )
+
+
+def shelf_book(book):
+    plate = cover_plate(book, "./")
+    years = len(subject_years(book))
+    detail = chapter_count(book)
+    if years:
+        detail = f'{term_count(years, "ročník", "ročníky", "ročníkov")} · {detail}'
+    style = " has-cover" if plate else ""
+    return (
+        f'<li><a class="library-card shelf-book{style}" href="./{subject_path(book["id"])}">'
+        '<span class="shelf-copy">'
+        f'<span class="library-code">{escape(book["code"])}</span>'
+        f'<span class="shelf-title">{escape(book["title"])}</span>'
+        f'<span class="library-detail">{escape(detail)}</span>'
+        f'</span>{plate}</a></li>'
     )
 
 
 def library_main(title, books):
-    entries = []
-    for book in books:
-        chapter_count = sum(meta["kind"] == "chapter" for meta, _ in book["chapters"])
-        year_count = len(subject_years(book))
-        year_label = "ročník" if year_count == 1 else "ročníky" if 2 <= year_count <= 4 else "ročníkov"
-        chapter_label = "kapitola" if chapter_count == 1 else "kapitoly" if 2 <= chapter_count <= 4 else "kapitol"
-        detail = f"{chapter_count} {chapter_label}"
-        if year_count:
-            detail = f"{year_count} {year_label} · {detail}"
-        entries.append(card_link("./", subject_path(book["id"]), book["title"], book["code"], detail))
+    entries = "".join(shelf_book(book) for book in books)
     return (
-        overview_header("./", None, title, "Digitálna knižnica")
+        overview_header("./", None, title)
         + '<section class="continue-reading" data-reading-resume="" hidden></section>'
         + '<section class="library-section" aria-labelledby="subjects-heading">'
         + '<h2 id="subjects-heading" tabindex="-1">Predmety</h2>'
-        + '<ul class="library-grid">' + "".join(entries) + "</ul></section>"
+        + f'<ul class="library-shelf">{entries}</ul></section>'
+    )
+
+
+def subject_masthead(book, prefix):
+    plate = cover_plate(book, prefix)
+    style = " has-cover" if plate else ""
+    return (
+        f'<header class="library-heading subject-heading">{breadcrumb(prefix, [])}'
+        f'<div class="subject-masthead{style}"><div class="subject-identity">'
+        f'<p class="library-code">{escape(book["code"])}</p>'
+        f'<h1 id="page-heading" tabindex="-1">{escape(book["title"])}</h1>'
+        f'</div>{plate}</div></header>'
+    )
+
+
+def year_link(book, prefix, year):
+    route = year_path(book["id"], year)
+    return (
+        f'<li><a class="contents-link year-link" href="{prefix}{route}">'
+        f'<span class="year-number">{year}.</span> '
+        '<span><strong>ročník</strong>'
+        f'<span class="library-detail">{chapter_count(book, year)}</span></span></a></li>'
     )
 
 
 def subject_main(book):
     prefix = root_prefix(subject_path(book["id"]))
-    years = "".join(
-        card_link(prefix, year_path(book["id"], year), f"{year}. ročník")
-        for year in subject_years(book)
-    )
-    supplements = [card_link(prefix, book["glossary_page"], "Slovník pojmov")] if book["glossary"] else []
+    years = "".join(year_link(book, prefix, year) for year in subject_years(book))
+    supplements = [tool_link(prefix, book["glossary_page"], "Slovník pojmov")] if book["glossary"] else []
     supplements.extend(
-        card_link(prefix, meta["page"], meta["title"])
+        tool_link(prefix, meta["page"], meta["title"])
         for meta, _ in book["chapters"] if meta["kind"] not in {"chapter", "plan"}
     )
     if any(meta["kind"] == "plan" for meta, _ in book["chapters"]):
-        supplements.append(card_link(prefix, f'predmety/{book["id"]}/ucebne-plany.html', "Učebné plány"))
+        supplements.append(tool_link(prefix, f'predmety/{book["id"]}/ucebne-plany.html', "Učebné plány"))
     references = (
         '<section class="library-section" aria-labelledby="references-heading">'
         '<h2 id="references-heading">Podklady</h2>'
-        '<ul class="library-grid">' + "".join(supplements) + "</ul></section>"
+        '<ul class="contents-list contents-tools">' + "".join(supplements) + "</ul></section>"
     ) if supplements else ""
     worksheets = (
         '<section class="library-section" aria-labelledby="study-tools-heading">'
         '<h2 id="study-tools-heading">Nástroje na učenie</h2>'
-        '<ul class="library-grid">'
-        + card_link(prefix, book["worksheet_page"], "Pracovné listy", detail="Otázky z vybraných tém a samostatný hárok odpovedí")
+        '<ul class="contents-list contents-tools">'
+        + tool_link(prefix, book["worksheet_page"], "Pracovné listy", detail="Otázky z vybraných tém a hárok odpovedí")
         + '</ul></section>'
     ) if book["worksheet_page"] else ""
     return (
-        overview_header(prefix, [], book["title"], book["code"])
+        subject_masthead(book, prefix)
         + f'<section class="continue-reading" data-reading-resume="{escape(book["id"])}" hidden></section>'
         + '<section class="library-section" id="kapitoly" aria-labelledby="years-heading">'
         + '<h2 id="years-heading" tabindex="-1">Ročníky</h2>'
-        + '<ul class="library-grid library-grid--years">' + years + "</ul></section>"
+        + f'<ul class="contents-list book-years">{years}</ul></section>'
         + worksheets + references
     )
 
 
 def plan_links(book, prefix, year=None):
     return "".join(
-        f'<li><a href="{prefix}{escape(meta["page"])}">{escape(meta["title"])}</a></li>'
+        tool_link(prefix, meta["page"], meta["title"])
         for meta, _ in book["chapters"]
         if meta["kind"] == "plan" and (year is None or year == meta["year"])
     )
@@ -121,25 +163,29 @@ def year_main(book, year):
     for meta, _ in book["chapters"]:
         if meta["kind"] != "chapter" or meta["year"] != year:
             continue
-        number = f'<span class="year-chapter-number">{meta["number"]}</span>' if meta.get("number") else ""
+        ordinal = meta.get("number")
+        value = f' value="{ordinal}"' if ordinal else ""
+        number = f'<span class="year-chapter-number" aria-hidden="true">{ordinal}</span>' if ordinal else ""
+        label = f' aria-label="Kapitola {ordinal}. {escape(meta["title"])}"' if ordinal else ""
         chapters.append(
-            f'<li><a href="{prefix}{escape(meta["page"])}">{number}<span>{escape(meta["title"])}</span></a></li>'
+            f'<li{value}><a class="contents-link chapter-link" href="{prefix}{escape(meta["page"])}"{label}>'
+            f'{number}<span class="chapter-link-title">{escape(meta["title"])}</span></a></li>'
         )
     plans = plan_links(book, prefix, year)
     supplemental = (
         '<section class="library-section" aria-labelledby="plan-heading">'
-        '<h2 id="plan-heading">Učebný plán</h2><ul class="year-chapters">' + plans + "</ul></section>"
+        '<h2 id="plan-heading">Učebný plán</h2><ul class="contents-list contents-tools">' + plans + "</ul></section>"
     ) if plans else ""
     worksheets = (
-        f'<a class="review-jump year-worksheet" href="{prefix}{book["worksheet_page"]}?rocnik={year}">'
+        f'<a class="year-worksheet" href="{prefix}{book["worksheet_page"]}?rocnik={year}">'
         'Vytvoriť pracovný list</a>'
     ) if book["worksheet_page"] else ""
     return (
         overview_header(prefix, parents, f"{year}. ročník")
-        + worksheets
         + '<section class="library-section" id="kapitoly" aria-labelledby="chapters-heading">'
-        + '<h2 id="chapters-heading" tabindex="-1">Kapitoly</h2>'
-        + '<ol class="year-chapters">' + "".join(chapters) + "</ol></section>"
+        + '<div class="contents-heading"><h2 id="chapters-heading" tabindex="-1">Kapitoly</h2>'
+        + worksheets + '</div>'
+        + '<ol class="contents-list year-chapters" role="list">' + "".join(chapters) + "</ol></section>"
         + supplemental
     )
 
@@ -148,7 +194,7 @@ def plans_main(book, page):
     prefix = root_prefix(page)
     return (
         overview_header(prefix, [(book["title"], subject_path(book["id"]))], "Učebné plány")
-        + '<ul class="year-chapters">' + plan_links(book, prefix) + "</ul>"
+        + '<ul class="contents-list contents-tools">' + plan_links(book, prefix) + "</ul>"
     )
 
 

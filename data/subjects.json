@@ -5,6 +5,7 @@
       "id": "fyt",
       "code": "FYT",
       "catalog": "catalog.json",
+      "cover": "assets/source/image16-crop-10035-1608-12781-11135.png",
       "reviews": ["review-years-1-2.json", "review-years-3-4.json"],
       "glossary": "glossary-book.json",
       "figurePresentation": "figure-presentation.json",

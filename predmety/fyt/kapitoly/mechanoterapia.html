@@ -3,26 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#153a48">
+  <meta name="theme-color" content="#fbfcff">
   <meta name="description" content="Digitálne učebnice pre žiakov a učiteľov odboru masér/masérka.">
   <title>Mechanoterapia | FYT</title>
+  <link rel="icon" type="image/png" href="../../../assets/ucebnice-icon.png">
 
+  <link rel="stylesheet" href="../../../assets/fonts/fonts.css">
   <style>
 :root {
   color-scheme: light;
-  --ink: #192f37;
-  --subtle: #4a636a;
-  --paper: #f2f6f5;
+  --ink: #202a3c;
+  --subtle: #4d5b70;
+  --paper: #fbfcff;
   --white: #fff;
-  --navy: #153a48;
-  --teal: #096553;
-  --line: #cbd9d7;
-  --focus: #a63d11;
-  --header-height: 4.25rem;
+  --navy: #1d3152;
+  --accent: #2855a2;
+  --line: #d6ddeb;
+  --wash: #edf2fa;
+  --focus: #8d3c3a;
+  --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --display: "STIX Two Text", Georgia, serif;
+  --header-height: 3.75rem;
   --topbar-height: calc(var(--header-height) + env(safe-area-inset-top));
-  --gutter: clamp(1rem, 3.2vw, 2.5rem);
-  --text-width: 46rem;
-  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --gutter: clamp(1rem, 3.8vw, 3rem);
+  --text-width: 44rem;
+  font: 100%/1.6 var(--sans);
   scroll-padding-top: calc(var(--topbar-height) + 1rem);
 }
 
@@ -30,13 +35,13 @@
 body { margin: 0; color: var(--ink); background: var(--paper); }
 button, input { font: inherit; }
 button, summary { cursor: pointer; }
-a { color: var(--teal); text-underline-offset: .17em; }
+a { color: var(--accent); text-underline-offset: .17em; }
 a:hover { text-decoration-thickness: .14em; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 [hidden] { display: none !important; }
 p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
 h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
-h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h1, h2 { color: var(--navy); font-family: var(--display); font-weight: 500; }
 h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
 h3 { font-size: 1.2rem; }
 h4 { font-size: 1rem; }
@@ -93,13 +98,14 @@ img { max-width: 100%; }
 .brand strong {
   display: inline-grid;
   place-items: center;
-  width: 2.8rem;
-  height: 2.25rem;
-  border-radius: .2rem .2rem .2rem .75rem;
+  min-width: 2.6rem;
+  padding: .2rem .5rem;
+  border-inline-start: .2rem solid #779bce;
+  border-radius: .12rem .27rem .27rem .12rem;
   background: var(--navy);
-  color: #ebfffa;
+  color: var(--white);
   font-size: .94rem;
-  letter-spacing: .04em;
+  letter-spacing: .025em;
 }
 .brand span { font-size: .92rem; font-weight: 650; }
 .topbar-tools {
@@ -118,14 +124,16 @@ img { max-width: 100%; }
   gap: .48rem;
   padding: .42rem .8rem;
   min-height: 2.8rem;
-  border: 1px solid #aebfbc;
-  border-radius: .42rem;
+  border: 1px solid var(--line);
+  border-radius: .32rem;
   color: var(--navy);
   background: var(--white);
   font-size: .9rem;
   font-weight: 700;
 }
-.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.tool-button:hover, .mobile-contents[open] > summary { background: var(--wash); }
+.topbar .tool-button { border-color: transparent; background: transparent; }
+.topbar .tool-button:hover, .topbar .mobile-contents[open] > summary { background: var(--wash); }
 .search-icon {
   position: relative;
   width: .85rem;
@@ -147,11 +155,11 @@ img { max-width: 100%; }
 
 .layout {
   display: grid;
-  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
-  gap: var(--gutter);
+  grid-template-columns: minmax(12rem, 14rem) minmax(0, 1fr);
+  gap: clamp(1.7rem, 4vw, 4.25rem);
   max-width: 84rem;
   margin: auto;
-  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+  padding: clamp(1.3rem, 3vw, 2.45rem) max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
 }
 .sidebar { min-width: 0; }
 .desktop-nav {
@@ -159,35 +167,37 @@ img { max-width: 100%; }
   top: calc(var(--topbar-height) + 1.25rem);
   max-height: calc(100dvh - var(--topbar-height) - 2.5rem);
   overflow: auto;
-  padding: .25rem .25rem 1rem;
+  padding: .2rem .8rem 1rem .25rem;
+  border-inline-end: 1px solid var(--line);
+  scrollbar-width: thin;
 }
 .nav-label {
-  margin: .55rem 0 .3rem .65rem;
-  color: var(--subtle);
-  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  margin: .25rem 0 .5rem .55rem;
+  color: var(--navy);
+  font-size: .93rem;
+  font-weight: 750;
+  line-height: 1.35;
 }
 .chapter-nav ul { margin: 0; padding: 0; list-style: none; }
 .chapter-nav li + li { margin-top: .13rem; }
 .chapter-nav a {
   display: flex;
-  gap: .63rem;
+  gap: .55rem;
   align-items: center;
   min-height: 2.8rem;
-  padding: .5rem .65rem;
-  border: 1px solid transparent;
-  border-radius: .42rem;
+  padding: .46rem .55rem;
+  border-inline-start: 2px solid transparent;
+  border-radius: .12rem;
   color: var(--ink);
   font-size: .9rem;
   line-height: 1.35;
   text-decoration: none;
 }
-.chapter-nav a:hover, .chapter-nav a[aria-current] {
-  border-color: #b7d1cb;
-  background: #e3f0ed;
-}
+.chapter-nav a:hover, .chapter-nav a[aria-current] { background: var(--wash); }
+.chapter-nav a[aria-current] { border-inline-start-color: var(--accent); color: var(--accent); font-weight: 700; }
 .nav-index {
-  flex: 0 0 2.45rem;
-  color: var(--teal);
+  flex: 0 0 1.78rem;
+  color: var(--accent);
   font-size: .84rem;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
@@ -211,50 +221,48 @@ img { max-width: 100%; }
   flex-direction: column;
   overflow: hidden;
   padding: .55rem;
-  border: 1px solid #adbfbd;
-  border-radius: .5rem;
+  border: 1px solid var(--line);
+  border-radius: .42rem;
   background: var(--white);
-  box-shadow: 0 .7rem 2rem #153a4826;
+  box-shadow: 0 .55rem 1.5rem #1d315226;
 }
 
 main { min-width: 0; width: min(100%, 61rem); }
 .lesson, .glossary {
-  margin-top: clamp(2.6rem, 7vw, 4.8rem);
-  padding-top: 1.1rem;
-  border-top: 1px solid #9db8b3;
+  margin-top: clamp(2.35rem, 6vw, 4rem);
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
 }
 .lesson-heading { margin: 0 0 1.25rem; }
 .lesson-heading > h2, .lesson-heading > h3, .glossary > h2 { margin: 0 0 .55rem; }
-.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
-.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--accent); font: 700 .95rem/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; font-size: 1.0625rem; }
 .block h3 { margin: 0 0 .62rem; }
 .block h4 { margin: 0 0 .2rem; }
 .block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
 .block li + li { margin-top: .28rem; }
-.block li::marker { color: var(--teal); font-weight: 700; }
+.block li::marker { color: var(--accent); font-weight: 700; }
 .block-definition, .block-rule, .block-alert, .block-role {
-  padding: clamp(.85rem, 2.25vw, 1.35rem);
-  border: 1px solid var(--kind-border);
-  border-left-width: 4px;
-  border-radius: .22rem .52rem .52rem .22rem;
+  padding: .78rem clamp(.8rem, 2.25vw, 1.15rem);
+  border-inline-start: .2rem solid var(--kind-border);
   background: var(--kind-bg);
 }
-.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
-.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
-.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
-.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
-.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block-definition { --kind-border: #5b7fba; --kind-bg: #eef4fc; --kind-ink: #244b85; }
+.block-rule { --kind-border: #9c793a; --kind-bg: #faf4e5; --kind-ink: #694c17; }
+.block-alert { --kind-border: #a55a55; --kind-bg: #fcf0ef; --kind-ink: #863f3b; }
+.block-role { --kind-border: #8274ab; --kind-bg: #f3f0f8; --kind-ink: #5e4d8c; }
+.kind-label { display: inline-block; color: var(--kind-ink); font-size: .86rem; font-weight: 750; }
 .block > :last-child { margin-bottom: 0; }
 
 table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
 th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
-thead { background: #e4efed; }
-tbody th { background: #f8faf9; }
+thead { background: var(--wash); }
+tbody th { background: var(--paper); }
 .block ol.timeline {
   margin: .75rem 0 0 .34rem;
   padding-left: 1.18rem;
-  border-left: 2px solid #adccc5;
+  border-left: 2px solid var(--line);
   list-style: none;
 }
 .timeline li {
@@ -269,7 +277,7 @@ tbody th { background: #f8faf9; }
   width: .54rem;
   height: .54rem;
   border-radius: 50%;
-  background: var(--teal);
+  background: var(--accent);
   content: "";
 }
 
@@ -278,7 +286,7 @@ figure {
   margin: .4rem 0 0;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: .45rem;
+  border-radius: .25rem;
   background: var(--white);
 }
 figure img {
@@ -291,7 +299,7 @@ figure img {
 figcaption {
   padding: .25rem .9rem;
   border-top: 1px solid var(--line);
-  background: #f8faf9;
+  background: var(--wash);
   font-size: .9rem;
   text-align: center;
 }
@@ -300,35 +308,31 @@ figcaption {
 
 .review {
   max-width: var(--text-width);
-  margin-top: 1.9rem;
-  padding: clamp(.9rem, 3vw, 1.4rem);
-  border: 1px solid #b8cfca;
-  border-radius: .55rem;
-  background: #e8f1ef;
+  margin-top: .75rem;
+  border-block-end: 1px solid var(--line);
 }
-.review h3 { margin: 0 0 .2rem; }
-.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
-.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question { border-block-start: 1px solid var(--line); }
 .question summary {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 1.25rem;
   align-items: center;
   gap: .6rem;
   min-height: 2.8rem;
-  padding: .66rem .8rem;
+  padding: .68rem .25rem;
   line-height: 1.45;
   list-style: none;
-  font-weight: 650;
+  font-size: 1.025rem;
+  font-weight: 625;
 }
 .question summary::-webkit-details-marker { display: none; }
-.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question summary::after { color: var(--accent); content: "+"; font-size: 1.25rem; text-align: center; }
 .question[open] summary::after { content: "−"; }
-.question summary:hover { background: #f3f8f6; }
-.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.question summary:hover, .question[open] summary { color: var(--accent); }
+.answer { margin: 0 .25rem .75rem; padding: .5rem .85rem; border-inline-start: 2px solid var(--line); }
 .answer p { margin: 0; }
 
-.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
-.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; margin: 0; }
+.term { padding: .8rem .12rem .35rem; border-block-start: 1px solid var(--line); }
 .term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
 .term dd { margin: 0; }
 .term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
@@ -340,10 +344,10 @@ figcaption {
   font-size: .9rem;
 }
 
-[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+[data-found], [data-search-item]:target { outline: 2px solid var(--focus); outline-offset: .26rem; border-radius: .22rem; }
 
 @media (max-width: 55rem) {
-  .layout { display: block; padding-top: 1rem; }
+  .layout { display: block; padding-top: .8rem; }
   .sidebar { display: none; }
   .mobile-contents { display: block; }
   main { margin: auto; }
@@ -375,15 +379,15 @@ figcaption {
   .glossary dl { display: block; }
 }
 
-.nav-book { flex: 0 0 auto; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
+.nav-book { flex: 0 0 auto; }
+[data-view="chapter"] .nav-book { margin-block-start: 1rem; padding-block-start: .65rem; border-block-start: 1px solid var(--line); }
 .nav-home { font-weight: 750; }
 .chapter-nav .nav-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .22rem; }
 .chapter-nav .nav-years li { margin: 0; }
 .chapter-nav .nav-years a { justify-content: center; padding-inline: .35rem; white-space: nowrap; }
 .nav-local { display: flex; flex-direction: column; min-height: 0; }
-.nav-local .nav-review { flex: 0 0 auto; color: var(--teal); font-weight: 750; }
+.nav-local .nav-review { flex: 0 0 auto; color: var(--accent); font-weight: 750; }
 .mobile-nav .nav-scroll { overflow: auto; overscroll-behavior: contain; scroll-padding-block: .35rem; }
-.mobile-nav > .nav-book:last-child { padding-bottom: 0; border-bottom: 0; }
 .mobile-nav .nav-years { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .mobile-nav .nav-years a { padding-inline: .14rem; font-size: .82rem; }
 .chapter-nav .nav-sub { margin-left: .72rem; border-left: 1px solid var(--line); }
@@ -393,7 +397,7 @@ figcaption {
   .mobile-nav .nav-scroll { overflow: visible; }
 }
 
-.chapter-intro { padding: .2rem 0 1rem; border-bottom: 1px solid #9db8b3; }
+.chapter-intro { padding: .2rem 0 1rem; border-bottom: 1px solid var(--line); }
 .chapter-intro h1 { margin: 0; max-width: 29ch; font-size: clamp(1.95rem, 5vw, 3.25rem); }
 .chapter-intro + .lesson { margin-top: 0; border-top: 0; }
 .chapter-intro .review-jump { margin-top: .55rem; }
@@ -402,32 +406,30 @@ figcaption {
   align-items: center;
   gap: .45rem;
   min-height: 2.8rem;
-  padding: .35rem .7rem;
-  border: 1px solid #a9c5be;
-  border-radius: .4rem;
-  background: #e8f1ef;
+  padding-block: .2rem;
   font-size: .9rem;
-  font-weight: 750;
+  font-weight: 700;
 }
 .review-count {
   min-width: 1.4rem;
-  border-radius: .75rem;
   padding: 0 .3rem;
-  background: var(--white);
+  border-radius: .18rem;
+  background: var(--wash);
+  font-variant-numeric: tabular-nums;
   text-align: center;
 }
-.sublesson { margin-top: 1.6rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+.sublesson { margin-top: 1.75rem; padding-top: .95rem; border-top: 1px solid var(--line); }
 .sublesson > .lesson-heading > h3 { font-size: 1.34rem; }
 .block-caption > p { color: var(--subtle); font-size: .93rem; }
 .word-list { list-style: none; }
-.list-label { color: var(--teal); font-weight: 700; }
+.list-label { color: var(--accent); font-weight: 700; }
 .list-level-1 { margin-left: .65rem; }
 .list-level-2, .list-level-3, .list-level-4, .list-level-5 { margin-left: 1.3rem; }
-.chapter-pager { display: flex; flex-wrap: wrap; gap: .55rem; margin: 2rem 0; max-width: var(--text-width); }
-.chapter-pager a { flex: 1 1 14rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.chapter-pager { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 2rem 0; max-width: var(--text-width); }
+.chapter-pager a { flex: 1 1 14rem; padding: .75rem 0; border-block-start: 1px solid var(--line); }
 .chapter-pager span { display: block; color: var(--subtle); font-size: .88rem; font-weight: 700; }
 .block:target, .question:target, .term:target, .timeline li:target {
-  outline: 2px solid #a76b16;
+  outline: 2px solid var(--focus);
   outline-offset: .26rem;
   border-radius: .22rem;
 }
@@ -436,12 +438,11 @@ figcaption {
 }
 [data-view="library"] .layout {
   display: block;
-  max-width: 62rem;
+  max-width: 70rem;
 }
 [data-view="library"] .sidebar,
 [data-view="library"] .mobile-contents { display: none; }
 [data-view="library"] main { margin-inline: auto; }
-.brand strong { width: auto; min-width: 2.8rem; max-width: 6rem; padding-inline: .5rem; }
 
 .crumbs { margin-bottom: .65rem; }
 .crumbs ol {
@@ -466,98 +467,187 @@ figcaption {
   display: inline-flex;
   align-items: center;
   min-height: 2rem;
-  color: var(--teal);
+  color: var(--accent);
   font-size: .9rem;
-  font-weight: 700;
+  font-weight: 650;
 }
 .library-heading {
-  margin-bottom: 1.4rem;
-  padding-block: .2rem .8rem;
-  border-bottom: 1px solid #9db8b3;
+  margin-bottom: 1.6rem;
+  padding-block: .2rem .85rem;
+  border-bottom: 1px solid var(--line);
 }
 .library-heading h1 {
   max-width: 28ch;
   margin: 0;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
   font-size: clamp(2rem, 5vw, 3.5rem);
-  line-height: 1.12;
+  font-weight: 500;
+  line-height: 1.08;
   letter-spacing: -.025em;
 }
-.library-kicker {
-  margin-block: 0 .36rem;
-  color: var(--teal);
-  font-size: .92rem;
-  font-weight: 750;
+.library-kicker, .library-code {
+  margin-block: 0 .28rem;
+  color: var(--accent);
+  font-size: .95rem;
+  font-weight: 700;
 }
 [data-view="library"] .library-heading {
-  margin-top: .55rem;
-  padding: clamp(1.15rem, 4vw, 2.4rem);
+  max-width: 59rem;
+  margin-top: clamp(.85rem, 4vw, 2.8rem);
+  margin-bottom: clamp(1.75rem, 4vw, 3.3rem);
+  padding: 0;
   border: 0;
-  border-radius: .55rem;
-  background: var(--navy);
-  color: var(--white);
 }
-[data-view="library"] .library-kicker { color: #b9e8db; }
-.library-section + .library-section { margin-top: 1.65rem; }
-.library-section h2 { margin: 0 0 .7rem; font-size: clamp(1.45rem, 4vw, 2rem); }
-.library-grid {
+[data-view="library"] .library-heading h1 {
+  max-width: 19ch;
+  font-size: clamp(2.6rem, 6.7vw, 5.3rem);
+  line-height: .99;
+  letter-spacing: -.045em;
+}
+.library-section + .library-section { margin-top: clamp(1.7rem, 3vw, 2.5rem); }
+.library-section h2 {
+  margin: 0 0 .6rem;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(1.55rem, 3.4vw, 2.15rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+.library-shelf {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
   gap: .65rem;
-  max-width: var(--text-width);
+  max-width: 58rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-[data-view="library"] .library-grid { max-width: none; }
-.library-grid li { min-width: 0; }
-.library-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  gap: .24rem;
-  height: 100%;
-  min-height: 3.7rem;
-  padding: .8rem 1rem;
-  border: 1px solid #bdd0cd;
-  border-left: .28rem solid #48978a;
-  border-radius: .45rem;
-  background: var(--white);
-  color: var(--navy);
-  text-decoration: none;
-}
-.library-card:hover, .year-chapters a:hover { background: #e8f4f0; }
-.library-card-title { font-weight: 750; line-height: 1.35; }
-.library-card-detail { color: var(--subtle); font-size: .9rem; }
-.library-code { color: var(--teal); font-size: .83rem; font-weight: 800; }
-.year-chapters {
+.library-shelf li { min-width: 0; }
+.shelf-book {
   display: grid;
-  gap: .4rem;
+  align-items: center;
+  min-height: 8rem;
+  border: 1px solid var(--line);
+  border-inline-start: .28rem solid var(--navy);
+  border-radius: .16rem;
+  background: var(--white);
+  color: var(--navy);
+  text-decoration: none;
+}
+.shelf-book.has-cover { grid-template-columns: minmax(0, 1fr) clamp(9rem, 24vw, 16rem); }
+.shelf-copy { min-width: 0; padding: clamp(.95rem, 3.5vw, 2.25rem); }
+.shelf-copy > span { display: block; }
+.shelf-title {
+  margin-bottom: .24rem;
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(1.75rem, 4.7vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -.024em;
+}
+.library-detail { display: block; color: var(--subtle); font-size: .9rem; line-height: 1.4; }
+.cover-plate {
+  --plate-inset: clamp(.65rem, 3vw, 1.8rem);
+  position: relative;
+  display: block;
+  inline-size: 100%;
+  min-inline-size: 0;
+  aspect-ratio: 1.1;
+  isolation: isolate;
+  background: var(--wash, #edf2fa);
+}
+.cover-plate img {
+  position: absolute;
+  inset: var(--plate-inset);
+  width: calc(100% - var(--plate-inset) * 2);
+  height: calc(100% - var(--plate-inset) * 2);
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.shelf-book .cover-plate { align-self: stretch; }
+.shelf-book:hover .shelf-title { color: var(--accent); text-decoration: underline; text-decoration-thickness: .055em; }
+
+.subject-heading { max-width: 55rem; padding-bottom: 1rem; }
+.subject-masthead { padding-block: clamp(.55rem, 2.8vw, 1.65rem); }
+.subject-masthead.has-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(9rem, 20vw, 15.5rem);
+  gap: clamp(.75rem, 4vw, 2.7rem);
+  align-items: center;
+}
+.subject-masthead h1 { font-size: clamp(2.2rem, 6.2vw, 4.75rem); line-height: 1; letter-spacing: -.043em; }
+.subject-identity { min-width: 0; }
+.subject-masthead .cover-plate { border: 1px solid var(--line); }
+[data-view="year"] .library-heading { max-width: var(--text-width); }
+[data-view="year"] .library-heading h1 {
+  margin-block: .12em .08em;
+  font-size: clamp(2.6rem, 6.3vw, 4.7rem);
+  font-variant-numeric: lining-nums;
+  letter-spacing: -.045em;
+}
+.contents-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: .85rem;
+  max-width: var(--text-width);
+  margin-bottom: .3rem;
+}
+.contents-heading h2 { margin: 0; }
+.year-worksheet {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  align-self: center;
+  font-weight: 650;
+}
+.contents-list {
   max-width: var(--text-width);
   margin: 0;
   padding: 0;
+  border-top: 1px solid var(--line);
   list-style: none;
 }
-.year-chapters a {
-  display: flex;
-  align-items: baseline;
-  gap: .75rem;
-  min-height: 2.8rem;
-  padding: .6rem .8rem;
-  border: 1px solid #bdd0cd;
-  border-radius: .38rem;
-  background: var(--white);
+.contents-list li { margin: 0; border-bottom: 1px solid var(--line); }
+.contents-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .8rem;
+  min-height: 3rem;
+  padding: .56rem .2rem;
   color: var(--navy);
-  line-height: 1.45;
   text-decoration: none;
+  line-height: 1.35;
 }
-.year-chapter-number {
-  flex: 0 0 1.32rem;
-  color: var(--teal);
-  font-size: .88rem;
-  font-weight: 750;
+.contents-link::after {
+  width: .43rem;
+  height: .43rem;
+  margin-inline-end: .27rem;
+  border: solid var(--accent);
+  border-width: 1.5px 1.5px 0 0;
+  transform: rotate(45deg);
+  content: "";
 }
-.year-worksheet { margin-bottom: 1.15rem; }
+.contents-link:hover { color: var(--accent); background: var(--wash, #edf2fa); }
+.contents-tools strong { font-weight: 650; }
+.contents-tools .library-detail { margin-top: .11rem; }
+.year-link, .chapter-link:has(.year-chapter-number) { grid-template-columns: 2.4rem minmax(0, 1fr) auto; }
+.year-link { min-height: 3.65rem; }
+.year-link strong { font-size: 1.12rem; font-weight: 650; }
+.year-number, .year-chapter-number {
+  justify-self: start;
+  color: var(--accent);
+  font-family: var(--display, Georgia, serif);
+  font-size: 1.56rem;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1;
+}
+.chapter-link { padding-block: .72rem; }
+.chapter-link-title { font-weight: 650; }
+.year-chapter-number { font-size: 1.29rem; }
+
 .standalone-glossary { margin-top: 1rem; padding-top: 0; border-top: 0; }
 .chapter-nav .nav-category-links {
   display: grid;
@@ -573,12 +663,22 @@ figcaption {
 }
 
 @media (max-width: 40rem) {
-  .library-grid--years { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .crumbs a { min-height: 2.75rem; }
   .library-heading { padding-top: 0; }
+  .shelf-book.has-cover { grid-template-columns: minmax(0, 1fr) clamp(6.8rem, 32vw, 9.5rem); }
+  .subject-masthead.has-cover { grid-template-columns: minmax(0, 1fr) clamp(6.75rem, 31vw, 9.5rem); }
+  .library-detail { font-size: .84rem; }
+  .year-link, .chapter-link:has(.year-chapter-number) { grid-template-columns: 1.8rem minmax(0, 1fr) auto; }
+}
+@media (max-width: 22rem) {
+  [data-view="library"] .library-heading h1 { font-size: 2.48rem; }
+  .subject-masthead h1 { font-size: 2.05rem; }
+  .contents-heading .year-worksheet { padding-inline: 0; }
 }
 @media print {
-  .crumbs { display: none; }
+  .crumbs, .cover-plate { display: none; }
+  .subject-masthead.has-cover, .shelf-book.has-cover { display: block; }
+  .shelf-book { min-height: 0; }
   [data-view="library"] .library-heading { background: #fff; color: #000; }
 }
 .book-table-wrap { margin-block-start: 1rem; }
@@ -640,7 +740,7 @@ figcaption {
   }
   .book-table tbody th:first-child {
     border-radius: .42rem .42rem 0 0;
-    background: #e5f1ee;
+    background: var(--wash, #edf2fa);
     font-size: 1rem;
   }
   .book-table tbody th:only-child { border-radius: .42rem; }
@@ -688,7 +788,7 @@ figcaption {
     border: 1px solid var(--line);
     border-block-end: 0;
     border-radius: .48rem .48rem 0 0;
-    background: #e5f1ee;
+    background: var(--wash, #edf2fa);
   }
   .book-table .book-table-bibliography tr:last-child {
     display: flex;
@@ -763,11 +863,29 @@ figcaption {
   }
   .block .lesson-label { break-after: avoid-page; }
 }
-.chapter-section-nav { margin-block: 1.45rem 1.75rem; }
+[data-view="chapter"] .library-heading {
+  max-width: var(--text-width);
+  margin: 0 0 .45rem;
+  padding: 0;
+  border: 0;
+}
+[data-view="chapter"] .library-heading h1 {
+  max-width: none;
+  font-size: clamp(2.15rem, 5vw, 3.8rem);
+  letter-spacing: -.033em;
+  line-height: 1.04;
+}
+[data-view="chapter"] .library-kicker { font-variant-numeric: tabular-nums; }
+
+.chapter-section-nav {
+  max-width: var(--text-width);
+  margin-block: .9rem 1.25rem;
+  border-block-end: 1px solid var(--line);
+}
 .chapter-section-nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: .45rem;
+  column-gap: clamp(.55rem, 2.4vw, 1.65rem);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -775,82 +893,117 @@ figcaption {
 .chapter-section-nav a {
   display: flex;
   align-items: center;
-  justify-content: center;
   min-height: 2.8rem;
-  padding: .5rem .85rem;
-  border: 1px solid var(--line);
-  border-radius: .4rem;
-  background: var(--white);
-  color: var(--navy);
-  font-weight: 700;
+  margin-block-end: -1px;
+  padding-inline: .12rem;
+  border-block-end: .18rem solid transparent;
+  color: var(--subtle);
+  font-weight: 650;
   text-decoration: none;
 }
-.chapter-section-nav a:hover { background: #e4efed; }
+.chapter-section-nav a:hover { color: var(--accent); }
 .chapter-section-nav a[aria-current]:not([aria-current="false"]) {
-  border-color: var(--navy);
-  background: var(--navy);
-  color: var(--white);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 750;
 }
 
+.chapter-content-section { max-width: var(--text-width); }
 .chapter-content-section > h2 {
-  margin: 0 0 .75rem;
-  padding-bottom: .6rem;
-  border-bottom: 1px solid var(--line);
-  font-size: clamp(1.5rem, 3.2vw, 2rem);
+  margin: 0 0 .6rem;
+  font-size: clamp(1.45rem, 3.2vw, 1.9rem);
 }
-.section-related { margin-bottom: .65rem; }
 .chapter-content-section + .chapter-content-section { margin-top: 2.5rem; }
 .chapter-content-section[hidden] + .chapter-content-section { margin-top: 0; }
-.chapter-content-section > h2 + .chapter-topic,
-.chapter-content-section > .chapter-topic-jumps + .chapter-topic {
-  margin-top: 1.25rem;
+.chapter-content-section > .chapter-topic:first-of-type {
+  margin-top: 1.15rem;
   padding-top: 0;
   border-top: 0;
 }
+.review-instructions {
+  margin: 0;
+  color: var(--subtle);
+  font-size: .96rem;
+}
+.section-related { margin-bottom: .2rem; }
+.chapter-topic > .lesson-heading { max-width: var(--text-width); margin-bottom: .7rem; }
 .chapter-topic > .lesson-heading > h3 {
-  margin: 0 0 .55rem;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.4rem, 3vw, 1.9rem);
-  font-weight: 500;
-}
-.chapter-topic.sublesson > .lesson-heading { max-width: var(--text-width); }
-.chapter-topic.sublesson > .lesson-heading > h4 {
-  margin: 0 0 .55rem;
-  font-size: 1.17rem;
-}
-.chapter-topic > .lesson-heading .lesson-index { margin-bottom: .18rem; }
-[data-chapter-section] .review { margin-top: .8rem; }
-
-.chapter-topic-jumps {
-  max-width: var(--text-width);
-  border: 1px solid var(--line);
-  border-radius: .4rem;
-  background: var(--white);
-}
-.chapter-topic-jumps > summary {
-  min-height: 2.8rem;
-  padding: .55rem .8rem;
+  margin: 0;
   color: var(--navy);
-  font-weight: 700;
+  font-family: var(--display);
+  font-size: clamp(1.43rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.16;
 }
-.chapter-topic-jumps nav { padding: .25rem .75rem .65rem; }
+.chapter-topic > .lesson-heading > h3:has(> .lesson-index) {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: .7rem;
+  align-items: baseline;
+}
+.chapter-topic > .lesson-heading > h3 .lesson-index { margin: 0; }
+.chapter-topic.sublesson > .lesson-heading > h4 { margin: 0; font-size: 1.17rem; }
+.chapter-topic > .lesson-heading > .review-jump { margin-top: .1rem; }
+
+.chapter-topic-jumps { max-width: var(--text-width); border-block-end: 1px solid var(--line); }
+.chapter-topic-jumps > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .3rem .2rem .3rem 0;
+  color: var(--navy);
+  font-size: .95rem;
+  font-weight: 700;
+  list-style: none;
+}
+.chapter-topic-jumps > summary::-webkit-details-marker { display: none; }
+.chapter-topic-jumps > summary::after {
+  width: .44rem;
+  height: .44rem;
+  border-inline-end: 2px solid currentColor;
+  border-block-end: 2px solid currentColor;
+  transform: translateY(-.1rem) rotate(45deg);
+  content: "";
+}
+.chapter-topic-jumps[open] > summary::after { transform: translateY(.1rem) rotate(225deg); }
+.chapter-topic-jumps nav { padding-block: 0 .45rem; }
 .chapter-topic-jumps ul { margin: 0; padding: 0; list-style: none; }
 .chapter-topic-jumps ul ul { margin-inline-start: .65rem; padding-inline-start: .55rem; border-inline-start: 1px solid var(--line); }
 .chapter-topic-jumps a {
   display: flex;
   align-items: center;
-  gap: .5rem;
+  gap: .55rem;
   min-height: 2.8rem;
-  padding: .3rem .28rem;
-  line-height: 1.4;
+  padding: .3rem .25rem;
+  line-height: 1.35;
 }
 .chapter-topic-jumps .lesson-index { display: inline; margin: 0; }
 
-@media (max-width: 34rem) {
-  .chapter-section-nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .chapter-section-nav a { padding-inline: .5rem; }
+@media screen {
+  [data-view="chapter"]:has(.chapter-section-nav [aria-current]) .chapter-content-section > h2:not(:focus):not(:target),
+  .review-heading:not(:focus):not(:target) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
-
+@media (min-width: 55.001rem) {
+  .desktop-nav .nav-category-links, .chapter-topic-jumps { display: none; }
+}
+@media (max-width: 36rem) {
+  .chapter-section-nav { margin-block: .55rem .6rem; }
+  .chapter-section-nav ul { column-gap: .35rem; }
+  .chapter-section-nav li { flex: 1 0 auto; }
+  .chapter-section-nav a { justify-content: center; padding-inline: .1rem; font-size: .92rem; }
+  .chapter-topic > .lesson-heading { margin-bottom: .52rem; }
+  .chapter-topic > .lesson-heading > h3:has(> .lesson-index) { column-gap: .55rem; }
+}
 @media print {
   .chapter-section-nav, .chapter-topic-jumps { display: none; }
   .chapter-content-section[hidden] { display: block !important; }
@@ -865,30 +1018,39 @@ figcaption {
   padding: 0;
   overflow: auto;
   overscroll-behavior: contain;
-  border: 1px solid #afc5c1;
-  border-radius: .62rem;
+  border: 1px solid var(--line);
+  border-block-start: 3px solid var(--accent);
+  border-radius: .55rem;
   background: var(--white);
   color: var(--ink);
+  box-shadow: 0 1rem 2.8rem #1d31521a;
 }
 #search-dialog:not([open]) { display: none; }
-#search-dialog::backdrop { background: #102b39aa; }
+#search-dialog::backdrop { background: #15264187; }
 body:has(#search-dialog[open]) { overflow: hidden; }
-.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-panel { padding: clamp(.85rem, 3vw, 1.5rem); }
 .search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
-.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+.search-heading h2 {
+  margin: 0;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
+  font-size: clamp(1.48rem, 5vw, 1.95rem);
+  line-height: 1.12;
+}
 #search, .search-filters select {
   width: 100%;
   min-width: 0;
   min-height: 2.8rem;
   padding: .5rem .65rem;
-  border: 1px solid #809c98;
-  border-radius: .38rem;
+  border: 1px solid #8493ad;
+  border-radius: .34rem;
   background: var(--white);
   color: var(--ink);
   font: inherit;
   font-size: 1rem;
 }
-#search { margin-top: .9rem; }
+#search { margin-top: .85rem; border-color: var(--accent); }
+#search::placeholder { color: var(--subtle); }
 .search-filters {
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(0, 1.65fr) minmax(0, 1.2fr);
@@ -912,17 +1074,19 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 .search-filters label[hidden] { display: none; }
 .search-filters select { font-weight: 500; text-overflow: ellipsis; }
 .search-filters select:disabled { background: var(--paper); color: var(--subtle); }
-.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-status { margin: .85rem 0 .32rem; color: var(--subtle); font-size: .9rem; }
 .search-results { padding: 0; margin: 0; list-style: none; }
 .search-results li { border-top: 1px solid var(--line); }
+.search-results li:last-child { border-bottom: 1px solid var(--line); }
 .search-results a {
   display: block;
-  padding: .67rem .3rem;
+  min-height: 2.8rem;
+  padding: .65rem .32rem;
   color: var(--ink);
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.search-results a:hover, .search-results a:focus-visible { background: var(--wash, #edf2fa); }
 .search-result-meta {
   display: flex;
   align-items: baseline;
@@ -932,14 +1096,12 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   font-size: .78rem;
   line-height: 1.4;
 }
-.search-result-meta .result-type { color: var(--teal); font-weight: 750; }
-.result-title { display: block; margin-top: .16rem; color: var(--navy); font-weight: 750; }
-.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .92rem; line-height: 1.45; }
+.search-result-meta .result-type { color: var(--accent); font-weight: 700; }
+.result-title { display: block; margin-top: .12rem; color: var(--navy); font-weight: 700; line-height: 1.3; }
+.result-snippet { display: block; margin-top: .14rem; color: var(--subtle); font-size: .92rem; line-height: 1.42; }
 .search-results mark {
-  padding-inline: .04em;
-  border-radius: .16em;
-  background: #ffe4a0;
-  color: #242119;
+  background: #dce8fd;
+  color: var(--ink);
 }
 #show-more, #retry-search { margin-top: .7rem; }
 @media (max-width: 55rem) {
@@ -951,10 +1113,12 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 }
 .continue-reading {
   max-width: var(--text-width);
-  margin-block: 0 1.55rem;
+  margin-block: 0 1.65rem;
 }
 .continue-reading > h2 {
-  margin: 0 0 .45rem;
+  margin: 0 0 .35rem;
+  color: var(--navy);
+  font-family: var(--display, Georgia, serif);
   font-size: clamp(1.35rem, 3.4vw, 1.7rem);
 }
 .continue-reading-link {
@@ -962,18 +1126,16 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   display: grid;
   gap: .16rem;
   align-content: center;
-  min-height: 3.8rem;
-  padding: .67rem 2.45rem .67rem .9rem;
-  border: 1px solid #bdd0cd;
-  border-inline-start: .28rem solid #48978a;
-  border-radius: .45rem;
-  background: var(--white);
+  min-height: 3.5rem;
+  padding: .55rem 2.25rem .55rem .72rem;
+  border-block: 1px solid var(--line);
+  border-inline-start: .22rem solid var(--accent);
   color: var(--navy);
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-.continue-reading-link:hover {
-  background: #e8f4f0;
+.continue-reading-link:hover, .continue-reading-link:focus-visible {
+  background: var(--wash, #edf2fa);
   text-decoration: none;
 }
 .continue-reading-link::after {
@@ -982,12 +1144,12 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   top: calc(50% - .26rem);
   width: .52rem;
   height: .52rem;
-  border-block-start: 2px solid var(--teal);
-  border-inline-end: 2px solid var(--teal);
+  border-block-start: 2px solid var(--accent);
+  border-inline-end: 2px solid var(--accent);
   transform: rotate(45deg);
   content: "";
 }
-.continue-reading-topic { font-weight: 750; line-height: 1.38; }
+.continue-reading-topic { color: var(--accent); font-weight: 700; line-height: 1.38; }
 .continue-reading-context {
   color: var(--subtle);
   font-size: .88rem;
@@ -1008,7 +1170,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
         <details id="mobile-contents" class="mobile-contents">
           <summary class="tool-button">Obsah</summary>
           <nav class="chapter-nav mobile-nav" aria-label="Navigácia v učebnici">
-<div class="nav-book">
+<div class="nav-local"><p class="nav-label">V tejto kapitole</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><ul><li><a href="#p215"><span class="nav-index">2.1</span><span>Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii</span></a></li><li><a href="#p233"><span class="nav-index">2.2</span><span>Indikácie a kontraindikácie mechanoterapie</span></a></li><li><a href="#p245"><span class="nav-index">2.3</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia</span></a></li><li><a href="#p254"><span class="nav-index">2.4</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia</span></a></li><li><a href="#p273"><span class="nav-index">2.5</span><span>Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou</span></a></li><li><a href="#p298"><span class="nav-index">2.6</span><span>Základná charakteristika vybraných procedúr mechanoterapie – trakcie</span></a></li><li><a href="#p314"><span class="nav-index">2.7</span><span>Základná charakteristika vybraných procedúr mechanoterapie – polohovanie</span></a></li><li><a href="#p318"><span class="nav-index">2.8</span><span>Ultrazvuk</span></a></li><li><a href="#p354"><span class="nav-index">2.9</span><span>Podstata a význam masáže</span></a></li><li><a href="#p357"><span class="nav-index">2.10</span><span>Druhy liečebných masáží</span></a></li><li><a href="#p402"><span class="nav-index">2.11</span><span>Účinky liečebnej masáže na telo</span></a></li></ul></div></div><div class="nav-book">
 <p class="nav-label">Predmet</p>
 <a class="nav-home" href="../../../predmety/fyt/index.html">Fyzikálna terapia</a>
 <a href="../../../index.html#subjects-heading">Všetky predmety</a>
@@ -1020,7 +1182,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </ul>
 <a href="../../../predmety/fyt/slovnik.html">Slovník pojmov</a>
 <a href="../../../predmety/fyt/pracovne-listy.html">Pracovné listy</a>
-</div><div class="nav-local"><p class="nav-label">V tejto kapitole</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><ul><li><a href="#p215"><span class="nav-index">2.1</span><span>Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii</span></a></li><li><a href="#p233"><span class="nav-index">2.2</span><span>Indikácie a kontraindikácie mechanoterapie</span></a></li><li><a href="#p245"><span class="nav-index">2.3</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia</span></a></li><li><a href="#p254"><span class="nav-index">2.4</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia</span></a></li><li><a href="#p273"><span class="nav-index">2.5</span><span>Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou</span></a></li><li><a href="#p298"><span class="nav-index">2.6</span><span>Základná charakteristika vybraných procedúr mechanoterapie – trakcie</span></a></li><li><a href="#p314"><span class="nav-index">2.7</span><span>Základná charakteristika vybraných procedúr mechanoterapie – polohovanie</span></a></li><li><a href="#p318"><span class="nav-index">2.8</span><span>Ultrazvuk</span></a></li><li><a href="#p354"><span class="nav-index">2.9</span><span>Podstata a význam masáže</span></a></li><li><a href="#p357"><span class="nav-index">2.10</span><span>Druhy liečebných masáží</span></a></li><li><a href="#p402"><span class="nav-index">2.11</span><span>Účinky liečebnej masáže na telo</span></a></li></ul></div></div>
+</div>
           </nav>
         </details>
         <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
@@ -1033,7 +1195,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   <div class="layout">
     <aside class="sidebar">
       <nav class="chapter-nav desktop-nav" aria-label="Navigácia v učebnici">
-<div class="nav-book">
+<div class="nav-local"><p class="nav-label">V tejto kapitole</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><ul><li><a href="#p215"><span class="nav-index">2.1</span><span>Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii</span></a></li><li><a href="#p233"><span class="nav-index">2.2</span><span>Indikácie a kontraindikácie mechanoterapie</span></a></li><li><a href="#p245"><span class="nav-index">2.3</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia</span></a></li><li><a href="#p254"><span class="nav-index">2.4</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia</span></a></li><li><a href="#p273"><span class="nav-index">2.5</span><span>Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou</span></a></li><li><a href="#p298"><span class="nav-index">2.6</span><span>Základná charakteristika vybraných procedúr mechanoterapie – trakcie</span></a></li><li><a href="#p314"><span class="nav-index">2.7</span><span>Základná charakteristika vybraných procedúr mechanoterapie – polohovanie</span></a></li><li><a href="#p318"><span class="nav-index">2.8</span><span>Ultrazvuk</span></a></li><li><a href="#p354"><span class="nav-index">2.9</span><span>Podstata a význam masáže</span></a></li><li><a href="#p357"><span class="nav-index">2.10</span><span>Druhy liečebných masáží</span></a></li><li><a href="#p402"><span class="nav-index">2.11</span><span>Účinky liečebnej masáže na telo</span></a></li></ul></div></div><div class="nav-book">
 <p class="nav-label">Predmet</p>
 <a class="nav-home" href="../../../predmety/fyt/index.html">Fyzikálna terapia</a>
 <a href="../../../index.html#subjects-heading">Všetky predmety</a>
@@ -1045,7 +1207,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </ul>
 <a href="../../../predmety/fyt/slovnik.html">Slovník pojmov</a>
 <a href="../../../predmety/fyt/pracovne-listy.html">Pracovné listy</a>
-</div><div class="nav-local"><p class="nav-label">V tejto kapitole</p><ul class="nav-category-links"><li><a href="#vyklad" data-section-link>Výklad</a></li><li><a href="#postupy" data-section-link>Postupy</a></li><li><a href="#upozornenia" data-section-link>Upozornenia</a></li><li><a href="#otazky" data-section-link>Otázky</a></li></ul><a class="nav-review" href="#otazky" data-current-review>Otázky v kapitole</a><div class="nav-scroll"><ul><li><a href="#p215"><span class="nav-index">2.1</span><span>Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii</span></a></li><li><a href="#p233"><span class="nav-index">2.2</span><span>Indikácie a kontraindikácie mechanoterapie</span></a></li><li><a href="#p245"><span class="nav-index">2.3</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia</span></a></li><li><a href="#p254"><span class="nav-index">2.4</span><span>Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia</span></a></li><li><a href="#p273"><span class="nav-index">2.5</span><span>Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou</span></a></li><li><a href="#p298"><span class="nav-index">2.6</span><span>Základná charakteristika vybraných procedúr mechanoterapie – trakcie</span></a></li><li><a href="#p314"><span class="nav-index">2.7</span><span>Základná charakteristika vybraných procedúr mechanoterapie – polohovanie</span></a></li><li><a href="#p318"><span class="nav-index">2.8</span><span>Ultrazvuk</span></a></li><li><a href="#p354"><span class="nav-index">2.9</span><span>Podstata a význam masáže</span></a></li><li><a href="#p357"><span class="nav-index">2.10</span><span>Druhy liečebných masáží</span></a></li><li><a href="#p402"><span class="nav-index">2.11</span><span>Účinky liečebnej masáže na telo</span></a></li></ul></div></div>
+</div>
       </nav>
     </aside>
     <main id="obsah" tabindex="-1">
@@ -1055,7 +1217,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <li><a data-section-link href="#upozornenia">Upozornenia</a></li>
 <li><a data-section-link href="#otazky">Otázky</a></li>
 </ul></nav>
-<section class="chapter-content-section" data-chapter-section id="vyklad" aria-labelledby="vyklad-heading">
+<section class="chapter-content-section" data-chapter-section id="vyklad" aria-labelledby="vyklad-heading" tabindex="-1">
 <h2 id="vyklad-heading" data-search-title tabindex="-1">Výklad</h2>
 <details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
 <nav aria-label="Témy v tejto časti">
@@ -1243,7 +1405,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </div>
 </section>
 </section>
-<section class="chapter-content-section" data-chapter-section id="postupy" aria-labelledby="postupy-heading">
+<section class="chapter-content-section" data-chapter-section id="postupy" aria-labelledby="postupy-heading" tabindex="-1">
 <h2 id="postupy-heading" data-search-title tabindex="-1">Postupy</h2>
 <a class="review-jump section-related" href="#upozornenia">Upozornenia v kapitole</a>
 <details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
@@ -1380,7 +1542,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </div>
 </section>
 </section>
-<section class="chapter-content-section" data-chapter-section id="upozornenia" aria-labelledby="upozornenia-heading">
+<section class="chapter-content-section" data-chapter-section id="upozornenia" aria-labelledby="upozornenia-heading" tabindex="-1">
 <h2 id="upozornenia-heading" data-search-title tabindex="-1">Upozornenia</h2>
 <details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
 <nav aria-label="Témy v tejto časti">
@@ -1458,8 +1620,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 </div>
 </section>
 </section>
-<section class="chapter-content-section" data-chapter-section id="otazky" aria-labelledby="otazky-heading">
+<section class="chapter-content-section" data-chapter-section id="otazky" aria-labelledby="otazky-heading" tabindex="-1">
 <h2 id="otazky-heading" data-search-title tabindex="-1">Otázky</h2>
+<p class="review-instructions">Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
 <a class="review-jump section-related" href="../../../predmety/fyt/pracovne-listy.html?kapitola=mechanoterapia">Vytvoriť pracovný list</a>
 <details class="chapter-topic-jumps"><summary>Témy v tejto časti</summary>
 <nav aria-label="Témy v tejto časti">
@@ -1468,8 +1631,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p215" aria-labelledby="otazky-p215-heading" data-original-lesson="p215" data-review="#p215-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p215-heading" tabindex="-1"><span class="lesson-index">2.1</span> Charakteristika mechanoterapie. Mechanické podnety využívané vo fyzikálnej terapii</h3></header>
 <section class="review" id="p215-review" aria-labelledby="p215-review-heading">
-<h4 id="p215-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p215-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p215-otazka-1"><summary data-search-title>Na akom princípe je založená mechanoterapia?</summary><div class="answer"><p>Využíva mechanickú energiu a pôsobenie statických a dynamických síl na ľudský organizmus na makroskopickej alebo mikroskopickej úrovni.</p></div></details>
 <details class="question" id="p215-otazka-2"><summary data-search-title>Kto určuje formu, druh a trvanie mechanoterapie a aké formy uvádza učivo?</summary><div class="answer"><p>Určuje ich lekár. Učivo uvádza ručnú a prístrojovú mechanoterapiu a ultrasonoterapiu.</p></div></details>
 <details class="question" id="p215-otazka-3"><summary data-search-title>Uveď tri príklady využitia mechanickej energie v terapii.</summary><div class="answer"><p>Medzi príklady patria trakcia, kompresná terapia, vákuová a vákuum kompresívna terapia, ultrasonoterapia a terapia rázovou vlnou.</p></div></details>
@@ -1478,8 +1640,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p233" aria-labelledby="otazky-p233-heading" data-original-lesson="p233" data-review="#p233-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p233-heading" tabindex="-1"><span class="lesson-index">2.2</span> Indikácie a kontraindikácie mechanoterapie</h3></header>
 <section class="review" id="p233-review" aria-labelledby="p233-review-heading">
-<h4 id="p233-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p233-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p233-otazka-1"><summary data-search-title>Ktoré príklady indikácií mechanoterapie uvádza učivo?</summary><div class="answer"><p>Skrátenie mäkkých tkanív, stuhnutosť kĺbov, zhoršená pohyblivosť pacienta pri blokádach a telesné alebo duševné napätie.</p></div></details>
 <details class="question" id="p233-otazka-2"><summary data-search-title>Ktoré horúčkové, kožné a zápalové stavy uvádza text medzi kontraindikáciami?</summary><div class="answer"><p>Horúčkovité stavy, hnisavé a plesňové ochorenia kože a akútne zápalové ochorenia.</p></div></details>
 </section>
@@ -1487,8 +1648,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p245" aria-labelledby="otazky-p245-heading" data-original-lesson="p245" data-review="#p245-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p245-heading" tabindex="-1"><span class="lesson-index">2.3</span> Základná charakteristika vybraných procedúr mechanoterapie – vákuová terapia</h3></header>
 <section class="review" id="p245-review" aria-labelledby="p245-review-heading">
-<h4 id="p245-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p245-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p245-otazka-1"><summary data-search-title>Čím sa vyznačuje vákuová terapia a ktoré vrstvy tkaniva ovplyvňuje?</summary><div class="answer"><p>Využíva regulovaný podtlak. Podľa intenzity vákua sa vťahuje koža, podkožie a povrchové fascie, pri reflexných zmenách aj hlbšie vrstvy, napríklad svaly.</p></div></details>
 <details class="question" id="p245-otazka-2"><summary data-search-title>Ktoré prejavy sa podľa učiva môžu vyskytnúť po aplikácii vákuovej terapie?</summary><div class="answer"><p>Začervenanie, hematómy a lokalizovaný opuch.</p></div></details>
 </section>
@@ -1496,8 +1656,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p254" aria-labelledby="otazky-p254-heading" data-original-lesson="p254" data-review="#p254-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p254-heading" tabindex="-1"><span class="lesson-index">2.4</span> Základná charakteristika vybraných procedúr mechanoterapie – vákuum kompresívna terapia</h3></header>
 <section class="review" id="p254-review" aria-labelledby="p254-review-heading">
-<h4 id="p254-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p254-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p254-otazka-1"><summary data-search-title>Ktorý fyzikálny princíp využíva vákuum kompresívna terapia?</summary><div class="answer"><p>V aplikačnom valci sa strieda pretlak a podtlak. Terapia je na rozhraní elektroterapie a mechanoterapie.</p></div></details>
 <details class="question" id="p254-otazka-2"><summary data-search-title>Ktoré účinky vákuum kompresívnej terapie uvádza text pri krvnom a lymfatickom obehu?</summary><div class="answer"><p>Zlepšuje prekrvenie končatín a odtok lymfy a obnovuje krvné zásobenie.</p></div></details>
 <details class="question" id="p254-otazka-3"><summary data-search-title>Ktoré žilové kontraindikácie uvádza učivo?</summary><div class="answer"><p>Žilové trombózy a žilové embólie.</p></div></details>
@@ -1506,8 +1665,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p273" aria-labelledby="otazky-p273-heading" data-original-lesson="p273" data-review="#p273-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p273-heading" tabindex="-1"><span class="lesson-index">2.5</span> Základná charakteristika vybraných procedúr mechanoterapie – terapia rázovou vlnou</h3></header>
 <section class="review" id="p273-review" aria-labelledby="p273-review-heading">
-<h4 id="p273-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p273-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p273-otazka-1"><summary data-search-title>Aký podnet využíva terapia rázovou vlnou a ktoré tri účinky sa uvádzajú?</summary><div class="answer"><p>Využíva mechanickú tlakovú (šokovú) vlnu. Účinky sú fyzikálny, biologický (metabolický) a analgetický.</p></div></details>
 <details class="question" id="p273-otazka-2"><summary data-search-title>Ako text rozlišuje možnosti aplikácie rázovej vlny?</summary><div class="answer"><p>Na plošné, priestorovo ohraničené a bodové.</p></div></details>
 <details class="question" id="p273-otazka-3"><summary data-search-title>Ktoré stavy súvisiace s krvou uvádza učivo medzi kontraindikáciami rázovej vlny?</summary><div class="answer"><p>Poruchy zrážania krvi, užívanie antikoagulantov a trombózu.</p></div></details>
@@ -1516,8 +1674,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p298" aria-labelledby="otazky-p298-heading" data-original-lesson="p298" data-review="#p298-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p298-heading" tabindex="-1"><span class="lesson-index">2.6</span> Základná charakteristika vybraných procedúr mechanoterapie – trakcie</h3></header>
 <section class="review" id="p298-review" aria-labelledby="p298-review-heading">
-<h4 id="p298-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p298-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p298-otazka-1"><summary data-search-title>Aký je rozdiel medzi extenziou a trakciou podľa miesta pôsobenia ťahu?</summary><div class="answer"><p>Extenzia je centrifugálny ťah v osi končatiny. Trakcia je centrifugálny ťah chrbtice alebo koreňového kĺbu.</p></div></details>
 <details class="question" id="p298-otazka-2"><summary data-search-title>Ako sa delia trakcie podľa zdroja sily a podľa priebehu?</summary><div class="answer"><p>Podľa zdroja sily sú prístrojové a manuálne, podľa priebehu kontinuálne alebo intermitentné.</p></div></details>
 <details class="question" id="p298-otazka-3"><summary data-search-title>Čo znamená pozitívny trakčný test v zozname kontraindikácií?</summary><div class="answer"><p>Znamená zhoršenie problémov a patrí medzi kontraindikácie uvedené v texte.</p></div></details>
@@ -1526,8 +1683,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p314" aria-labelledby="otazky-p314-heading" data-original-lesson="p314" data-review="#p314-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p314-heading" tabindex="-1"><span class="lesson-index">2.7</span> Základná charakteristika vybraných procedúr mechanoterapie – polohovanie</h3></header>
 <section class="review" id="p314-review" aria-labelledby="p314-review-heading">
-<h4 id="p314-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p314-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p314-otazka-1"><summary data-search-title>Čo znamená polohovanie a aké druhy učivo rozlišuje?</summary><div class="answer"><p>Ide o uloženie chorého alebo časti jeho tela do optimálnej polohy. Druhy sú antalgické (úľavové), preventívne, korekčné a redresné.</p></div></details>
 <details class="question" id="p314-otazka-2"><summary data-search-title>Kto ordinuje a kto vykonáva terapeutické polohovanie?</summary><div class="answer"><p>Procedúru ordinuje lekár a vykonáva ju fyzioterapeut.</p></div></details>
 </section>
@@ -1535,8 +1691,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p318" aria-labelledby="otazky-p318-heading" data-original-lesson="p318" data-review="#p318-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p318-heading" tabindex="-1"><span class="lesson-index">2.8</span> Ultrazvuk</h3></header>
 <section class="review" id="p318-review" aria-labelledby="p318-review-heading">
-<h4 id="p318-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p318-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p318-otazka-1"><summary data-search-title>Aká premena energie je základom terapie ultrazvukom?</summary><div class="answer"><p>Elektrická energia vysokofrekvenčného prúdu sa premieňa na energiu ultrazvuku, ktorá má mechanický a tepelný účinok.</p></div></details>
 <details class="question" id="p318-otazka-2"><summary data-search-title>Ktorými účinkami sa podľa textu vysvetľuje pôsobenie ultrazvuku v tkanivách?</summary><div class="answer"><p>Mikromasážou tkanív, termickým efektom a hyperémiou.</p></div></details>
 <details class="question" id="p318-otazka-3"><summary data-search-title>Ktoré dve formy aplikácie uvádza učivo a kto terapiu vykonáva?</summary><div class="answer"><p>Priamu a subakválnu aplikáciu. Terapiu aplikuje fyzioterapeut. Pri indikáciách je potrebný lekársky predpis.</p></div></details>
@@ -1545,8 +1700,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p354" aria-labelledby="otazky-p354-heading" data-original-lesson="p354" data-review="#p354-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p354-heading" tabindex="-1"><span class="lesson-index">2.9</span> Podstata a význam masáže</h3></header>
 <section class="review" id="p354-review" aria-labelledby="p354-review-heading">
-<h4 id="p354-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p354-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p354-otazka-1"><summary data-search-title>Aké podnety sa využívajú pri masáži a čím sa aplikujú pri manuálnej masáži?</summary><div class="answer"><p>Mechanické podnety, ktoré sa pri manuálnej masáži aplikujú rukami na povrch tela.</p></div></details>
 <details class="question" id="p354-otazka-2"><summary data-search-title>Aké miesto má podľa zdroja liečebná masáž v starostlivosti a kto ju vykonáva?</summary><div class="answer"><p>Má byť súčasťou komplexnej liečby. V praxi ju vykonávajú maséri podľa technických a metodických zásad.</p></div></details>
 </section>
@@ -1554,8 +1708,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p357" aria-labelledby="otazky-p357-heading" data-original-lesson="p357" data-review="#p357-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p357-heading" tabindex="-1"><span class="lesson-index">2.10</span> Druhy liečebných masáží</h3></header>
 <section class="review" id="p357-review" aria-labelledby="p357-review-heading">
-<h4 id="p357-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p357-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p357-otazka-1"><summary data-search-title>Ako rozdeľujeme masáž podľa spôsobu aplikácie a ako podľa rozsahu?</summary><div class="answer"><p>Podľa spôsobu aplikácie na manuálnu, prístrojovú a kombinovanú. Podľa rozsahu na lokálnu a celkovú.</p></div></details>
 <details class="question" id="p357-otazka-2"><summary data-search-title>Aké druhy manuálnej masáže učivo rozlišuje podľa liečebných účinkov?</summary><div class="answer"><p>Klasickú masáž, reflexnú masáž a manuálnu lymfodrenáž.</p></div></details>
 <details class="question" id="p357-otazka-3"><summary data-search-title>V čom sa líši miesto zásahu pri reflexnej masáži od primárneho postihnutia?</summary><div class="answer"><p>Reflexná masáž sa aplikuje na povrchu tela v miestach druhotných reflexných zmien. Miestom zásahu nie je primárne postihnuté tkanivo ani vnútorný orgán.</p></div></details>
@@ -1565,8 +1718,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <section class="lesson chapter-topic" id="otazky-p402" aria-labelledby="otazky-p402-heading" data-original-lesson="p402" data-review="#p402-review" tabindex="-1">
 <header class="lesson-heading"><h3 id="otazky-p402-heading" tabindex="-1"><span class="lesson-index">2.11</span> Účinky liečebnej masáže na telo</h3></header>
 <section class="review" id="p402-review" aria-labelledby="p402-review-heading">
-<h4 id="p402-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
-<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<h4 class="review-heading" id="p402-review-heading" data-search-title tabindex="-1">Otázky na zopakovanie</h4>
 <details class="question" id="p402-otazka-1"><summary data-search-title>Čím sa líšia priame a nepriame účinky liečebnej masáže?</summary><div class="answer"><p>Priame vyvolávajú fyzikálne a biochemické zmeny v tkanivách. Nepriame sú sprostredkované nervovým a endokrinným systémom.</p></div></details>
 <details class="question" id="p402-otazka-2"><summary data-search-title>Uveď príklady priamych účinkov liečebnej masáže.</summary><div class="answer"><p>Zvýšené prekrvenie, lepšie vstrebávanie edémov, výpotkov a krvných výronov, zlepšenie toku lymfy alebo zmena svalového tonusu podľa zvolených hmatov.</p></div></details>
 <details class="question" id="p402-otazka-3"><summary data-search-title>Ktoré zmeny uvádza text pri celkových účinkoch masáže?</summary><div class="answer"><p>Dráždenie nervových zakončení a vznik biologicky aktívnych látok, zmenu vegetatívnej rovnováhy a látkovej premeny a zmenu činnosti žliaz s vnútornou sekréciou.</p></div></details>
@@ -1776,7 +1928,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   }
 
   function focusTarget(target) {
-    const anchor = target.querySelector(
+    const anchor = target.matches('[data-chapter-section]') ? target : target.querySelector(
       ':scope > [data-search-title], :scope > h2, :scope > .lesson-heading > :is(h2,h3,h4)'
     ) || target;
     anchor.focus({ preventScroll: true });
