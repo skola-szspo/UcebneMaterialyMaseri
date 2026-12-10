@@ -1,0 +1,137 @@
+web/index.template.html
+  s_a400b8f59761cf::t_95ec7abdb0c44c 20
+scripts/build.py
+  s_a400b8f59761cf::t_95ec7abdb0c44c 394
+aplikacia/index.html
+  s_a400b8f59761cf::t_b9bf3f27070b1a 1268
+aplikacia/ochrana-sukromia.html
+  s_a400b8f59761cf::t_f2658cc64f43fc 1268
+aplikacia/podpora.html
+  s_a400b8f59761cf::t_202d3f0dcfe89e 1268
+index.html
+  s_a400b8f59761cf::t_b2abf0f665cfb9 1399
+predmety/fyt/index.html
+  s_a400b8f59761cf::t_d9b6fe008378bf 1221
+predmety/fyt/kapitoly/balneoterapia.html
+  s_a400b8f59761cf::t_cf71ea91614cd3 1221
+predmety/fyt/kapitoly/bankovanie.html
+  s_a400b8f59761cf::t_9c71589ec665ed 1221
+predmety/fyt/kapitoly/bioklimatoterapia.html
+  s_a400b8f59761cf::t_8d711eb461059b 1221
+predmety/fyt/kapitoly/elektroterapia.html
+  s_a400b8f59761cf::t_1745cf24dd9aea 1221
+predmety/fyt/kapitoly/fototerapia.html
+  s_a400b8f59761cf::t_d1a9a9a669e4ed 1221
+predmety/fyt/kapitoly/hydroterapia.html
+  s_a400b8f59761cf::t_3ff9f9bda4123a 1221
+predmety/fyt/kapitoly/klasicka-masaz.html
+  s_a400b8f59761cf::t_245a46390de0d7 1221
+predmety/fyt/kapitoly/lavove-kamene.html
+  s_a400b8f59761cf::t_84f32a8ad16788 1221
+predmety/fyt/kapitoly/makke-struktury.html
+  s_a400b8f59761cf::t_e84340cbacd108 1221
+predmety/fyt/kapitoly/manualna-lymfodrenaz.html
+  s_a400b8f59761cf::t_c1aed53f111a9a 1221
+predmety/fyt/kapitoly/masazne-hmaty.html
+  s_a400b8f59761cf::t_7f2ea8cb3dcf28 1221
+predmety/fyt/kapitoly/mechanoterapia.html
+  s_a400b8f59761cf::t_dd6a9d848bce6b 1221
+predmety/fyt/kapitoly/periostova-technika.html
+  s_a400b8f59761cf::t_b402322259f929 1221
+predmety/fyt/kapitoly/reflexna-masaz-nohy.html
+  s_a400b8f59761cf::t_63b8b67cfa0959 1221
+predmety/fyt/kapitoly/reflexna-masaz.html
+  s_a400b8f59761cf::t_0cd306c4f941b0 1221
+predmety/fyt/kapitoly/segmentova-technika.html
+  s_a400b8f59761cf::t_2e3dd2c2a86395 1221
+predmety/fyt/kapitoly/specifika-segmentovej-techniky.html
+  s_a400b8f59761cf::t_279bfe6b2a3f63 1221
+predmety/fyt/kapitoly/sportova-masaz.html
+  s_a400b8f59761cf::t_a33239df412d0c 1221
+predmety/fyt/kapitoly/termoterapia.html
+  s_a400b8f59761cf::t_e8b9df36c9828d 1221
+predmety/fyt/kapitoly/uvod.html
+  s_a400b8f59761cf::t_bcc8e20967931a 1221
+predmety/fyt/kapitoly/vazivova-technika.html
+  s_a400b8f59761cf::t_caebe84a815b38 1221
+predmety/fyt/kapitoly/zostavy-klasickej-masaze.html
+  s_a400b8f59761cf::t_db1373bc3c4c0a 1221
+predmety/fyt/plany/rocnik-1.html
+  s_a400b8f59761cf::t_c0555a4c11f571 1221
+predmety/fyt/plany/rocnik-2.html
+  s_a400b8f59761cf::t_95a6a4dedeb15e 1221
+predmety/fyt/plany/rocnik-3.html
+  s_a400b8f59761cf::t_6fa44d94ec67f7 1221
+predmety/fyt/plany/rocnik-4.html
+  s_a400b8f59761cf::t_7cb93f9466dd9d 1221
+predmety/fyt/podklady/literatura.html
+  s_a400b8f59761cf::t_6d4a950dd6e1b3 1221
+predmety/fyt/podklady/studijny-program.html
+  s_a400b8f59761cf::t_87a15c1fc57622 1221
+predmety/fyt/pracovne-listy.html
+  s_a400b8f59761cf::t_098421969e8f25 1411
+predmety/fyt/rocnik-1.html
+  s_a400b8f59761cf::t_a75cde3fb6e692 1221
+predmety/fyt/rocnik-2.html
+  s_a400b8f59761cf::t_37680d6347bce4 1221
+predmety/fyt/rocnik-3.html
+  s_a400b8f59761cf::t_3e966c67055507 1221
+predmety/fyt/rocnik-4.html
+  s_a400b8f59761cf::t_8c6b08164bc7c6 1221
+predmety/fyt/slovnik.html
+  s_a400b8f59761cf::t_c24a9347e01b2b 1221
+predmety/fyt/ucebne-plany.html
+  s_a400b8f59761cf::t_383afe75dbd8f7 1221
+predmety/rrc/index.html
+  s_a400b8f59761cf::t_7ca46445816011 1221
+predmety/rrc/kapitoly/aerobne-pohybove-aktivity.html
+  s_a400b8f59761cf::t_3931511b208ed5 1221
+predmety/rrc/kapitoly/hygiena.html
+  s_a400b8f59761cf::t_4fbb2a64567cbb 1221
+predmety/rrc/kapitoly/inovacia-v-sporte-a-v-pohybovom-mysleni.html
+  s_a400b8f59761cf::t_96285486d6a909 1221
+predmety/rrc/kapitoly/pohybova-aktivita.html
+  s_a400b8f59761cf::t_14cd22edcfe014 1221
+predmety/rrc/kapitoly/posilnovacie-balancne-a-koordinacne-cvicenia.html
+  s_a400b8f59761cf::t_8b97cd3375342f 1221
+predmety/rrc/kapitoly/priprava-sportovca.html
+  s_a400b8f59761cf::t_fc66ce1bcd0176 1221
+predmety/rrc/kapitoly/problematika-svalovych-disbalancii.html
+  s_a400b8f59761cf::t_99a29c0a835774 1221
+predmety/rrc/kapitoly/regeneracia.html
+  s_a400b8f59761cf::t_577e61359ceeea 1221
+predmety/rrc/kapitoly/relaxacne-aktivity.html
+  s_a400b8f59761cf::t_484e320f6590ff 1221
+predmety/rrc/kapitoly/svalova-cinnost.html
+  s_a400b8f59761cf::t_1a82d4253c3fe4 1221
+predmety/rrc/kapitoly/terminologia-telesnych-cviceni.html
+  s_a400b8f59761cf::t_377816ec391a26 1221
+predmety/rrc/kapitoly/uvod-do-problematiky-rekondicno-relaxacnych-cviceni.html
+  s_a400b8f59761cf::t_2349961e2d2fd2 1221
+predmety/rrc/kapitoly/zivotosprava.html
+  s_a400b8f59761cf::t_13b0adc4aa6192 1221
+predmety/rrc/podklady/ciele-vzdelavania.html
+  s_a400b8f59761cf::t_67718f1d60844b 1221
+predmety/rrc/podklady/literatura.html
+  s_a400b8f59761cf::t_366365cd025571 1221
+predmety/rrc/rocnik-3.html
+  s_a400b8f59761cf::t_1c59e0a00f967c 1221
+predmety/rrc/rocnik-4.html
+  s_a400b8f59761cf::t_3498385abfb64f 1221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "92a9346185fa53db14f41bd41c82709a2f9ae050",
+  "prompts": {},
+  "sessions": {
+    "s_a400b8f59761cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a260ac-3e28-7201-8561-693eb489d51a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Michal Kovacik <michal.kovacik@telekom.com>"
+    }
+  }
+}
