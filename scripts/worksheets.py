@@ -66,7 +66,7 @@ def worksheet_page(book, prefix):
     <div class="worksheet-selection">
       <p class="worksheet-count" id="worksheet-selection-count" role="status"></p>
       <div class="worksheet-actions">
-        <button class="tool-button worksheet-primary" id="worksheet-open-student" type="button" disabled>List pre žiaka</button>
+        <button class="tool-button worksheet-primary" id="worksheet-open-student" type="button" disabled>Žiacky list</button>
         <button class="tool-button" id="worksheet-open-key" type="button" disabled>Hárok odpovedí</button>
       </div>
     </div>

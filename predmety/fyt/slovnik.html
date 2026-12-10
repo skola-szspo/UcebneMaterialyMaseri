@@ -340,15 +340,18 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 @media (max-width: 38rem) {
   .glossary dl { grid-template-columns: 1fr; }
   .topbar-inner {
+    column-gap: .5rem;
     padding-inline: max(min(var(--gutter), 5vw), env(safe-area-inset-left))
                     max(min(var(--gutter), 5vw), env(safe-area-inset-right));
   }
+  .brand { gap: .45rem; }
+  .topbar-tools { gap: .35rem; }
   .topbar-tools .tool-button { padding-inline: min(.8rem, 3vw); }
   table { font-size: .95rem; }
   th, td { padding: .52rem; }
 }
-@media (max-width: 25rem) {
-  .brand span { display: none; }
+@media (max-width: 22rem) {
+  .topbar-tools .search-icon { display: none; }
 }
 @media print {
   :root { font-size: 11pt; }
@@ -987,17 +990,18 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <a class="skip-link" href="#obsah">Preskočiť na hlavný obsah</a>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="../../index.html" aria-label="Knižnica učebníc"><strong>FYT</strong><span>Učebnice</span></a>
+      <a class="brand" href="../../predmety/fyt/index.html" aria-label="FYT Učebnica – Fyzikálna terapia"><strong>FYT</strong><span>Učebnica</span></a>
       <div class="topbar-tools">
         <details id="mobile-contents" class="mobile-contents">
-          <summary class="tool-button">Obsah</summary>
-          <nav class="chapter-nav mobile-nav" aria-label="Obsah učebnice">
+          <summary class="tool-button">Menu</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Navigácia v učebnici">
 <div class="nav-book">
 <p class="nav-label">Predmet</p>
 <a class="nav-home" href="../../predmety/fyt/index.html">Fyzikálna terapia</a>
+<a href="../../index.html#subjects-heading">Všetky predmety</a>
 <ul class="nav-years">
 <li><a href="../../predmety/fyt/rocnik-1.html">1. ročník</a></li>
 <li><a href="../../predmety/fyt/rocnik-2.html">2. ročník</a></li>
@@ -1018,10 +1022,11 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 
   <div class="layout">
     <aside class="sidebar">
-      <nav class="chapter-nav desktop-nav" aria-label="Obsah učebnice">
+      <nav class="chapter-nav desktop-nav" aria-label="Navigácia v učebnici">
 <div class="nav-book">
 <p class="nav-label">Predmet</p>
 <a class="nav-home" href="../../predmety/fyt/index.html">Fyzikálna terapia</a>
+<a href="../../index.html#subjects-heading">Všetky predmety</a>
 <ul class="nav-years">
 <li><a href="../../predmety/fyt/rocnik-1.html">1. ročník</a></li>
 <li><a href="../../predmety/fyt/rocnik-2.html">2. ročník</a></li>
@@ -1035,47 +1040,47 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     </aside>
     <main id="obsah" tabindex="-1">
 <header class="library-heading"><nav class="crumbs" aria-label="Cesta v učebnici"><ol><li><a href="../../index.html">Učebnice</a></li><li><a href="../../predmety/fyt/index.html">Fyzikálna terapia</a></li></ol></nav><h1 id="page-heading" tabindex="-1">Slovník pojmov</h1></header><section id="glossary" class="glossary standalone-glossary" aria-labelledby="page-heading" tabindex="-1"><span id="glossary-heading" class="anchor-alias" tabindex="-1"></span><dl>
-<div class="term" id="pojem-asklepia"><dt data-search-title tabindex="-1">Asklépiá</dt><dd>Chrámy zasvätené bohu medicíny Asklépiovi, ktorých súčasťou boli liečebné kúpeľné ústavy. <a href="../../predmety/fyt/kapitoly/uvod.html#historia-pisomne-spravy">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-automasaz"><dt data-search-title tabindex="-1">Automasáž</dt><dd>Automasáž (AM) = sebamasáž – masáž, ktorú robí pacient/športovec sám na sebe (podľa odporúčania odborníka). <a href="../../predmety/fyt/kapitoly/sportova-masaz.html#p885-p886">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-balneoterapia"><dt data-search-title tabindex="-1">Balneoterapia</dt><dd>Liečba liečivými vodami a bahnami. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-biologicke-pravidlo"><dt data-search-title tabindex="-1">Biologické pravidlo</dt><dd>Slabé podnety stimulujú životnú činnosť, stredne silné ju podporujú a silné podnety môžu mať aj opačný účinok. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-schultz-arndt">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-dlzka-aplikacie"><dt data-search-title tabindex="-1">Dĺžka aplikácie</dt><dd>Dĺžka aplikácie – čas pôsobenia procedúry. Závisí od diagnózy a štádia ochorenia. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-elektroterapia"><dt data-search-title tabindex="-1">Elektroterapia</dt><dd>Liečba elektrickým prúdom. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-erytem"><dt data-search-title tabindex="-1">Erytém</dt><dd>Aktinická (erytém) – vzniká po ožarovaní UV žiarením (reakcia bielkovín, hormónov a pigmentu na základe prekrvenia, zvýšeného prietoku krvi a zrýchleného toku lymfy). <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-hyperemia">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-fblr"><dt data-search-title tabindex="-1">FBLR</dt><dd>Fyziatria, balneológia a liečebná rehabilitácia (FBLR) – medicínsky odbor, ktorý vlastnými postupmi komplexne využíva prostriedky svojich pododborov na prevenciu, diagnostiku, liečbu a výskum porúch zdravia a ich následkov. Cieľom je maximálna možná obnova, zachovanie, resp. zlepšenie telesných, duševných, sociálnych funkcií, pracovných zručností a schopností zameraných na urýchlenie reintegrácie pacienta do domáceho prostredia/pracovného zaradenia. <a href="../../predmety/fyt/kapitoly/uvod.html#zaklady-fblr">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-fototerapia"><dt data-search-title tabindex="-1">Fototerapia</dt><dd>Liečba svetlom. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-frekvencia"><dt data-search-title tabindex="-1">Frekvencia procedúr</dt><dd>Frekvencia procedúr – častosť aplikácie procedúry, napr. denne, 3× týždenne, každý druhý deň. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-fyziatria"><dt data-search-title tabindex="-1">Fyziatria</dt><dd>Fyziatria sa zaoberá vplyvom a liečebným využitím fyzikálnych podnetov na ľudský organizmus. <a href="../../predmety/fyt/kapitoly/uvod.html#zaklady-fyziatria-rehabilitacia">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-ft"><dt data-search-title tabindex="-1">Fyzikálna terapia (FT)</dt><dd>Fyzikálna terapia (FT) je empiricky podložený liečebný systém, ktorý využíva účinky rôznych druhov vonkajšej energie na ľudský organizmus (využitie fyzikálnych podnetov na požadované zmeny v organizme). Cieľom fyzikálnej terapie je vyvolať v organizme reakcie, ktoré zvýšia a mobilizujú obranyschopnosť organizmu. Dosiahneme to správnym dávkovaním fyzikálnych podnetov/série podnetov. <a href="../../predmety/fyt/kapitoly/uvod.html#zaklady-ft">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-fyzikalny-podnet"><dt data-search-title tabindex="-1">Fyzikálny podnet</dt><dd>Fyzikálny podnet – každá zmena vonkajšieho a vnútorného prostredia, ktorá vyvoláva v organizme reakciu. Z fyziologického hľadiska sú to obranné reakcie. FT ich využíva na aktivizáciu vlastných funkcií organizmu (aby sa lepšie prispôsobil zmenám prostredia). <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-podnet">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-hydroterapia"><dt data-search-title tabindex="-1">Hydroterapia</dt><dd>Liečba vodou. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-hyperemia"><dt data-search-title tabindex="-1">Hyperémia</dt><dd>Hyperémia je zvýšené množstvo krvi v orgáne/tkanive – charakteristický znak pri väčšine fyzikálnych procedúr. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-hyperemia">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-indiferentny-tepelny-bod"><dt data-search-title tabindex="-1">Indiferentný tepelný bod</dt><dd>Indiferentný (izotermický) tepelný bod je taká teplota látky, ktorú nevnímame ako teplú/studenú. <a href="../../predmety/fyt/kapitoly/termoterapia.html#p4114-p4115">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-inhalacia"><dt data-search-title tabindex="-1">Inhalácia</dt><dd>Inhalácia je zámerné aktívne vdychovanie plynov, pár, hmlovín pod umelo zmeneným tlakom / pri nezmenenom tlaku. <a href="../../predmety/fyt/kapitoly/balneoterapia.html#p5312-p5313">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-kinezioterapia"><dt data-search-title tabindex="-1">Kinezioterapia</dt><dd>Kinezioterapia – pohybová liečba – telovýchovný proces využívajúci cielený pohyb na liečbu – výber pohybu, ktorý pôsobí hlavne na tú časť tela, ktorú chceme pohybom ovplyvniť. Dôležité je aj dávkovanie pohybu. <a href="../../predmety/fyt/kapitoly/uvod.html#organizacia-terapie">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-klasicka-masaz"><dt data-search-title tabindex="-1">Klasická masáž</dt><dd>Klasická masáž – sústava masážnych hmatov, ktoré vykonáva masér na tele pacienta – koža, podkožné fascie, svaly. <a href="../../predmety/fyt/kapitoly/klasicka-masaz.html#p427-p428">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-klimatoterapia"><dt data-search-title tabindex="-1">Klimatoterapia</dt><dd>Liečba klimatickými faktormi. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-kontraindikacie"><dt data-search-title tabindex="-1">Kontraindikácie</dt><dd>Personál musí poznať všeobecné a špeciálne kontraindikácie procedúr a v plnom rozsahu ich akceptovať. Špeciálne kontraindikácie sú uvedené pri jednotlivých procedúrach. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-kontraindikacie">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-kura"><dt data-search-title tabindex="-1">Kúra</dt><dd>Kúra – aplikácia série procedúr z jedného dôvodu na to isté miesto. Je definovaná celkovým počtom procedúr. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-lege-artis"><dt data-search-title tabindex="-1">Lege artis</dt><dd>Oficiálny predpis fyzikálnej terapie: lege artis – podľa zákona, predpisu, zásady. <a href="../../predmety/fyt/kapitoly/uvod.html#aplikacia-lege-artis">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-lieciva-klima"><dt data-search-title tabindex="-1">Liečivá klíma</dt><dd>Liečivá klíma – komplex priaznivých fyzikálnych faktorov, ktoré pôsobia na ľudský organizmus. <a href="../../predmety/fyt/kapitoly/bioklimatoterapia.html#p5349-p5350">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-lokalizacia"><dt data-search-title tabindex="-1">Lokalizácia procedúry</dt><dd>Lokalizácia procedúry – jednoznačne vymedzené miesto aplikácie predpísanej procedúry. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-lymfedem"><dt data-search-title tabindex="-1">Lymfedém</dt><dd>Lymfedém je proteínový opuch zapríčinený zmenšenou transportnou a proteolytickou kapacitou lymfatického systému. <a href="../../predmety/fyt/kapitoly/manualna-lymfodrenaz.html#p3563-p3564">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-manualna-lymfodrenaz"><dt data-search-title tabindex="-1">Manuálna lymfodrenáž</dt><dd>Manuálna lymfodrenáž je špeciálna hmatová technika zameraná na lymfatický systém. <a href="../../predmety/fyt/kapitoly/manualna-lymfodrenaz.html#p3532-p3533">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-mechanoterapia"><dt data-search-title tabindex="-1">Mechanoterapia</dt><dd>Liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom). <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-okostica"><dt data-search-title tabindex="-1">Okostica</dt><dd>Okostica – periost je väzivová blana, bohato zásobená krvnými cievami a nervami. Pokrýva celú kosť (okrem kĺbových plôch s vrstvičkou chrupky). <a href="../../predmety/fyt/kapitoly/periostova-technika.html#p2616-p2619">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-peloidy"><dt data-search-title tabindex="-1">Peloidy</dt><dd>Peloidy = kašoviny sú látky, ktoré vznikli v prírode geologickými procesmi. <a href="../../predmety/fyt/kapitoly/balneoterapia.html#p5228-p5229">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-procedura"><dt data-search-title tabindex="-1">Procedúra</dt><dd>Procedúra – vlastná aplikácia FT klientovi/pacientovi. Je charakterizovaná jednoznačným názvom, hodnotou intenzity, dĺžkou pôsobenia a lokalizáciou. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-reaktivita"><dt data-search-title tabindex="-1">Reaktivita</dt><dd>Reaktivita (schopnosť organizmu reagovať) na fyzikálne podnety je individuálna. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-reaktivita">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-reflexna-terapia"><dt data-search-title tabindex="-1">Reflexná terapia</dt><dd>Reflexná terapia sú liečebné zásahy, ktoré ovplyvňujú chorobné procesy prostredníctvom nervových spojov (v oblasti zvolených reflexných oblúkov). <a href="../../predmety/fyt/kapitoly/reflexna-masaz.html#p2148-p2149">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-rehabilitacia"><dt data-search-title tabindex="-1">Rehabilitácia</dt><dd>Rehabilitácia skúma a liečebne využíva prostriedky liečebnej, pracovnej a výchovnej rehabilitácie v procese diagnostiky, liečby a reintegrácie pacienta. <a href="../../predmety/fyt/kapitoly/uvod.html#zaklady-fyziatria-rehabilitacia">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-razova-vlna"><dt data-search-title tabindex="-1">Terapia rázovou vlnou</dt><dd>Terapia rázovou vlnou – liečebná metóda využívajúca mechanickú tlakovú – šokovú vlnu. <a href="../../predmety/fyt/kapitoly/mechanoterapia.html#p273-p274">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-terapia-ultrazvukom"><dt data-search-title tabindex="-1">Terapia ultrazvukom</dt><dd>Terapia ultrazvukom je liečba, ktorá využíva konverziu (premenu) elektrickej energie (vysokofrekvenčného prúdu) na energiu ultrazvuku (mechanická a tepelná). <a href="../../predmety/fyt/kapitoly/mechanoterapia.html#p318-p319">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-termoterapia"><dt data-search-title tabindex="-1">Termoterapia</dt><dd>Liečba teplom. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-vakuova-terapia"><dt data-search-title tabindex="-1">Vákuová terapia</dt><dd>Vákuová terapia je liečba s regulovaným podtlakom (s použitím sacieho zariadenia). <a href="../../predmety/fyt/kapitoly/mechanoterapia.html#p245-p246">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-vazivova-zona"><dt data-search-title tabindex="-1">Väzivová zóna</dt><dd>Väzivová zóna (VZ) je morfologická zmena. Vzniká na základe neuroreflexných procesov, na jej vzniku sa zúčastňuje VNS. <a href="../../predmety/fyt/kapitoly/vazivova-technika.html#p2311-p2312">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-vychodiskova-hodnota"><dt data-search-title tabindex="-1">Zákon východiskovej hodnoty</dt><dd>Čím vyšší je tonus (napätie) autonómneho nervstva, prípadne stav činnosti orgánov, tým menšia je jeho schopnosť reagovať na stimulujúce podnety, ale väčšia schopnosť reagovať na tlmivé podnety a naopak. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-wilder">Prejsť na výklad</a></dd></div>
-<div class="term" id="pojem-sportova-masaz"><dt data-search-title tabindex="-1">Športová masáž</dt><dd>Športová masáž (ŠM) je druh KM, ktorý je špeciálne prispôsobený pre športovcov, pre osoby, ktoré podávajú náročné fyzické výkony. <a href="../../predmety/fyt/kapitoly/sportova-masaz.html#p686-p687">Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-asklepia"><dt data-search-title tabindex="-1">Asklépiá</dt><dd>Chrámy zasvätené bohu medicíny Asklépiovi, ktorých súčasťou boli liečebné kúpeľné ústavy. <a href="../../predmety/fyt/kapitoly/uvod.html#historia-pisomne-spravy">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-automasaz"><dt data-search-title tabindex="-1">Automasáž</dt><dd>Automasáž (AM) = sebamasáž – masáž, ktorú robí pacient/športovec sám na sebe (podľa odporúčania odborníka). <a href="../../predmety/fyt/kapitoly/sportova-masaz.html#p885-p886">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-balneoterapia"><dt data-search-title tabindex="-1">Balneoterapia</dt><dd>Liečba liečivými vodami a bahnami. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-biologicke-pravidlo"><dt data-search-title tabindex="-1">Biologické pravidlo</dt><dd>Slabé podnety stimulujú životnú činnosť, stredne silné ju podporujú a silné podnety môžu mať aj opačný účinok. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-schultz-arndt">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-dlzka-aplikacie"><dt data-search-title tabindex="-1">Dĺžka aplikácie</dt><dd>Dĺžka aplikácie – čas pôsobenia procedúry. Závisí od diagnózy a štádia ochorenia. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-elektroterapia"><dt data-search-title tabindex="-1">Elektroterapia</dt><dd>Liečba elektrickým prúdom. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-erytem"><dt data-search-title tabindex="-1">Erytém</dt><dd>Aktinická (erytém) – vzniká po ožarovaní UV žiarením (reakcia bielkovín, hormónov a pigmentu na základe prekrvenia, zvýšeného prietoku krvi a zrýchleného toku lymfy). <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-hyperemia">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-fblr"><dt data-search-title tabindex="-1">FBLR</dt><dd>Fyziatria, balneológia a liečebná rehabilitácia (FBLR) – medicínsky odbor, ktorý vlastnými postupmi komplexne využíva prostriedky svojich pododborov na prevenciu, diagnostiku, liečbu a výskum porúch zdravia a ich následkov. Cieľom je maximálna možná obnova, zachovanie, resp. zlepšenie telesných, duševných, sociálnych funkcií, pracovných zručností a schopností zameraných na urýchlenie reintegrácie pacienta do domáceho prostredia/pracovného zaradenia. <a href="../../predmety/fyt/kapitoly/uvod.html#zaklady-fblr">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-fototerapia"><dt data-search-title tabindex="-1">Fototerapia</dt><dd>Liečba svetlom. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-frekvencia"><dt data-search-title tabindex="-1">Frekvencia procedúr</dt><dd>Frekvencia procedúr – častosť aplikácie procedúry, napr. denne, 3× týždenne, každý druhý deň. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-fyziatria"><dt data-search-title tabindex="-1">Fyziatria</dt><dd>Fyziatria sa zaoberá vplyvom a liečebným využitím fyzikálnych podnetov na ľudský organizmus. <a href="../../predmety/fyt/kapitoly/uvod.html#zaklady-fyziatria-rehabilitacia">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-ft"><dt data-search-title tabindex="-1">Fyzikálna terapia (FT)</dt><dd>Fyzikálna terapia (FT) je empiricky podložený liečebný systém, ktorý využíva účinky rôznych druhov vonkajšej energie na ľudský organizmus (využitie fyzikálnych podnetov na požadované zmeny v organizme). Cieľom fyzikálnej terapie je vyvolať v organizme reakcie, ktoré zvýšia a mobilizujú obranyschopnosť organizmu. Dosiahneme to správnym dávkovaním fyzikálnych podnetov/série podnetov. <a href="../../predmety/fyt/kapitoly/uvod.html#zaklady-ft">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-fyzikalny-podnet"><dt data-search-title tabindex="-1">Fyzikálny podnet</dt><dd>Fyzikálny podnet – každá zmena vonkajšieho a vnútorného prostredia, ktorá vyvoláva v organizme reakciu. Z fyziologického hľadiska sú to obranné reakcie. FT ich využíva na aktivizáciu vlastných funkcií organizmu (aby sa lepšie prispôsobil zmenám prostredia). <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-podnet">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-hydroterapia"><dt data-search-title tabindex="-1">Hydroterapia</dt><dd>Liečba vodou. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-hyperemia"><dt data-search-title tabindex="-1">Hyperémia</dt><dd>Hyperémia je zvýšené množstvo krvi v orgáne/tkanive – charakteristický znak pri väčšine fyzikálnych procedúr. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-hyperemia">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-indiferentny-tepelny-bod"><dt data-search-title tabindex="-1">Indiferentný tepelný bod</dt><dd>Indiferentný (izotermický) tepelný bod je taká teplota látky, ktorú nevnímame ako teplú/studenú. <a href="../../predmety/fyt/kapitoly/termoterapia.html#p4114-p4115">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-inhalacia"><dt data-search-title tabindex="-1">Inhalácia</dt><dd>Inhalácia je zámerné aktívne vdychovanie plynov, pár, hmlovín pod umelo zmeneným tlakom / pri nezmenenom tlaku. <a href="../../predmety/fyt/kapitoly/balneoterapia.html#p5312-p5313">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-kinezioterapia"><dt data-search-title tabindex="-1">Kinezioterapia</dt><dd>Kinezioterapia – pohybová liečba – telovýchovný proces využívajúci cielený pohyb na liečbu – výber pohybu, ktorý pôsobí hlavne na tú časť tela, ktorú chceme pohybom ovplyvniť. Dôležité je aj dávkovanie pohybu. <a href="../../predmety/fyt/kapitoly/uvod.html#organizacia-terapie">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-klasicka-masaz"><dt data-search-title tabindex="-1">Klasická masáž</dt><dd>Klasická masáž – sústava masážnych hmatov, ktoré vykonáva masér na tele pacienta – koža, podkožné fascie, svaly. <a href="../../predmety/fyt/kapitoly/klasicka-masaz.html#p427-p428">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-klimatoterapia"><dt data-search-title tabindex="-1">Klimatoterapia</dt><dd>Liečba klimatickými faktormi. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-kontraindikacie"><dt data-search-title tabindex="-1">Kontraindikácie</dt><dd>Personál musí poznať všeobecné a špeciálne kontraindikácie procedúr a v plnom rozsahu ich akceptovať. Špeciálne kontraindikácie sú uvedené pri jednotlivých procedúrach. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-kontraindikacie">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-kura"><dt data-search-title tabindex="-1">Kúra</dt><dd>Kúra – aplikácia série procedúr z jedného dôvodu na to isté miesto. Je definovaná celkovým počtom procedúr. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-lege-artis"><dt data-search-title tabindex="-1">Lege artis</dt><dd>Oficiálny predpis fyzikálnej terapie: lege artis – podľa zákona, predpisu, zásady. <a href="../../predmety/fyt/kapitoly/uvod.html#aplikacia-lege-artis">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-lieciva-klima"><dt data-search-title tabindex="-1">Liečivá klíma</dt><dd>Liečivá klíma – komplex priaznivých fyzikálnych faktorov, ktoré pôsobia na ľudský organizmus. <a href="../../predmety/fyt/kapitoly/bioklimatoterapia.html#p5349-p5350">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-lokalizacia"><dt data-search-title tabindex="-1">Lokalizácia procedúry</dt><dd>Lokalizácia procedúry – jednoznačne vymedzené miesto aplikácie predpísanej procedúry. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-lymfedem"><dt data-search-title tabindex="-1">Lymfedém</dt><dd>Lymfedém je proteínový opuch zapríčinený zmenšenou transportnou a proteolytickou kapacitou lymfatického systému. <a href="../../predmety/fyt/kapitoly/manualna-lymfodrenaz.html#p3563-p3564">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-manualna-lymfodrenaz"><dt data-search-title tabindex="-1">Manuálna lymfodrenáž</dt><dd>Manuálna lymfodrenáž je špeciálna hmatová technika zameraná na lymfatický systém. <a href="../../predmety/fyt/kapitoly/manualna-lymfodrenaz.html#p3532-p3533">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-mechanoterapia"><dt data-search-title tabindex="-1">Mechanoterapia</dt><dd>Liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom). <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-okostica"><dt data-search-title tabindex="-1">Okostica</dt><dd>Okostica – periost je väzivová blana, bohato zásobená krvnými cievami a nervami. Pokrýva celú kosť (okrem kĺbových plôch s vrstvičkou chrupky). <a href="../../predmety/fyt/kapitoly/periostova-technika.html#p2616-p2619">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-peloidy"><dt data-search-title tabindex="-1">Peloidy</dt><dd>Peloidy = kašoviny sú látky, ktoré vznikli v prírode geologickými procesmi. <a href="../../predmety/fyt/kapitoly/balneoterapia.html#p5228-p5229">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-procedura"><dt data-search-title tabindex="-1">Procedúra</dt><dd>Procedúra – vlastná aplikácia FT klientovi/pacientovi. Je charakterizovaná jednoznačným názvom, hodnotou intenzity, dĺžkou pôsobenia a lokalizáciou. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-pojmy-aplikacie">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-reaktivita"><dt data-search-title tabindex="-1">Reaktivita</dt><dd>Reaktivita (schopnosť organizmu reagovať) na fyzikálne podnety je individuálna. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-reaktivita">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-reflexna-terapia"><dt data-search-title tabindex="-1">Reflexná terapia</dt><dd>Reflexná terapia sú liečebné zásahy, ktoré ovplyvňujú chorobné procesy prostredníctvom nervových spojov (v oblasti zvolených reflexných oblúkov). <a href="../../predmety/fyt/kapitoly/reflexna-masaz.html#p2148-p2149">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-rehabilitacia"><dt data-search-title tabindex="-1">Rehabilitácia</dt><dd>Rehabilitácia skúma a liečebne využíva prostriedky liečebnej, pracovnej a výchovnej rehabilitácie v procese diagnostiky, liečby a reintegrácie pacienta. <a href="../../predmety/fyt/kapitoly/uvod.html#zaklady-fyziatria-rehabilitacia">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-razova-vlna"><dt data-search-title tabindex="-1">Terapia rázovou vlnou</dt><dd>Terapia rázovou vlnou – liečebná metóda využívajúca mechanickú tlakovú – šokovú vlnu. <a href="../../predmety/fyt/kapitoly/mechanoterapia.html#p273-p274">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-terapia-ultrazvukom"><dt data-search-title tabindex="-1">Terapia ultrazvukom</dt><dd>Terapia ultrazvukom je liečba, ktorá využíva konverziu (premenu) elektrickej energie (vysokofrekvenčného prúdu) na energiu ultrazvuku (mechanická a tepelná). <a href="../../predmety/fyt/kapitoly/mechanoterapia.html#p318-p319">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-termoterapia"><dt data-search-title tabindex="-1">Termoterapia</dt><dd>Liečba teplom. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-druhy-ft">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-vakuova-terapia"><dt data-search-title tabindex="-1">Vákuová terapia</dt><dd>Vákuová terapia je liečba s regulovaným podtlakom (s použitím sacieho zariadenia). <a href="../../predmety/fyt/kapitoly/mechanoterapia.html#p245-p246">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-vazivova-zona"><dt data-search-title tabindex="-1">Väzivová zóna</dt><dd>Väzivová zóna (VZ) je morfologická zmena. Vzniká na základe neuroreflexných procesov, na jej vzniku sa zúčastňuje VNS. <a href="../../predmety/fyt/kapitoly/vazivova-technika.html#p2311-p2312">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-vychodiskova-hodnota"><dt data-search-title tabindex="-1">Zákon východiskovej hodnoty</dt><dd>Čím vyšší je tonus (napätie) autonómneho nervstva, prípadne stav činnosti orgánov, tým menšia je jeho schopnosť reagovať na stimulujúce podnety, ale väčšia schopnosť reagovať na tlmivé podnety a naopak. <a href="../../predmety/fyt/kapitoly/uvod.html#odvetvia-wilder">Prejsť na súvisiace učivo</a></dd></div>
+<div class="term" id="pojem-sportova-masaz"><dt data-search-title tabindex="-1">Športová masáž</dt><dd>Športová masáž (ŠM) je druh KM, ktorý je špeciálne prispôsobený pre športovcov, pre osoby, ktoré podávajú náročné fyzické výkony. <a href="../../predmety/fyt/kapitoly/sportova-masaz.html#p686-p687">Prejsť na súvisiace učivo</a></dd></div>
 </dl></section>
 <footer class="footer"><p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx.</p><p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p></footer>
     </main>
@@ -1084,7 +1089,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <dialog id="search-dialog" aria-labelledby="search-title">
   <div class="search-panel">
     <div class="search-heading">
-      <h2 id="search-title">Hľadať v učebnici</h2>
+      <h2 id="search-title">Hľadať v učebniciach</h2>
       <form method="dialog">
         <button type="submit" class="tool-button close-search">Zavrieť</button>
       </form>
@@ -1103,9 +1108,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
           <option value="">Všetky ročníky</option>
         </select>
       </label>
-      <label class="search-filter-chapter">Kapitola
+      <label class="search-filter-chapter">Kapitola alebo podklad
         <select id="search-chapter" disabled>
-          <option value="">Všetky kapitoly</option>
+          <option value="">Všetky kapitoly a podklady</option>
         </select>
       </label>
       <label class="search-filter-type">Typ výsledku
@@ -1113,10 +1118,10 @@ body:has(#search-dialog[open]) { overflow: hidden; }
           <option value="">Všetky typy</option>
           <option value="text">Text učiva</option>
           <option value="question">Otázky na zopakovanie</option>
-          <option value="term">Slovník pojmov</option>
+          <option value="term">Heslá slovníka</option>
           <option value="table">Tabuľky</option>
           <option value="figure">Obrázky</option>
-          <option value="heading">Názvy kapitol a častí</option>
+          <option value="heading">Názvy stránok a častí</option>
         </select>
       </label>
     </fieldset>
@@ -1350,9 +1355,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       if (link.hash === '#' + topicId) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
-    const href = active?.dataset.review || defaultReview;
+    const topicReview = active?.dataset.review;
+    const reviewLabel = topicReview === '#' + topicId + '-review'
+      ? 'Otázky k tejto téme'
+      : 'Otázky k tematickému celku';
     for (const link of reviewLinks) {
-      if (href) link.setAttribute('href', href);
+      link.setAttribute('href', topicReview || defaultReview);
+      link.textContent = topicReview ? reviewLabel : 'Otázky v kapitole';
     }
   }
 
@@ -1447,7 +1456,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       const label = showSubject ? `${chapter.title} (${chapter.subject.code || chapter.subject.title})` : chapter.title;
       return new Option(label, chapter.id);
     });
-    setOptions(chapterField, 'Všetky kapitoly', options);
+    setOptions(chapterField, 'Všetky kapitoly a podklady', options);
   }
 
   function loadIndex() {
@@ -1641,7 +1650,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     meta.className = 'search-result-meta';
     const type = document.createElement('span');
     type.className = 'result-type';
-    type.textContent = types[entry.type];
+    if (entry.type === 'chapter' && entry.chapter.kind !== 'chapter') {
+      type.textContent = entry.chapter.kind === 'plan' ? 'Učebný plán' : 'Podklad';
+    } else if (entry.type === 'lesson' && entry.chapter.kind !== 'chapter') {
+      type.textContent = 'Časť podkladu';
+    } else {
+      type.textContent = types[entry.type];
+    }
     const trail = document.createElement('span');
     trail.textContent = displayTrail(entry);
     meta.append(type, trail);

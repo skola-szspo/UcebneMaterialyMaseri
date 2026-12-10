@@ -340,15 +340,18 @@ figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); fo
 @media (max-width: 38rem) {
   .glossary dl { grid-template-columns: 1fr; }
   .topbar-inner {
+    column-gap: .5rem;
     padding-inline: max(min(var(--gutter), 5vw), env(safe-area-inset-left))
                     max(min(var(--gutter), 5vw), env(safe-area-inset-right));
   }
+  .brand { gap: .45rem; }
+  .topbar-tools { gap: .35rem; }
   .topbar-tools .tool-button { padding-inline: min(.8rem, 3vw); }
   table { font-size: .95rem; }
   th, td { padding: .52rem; }
 }
-@media (max-width: 25rem) {
-  .brand span { display: none; }
+@media (max-width: 22rem) {
+  .topbar-tools .search-icon { display: none; }
 }
 @media print {
   :root { font-size: 11pt; }
@@ -987,17 +990,18 @@ body:has(#search-dialog[open]) { overflow: hidden; }
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <a class="skip-link" href="#obsah">Preskočiť na hlavný obsah</a>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="../../../index.html" aria-label="Knižnica učebníc"><strong>FYT</strong><span>Učebnice</span></a>
+      <a class="brand" href="../../../predmety/fyt/index.html" aria-label="FYT Učebnica – Fyzikálna terapia"><strong>FYT</strong><span>Učebnica</span></a>
       <div class="topbar-tools">
         <details id="mobile-contents" class="mobile-contents">
-          <summary class="tool-button">Obsah</summary>
-          <nav class="chapter-nav mobile-nav" aria-label="Obsah učebnice">
+          <summary class="tool-button">Menu</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Navigácia v učebnici">
 <div class="nav-book">
 <p class="nav-label">Predmet</p>
 <a class="nav-home" href="../../../predmety/fyt/index.html">Fyzikálna terapia</a>
+<a href="../../../index.html#subjects-heading">Všetky predmety</a>
 <ul class="nav-years">
 <li><a href="../../../predmety/fyt/rocnik-1.html">1. ročník</a></li>
 <li><a href="../../../predmety/fyt/rocnik-2.html">2. ročník</a></li>
@@ -1018,10 +1022,11 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 
   <div class="layout">
     <aside class="sidebar">
-      <nav class="chapter-nav desktop-nav" aria-label="Obsah učebnice">
+      <nav class="chapter-nav desktop-nav" aria-label="Navigácia v učebnici">
 <div class="nav-book">
 <p class="nav-label">Predmet</p>
 <a class="nav-home" href="../../../predmety/fyt/index.html">Fyzikálna terapia</a>
+<a href="../../../index.html#subjects-heading">Všetky predmety</a>
 <ul class="nav-years">
 <li><a href="../../../predmety/fyt/rocnik-1.html">1. ročník</a></li>
 <li><a href="../../../predmety/fyt/rocnik-2.html">2. ročník</a></li>
@@ -1067,7 +1072,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 <dialog id="search-dialog" aria-labelledby="search-title">
   <div class="search-panel">
     <div class="search-heading">
-      <h2 id="search-title">Hľadať v učebnici</h2>
+      <h2 id="search-title">Hľadať v učebniciach</h2>
       <form method="dialog">
         <button type="submit" class="tool-button close-search">Zavrieť</button>
       </form>
@@ -1086,9 +1091,9 @@ body:has(#search-dialog[open]) { overflow: hidden; }
           <option value="">Všetky ročníky</option>
         </select>
       </label>
-      <label class="search-filter-chapter">Kapitola
+      <label class="search-filter-chapter">Kapitola alebo podklad
         <select id="search-chapter" disabled>
-          <option value="">Všetky kapitoly</option>
+          <option value="">Všetky kapitoly a podklady</option>
         </select>
       </label>
       <label class="search-filter-type">Typ výsledku
@@ -1096,10 +1101,10 @@ body:has(#search-dialog[open]) { overflow: hidden; }
           <option value="">Všetky typy</option>
           <option value="text">Text učiva</option>
           <option value="question">Otázky na zopakovanie</option>
-          <option value="term">Slovník pojmov</option>
+          <option value="term">Heslá slovníka</option>
           <option value="table">Tabuľky</option>
           <option value="figure">Obrázky</option>
-          <option value="heading">Názvy kapitol a častí</option>
+          <option value="heading">Názvy stránok a častí</option>
         </select>
       </label>
     </fieldset>
@@ -1333,9 +1338,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       if (link.hash === '#' + topicId) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
-    const href = active?.dataset.review || defaultReview;
+    const topicReview = active?.dataset.review;
+    const reviewLabel = topicReview === '#' + topicId + '-review'
+      ? 'Otázky k tejto téme'
+      : 'Otázky k tematickému celku';
     for (const link of reviewLinks) {
-      if (href) link.setAttribute('href', href);
+      link.setAttribute('href', topicReview || defaultReview);
+      link.textContent = topicReview ? reviewLabel : 'Otázky v kapitole';
     }
   }
 
@@ -1430,7 +1439,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       const label = showSubject ? `${chapter.title} (${chapter.subject.code || chapter.subject.title})` : chapter.title;
       return new Option(label, chapter.id);
     });
-    setOptions(chapterField, 'Všetky kapitoly', options);
+    setOptions(chapterField, 'Všetky kapitoly a podklady', options);
   }
 
   function loadIndex() {
@@ -1624,7 +1633,13 @@ body:has(#search-dialog[open]) { overflow: hidden; }
     meta.className = 'search-result-meta';
     const type = document.createElement('span');
     type.className = 'result-type';
-    type.textContent = types[entry.type];
+    if (entry.type === 'chapter' && entry.chapter.kind !== 'chapter') {
+      type.textContent = entry.chapter.kind === 'plan' ? 'Učebný plán' : 'Podklad';
+    } else if (entry.type === 'lesson' && entry.chapter.kind !== 'chapter') {
+      type.textContent = 'Časť podkladu';
+    } else {
+      type.textContent = types[entry.type];
+    }
     const trail = document.createElement('span');
     trail.textContent = displayTrail(entry);
     meta.append(type, trail);
