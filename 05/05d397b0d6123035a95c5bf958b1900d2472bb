@@ -1,0 +1,19 @@
+README.md
+  s_a400b8f59761cf::t_228952e1db7ebc 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0505d397b0d6123035a95c5bf958b1900d2472bb",
+  "prompts": {},
+  "sessions": {
+    "s_a400b8f59761cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a260ac-3e28-7201-8561-693eb489d51a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Michal Kovacik <michal.kovacik@telekom.com>"
+    }
+  }
+}
