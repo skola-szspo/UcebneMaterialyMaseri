@@ -1,0 +1,23 @@
+predmety/rrc/index.html
+  s_37849fb2cb83d5::t_6b8c6da80de92f 1250
+index.html
+  s_37849fb2cb83d5::t_6b8c6da80de92f 1243
+data/subjects.json
+  s_37849fb2cb83d5::t_6b8c6da80de92f 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5fda4e56351484757ada5109c453ecfd87cfab60",
+  "prompts": {},
+  "sessions": {
+    "s_37849fb2cb83d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26182-3dca-7880-aabc-401242e2a80a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Michal Kovacik <michal.kovacik@telekom.com>"
+    }
+  }
+}
