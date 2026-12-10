@@ -6,7 +6,7 @@ Digitálna knižnica pre odbor masér/masérka. Obsahuje predmet Fyzikálna tera
 
 ## Spustenie
 
-Otvorte `index.html` v prehliadači alebo použite projekt ako statický web. Pri kopírovaní knižnice ponechajte vedľa `index.html` priečinky `predmety/`, `kapitoly/` a `assets/` aj súbor `vyhladavanie.js`. Priečinok `kapitoly/` zachováva skoršie verejné odkazy. Na čítanie a vyhľadávanie v skopírovanej knižnici netreba internet.
+Otvorte `index.html` v prehliadači alebo použite projekt ako statický web. Pri kopírovaní knižnice ponechajte vedľa `index.html` priečinky `predmety/`, `kapitoly/`, `assets/` a `aplikacia/` aj súbor `vyhladavanie.js`. Priečinok `kapitoly/` zachováva skoršie verejné odkazy. Na čítanie a vyhľadávanie v skopírovanej knižnici netreba internet.
 
 ## Čítanie a pracovné listy
 
@@ -22,7 +22,7 @@ Pracovné listy sú dostupné z predmetu, ročníka a z časti Otázky pri kapit
 - `data/review-years-*.json` obsahujú ďalšie otázky podľa ID podkapitoly. `data/glossary-book.json` dopĺňa slovník o pojmy z ďalších ročníkov.
 - `web/` obsahuje šablónu, štýly a správanie webovej učebnice.
 
-Po úprave dát alebo webových súborov vygenerujte web príkazom `python3 scripts/build.py`. Vygenerované súbory sú `index.html`, stránky v `predmety/`, presmerovania v `kapitoly/` a `vyhladavanie.js`. Na otvorenie hotovej knižnice Python netreba.
+Po úprave dát alebo webových súborov vygenerujte web príkazom `python3 scripts/build.py`. Vygenerované súbory sú `index.html`, stránky v `predmety/` a `aplikacia/`, presmerovania v `kapitoly/` a `vyhladavanie.js`. Na otvorenie hotovej knižnice Python netreba.
 
 Ak potrebujete znova načítať učivo z Wordu, použite `python3 scripts/import_docx.py 'FYT 2026+tvvp.docx'` v prostredí s balíkom Pillow a skontrolujte zmeny pred novým zostavením webu. Import zachová ručne spracovanú úvodnú kapitolu. Pôvodný dokument je uložený iba lokálne.
 

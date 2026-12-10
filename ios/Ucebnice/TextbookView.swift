@@ -138,7 +138,7 @@ struct TextbookView: UIViewRepresentable {
         }
 
         private func openExternalLink(_ action: WKNavigationAction, url: URL) {
-            guard action.navigationType == .linkActivated, ["http", "https"].contains(url.scheme?.lowercased()) else { return }
+            guard action.navigationType == .linkActivated, ["http", "https", "mailto"].contains(url.scheme?.lowercased()) else { return }
             UIApplication.shared.open(url)
         }
 

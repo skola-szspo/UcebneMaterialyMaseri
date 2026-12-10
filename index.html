@@ -1212,6 +1212,53 @@ body:has(#search-dialog[open]) { overflow: hidden; }
 @media print {
   .continue-reading { display: none; }
 }
+.app-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .1rem 1.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.app-links a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  font-weight: 650;
+}
+
+.app-links a[aria-current="page"] {
+  color: var(--navy);
+  text-decoration-thickness: .14rem;
+}
+
+[data-view="app-info"] .layout { display: block; }
+[data-view="app-info"] main { width: min(100%, var(--text-width)); margin-inline: auto; }
+[data-view="app-info"] .library-heading { margin-block-end: .55rem; }
+
+.app-info-content { padding-block: 1.25rem calc(2.5rem + env(safe-area-inset-bottom)); }
+
+.app-info-content section {
+  margin-block-start: 1.85rem;
+  padding-block-start: 1.15rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.app-info-content h2 { margin: 0 0 .45rem; font-size: clamp(1.55rem, 3.5vw, 2rem); }
+
+.app-intro {
+  display: flex;
+  align-items: center;
+  gap: clamp(.85rem, 3vw, 1.35rem);
+}
+
+.app-intro img { flex: 0 0 auto; width: clamp(3.75rem, 13vw, 5rem); height: auto; border-radius: 22%; }
+.app-intro p { margin: 0; font-size: clamp(1.05rem, 2.5vw, 1.22rem); }
+.app-info-contact { font-style: normal; }
+.app-info-contact a { overflow-wrap: anywhere; }
+.app-info-content .tool-button { width: fit-content; margin-block-start: 1rem; }
   </style>
 </head>
 <body>
@@ -1240,7 +1287,7 @@ body:has(#search-dialog[open]) { overflow: hidden; }
       </nav>
     </aside>
     <main id="obsah" tabindex="-1">
-<header class="library-heading"><h1 id="page-heading" tabindex="-1">Učebnice pre odbor masér/masérka</h1></header><section class="continue-reading" data-reading-resume="" hidden></section><section class="library-section" aria-labelledby="subjects-heading"><h2 id="subjects-heading" tabindex="-1">Predmety</h2><ul class="library-shelf"><li><a class="library-card shelf-book has-cover" href="./predmety/fyt/index.html"><span class="shelf-copy"><span class="library-code">FYT</span><span class="shelf-title">Fyzikálna terapia</span><span class="library-detail">4 ročníky · 22 kapitol</span><span class="shelf-action">Otvoriť učebnicu</span></span><span class="cover-plate" aria-hidden="true"><img src="./assets/source/image16-crop-10035-1608-12781-11135.png" alt="" decoding="async"></span></a></li><li><a class="library-card shelf-book has-cover" href="./predmety/rrc/index.html"><span class="shelf-copy"><span class="library-code">RRC</span><span class="shelf-title">Rekondično-relaxačné cvičenia</span><span class="library-detail">2 ročníky · 13 kapitol</span><span class="shelf-action">Otvoriť učebnicu</span></span><span class="cover-plate" aria-hidden="true"><img src="./assets/source/rrc-image5.png" alt="" decoding="async"></span></a></li></ul></section>
+<header class="library-heading"><h1 id="page-heading" tabindex="-1">Učebnice pre odbor masér/masérka</h1></header><section class="continue-reading" data-reading-resume="" hidden></section><section class="library-section" aria-labelledby="subjects-heading"><h2 id="subjects-heading" tabindex="-1">Predmety</h2><ul class="library-shelf"><li><a class="library-card shelf-book has-cover" href="./predmety/fyt/index.html"><span class="shelf-copy"><span class="library-code">FYT</span><span class="shelf-title">Fyzikálna terapia</span><span class="library-detail">4 ročníky · 22 kapitol</span><span class="shelf-action">Otvoriť učebnicu</span></span><span class="cover-plate" aria-hidden="true"><img src="./assets/source/image16-crop-10035-1608-12781-11135.png" alt="" decoding="async"></span></a></li><li><a class="library-card shelf-book has-cover" href="./predmety/rrc/index.html"><span class="shelf-copy"><span class="library-code">RRC</span><span class="shelf-title">Rekondično-relaxačné cvičenia</span><span class="library-detail">2 ročníky · 13 kapitol</span><span class="shelf-action">Otvoriť učebnicu</span></span><span class="cover-plate" aria-hidden="true"><img src="./assets/source/rrc-image5.png" alt="" decoding="async"></span></a></li></ul></section><footer class="footer"><nav aria-label="Informácie o aplikácii"><ul class="app-links"><li><a href="./aplikacia/index.html">O aplikácii</a></li><li><a href="./aplikacia/podpora.html">Podpora</a></li><li><a href="./aplikacia/ochrana-sukromia.html">Ochrana súkromia</a></li></ul></nav></footer>
 
     </main>
   </div>

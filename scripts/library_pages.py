@@ -3,6 +3,13 @@ import json
 from html import escape
 
 
+APP_PAGES = {
+    "aplikacia/index.html": ("SZS Maser pre iPhone", "O aplikácii"),
+    "aplikacia/podpora.html": ("Podpora SZS Maser", "Podpora"),
+    "aplikacia/ochrana-sukromia.html": ("Ochrana súkromia SZS Maser", "Ochrana súkromia"),
+}
+
+
 def root_prefix(page):
     return "../" * page.count("/") or "./"
 
@@ -84,6 +91,14 @@ def shelf_book(book):
     )
 
 
+def app_links(prefix, active_page=""):
+    links = []
+    for page, (_, label) in APP_PAGES.items():
+        current = ' aria-current="page"' if page == active_page else ""
+        links.append(f'<li><a href="{prefix}{page}"{current}>{label}</a></li>')
+    return '<nav aria-label="Informácie o aplikácii"><ul class="app-links">' + "".join(links) + "</ul></nav>"
+
+
 def library_main(title, books):
     entries = "".join(shelf_book(book) for book in books)
     return (
@@ -92,6 +107,7 @@ def library_main(title, books):
         + '<section class="library-section" aria-labelledby="subjects-heading">'
         + '<h2 id="subjects-heading" tabindex="-1">Predmety</h2>'
         + f'<ul class="library-shelf">{entries}</ul></section>'
+        + f'<footer class="footer">{app_links("./")}</footer>'
     )
 
 
