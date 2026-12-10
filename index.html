@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153a48">
+  <meta name="description" content="Prvá kapitola predmetu Fyzikálna terapia pre žiakov a učiteľov odboru masér/masérka.">
+  <title>Úvod do fyzikálnej terapie | FYT</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #192f37;
+  --subtle: #4a636a;
+  --paper: #f2f6f5;
+  --white: #fff;
+  --navy: #153a48;
+  --teal: #096553;
+  --line: #cbd9d7;
+  --focus: #a63d11;
+  --header-height: 4.25rem;
+  --gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --text-width: 46rem;
+  font: 100%/1.65 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  scroll-padding-top: calc(var(--header-height) + env(safe-area-inset-top) + 1rem);
+}
+
+*, *::after, *::before { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input { font: inherit; }
+button, summary { cursor: pointer; }
+a { color: var(--teal); text-underline-offset: .17em; }
+a:hover { text-decoration-thickness: .14em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, li, th, td, summary, dt, dd { overflow-wrap: anywhere; }
+h1, h2, h3, h4 { line-height: 1.24; overflow-wrap: anywhere; }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.35rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; }
+p { margin: .55rem 0 1rem; }
+p:last-child { margin-bottom: 0; }
+img { max-width: 100%; }
+
+.sr-only, .skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  position: fixed;
+  z-index: 20;
+  top: .65rem;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: var(--white);
+}
+
+.topbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  max-width: 84rem;
+  margin: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+  gap: .75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand strong {
+  display: inline-grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.25rem;
+  border-radius: .2rem .2rem .2rem .75rem;
+  background: var(--navy);
+  color: #ebfffa;
+  font-size: .94rem;
+  letter-spacing: .04em;
+}
+.brand span { font-size: .92rem; font-weight: 650; }
+.topbar-tools { display: flex; align-items: center; gap: .5rem; }
+.tool-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: .42rem .8rem;
+  min-height: 2.8rem;
+  border: 1px solid #aebfbc;
+  border-radius: .42rem;
+  color: var(--navy);
+  background: var(--white);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.tool-button:hover, .mobile-contents[open] > summary { background: #e2eeeb; }
+.search-icon {
+  position: relative;
+  width: .85rem;
+  height: .85rem;
+  margin-right: .18rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.search-icon::after {
+  position: absolute;
+  right: -.28rem;
+  bottom: -.14rem;
+  width: .34rem;
+  height: 2px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+  gap: var(--gutter);
+  max-width: 84rem;
+  margin: auto;
+  padding: 1.75rem max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+}
+.sidebar { min-width: 0; }
+.desktop-nav {
+  position: sticky;
+  top: calc(var(--header-height) + env(safe-area-inset-top) + 1.25rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - 2.5rem);
+  overflow: auto;
+  padding: .25rem .25rem 1rem;
+}
+.chapter-nav h2 {
+  margin: .55rem 0 .65rem .65rem;
+  color: var(--subtle);
+  font: 650 .95rem/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+.chapter-nav ul { margin: 0; padding: 0; list-style: none; }
+.chapter-nav li + li { margin-top: .13rem; }
+.chapter-nav a {
+  display: flex;
+  gap: .63rem;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .42rem;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.chapter-nav a:hover, .chapter-nav a[aria-current="location"] {
+  border-color: #b7d1cb;
+  background: #e3f0ed;
+}
+.nav-index {
+  flex: 0 0 1.7rem;
+  color: var(--teal);
+  font-size: .84rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-nav a.glossary-link { margin-top: .7rem; font-weight: 700; }
+.mobile-contents { display: none; }
+.mobile-contents summary { list-style: none; }
+.mobile-contents summary::-webkit-details-marker { display: none; }
+.mobile-nav {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: max(.75rem, env(safe-area-inset-right));
+  left: max(.75rem, env(safe-area-inset-left));
+  max-width: 27rem;
+  max-height: calc(100vh - var(--header-height) - 1rem);
+  max-height: calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1rem);
+  margin-left: auto;
+  overflow: auto;
+  padding: .55rem;
+  border: 1px solid #adbfbd;
+  border-radius: .5rem;
+  background: var(--white);
+  box-shadow: 0 .7rem 2rem #153a4826;
+}
+
+main { min-width: 0; width: min(100%, 61rem); }
+.cover {
+  padding: clamp(1.45rem, 5vw, 3.1rem);
+  border-top: 6px solid #7dd8be;
+  border-radius: .62rem;
+  background: var(--navy);
+  color: var(--white);
+}
+.cover-kicker { margin: 0 0 .72rem; color: #b9e8db; font-size: .95rem; font-weight: 650; }
+.cover h1 { margin: 0; max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4.2rem); letter-spacing: -.035em; line-height: 1.06; }
+.cover-meta { margin: 1rem 0 .7rem; color: #daf1eb; font-size: .98rem; }
+.cover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.8rem;
+  color: #d7ffe9;
+  font-weight: 700;
+}
+.cover-link:focus-visible { outline-color: #96eed1; }
+
+.lesson, .glossary {
+  margin-top: clamp(2.6rem, 7vw, 4.8rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid #9db8b3;
+}
+.lesson > h2, .glossary > h2 { margin: 0 0 1.4rem; }
+.lesson-index { display: block; margin-bottom: .28rem; color: var(--teal); font: 750 .98rem/1.4 system-ui, sans-serif; }
+.block { max-width: var(--text-width); margin-block: 0 1.45rem; }
+.block h3 { margin: 0 0 .62rem; }
+.block h4 { margin: 0 0 .2rem; }
+.block ul, .block ol { padding-left: 1.35rem; margin: .5rem 0 1rem; }
+.block li + li { margin-top: .28rem; }
+.block li::marker { color: var(--teal); font-weight: 700; }
+.block-definition, .block-rule, .block-alert, .block-role {
+  padding: clamp(.85rem, 2.25vw, 1.35rem);
+  border: 1px solid var(--kind-border);
+  border-left-width: 4px;
+  border-radius: .22rem .52rem .52rem .22rem;
+  background: var(--kind-bg);
+}
+.block-definition { --kind-border: #48978a; --kind-bg: #e5f3ee; --kind-ink: #175c50; }
+.block-rule { --kind-border: #a47d2c; --kind-bg: #fbf3dc; --kind-ink: #68460b; }
+.block-alert { --kind-border: #b66953; --kind-bg: #fff0e8; --kind-ink: #893b29; }
+.block-role { --kind-border: #7979aa; --kind-bg: #eeedf9; --kind-ink: #4c497e; }
+.kind-label { display: inline-block; margin-bottom: .35rem; color: var(--kind-ink); font-size: .84rem; font-weight: 750; }
+.block > :last-child { margin-bottom: 0; }
+
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; background: var(--white); line-height: 1.5; }
+th, td { padding: .7rem .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { width: 34%; color: var(--navy); font-size: .95rem; font-weight: 700; }
+thead { background: #e4efed; }
+tbody th { background: #f8faf9; }
+.block ol.timeline {
+  margin: .75rem 0 0 .34rem;
+  padding-left: 1.18rem;
+  border-left: 2px solid #adccc5;
+  list-style: none;
+}
+.timeline li {
+  position: relative;
+  padding-bottom: .85rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  position: absolute;
+  top: .43rem;
+  left: -1.5rem;
+  width: .54rem;
+  height: .54rem;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.25rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--white);
+}
+figure img { display: block; width: auto; height: auto; margin: auto; }
+figcaption { padding: .65rem .9rem .25rem; border-top: 1px solid var(--line); font-size: .9rem; }
+.figure-credit { display: block; margin-top: .15rem; color: var(--subtle); }
+.figure-open { display: inline-flex; align-items: center; min-height: 2.8rem; font-weight: 650; }
+
+.review {
+  max-width: var(--text-width);
+  margin-top: 1.9rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border: 1px solid #b8cfca;
+  border-radius: .55rem;
+  background: #e8f1ef;
+}
+.review h3 { margin: 0 0 .2rem; }
+.review > p { margin-bottom: .9rem; color: var(--subtle); font-size: .95rem; }
+.question { margin-top: .48rem; border: 1px solid #becfcd; border-radius: .4rem; background: var(--white); }
+.question summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.8rem;
+  padding: .66rem .8rem;
+  line-height: 1.45;
+  list-style: none;
+  font-weight: 650;
+}
+.question summary::-webkit-details-marker { display: none; }
+.question summary::after { color: var(--teal); content: "+"; text-align: center; }
+.question[open] summary::after { content: "−"; }
+.question summary:hover { background: #f3f8f6; }
+.answer { margin: 0 .8rem; padding: .6rem 0 .85rem; border-top: 1px solid var(--line); }
+.answer p { margin: 0; }
+
+.glossary dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 0; }
+.term { padding: .78rem .93rem .4rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--white); }
+.term dt { margin-bottom: .22rem; color: var(--navy); font-weight: 750; }
+.term dd { margin: 0; }
+.term a { display: flex; align-items: center; width: fit-content; min-height: 2.8rem; font-size: .88rem; font-weight: 650; }
+.footer {
+  margin-block: 2.1rem 0;
+  padding: 1rem 0 calc(1.55rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .9rem;
+}
+
+#search-dialog {
+  max-width: 100%;
+  width: min(39rem, calc(100% - 1.5rem));
+  max-height: min(41rem, calc(var(--visual-height, 100dvh) - 1.5rem));
+  margin: max(.75rem, env(safe-area-inset-top), var(--search-top, 10vh)) auto 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #afc5c1;
+  border-radius: .62rem;
+  background: var(--white);
+  color: var(--ink);
+}
+#search-dialog:not([open]) { display: none; }
+#search-dialog::backdrop { background: #102b39aa; }
+body:has(#search-dialog[open]) { overflow: hidden; }
+.search-panel { padding: clamp(.78rem, 3vw, 1.4rem); }
+.search-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; }
+.search-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+#search {
+  width: 100%;
+  min-height: 2.9rem;
+  margin-top: 1rem;
+  padding: .58rem .75rem;
+  border: 1px solid #809c98;
+  border-radius: .38rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+}
+.search-status { margin: .75rem 0 .45rem; color: var(--subtle); font-size: .9rem; }
+.search-results { padding: 0; margin: 0; list-style: none; }
+.search-results li { border-top: 1px solid var(--line); }
+.search-results a { display: block; padding: .65rem .25rem; color: var(--ink); text-decoration: none; }
+.search-results a:hover, .search-results a:focus-visible { background: #edf5f2; }
+.result-type { display: block; color: var(--teal); font-size: .82rem; font-weight: 700; }
+.result-title { display: block; color: var(--navy); font-weight: 750; }
+.result-snippet { display: block; margin-top: .12rem; color: var(--subtle); font-size: .9rem; line-height: 1.45; }
+[data-found], [data-search-item]:target { outline: 2px solid #a76b16; outline-offset: .26rem; border-radius: .22rem; }
+
+@media (max-width: 55rem) {
+  .layout { display: block; padding-top: 1rem; }
+  .sidebar { display: none; }
+  .mobile-contents { display: block; }
+  main { margin: auto; }
+  #search-dialog { --search-top: 0px; }
+}
+@media (max-width: 38rem) {
+  .glossary dl { grid-template-columns: 1fr; }
+  table { font-size: .95rem; }
+  th, td { padding: .52rem; }
+}
+@media (max-width: 25rem) {
+  .brand span { display: none; }
+}
+@media print {
+  :root { font-size: 11pt; }
+  body { background: white; }
+  .topbar, .sidebar, .cover-link, .skip-link, .figure-open, .term a, #search-dialog { display: none !important; }
+  .layout { display: block; padding: 0; }
+  .cover { padding: 0 0 1rem; border: 0; background: none; color: #000; }
+  .cover-kicker, .cover-meta { color: #000; }
+  .lesson, .glossary { margin-top: 1.5rem; }
+  h2, h3, h4 { break-after: avoid-page; }
+  .question, tr, figure, .term { break-inside: avoid-page; }
+  .glossary dl { display: block; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na učivo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#obsah"><strong>FYT</strong><span>Učebnica</span></a>
+      <div class="topbar-tools">
+        <details id="mobile-contents" class="mobile-contents">
+          <summary class="tool-button">Obsah</summary>
+          <nav class="chapter-nav mobile-nav" aria-label="Obsah kapitoly">
+<ul><li><a href="#zaklady"><span class="nav-index">1.1</span><span>Rehabilitácia a fyzikálna terapia</span></a></li><li><a href="#historia"><span class="nav-index">1.2</span><span>História fyzikálnej terapie</span></a></li><li><a href="#odvetvia"><span class="nav-index">1.3</span><span>Odvetvia, účinky a kontraindikácie</span></a></li><li><a href="#aplikacia"><span class="nav-index">1.4</span><span>Aplikácia, kompetencie a predpis</span></a></li><li><a href="#organizacia"><span class="nav-index">1.5</span><span>FRO a kúpeľné zariadenia</span></a></li><li><a href="#tim"><span class="nav-index">1.6</span><span>Masér v zdravotníckom tíme</span></a></li><li><a class="glossary-link" href="#glossary">Slovník pojmov</a></li></ul>
+          </nav>
+        </details>
+        <button type="button" class="tool-button" data-open-search aria-haspopup="dialog" hidden>
+          <span class="search-icon" aria-hidden="true"></span> Hľadať
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav class="chapter-nav desktop-nav" aria-labelledby="desktop-nav-title">
+        <h2 id="desktop-nav-title">Obsah kapitoly</h2>
+<ul><li><a href="#zaklady"><span class="nav-index">1.1</span><span>Rehabilitácia a fyzikálna terapia</span></a></li><li><a href="#historia"><span class="nav-index">1.2</span><span>História fyzikálnej terapie</span></a></li><li><a href="#odvetvia"><span class="nav-index">1.3</span><span>Odvetvia, účinky a kontraindikácie</span></a></li><li><a href="#aplikacia"><span class="nav-index">1.4</span><span>Aplikácia, kompetencie a predpis</span></a></li><li><a href="#organizacia"><span class="nav-index">1.5</span><span>FRO a kúpeľné zariadenia</span></a></li><li><a href="#tim"><span class="nav-index">1.6</span><span>Masér v zdravotníckom tíme</span></a></li><li><a class="glossary-link" href="#glossary">Slovník pojmov</a></li></ul>
+      </nav>
+    </aside>
+    <main id="obsah" tabindex="-1">
+      <header class="cover">
+        <p class="cover-kicker">Fyzikálna terapia / Kapitola 1</p>
+        <h1>Úvod do fyzikálnej terapie</h1>
+        <p class="cover-meta">Stredná zdravotnícka škola · odbor masér/masérka</p>
+        <a class="cover-link" href="#zaklady">Začať prvým celkom <span aria-hidden="true">↓</span></a>
+      </header>
+
+<section class="lesson" id="zaklady" aria-labelledby="zaklady-heading" data-nav-title="1.1 Rehabilitácia a fyzikálna terapia">
+<h2 id="zaklady-heading" tabindex="-1"><span class="lesson-index">1.1</span> Rehabilitácia ako medicínsky odbor. Fyzikálna terapia</h2>
+<div class="block block-definition" id="zaklady-fblr" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="zaklady-fblr-title" data-search-title tabindex="-1">Fyziatria, balneológia a liečebná rehabilitácia</h3>
+<p>Fyziatria, balneológia a liečebná rehabilitácia (FBLR) – medicínsky odbor, ktorý vlastnými postupmi komplexne využíva prostriedky svojich pododborov na prevenciu, diagnostiku, liečbu a výskum porúch zdravia a ich následkov. Cieľom je maximálna možná obnova, zachovanie, resp. zlepšenie telesných, duševných, sociálnych funkcií, pracovných zručností a schopností zameraných na urýchlenie reintegrácie pacienta do domáceho prostredia/pracovného zaradenia.</p>
+</div>
+<div class="block block-definition" id="zaklady-fyziatria-rehabilitacia" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="zaklady-fyziatria-rehabilitacia-title" data-search-title tabindex="-1">Fyziatria a rehabilitácia</h3>
+<p>Fyziatria sa zaoberá vplyvom a liečebným využitím fyzikálnych podnetov na ľudský organizmus.</p>
+<p>Rehabilitácia skúma a liečebne využíva prostriedky liečebnej, pracovnej a výchovnej rehabilitácie v procese diagnostiky, liečby a reintegrácie pacienta.</p>
+</div>
+<div class="block block-definition" id="zaklady-ft" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="zaklady-ft-title" data-search-title tabindex="-1">Fyzikálna terapia</h3>
+<p>Fyzikálna terapia (FT) je empiricky podložený liečebný systém, ktorý využíva účinky rôznych druhov vonkajšej energie na ľudský organizmus (využitie fyzikálnych podnetov na požadované zmeny v organizme). Cieľom fyzikálnej terapie je vyvolať v organizme reakcie, ktoré zvýšia a mobilizujú obranyschopnosť organizmu. Dosiahneme to správnym dávkovaním fyzikálnych podnetov/série podnetov.</p>
+</div>
+<div class="block block-text" id="zaklady-metody-ft" data-search-item>
+<h3 id="zaklady-metody-ft-title" data-search-title tabindex="-1">Uplatnenie metód FYT</h3>
+<p>Metódy FYT sa uplatňujú pri:</p>
+<ul>
+<li>udržiavaní a podpore zdravia/prevencii</li>
+<li>liečbe chorôb a patologických stavov</li>
+<li>obnove stratených funkcií a schopností</li>
+</ul>
+</div>
+<section class="review" aria-labelledby="zaklady-review">
+<h3 id="zaklady-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="zaklady-otazka-fblr-skratka" data-search-item><summary data-search-title>Čo znamená skratka FBLR a na čo tento odbor využíva prostriedky svojich pododborov?</summary><div class="answer"><p>Fyziatria, balneológia a liečebná rehabilitácia. Ide o medicínsky odbor, ktorý ich využíva na prevenciu, diagnostiku, liečbu a výskum porúch zdravia a ich následkov.</p></div></details>
+<details class="question" id="zaklady-otazka-fblr-ciel" data-search-item><summary data-search-title>Čo je cieľom odboru FBLR?</summary><div class="answer"><p>Maximálna možná obnova, zachovanie, resp. zlepšenie telesných, duševných, sociálnych funkcií, pracovných zručností a schopností zameraných na urýchlenie reintegrácie pacienta do domáceho prostredia/pracovného zaradenia.</p></div></details>
+<details class="question" id="zaklady-otazka-fyziatria-rehabilitacia" data-search-item><summary data-search-title>Čím sa zaoberá fyziatria a čo skúma rehabilitácia?</summary><div class="answer"><p>Fyziatria sa zaoberá vplyvom a liečebným využitím fyzikálnych podnetov na ľudský organizmus. Rehabilitácia skúma a liečebne využíva prostriedky liečebnej, pracovnej a výchovnej rehabilitácie v procese diagnostiky, liečby a reintegrácie pacienta.</p></div></details>
+<details class="question" id="zaklady-otazka-ciel-ft" data-search-item><summary data-search-title>Čo je fyzikálna terapia a ako dosahuje svoj cieľ?</summary><div class="answer"><p>Fyzikálna terapia (FT) je empiricky podložený liečebný systém, ktorý využíva účinky rôznych druhov vonkajšej energie na ľudský organizmus (využitie fyzikálnych podnetov na požadované zmeny v organizme). Cieľom fyzikálnej terapie je vyvolať v organizme reakcie, ktoré zvýšia a mobilizujú obranyschopnosť organizmu. Dosiahneme to správnym dávkovaním fyzikálnych podnetov/série podnetov.</p></div></details>
+<details class="question" id="zaklady-otazka-metody" data-search-item><summary data-search-title>Pri čom sa uplatňujú metódy fyzikálnej terapie?</summary><div class="answer"><p>Pri udržiavaní a podpore zdravia/prevencii, pri liečbe chorôb a patologických stavov a pri obnove stratených funkcií a schopností.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="historia" aria-labelledby="historia-heading" data-nav-title="1.2 História fyzikálnej terapie">
+<h2 id="historia-heading" tabindex="-1"><span class="lesson-index">1.2</span> História fyzikálnej terapie</h2>
+<div class="block block-text" id="historia-najstarsie-formy" data-search-item>
+<h3 id="historia-najstarsie-formy-title" data-search-title tabindex="-1">Najstaršie formy fyzikálnej terapie</h3>
+<p>Najstaršie formy FT boli využívané na liečebné účely – mechanické podnety – mechanoterapia (masáž) a vodoliečba – hydroterapia.</p>
+</div>
+<div class="block block-timeline" id="historia-pisomne-spravy" data-search-item>
+<h3 id="historia-pisomne-spravy-title" data-search-title tabindex="-1">Prvé písomné správy</h3>
+<ol class="timeline">
+<li id="historia-pisomne-spravy-udalost-1" data-search-item>
+<h4 data-search-title tabindex="-1">Egypt, okolo roku 5000 p. n. l.</h4>
+<p>Ebersov papyrus v lekárskych textoch potvrdzuje, že masáž sa považuje za terapeutický prostriedok.</p></li>
+<li id="historia-pisomne-spravy-udalost-2" data-search-item>
+<h4 data-search-title tabindex="-1">Čína, okolo roku 3700 p. n. l.</h4>
+<p>V Knihe o vnútorných chorobách od Chuang-ti sa hovorí o masáži ako o liečebnej procedúre.</p></li>
+<li id="historia-pisomne-spravy-udalost-3" data-search-item>
+<h4 data-search-title tabindex="-1">Čína, rok 2837 p. n. l.</h4>
+<p>Najstaršia zachovaná učebnica FT – opisuje procedúry masáže, vodoliečby, liečby teplom, manipulácie, trakcie.</p></li>
+<li id="historia-pisomne-spravy-udalost-4" data-search-item>
+<h4 data-search-title tabindex="-1">Egypt, okolo roku 2500 p. n. l.</h4>
+<p>Masáže, trakcie, liečivý účinok elektrických výbojov ryby (Raja mramorová / Raja elektrická) – liečba periférnych paréz.</p></li>
+<li id="historia-pisomne-spravy-udalost-5" data-search-item>
+<h4 data-search-title tabindex="-1">Babylon, Asýria</h4>
+<p>Masáž využívali najmä vojaci.</p></li>
+<li id="historia-pisomne-spravy-udalost-6" data-search-item>
+<h4 data-search-title tabindex="-1">Perzia</h4>
+<p>Masáže s aplikáciou éterických olejov a bahna.</p></li>
+<li id="historia-pisomne-spravy-udalost-7" data-search-item>
+<h4 data-search-title tabindex="-1">Židia</h4>
+<p>Masáž ako súčasť náboženských obradov.</p></li>
+<li id="historia-pisomne-spravy-udalost-8" data-search-item>
+<h4 data-search-title tabindex="-1">India</h4>
+<p>Natieranie tela olejom, cvičenie a masáž ako súčasť osobnej hygieny.</p></li>
+<li id="historia-pisomne-spravy-udalost-9" data-search-item>
+<h4 data-search-title tabindex="-1">Japonsko</h4>
+<p>Masáž v spojení s procedúrami vodoliečby.</p></li>
+<li id="historia-pisomne-spravy-udalost-10" data-search-item>
+<h4 data-search-title tabindex="-1">Grécko</h4>
+<p>Masáž sa rozšírila od Egypťanov (správa v Homérovej Odysei). Stavali sa asklépiá – chrámy zasvätené bohu medicíny Asklépiovi, ktorých súčasťou boli liečebné kúpeľné ústavy (v Epidaure a na Kose). Išlo o účelne postavené rozsiahle objekty na pobreží, kde využívali liečivé pramene a klímu. Liečebnú masáž aplikoval aj Hippokrates v 5. stor. p. n. l. Jej cieľom bolo uvoľniť napnuté a stimulovať ochabnuté svaly, pozitívne pôsobiť na krvný obeh, na nespavosť a na hojenie. Známe sú aj jeho manipulácie periférnych kĺbov, trakcie.</p></li>
+</ol>
+<figure><img src="./assets/asklepion.jpg" alt="Kamenné pozostatky Asklépia na ostrove Kos" width="556" height="369" loading="lazy" decoding="async"><figcaption>Obrázok 1. Asklépion<span class="figure-credit">Zdroj: <a href="https://www.reckonasbavi.cz/asklepion-starodavne-centrum-lekarstvi-a-nabozenstvi-ostrova-kos/">Asklépion – starodávne centrum lekárstva a náboženstva ostrova Kos</a></span> <a class="figure-open" href="./assets/asklepion.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 1. Asklépion">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-timeline" id="historia-dalsi-vyvoj" data-search-item>
+<h3 id="historia-dalsi-vyvoj-title" data-search-title tabindex="-1">Rím a ďalší vývoj fyzikálnej terapie</h3>
+<ol class="timeline">
+<li id="historia-dalsi-vyvoj-udalost-1" data-search-item>
+<h4 data-search-title tabindex="-1">Rím</h4>
+<p>Stavanie akvaduktov (vodovodov) a kúpeľov. Okolo roku 100 p. n. l. lekár Asclépiades postavil kúpele s podlahovým kúrením, vykurovanými stenami, potiarňou, masážnou miestnosťou a šatňami.</p></li>
+<li id="historia-dalsi-vyvoj-udalost-2" data-search-item>
+<h4 data-search-title tabindex="-1">Stredovek</h4>
+<p>Stagnácia vedy, kultúry a medicíny, rozvoj arabskej medicíny – Avicenna (lekár, prírodovedec, filozof, básnik). Do konca 18. storočia rozvoj exaktných vied potlačil rozvoj fyzikálnej terapie – „je nevedecká“.</p></li>
+<li id="historia-dalsi-vyvoj-udalost-3" data-search-item>
+<h4 data-search-title tabindex="-1">Priessnitz</h4>
+<p>Laický liečiteľ, zaslúžil sa o renesanciu vodoliečby, liečby teplom, pohybom a pobytom na čerstvom vzduchu v prírode, otužovania studenou vodou, posilňovania tela („radosť zo života“).</p></li>
+<li id="historia-dalsi-vyvoj-udalost-4" data-search-item>
+<h4 data-search-title tabindex="-1">Kneipp</h4>
+<p>Preslávil sa podobnými metódami.</p></li>
+<li id="historia-dalsi-vyvoj-udalost-5" data-search-item>
+<h4 data-search-title tabindex="-1">Rozvoj FT v Česku a na Slovensku</h4>
+<p>Cmunt, Přerovský, Hupka, Kolesár, Lánik.</p></li>
+</ol>
+</div>
+<section class="review" aria-labelledby="historia-review">
+<h3 id="historia-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="historia-otazka-najstarsie" data-search-item><summary data-search-title>Ktoré najstaršie formy fyzikálnej terapie sa využívali na liečbu?</summary><div class="answer"><p>Najstaršie formy FT boli využívané na liečebné účely – mechanické podnety – mechanoterapia (masáž) a vodoliečba – hydroterapia.</p></div></details>
+<details class="question" id="historia-otazka-egypt" data-search-item><summary data-search-title>Ako sa podľa učebného textu využívala masáž a elektrické výboje raje v starovekom Egypte?</summary><div class="answer"><p>Ebersov papyrus uvádza masáž ako terapeutický prostriedok. Okolo roku 2500 p. n. l. sa uvádzajú masáže, trakcie a využitie elektrických výbojov raje pri liečbe periférnych paréz.</p></div></details>
+<details class="question" id="historia-otazka-cina" data-search-item><summary data-search-title>Ktoré procedúry opisuje najstaršia zachovaná učebnica fyzikálnej terapie uvedená v učive?</summary><div class="answer"><p>Opisuje masáže, vodoliečbu, liečbu teplom, manipulácie a trakcie.</p></div></details>
+<details class="question" id="historia-otazka-asklepia" data-search-item><summary data-search-title>Čo boli asklépiá a ktoré prírodné zdroje sa tu využívali?</summary><div class="answer"><p>Chrámy zasvätené bohu medicíny Asklépiovi, ktorých súčasťou boli liečebné kúpeľné ústavy. Využívali sa liečivé pramene a klíma.</p></div></details>
+<details class="question" id="historia-otazka-hippokrates" data-search-item><summary data-search-title>Aké ciele mala Hippokratova liečebná masáž a ktoré ďalšie postupy sa pri ňom spomínajú?</summary><div class="answer"><p>Jej cieľom bolo uvoľniť napnuté a stimulovať ochabnuté svaly, pozitívne pôsobiť na krvný obeh, nespavosť a hojenie. Text spomína aj manipulácie periférnych kĺbov a trakcie.</p></div></details>
+<details class="question" id="historia-otazka-priessnitz" data-search-item><summary data-search-title>Čím prispel Priessnitz k rozvoju fyzikálnej terapie a kto sa preslávil podobnými metódami?</summary><div class="answer"><p>Priessnitz – laický liečiteľ, zaslúžil sa o renesanciu vodoliečby, liečby teplom, pohybom a pobytom na čerstvom vzduchu v prírode, otužovania studenou vodou, posilňovania tela („radosť zo života“). Kneipp – preslávil sa podobnými metódami.</p></div></details>
+<details class="question" id="historia-otazka-cesko-slovensko" data-search-item><summary data-search-title>Ktoré osobnosti sa uvádzajú pri rozvoji fyzikálnej terapie v Česku a na Slovensku?</summary><div class="answer"><p>Cmunt, Přerovský, Hupka, Kolesár a Lánik.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="odvetvia" aria-labelledby="odvetvia-heading" data-nav-title="1.3 Odvetvia, účinky a kontraindikácie">
+<h2 id="odvetvia-heading" tabindex="-1"><span class="lesson-index">1.3</span> Charakteristika a rozdelenie fyzikálnej terapie. Účinky fyzikálnych podnetov na orgány a systémy ľudského tela</h2>
+<div class="block block-definition" id="odvetvia-druhy-ft" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="odvetvia-druhy-ft-title" data-search-title tabindex="-1">Odvetvia FT podľa použitých podnetov</h3>
+<div class="table-wrap"><table aria-labelledby="odvetvia-druhy-ft-title"><thead><tr><th scope="col">Názov</th><th scope="col">Popis</th></tr></thead><tbody><tr><th scope="row">Mechanoterapia</th><td>liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom)</td></tr><tr><th scope="row">Hydroterapia</th><td>liečba vodou</td></tr><tr><th scope="row">Termoterapia</th><td>liečba teplom</td></tr><tr><th scope="row">Elektroterapia</th><td>liečba elektrickým prúdom</td></tr><tr><th scope="row">Fototerapia</th><td>liečba svetlom</td></tr><tr><th scope="row">Balneoterapia</th><td>liečba liečivými vodami a bahnami</td></tr><tr><th scope="row">Klimatoterapia</th><td>liečba klimatickými faktormi</td></tr></tbody></table></div>
+</div>
+<div class="block block-text" id="odvetvia-prostriedky-ft" data-search-item>
+<h3 id="odvetvia-prostriedky-ft-title" data-search-title tabindex="-1">Fyzikálne liečebné prostriedky</h3>
+<p>Fyzikálne liečebné prostriedky delíme do troch skupín:</p>
+<ul>
+<li>Prírodné zdroje – slnečné žiarenie, atmosférický tlak, klimatické vplyvy atď.</li>
+<li>Umelo pripravované prostriedky – zdroje rôznych energií (elektrické, mechanické, magnetické atď.)</li>
+<li>Manuálne výkony – klasická/reflexná masáž, manuálna lymfodrenáž</li>
+</ul>
+</div>
+<div class="block block-definition" id="odvetvia-pojmy-aplikacie" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="odvetvia-pojmy-aplikacie-title" data-search-title tabindex="-1">Základné pojmy aplikácie</h3>
+<p>Procedúra – vlastná aplikácia FT klientovi/pacientovi. Je charakterizovaná jednoznačným názvom, hodnotou intenzity, dĺžkou pôsobenia a lokalizáciou.</p>
+<p>Kúra – aplikácia série procedúr z jedného dôvodu na to isté miesto. Je definovaná celkovým počtom procedúr.</p>
+<p>Dĺžka aplikácie – čas pôsobenia procedúry. Závisí od diagnózy a štádia ochorenia.</p>
+<p>Frekvencia procedúr – častosť aplikácie procedúry, napr. denne, 3× týždenne, každý druhý deň.</p>
+<p>Lokalizácia procedúry – jednoznačne vymedzené miesto aplikácie predpísanej procedúry.</p>
+</div>
+<div class="block block-definition" id="odvetvia-podnet" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="odvetvia-podnet-title" data-search-title tabindex="-1">Fyzikálny podnet</h3>
+<p>Fyzikálny podnet – každá zmena vonkajšieho a vnútorného prostredia, ktorá vyvoláva v organizme reakciu. Z fyziologického hľadiska sú to obranné reakcie. FT ich využíva na aktivizáciu vlastných funkcií organizmu (aby sa lepšie prispôsobil zmenám prostredia).</p>
+</div>
+<div class="block block-rule" id="odvetvia-schultz-arndt" data-search-item>
+<span class="kind-label" data-search-ignore>Pravidlo</span>
+<h3 id="odvetvia-schultz-arndt-title" data-search-title tabindex="-1">Biologické pravidlo (podľa Schultza-Arndta)</h3>
+<ul>
+<li>slabé podnety životnú činnosť stimulujú</li>
+<li>stredne silné podnety ju podporujú</li>
+<li>silné podnety môžu mať aj opačný účinok</li>
+</ul>
+</div>
+<div class="block block-rule" id="odvetvia-wilder" data-search-item>
+<span class="kind-label" data-search-ignore>Pravidlo</span>
+<h3 id="odvetvia-wilder-title" data-search-title tabindex="-1">Zákon východiskovej hodnoty (podľa Wildera)</h3>
+<p>Čím vyšší je tonus (napätie) autonómneho nervstva, prípadne stav činnosti orgánov, tým menšia je jeho schopnosť reagovať na stimulujúce podnety, ale väčšia schopnosť reagovať na tlmivé podnety a naopak.</p>
+<p>Prostredníctvom fyzikálnych podnetov sa dostáva do organizmu energia, ktorá spúšťa fyzikálno-chemické a biochemické procesy. Výsledkom je biologická reakcia – vznik účinných látok (zmeny obranných mechanických, chemických a imunologických schopností, zmeny trofického stavu, funkčných schopností štruktúr organizmu, navodenie reakcií so špecifickým účinkom na receptory, nervové bunky, svaly atď.).</p>
+</div>
+<div class="block block-alert" id="odvetvia-kontraindikacie" data-search-item>
+<span class="kind-label" data-search-ignore>Klinické upozornenie</span>
+<h3 id="odvetvia-kontraindikacie-title" data-search-title tabindex="-1">Všeobecné kontraindikácie</h3>
+<ul>
+<li>horúčkové stavy akejkoľvek etiológie (neplatí pre procedúry negatívnej termoterapie)</li>
+<li>celková kachexia (schudnutie, vysilenie), gravidita, primárne nádory, ložiská tuberkulózy</li>
+<li>implantovaný kardiostimulátor (neplatí pre procedúry hydroterapie a fototerapie)</li>
+<li>krvácavé stavy (neplatí pre procedúry kryoterapie), srdcová alebo dychová nedostatočnosť</li>
+<li>pacienti s implantovanými kovovými časťami v tele – neplatí pre procedúry hydroterapie a fototerapie</li>
+<li>trofické zmeny kože v mieste aplikácie (neplatí pre procedúry polarizovaným svetlom, laseroterapiu)</li>
+<li>jazvy, čerstvé poškodenia kožnej integrity (neplatí pre procedúry fototerapie)</li>
+<li>oblasť štítnej žľazy, oblasť veľkých sympatikových plexov (sinus carotis, plexus solaris)</li>
+<li>poruchy citlivosti v mieste aplikácie</li>
+</ul>
+<p>Špeciálne kontraindikácie sú uvedené pri jednotlivých procedúrach.</p>
+</div>
+<div class="block block-text" id="odvetvia-faktory" data-search-item>
+<h3 id="odvetvia-faktory-title" data-search-title tabindex="-1">Faktory ovplyvňujúce účinky fyzikálnych podnetov</h3>
+<ul>
+<li>druh podnetu</li>
+<li>forma podnetu</li>
+<li>intenzita podnetu</li>
+<li>trvanie podnetu</li>
+<li>frekvencia podnetu</li>
+<li>miesto pôsobenia podnetu</li>
+<li>reaktivita organizmu</li>
+</ul>
+</div>
+<div class="block block-text" id="odvetvia-reakcie" data-search-item>
+<h3 id="odvetvia-reakcie-title" data-search-title tabindex="-1">Reakcie a zmeny v organizme</h3>
+<p>Reakcie organizmu na aplikované fyzikálne podnety môžu byť lokálne, celkové alebo vzdialené.</p>
+<p>Fyzikálne podnety vyvolávajú v organizme zmeny:</p>
+<ul>
+<li>zvýšené prekrvenie tkaniva/orgánu, zlepšenie regulačnej schopnosti krvného obehu</li>
+<li>zníženie nadmerného prekrvenia (pri akútnom zápalovom procese)</li>
+<li>zlepšenie reakcií na udržanie normálnej telesnej teploty (zlepšenie termoregulácie)</li>
+<li>obmedzenie rytmu porušených biologických funkcií</li>
+</ul>
+</div>
+<div class="block block-definition" id="odvetvia-hyperemia" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="odvetvia-hyperemia-title" data-search-title tabindex="-1">Hyperémia a jej druhy</h3>
+<p>Hyperémia je zvýšené množstvo krvi v orgáne/tkanive – charakteristický znak pri väčšine fyzikálnych procedúr.</p>
+<ul>
+<li>Chladová – najčastejšia forma arteriálnej hyperémie</li>
+<li>Tepelná – podieľa sa na nej aj venózna krv (silne červená)</li>
+<li>Mechanická – vzniká trením pri masáži – kombinácia arteriálnej a venóznej krvi, spojená so zmenou farby kože následkom vyplavenia mediátorov (histamínu)</li>
+<li>Aktinická (erytém) – vzniká po ožarovaní UV žiarením (reakcia bielkovín, hormónov a pigmentu na základe prekrvenia, zvýšeného prietoku krvi a zrýchleného toku lymfy)</li>
+</ul>
+</div>
+<div class="block block-text" id="odvetvia-ucinky-hyperemie" data-search-item>
+<h3 id="odvetvia-ucinky-hyperemie-title" data-search-title tabindex="-1">Liečebné účinky hyperémie</h3>
+<ul>
+<li>trofický – prejavuje sa zlepšením výživy – zlepšením funkcie prekrveného orgánu/oblasti</li>
+<li>resorpčný – prejavuje sa zvýšeným vstrebávaním produktov metabolizmu</li>
+<li>baktericídny a antiflogistický (ničí baktérie, protizápalový) – prejavuje sa zvýšeným prívodom obranných látok a zrýchlením toku krvi a lymfy</li>
+<li>analgetický – zmiernenie alebo úplné odstránenie bolesti</li>
+<li>spazmolytický – uvoľnenie spazmov priečne pruhovaného, hladkého svalstva</li>
+</ul>
+</div>
+<div class="block block-definition" id="odvetvia-reaktivita" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="odvetvia-reaktivita-title" data-search-title tabindex="-1">Individuálna reaktivita</h3>
+<p>Reaktivita (schopnosť organizmu reagovať) na fyzikálne podnety je individuálna.</p>
+</div>
+<section class="review" aria-labelledby="odvetvia-review">
+<h3 id="odvetvia-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="odvetvia-otazka-odvetvia" data-search-item><summary data-search-title>Ktoré odvetvia fyzikálnej terapie sú v tabuľke a aký fyzikálny podnet využívajú?</summary><div class="answer"><p>Mechanoterapia – liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom). Hydroterapia – liečba vodou. Termoterapia – liečba teplom. Elektroterapia – liečba elektrickým prúdom. Fototerapia – liečba svetlom. Balneoterapia – liečba liečivými vodami a bahnami. Klimatoterapia – liečba klimatickými faktormi.</p></div></details>
+<details class="question" id="odvetvia-otazka-prostriedky" data-search-item><summary data-search-title>Do ktorých troch skupín sa delia fyzikálne liečebné prostriedky?</summary><div class="answer"><p>Prírodné zdroje, umelo pripravované prostriedky a manuálne výkony.</p></div></details>
+<details class="question" id="odvetvia-otazka-procedura-kura" data-search-item><summary data-search-title>Aký je rozdiel medzi procedúrou a kúrou, dĺžkou a frekvenciou aplikácie?</summary><div class="answer"><p>Procedúra – vlastná aplikácia FT klientovi/pacientovi. Je charakterizovaná jednoznačným názvom, hodnotou intenzity, dĺžkou pôsobenia a lokalizáciou. Kúra – aplikácia série procedúr z jedného dôvodu na to isté miesto. Je definovaná celkovým počtom procedúr. Dĺžka aplikácie – čas pôsobenia procedúry. Závisí od diagnózy a štádia ochorenia. Frekvencia procedúr – častosť aplikácie procedúry, napr. denne, 3× týždenne, každý druhý deň.</p></div></details>
+<details class="question" id="odvetvia-otazka-davkovanie" data-search-item><summary data-search-title>Ako sa podľa biologického pravidla Schultza-Arndta líšia účinky slabých, stredne silných a silných podnetov?</summary><div class="answer"><p>Slabé podnety životnú činnosť stimulujú, stredne silné podnety ju podporujú a silné podnety môžu mať aj opačný účinok.</p></div></details>
+<details class="question" id="odvetvia-otazka-wilder" data-search-item><summary data-search-title>Ako ovplyvňuje podľa Wildera východisková hodnota odpoveď na stimulujúce a tlmivé podnety?</summary><div class="answer"><p>Čím vyšší je tonus (napätie) autonómneho nervstva, prípadne stav činnosti orgánov, tým menšia je jeho schopnosť reagovať na stimulujúce podnety, ale väčšia schopnosť reagovať na tlmivé podnety a naopak.</p></div></details>
+<details class="question" id="odvetvia-otazka-kontraindikacie" data-search-item><summary data-search-title>Ktoré výnimky uvádza kapitola pri horúčkových a krvácavých stavoch a pri implantovanom kardiostimulátore?</summary><div class="answer"><p>Pri horúčkových stavoch uvádza výnimku pre procedúry negatívnej termoterapie, pri krvácavých stavoch pre procedúry kryoterapie a pri implantovanom kardiostimulátore pre procedúry hydroterapie a fototerapie.</p></div></details>
+<details class="question" id="odvetvia-otazka-reakcie" data-search-item><summary data-search-title>Od čoho závisí účinok fyzikálneho podnetu a aké typy reakcií sa môžu objaviť?</summary><div class="answer"><p>Od druhu, formy, intenzity, trvania a frekvencie podnetu, miesta jeho pôsobenia a reaktivity organizmu. Reakcie organizmu na aplikované fyzikálne podnety môžu byť lokálne, celkové alebo vzdialené.</p></div></details>
+<details class="question" id="odvetvia-otazka-hyperemia-druhy" data-search-item><summary data-search-title>Čo je hyperémia a ktoré jej druhy sa v učive uvádzajú?</summary><div class="answer"><p>Hyperémia je zvýšené množstvo krvi v orgáne/tkanive – charakteristický znak pri väčšine fyzikálnych procedúr. Druhy sú chladová, tepelná, mechanická a aktinická (erytém).</p></div></details>
+<details class="question" id="odvetvia-otazka-hyperemia-ucinky" data-search-item><summary data-search-title>Ktoré liečebné účinky hyperémie sa uvádzajú a ako sa prejavujú?</summary><div class="answer"><p>trofický – prejavuje sa zlepšením výživy – zlepšením funkcie prekrveného orgánu/oblasti<br>resorpčný – prejavuje sa zvýšeným vstrebávaním produktov metabolizmu<br>baktericídny a antiflogistický (ničí baktérie, protizápalový) – prejavuje sa zvýšeným prívodom obranných látok a zrýchlením toku krvi a lymfy<br>analgetický – zmiernenie alebo úplné odstránenie bolesti<br>spazmolytický – uvoľnenie spazmov priečne pruhovaného, hladkého svalstva</p></div></details>
+</section>
+</section>
+<section class="lesson" id="aplikacia" aria-labelledby="aplikacia-heading" data-nav-title="1.4 Aplikácia, kompetencie a predpis">
+<h2 id="aplikacia-heading" tabindex="-1"><span class="lesson-index">1.4</span> Zásady a princípy aplikácie procedúr fyzikálnej terapie. Zásady bezpečnosti pri procedúrach fyzikálnej terapie</h2>
+<div class="block block-role" id="aplikacia-kompetencie" data-search-item>
+<span class="kind-label" data-search-ignore>Kompetencie a úlohy</span>
+<h3 id="aplikacia-kompetencie-title" data-search-title tabindex="-1">Aplikácia procedúr podľa profesie</h3>
+<div class="table-wrap"><table aria-labelledby="aplikacia-kompetencie-title"><thead><tr><th scope="col">Profesia</th><th scope="col">Procedúry FT</th></tr></thead><tbody><tr><th scope="row">Masér</th><td>Samostatne aplikuje procedúry klasickej masáže, balneoterapie, hydroterapie, termoterapie a fototerapie.<br>Pod vedením fyzioterapeuta vykonáva reflexnú masáž a manuálnu lymfodrenáž.<br>Neaplikuje procedúry elektroterapie.</td></tr><tr><th scope="row">Sestra s rozdielovou skúškou z FT</th><td>Aplikuje procedúry termoterapie, hydroterapie, elektroterapie, fototerapie, balneoterapie.</td></tr><tr><th scope="row">Fyzioterapeut<br>Lekár s predpísanou špecializáciou</th><td></td></tr></tbody></table></div>
+</div>
+<div class="block block-rule" id="aplikacia-bezpecnost" data-search-item>
+<span class="kind-label" data-search-ignore>Pravidlo</span>
+<h3 id="aplikacia-bezpecnost-title" data-search-title tabindex="-1">Hygienické a bezpečnostné pravidlá pri aplikácii procedúr</h3>
+<ul>
+<li>pracovisko musí spĺňať podmienky stanovené hygienickými a technickými predpismi</li>
+<li>prístrojová technika musí byť schválená pre humánnu medicínu a musí spĺňať bezpečnostné predpisy</li>
+<li>Pri všetkých procedúrach FT platí povinnosť udržiavať nepretržitý kontakt s pacientom a komunikovať s ním o jeho aktuálnom stave</li>
+<li>všetky roztoky a nádoby používané pri procedúrach musia byť označené (z dôvodu možnej zámeny)</li>
+<li>personál musí poznať všeobecné a špeciálne kontraindikácie procedúr a v plnom rozsahu ich akceptovať</li>
+<li>pacient nesmie manipulovať s prístrojmi a zariadeniami</li>
+</ul>
+</div>
+<div class="block block-definition" id="aplikacia-lege-artis" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="aplikacia-lege-artis-title" data-search-title tabindex="-1">Oficiálny predpis fyzikálnej terapie</h3>
+<p>Oficiálny predpis fyzikálnej terapie: lege artis – podľa zákona, predpisu, zásady.</p>
+<p>Predpis obsahuje údaje:</p>
+<ul>
+<li>osobné údaje klienta/pacienta – meno, priezvisko, bydlisko, zdravotná poisťovňa</li>
+<li>názov diagnózy, jej číslo, štádium ochorenia</li>
+<li>presný a kompletný názov procedúry, lokalizácia procedúry, počet procedúr, frekvencia, sled (poradie)</li>
+<li>ďalšie doplňujúce údaje, dátum kontroly u ošetrujúceho lekára</li>
+<li>meno predpisujúceho lekára, dátum a podpis</li>
+</ul>
+</div>
+<div class="block block-role" id="aplikacia-predpis-zodpovednost" data-search-item>
+<span class="kind-label" data-search-ignore>Kompetencie a úlohy</span>
+<h3 id="aplikacia-predpis-zodpovednost-title" data-search-title tabindex="-1">Záväzný predpis a zodpovednosť maséra</h3>
+<p>Lekár pre maséra ordinuje záväzný predpis – aplikačnú techniku, dávkovanie, intenzitu, dĺžku pôsobenia procedúry. Masér je zodpovedný za výkon. Musí dôkladne poznať a rešpektovať všetky kontraindikácie jednotlivých procedúr. Najdôležitejšia je písomná dokumentácia – predpis procedúr.</p>
+</div>
+<div class="block block-alert" id="aplikacia-odmietnutie" data-search-item>
+<span class="kind-label" data-search-ignore>Klinické upozornenie</span>
+<h3 id="aplikacia-odmietnutie-title" data-search-title tabindex="-1">Kontraindikácia tesne pred procedúrou alebo počas kúry</h3>
+<p>Pacienta s kontraindikáciou musí odmietnuť aj vtedy, keď vznikla tesne pred procedúrou alebo počas kúry (napr. horúčka).</p>
+</div>
+<section class="review" aria-labelledby="aplikacia-review">
+<h3 id="aplikacia-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="aplikacia-otazka-kompetencie" data-search-item><summary data-search-title>Ktoré procedúry masér aplikuje samostatne, ktoré vykonáva pod vedením fyzioterapeuta a ktoré neaplikuje?</summary><div class="answer"><p>Samostatne aplikuje procedúry klasickej masáže, balneoterapie, hydroterapie, termoterapie a fototerapie.<br>Pod vedením fyzioterapeuta vykonáva reflexnú masáž a manuálnu lymfodrenáž.<br>Neaplikuje procedúry elektroterapie.</p></div></details>
+<details class="question" id="aplikacia-otazka-bezpecnost" data-search-item><summary data-search-title>Aká povinnosť pri kontakte s pacientom platí pri všetkých procedúrach?</summary><div class="answer"><p>Pri všetkých procedúrach FT platí povinnosť udržiavať nepretržitý kontakt s pacientom a komunikovať s ním o jeho aktuálnom stave.</p></div></details>
+<details class="question" id="aplikacia-otazka-pracovisko" data-search-item><summary data-search-title>Ktoré pravidlá platia pre vybavenie pracoviska, používanie nádob a manipuláciu s prístrojmi?</summary><div class="answer"><p>Pracovisko musí spĺňať hygienické a technické predpisy, prístrojová technika musí byť schválená pre humánnu medicínu a musí spĺňať bezpečnostné predpisy. Všetky roztoky a nádoby musia byť označené. Pacient nesmie manipulovať s prístrojmi a zariadeniami.</p></div></details>
+<details class="question" id="aplikacia-otazka-predpis" data-search-item><summary data-search-title>Čo znamená lege artis a aké údaje obsahuje predpis procedúr?</summary><div class="answer"><p>Lege artis znamená podľa zákona, predpisu, zásady. Predpis obsahuje:<br>osobné údaje klienta/pacienta – meno, priezvisko, bydlisko, zdravotná poisťovňa<br>názov diagnózy, jej číslo, štádium ochorenia<br>presný a kompletný názov procedúry, lokalizácia procedúry, počet procedúr, frekvencia, sled (poradie)<br>ďalšie doplňujúce údaje, dátum kontroly u ošetrujúceho lekára<br>meno predpisujúceho lekára, dátum a podpis</p></div></details>
+<details class="question" id="aplikacia-otazka-ordinacia" data-search-item><summary data-search-title>Čo lekár záväzne určuje v predpise a za čo zodpovedá masér?</summary><div class="answer"><p>Lekár určuje aplikačnú techniku, dávkovanie, intenzitu a dĺžku pôsobenia procedúry. Masér zodpovedá za výkon a musí dôkladne poznať a rešpektovať kontraindikácie. Najdôležitejšia je písomná dokumentácia – predpis procedúr.</p></div></details>
+<details class="question" id="aplikacia-otazka-kontraindikacia" data-search-item><summary data-search-title>Čo musí urobiť masér, ak kontraindikácia vznikne tesne pred procedúrou alebo počas kúry?</summary><div class="answer"><p>Pacienta s kontraindikáciou musí odmietnuť. Zdroj uvádza napríklad horúčku.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="organizacia" aria-labelledby="organizacia-heading" data-nav-title="1.5 FRO a kúpeľné zariadenia">
+<h2 id="organizacia-heading" tabindex="-1"><span class="lesson-index">1.5</span> Organizácia práce na FRO v nemocniciach a kúpeľných zariadeniach</h2>
+<div class="block block-text" id="organizacia-ambulancia" data-search-item>
+<h3 id="organizacia-ambulancia-title" data-search-title tabindex="-1">Ambulancia a rehabilitačné pracovisko</h3>
+<p>Ambulancia sa zaoberá vyšetrením a diagnostikou z oblasti liečebnej, preventívnej a psychosociálnej rehabilitácie so zameraním na ochorenia muskuloskeletálneho systému, ochorenia neurologického pôvodu, poúrazové a pooperačné stavy, polytraumy, funkčné zhodnotenie celého pohybového systému, iné ochorenia.</p>
+<ul>
+<li>ambulancia</li>
+<li>pohybová terapia</li>
+<li>mechanoterapia</li>
+<li>elektroterapia</li>
+<li>termoterapia</li>
+<li>iná terapia</li>
+</ul>
+<p>Nemocnice – ambulantná a lôžková časť.</p>
+</div>
+<div class="block block-text" id="organizacia-pracoviska-obrazok" data-search-item>
+<h3 id="organizacia-pracoviska-obrazok-title" data-search-title tabindex="-1">Rozmiestnenie pracovísk</h3>
+<p>Obrázok znázorňuje halu, miestnosť na cvičenie, priestory fyzioterapie, rehabilitačné priestory a masážnu miestnosť.</p>
+<figure><img src="./assets/fro-pracoviska.png" alt="Schéma rehabilitačnej kliniky s halou, miestnosťou na cvičenie, priestormi fyzioterapie a rehabilitácie a masážnou miestnosťou." width="367" height="361" loading="lazy" decoding="async"><figcaption>Obrázok 2. Rozmiestnenie pracovísk <a class="figure-open" href="./assets/fro-pracoviska.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 2. Rozmiestnenie pracovísk">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="organizacia-priebeh" data-search-item>
+<h3 id="organizacia-priebeh-title" data-search-title tabindex="-1">Liečebné možnosti a výkony</h3>
+<ol>
+<li>Objednávanie: telefonicky alebo osobne na základe odporúčania obvodného alebo odborného lekára.</li>
+<li>Vstupné vyšetrenie RHB lekárom, načasovanie na procedúry.</li>
+<li>Po absolvovaní procedúr kontrolné vyšetrenie.</li>
+<li>Po zhodnotení zdravotného stavu lekár určí ďalší postup liečby.</li>
+</ol>
+</div>
+<div class="block block-definition" id="organizacia-terapie" data-search-item>
+<span class="kind-label" data-search-ignore>Definícia</span>
+<h3 id="organizacia-terapie-title" data-search-title tabindex="-1">Terapie na pracovisku</h3>
+<p>Kinezioterapia – pohybová liečba – telovýchovný proces využívajúci cielený pohyb na liečbu – výber pohybu, ktorý pôsobí hlavne na tú časť tela, ktorú chceme pohybom ovplyvniť. Dôležité je aj dávkovanie pohybu.</p>
+<p>Mechanoterapia – terapia pomocou mechanickej stimulácie.</p>
+<p>Elektroterapia využíva rôzne druhy elektrického prúdu na to, aby ovplyvnila fungovanie elektrovodivých tkanív v ľudskom tele.</p>
+<p>Termoterapia – liečba teplom.</p>
+</div>
+<div class="block block-text" id="organizacia-vybavenie" data-search-item>
+<h3 id="organizacia-vybavenie-title" data-search-title tabindex="-1">Vybavenie FRO pri práci maséra</h3>
+<p>Vybavenie FRO zariadenia pomôckami a prístrojmi – spotrebný materiál, pomôcky a vybavenie pri práci maséra:</p>
+<ul>
+<li>masážne stoly a stoličky</li>
+<li>plachty, uteráky, jednorazové plachty a buničiny</li>
+<li>pomôcky na masáž – masážne emulzie, krémy, oleje, éterické oleje, difuzéry</li>
+<li>pumpičky a fľaše, pomôcky na hygienu (dezinfekcia a mydlá)</li>
+<li>oblečenie pre masérov, koše na bielizeň</li>
+<li>masážne prístroje (vírivý kúpeľ)</li>
+<li>paravány, vyhrievacie podložky</li>
+<li>rehabilitačné a polohovacie pomôcky</li>
+<li>prevádzkový poriadok a iné</li>
+</ul>
+</div>
+<div class="block block-text" id="organizacia-kupele" data-search-item>
+<h3 id="organizacia-kupele-title" data-search-title tabindex="-1">Kúpeľné zariadenia</h3>
+<ul>
+<li>prírodné liečivé zdroje (pramene, bahná, podnebie)</li>
+<li>doplnková liečba (dg. A, B)</li>
+<li>stabilizácia zdravotného stavu, regenerácia zdravia, prevencia</li>
+</ul>
+</div>
+<div class="block block-text" id="organizacia-kupelne-miesta" data-search-item>
+<h3 id="organizacia-kupelne-miesta-title" data-search-title tabindex="-1">Prírodné liečebné kúpele na Slovensku</h3>
+<p>Mapa označuje prírodné liečebné kúpele: Bardejovské kúpele, Bojnice, Brusno, Čilistov, Číž, Dudince, Korytnica, Kováčová, Lúčky, Nimnica, Piešťany I a II, Rajecké Teplice, Sklené Teplice, Sliač, Smrdáky, Trenčianske Teplice, Turčianske Teplice a Vyšné Ružbachy.</p>
+<p>Klimatické kúpele označené na mape: Liptovský Ján, Lučivná, Štrbské Pleso, Štós, Tatranská Kotlina a Vysoké Tatry.</p>
+<figure><img src="./assets/kupelne-miesta.jpg" alt="Mapa Slovenska s prírodnými liečebnými kúpeľmi a klimatickými kúpeľmi." width="764" height="527" loading="lazy" decoding="async"><figcaption>Obrázok 3. Prírodné liečebné kúpele v SR<span class="figure-credit">Zdroj: <a href="https://vedanadosah.cvtisr.sk/priroda/mineralne-vody-a-kupelnictvo-na-slovensku/">Minerálne vody a kúpeľníctvo na Slovensku</a></span> <a class="figure-open" href="./assets/kupelne-miesta.jpg" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Obrázok 3. Prírodné liečebné kúpele v SR">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="organizacia-financovanie" data-search-item>
+<h3 id="organizacia-financovanie-title" data-search-title tabindex="-1">Systém financovania zariadenia</h3>
+<ul>
+<li>zdravotná starostlivosť – služba poskytovaná jednotlivcom v prípadoch, keď si to vyžaduje ich zdravotný stav</li>
+<li>aj zdravotné služby majú svoju cenu ako každá iná služba</li>
+<li>tá je hodnotovým vyjadrením nákladov za poskytnuté služby</li>
+<li>poistenci určitej krajiny predstavujú subjekty, ktoré tieto služby prijímajú a pokrývajú náklady za ich poskytnutie</li>
+<li>cieľom každého zdravotného systému je zabezpečiť, aby celkové náklady za služby zdravotnej starostlivosti boli finančne kryté zo zdrojov poistencov, ktorí tieto služby využívajú</li>
+</ul>
+</div>
+<section class="review" aria-labelledby="organizacia-review">
+<h3 id="organizacia-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="organizacia-otazka-ambulancia" data-search-item><summary data-search-title>Na aké oblasti sa zameriava ambulancia FRO?</summary><div class="answer"><p>Ambulancia sa zaoberá vyšetrením a diagnostikou z oblasti liečebnej, preventívnej a psychosociálnej rehabilitácie so zameraním na ochorenia muskuloskeletálneho systému, ochorenia neurologického pôvodu, poúrazové a pooperačné stavy, polytraumy, funkčné zhodnotenie celého pohybového systému, iné ochorenia.</p></div></details>
+<details class="question" id="organizacia-otazka-priebeh" data-search-item><summary data-search-title>Ako je usporiadaný priebeh starostlivosti od objednania po určenie ďalšieho postupu?</summary><div class="answer"><p>1. objednávanie: telefonicky alebo osobne na základe odporúčania obvodného alebo odborného lekára<br>2. vstupné vyšetrenie RHB lekárom, načasovanie na procedúry<br>3. po absolvovaní procedúr kontrolné vyšetrenie<br>4. po zhodnotení zdravotného stavu lekár určí ďalší postup liečby</p></div></details>
+<details class="question" id="organizacia-otazka-kinezioterapia" data-search-item><summary data-search-title>Čo je kinezioterapia a čo pri nej treba zohľadniť?</summary><div class="answer"><p>Kinezioterapia – pohybová liečba – telovýchovný proces využívajúci cielený pohyb na liečbu – výber pohybu, ktorý pôsobí hlavne na tú časť tela, ktorú chceme pohybom ovplyvniť. Dôležité je aj dávkovanie pohybu.</p></div></details>
+<details class="question" id="organizacia-otazka-vybavenie" data-search-item><summary data-search-title>Ktoré pomôcky, spotrebný materiál a vybavenie sa uvádzajú pri práci maséra?</summary><div class="answer"><p>masážne stoly a stoličky<br>plachty, uteráky, jednorazové plachty a buničiny<br>pomôcky na masáž – masážne emulzie, krémy, oleje, éterické oleje, difuzéry<br>pumpičky a fľaše, pomôcky na hygienu (dezinfekcia a mydlá)<br>oblečenie pre masérov, koše na bielizeň<br>masážne prístroje (vírivý kúpeľ)<br>paravány, vyhrievacie podložky<br>rehabilitačné a polohovacie pomôcky<br>prevádzkový poriadok a iné</p></div></details>
+<details class="question" id="organizacia-otazka-kupele" data-search-item><summary data-search-title>Aké prírodné liečivé zdroje využívajú kúpeľné zariadenia a aký je účel tejto liečby?</summary><div class="answer"><p>Pramene, bahná a podnebie. Kúpeľné zariadenia poskytujú doplnkovú liečbu (dg. A, B) na stabilizáciu zdravotného stavu, regeneráciu zdravia a prevenciu.</p></div></details>
+<details class="question" id="organizacia-otazka-financovanie" data-search-item><summary data-search-title>Ako učebný text vysvetľuje cenu zdravotných služieb a krytie ich nákladov?</summary><div class="answer"><p>Cena vyjadruje náklady na poskytnuté služby. Cieľom zdravotného systému je zabezpečiť, aby celkové náklady boli finančne kryté zo zdrojov poistencov, ktorí služby využívajú.</p></div></details>
+</section>
+</section>
+<section class="lesson" id="tim" aria-labelledby="tim-heading" data-nav-title="1.6 Masér v zdravotníckom tíme">
+<h2 id="tim-heading" tabindex="-1"><span class="lesson-index">1.6</span> Osobnosť maséra v tíme zdravotníckych pracovníkov</h2>
+<div class="block block-role" id="tim-multidisciplinarny-tim" data-search-item>
+<span class="kind-label" data-search-ignore>Kompetencie a úlohy</span>
+<h3 id="tim-multidisciplinarny-tim-title" data-search-title tabindex="-1">Multidisciplinárny tím zdravotníckych pracovníkov</h3>
+<p>V strede schémy je pacient. Okolo neho sú jednotlivé profesie zdravotníckeho tímu.</p>
+<ul>
+<li>Odborný lekár</li>
+<li>Zdravotná sestra</li>
+<li>Masér</li>
+<li>Fyzioterapeut</li>
+<li>Zdravotný asistent</li>
+<li>Ergoterapeut</li>
+<li>Logopéd</li>
+<li>Dietetik</li>
+<li>Psychológ</li>
+</ul>
+<figure><img src="./assets/zdravotnicky-tim.png" alt="Pacient uprostred schémy s deviatimi profesiami zdravotníckeho tímu." width="734" height="262" loading="lazy" decoding="async"><figcaption>Multidisciplinárny tím zdravotníckych pracovníkov <a class="figure-open" href="./assets/zdravotnicky-tim.png" target="_blank" rel="noopener" aria-label="Otvoriť obrázok vo väčšej veľkosti: Multidisciplinárny tím zdravotníckych pracovníkov">Zväčšiť obrázok</a></figcaption></figure>
+</div>
+<div class="block block-text" id="tim-spolupraca" data-search-item>
+<h3 id="tim-spolupraca-title" data-search-title tabindex="-1">Spolupráca v tíme</h3>
+<p>Úzka spolupráca celého tímu, pacienta a rodinných príslušníkov zabezpečí kvalitné poskytovanie zdravotnej starostlivosti, čo smeruje ku konečnému terapeutickému maximu. Kvalitne poskytnutá zdravotná starostlivosť minimalizuje vzniknuté poruchy, predchádza možným komplikáciám, uľahčí pacientovi návrat do normálneho života.</p>
+</div>
+<div class="block block-role" id="tim-etika" data-search-item>
+<span class="kind-label" data-search-ignore>Kompetencie a úlohy</span>
+<h3 id="tim-etika-title" data-search-title tabindex="-1">Etické zásady profesie</h3>
+<p>Profesia maséra pri dodržiavaní zásad a pravidiel v rámci poskytovania masérskych, rekondičných a regeneračných služieb vychádza z Etického kódexu zdravotníckeho pracovníka nelekárskych odborov.</p>
+<p>Internetová stránka Masér ponúka stručný prehľad pravidiel v podobe hlavných zásad pri poskytovaní masáže.</p>
+</div>
+<div class="block block-text" id="tim-orientacia-na-klienta" data-search-item>
+<h3 id="tim-orientacia-na-klienta-title" data-search-title tabindex="-1">Orientácia na klienta a osobnostné predpoklady</h3>
+<p>Masírovanie patrí medzi odbory starostlivosti o ľudské telo a je teda orientované na klienta. V praxi by to malo znamenať, že potreby a želania klienta majú vyššiu prioritu než to, čo ako maséri a terapeuti považujeme zo svojho hľadiska za dôležité.</p>
+<p>Na maséra samotného sú kladené nároky nielen z fyzickej stránky, ale aj z psychickej a osobnostnej. Na kurzoch klasickej masáže sa občas stretneme s tým, že niekto masíruje technicky v poriadku, ale po skončení kurzu sa sťažuje na nedostatok záujmu zo strany klientov. Stáva sa to vtedy, keď masér má svoje problémy, nevie sa dostať do flow, prejsť do nastavenia vnútorného pokoja, napojiť sa na klienta. Druhou prekážkou je nedostatok citlivosti a empatie, to sa však u masérov stáva zriedkavejšie.</p>
+</div>
+<div class="block block-text" id="tim-pocuvanie" data-search-item>
+<h3 id="tim-pocuvanie-title" data-search-title tabindex="-1">Aktívne počúvanie bez posudzovania</h3>
+<p>Častým problémom v terapeutickej praxi býva aktívne počúvanie bez posudzovania. Počúvať s otvoreným srdcom, snažiť sa aj pomocou neverbálnej komunikácie pochopiť postoj hovoriaceho a popri tom si v mysli nekonštruovať žiadne súdy je mimoriadna schopnosť, ktorú treba vedome precvičovať.</p>
+</div>
+<div class="block block-text" id="tim-pokora" data-search-item>
+<h3 id="tim-pokora-title" data-search-title tabindex="-1">Sebaistota, pokora a úcta ku klientovi</h3>
+<p>Najlepšie je nájsť rovnováhu medzi sebaistotou, že viem dobre masírovať a mám čo odovzdať, a pokorou, že ešte zďaleka neviem všetko. Som stále ochotný sa učiť od každého klienta a pristupujem ku každému s úctou ako k individualite, a to sa týka nielen klientovho tela, ale aj jeho psychiky, osobnosti, zázemia, minulosti.</p>
+<p>Ak sa chceme pokúsiť zostaviť etický kódex maséra, nemôžeme zostať iba pri bežných vyjadreniach typu dodržiavanie masážnych postupov, hygienických nariadení a pravidiel slušnosti. Pri masírovaní ide o viac a dobrí maséri si to s pokorou uvedomujú pri každom jednom klientovi.</p>
+</div>
+<section class="review" aria-labelledby="tim-review">
+<h3 id="tim-review">Otázky na zopakovanie</h3>
+<p>Najprv odpovedz vlastnými slovami. Potom otvor otázku a porovnaj si odpoveď.</p>
+<details class="question" id="tim-otazka-tim" data-search-item><summary data-search-title>Kto je v strede schémy zdravotníckeho tímu a ktoré profesie sú okolo neho?</summary><div class="answer"><p>Pacient. Schéma uvádza tieto profesie: odborný lekár, zdravotná sestra, masér, fyzioterapeut, zdravotný asistent, ergoterapeut, logopéd, dietetik, psychológ.</p></div></details>
+<details class="question" id="tim-otazka-spolupraca" data-search-item><summary data-search-title>Kto spolupracuje pri poskytovaní zdravotnej starostlivosti a čo touto spoluprácou sleduje?</summary><div class="answer"><p>Úzka spolupráca celého tímu, pacienta a rodinných príslušníkov zabezpečí kvalitné poskytovanie zdravotnej starostlivosti, čo smeruje ku konečnému terapeutickému maximu. Kvalitne poskytnutá zdravotná starostlivosť minimalizuje vzniknuté poruchy, predchádza možným komplikáciám, uľahčí pacientovi návrat do normálneho života.</p></div></details>
+<details class="question" id="tim-otazka-etika" data-search-item><summary data-search-title>Z ktorého etického kódexu vychádza masér pri poskytovaní služieb?</summary><div class="answer"><p>Z Etického kódexu zdravotníckeho pracovníka nelekárskych odborov.</p></div></details>
+<details class="question" id="tim-otazka-klient" data-search-item><summary data-search-title>Čo v učebnom texte znamená orientácia masáže na klienta?</summary><div class="answer"><p>Masírovanie patrí medzi odbory starostlivosti o ľudské telo a je teda orientované na klienta. V praxi by to malo znamenať, že potreby a želania klienta majú vyššiu prioritu než to, čo ako maséri a terapeuti považujeme zo svojho hľadiska za dôležité.</p></div></details>
+<details class="question" id="tim-otazka-pocuvanie" data-search-item><summary data-search-title>Čo zahŕňa aktívne počúvanie bez posudzovania?</summary><div class="answer"><p>Snažiť sa pochopiť postoj hovoriaceho aj pomocou neverbálnej komunikácie a pritom si nevytvárať súdy. Učebný text zdôrazňuje, že túto schopnosť treba vedome precvičovať.</p></div></details>
+<details class="question" id="tim-otazka-pokora" data-search-item><summary data-search-title>Ako sa podľa učiva dopĺňajú sebaistota, pokora a úcta ku klientovi?</summary><div class="answer"><p>Najlepšie je nájsť rovnováhu medzi sebaistotou, že viem dobre masírovať a mám čo odovzdať, a pokorou, že ešte zďaleka neviem všetko. Som stále ochotný sa učiť od každého klienta a pristupujem ku každému s úctou ako k individualite, a to sa týka nielen klientovho tela, ale aj jeho psychiky, osobnosti, zázemia, minulosti.</p></div></details>
+</section>
+</section>
+      <section id="glossary" class="glossary" aria-labelledby="glossary-heading">
+        <h2 id="glossary-heading" tabindex="-1">Slovník pojmov</h2>
+<dl>
+<div class="term" id="pojem-fblr" data-search-item data-search-aliases="Fyziatria, balneológia a liečebná rehabilitácia"><dt data-search-title tabindex="-1">FBLR</dt><dd>Fyziatria, balneológia a liečebná rehabilitácia (FBLR) – medicínsky odbor, ktorý vlastnými postupmi komplexne využíva prostriedky svojich pododborov na prevenciu, diagnostiku, liečbu a výskum porúch zdravia a ich následkov. Cieľom je maximálna možná obnova, zachovanie, resp. zlepšenie telesných, duševných, sociálnych funkcií, pracovných zručností a schopností zameraných na urýchlenie reintegrácie pacienta do domáceho prostredia/pracovného zaradenia. <a href="#zaklady-fblr" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-fyziatria" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Fyziatria</dt><dd>Fyziatria sa zaoberá vplyvom a liečebným využitím fyzikálnych podnetov na ľudský organizmus. <a href="#zaklady-fyziatria-rehabilitacia" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-rehabilitacia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Rehabilitácia</dt><dd>Rehabilitácia skúma a liečebne využíva prostriedky liečebnej, pracovnej a výchovnej rehabilitácie v procese diagnostiky, liečby a reintegrácie pacienta. <a href="#zaklady-fyziatria-rehabilitacia" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-ft" data-search-item data-search-aliases="FYT"><dt data-search-title tabindex="-1">Fyzikálna terapia (FT)</dt><dd>Fyzikálna terapia (FT) je empiricky podložený liečebný systém, ktorý využíva účinky rôznych druhov vonkajšej energie na ľudský organizmus (využitie fyzikálnych podnetov na požadované zmeny v organizme). Cieľom fyzikálnej terapie je vyvolať v organizme reakcie, ktoré zvýšia a mobilizujú obranyschopnosť organizmu. Dosiahneme to správnym dávkovaním fyzikálnych podnetov/série podnetov. <a href="#zaklady-ft" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-procedura" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Procedúra</dt><dd>Procedúra – vlastná aplikácia FT klientovi/pacientovi. Je charakterizovaná jednoznačným názvom, hodnotou intenzity, dĺžkou pôsobenia a lokalizáciou. <a href="#odvetvia-pojmy-aplikacie" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-kura" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Kúra</dt><dd>Kúra – aplikácia série procedúr z jedného dôvodu na to isté miesto. Je definovaná celkovým počtom procedúr. <a href="#odvetvia-pojmy-aplikacie" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-dlzka-aplikacie" data-search-item data-search-aliases="Trvanie"><dt data-search-title tabindex="-1">Dĺžka aplikácie</dt><dd>Dĺžka aplikácie – čas pôsobenia procedúry. Závisí od diagnózy a štádia ochorenia. <a href="#odvetvia-pojmy-aplikacie" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-frekvencia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Frekvencia procedúr</dt><dd>Frekvencia procedúr – častosť aplikácie procedúry, napr. denne, 3× týždenne, každý druhý deň. <a href="#odvetvia-pojmy-aplikacie" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-lokalizacia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Lokalizácia procedúry</dt><dd>Lokalizácia procedúry – jednoznačne vymedzené miesto aplikácie predpísanej procedúry. <a href="#odvetvia-pojmy-aplikacie" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-fyzikalny-podnet" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Fyzikálny podnet</dt><dd>Fyzikálny podnet – každá zmena vonkajšieho a vnútorného prostredia, ktorá vyvoláva v organizme reakciu. Z fyziologického hľadiska sú to obranné reakcie. FT ich využíva na aktivizáciu vlastných funkcií organizmu (aby sa lepšie prispôsobil zmenám prostredia). <a href="#odvetvia-podnet" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-biologicke-pravidlo" data-search-item data-search-aliases="Schultza-Arndta"><dt data-search-title tabindex="-1">Biologické pravidlo</dt><dd>Slabé podnety stimulujú životnú činnosť, stredne silné ju podporujú a silné podnety môžu mať aj opačný účinok. <a href="#odvetvia-schultz-arndt" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-vychodiskova-hodnota" data-search-item data-search-aliases="Wilder"><dt data-search-title tabindex="-1">Zákon východiskovej hodnoty</dt><dd>Čím vyšší je tonus (napätie) autonómneho nervstva, prípadne stav činnosti orgánov, tým menšia je jeho schopnosť reagovať na stimulujúce podnety, ale väčšia schopnosť reagovať na tlmivé podnety a naopak. <a href="#odvetvia-wilder" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-hyperemia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Hyperémia</dt><dd>Hyperémia je zvýšené množstvo krvi v orgáne/tkanive – charakteristický znak pri väčšine fyzikálnych procedúr. <a href="#odvetvia-hyperemia" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-erytem" data-search-item data-search-aliases="Aktinická hyperémia"><dt data-search-title tabindex="-1">Erytém</dt><dd>Aktinická (erytém) – vzniká po ožarovaní UV žiarením (reakcia bielkovín, hormónov a pigmentu na základe prekrvenia, zvýšeného prietoku krvi a zrýchleného toku lymfy). <a href="#odvetvia-hyperemia" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-reaktivita" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Reaktivita</dt><dd>Reaktivita (schopnosť organizmu reagovať) na fyzikálne podnety je individuálna. <a href="#odvetvia-reaktivita" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-lege-artis" data-search-item data-search-aliases="Predpis procedúr"><dt data-search-title tabindex="-1">Lege artis</dt><dd>Oficiálny predpis fyzikálnej terapie: lege artis – podľa zákona, predpisu, zásady. <a href="#aplikacia-lege-artis" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-kinezioterapia" data-search-item data-search-aliases="Pohybová liečba Pohybová terapia"><dt data-search-title tabindex="-1">Kinezioterapia</dt><dd>Kinezioterapia – pohybová liečba – telovýchovný proces využívajúci cielený pohyb na liečbu – výber pohybu, ktorý pôsobí hlavne na tú časť tela, ktorú chceme pohybom ovplyvniť. Dôležité je aj dávkovanie pohybu. <a href="#organizacia-terapie" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-asklepia" data-search-item data-search-aliases="Asklépion Epidaure Kos"><dt data-search-title tabindex="-1">Asklépiá</dt><dd>Chrámy zasvätené bohu medicíny Asklépiovi, ktorých súčasťou boli liečebné kúpeľné ústavy. <a href="#historia-pisomne-spravy" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-mechanoterapia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Mechanoterapia</dt><dd>Liečba mechanickými podnetmi (klasická, reflexná masáž, manuálna lymfodrenáž, liečba ultrazvukom). <a href="#odvetvia-druhy-ft" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-hydroterapia" data-search-item data-search-aliases="Vodoliečba"><dt data-search-title tabindex="-1">Hydroterapia</dt><dd>Liečba vodou. <a href="#odvetvia-druhy-ft" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-termoterapia" data-search-item data-search-aliases="Liečba teplom"><dt data-search-title tabindex="-1">Termoterapia</dt><dd>Liečba teplom. <a href="#odvetvia-druhy-ft" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-elektroterapia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Elektroterapia</dt><dd>Liečba elektrickým prúdom. <a href="#odvetvia-druhy-ft" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-fototerapia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Fototerapia</dt><dd>Liečba svetlom. <a href="#odvetvia-druhy-ft" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-balneoterapia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Balneoterapia</dt><dd>Liečba liečivými vodami a bahnami. <a href="#odvetvia-druhy-ft" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-klimatoterapia" data-search-item data-search-aliases=""><dt data-search-title tabindex="-1">Klimatoterapia</dt><dd>Liečba klimatickými faktormi. <a href="#odvetvia-druhy-ft" data-search-ignore>Prejsť na výklad</a></dd></div>
+<div class="term" id="pojem-kontraindikacie" data-search-item data-search-aliases="Kontraindikácia"><dt data-search-title tabindex="-1">Kontraindikácie</dt><dd>Personál musí poznať všeobecné a špeciálne kontraindikácie procedúr a v plnom rozsahu ich akceptovať. Špeciálne kontraindikácie sú uvedené pri jednotlivých procedúrach. <a href="#odvetvia-kontraindikacie" data-search-ignore>Prejsť na výklad</a></dd></div>
+</dl>
+      </section>
+      <footer class="footer">
+        <p><strong>Zdroj učiva:</strong> FYT 2026+tvvp.docx, kapitola „Úvod do fyzikálnej terapie“.</p>
+        <p>Interný metodický materiál pre odbor masér/masérka, Stredná zdravotnícka škola, Sládkovičova 36, Prešov.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="search-panel">
+      <div class="search-heading">
+        <h2 id="search-title">Hľadať v učive</h2>
+        <form method="dialog">
+          <button type="submit" class="tool-button close-search">Zavrieť</button>
+        </form>
+      </div>
+      <label class="sr-only" for="search">Hľadaný výraz</label>
+      <input type="search" id="search" placeholder="Napríklad hyperémia alebo lege artis" autocomplete="off" enterkeyhint="search">
+      <p class="search-status" id="search-status" role="status">Zadaj aspoň dva znaky.</p>
+      <ol class="search-results" id="search-results"></ol>
+    </div>
+  </dialog>
+  <script>
+(() => {
+  const dialog = document.querySelector('#search-dialog');
+  const searchButton = document.querySelector('[data-open-search]');
+  const searchInput = document.querySelector('#search');
+  const searchStatus = document.querySelector('#search-status');
+  const searchResults = document.querySelector('#search-results');
+  const topbar = document.querySelector('.topbar');
+  const mobileContents = document.querySelector('#mobile-contents');
+  const mobileSummary = mobileContents.querySelector('summary');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a')];
+  const sections = [...document.querySelectorAll('.lesson, .glossary')];
+  const normalize = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('sk')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  function targetFrom(hash) {
+    return document.getElementById(hash.slice(1));
+  }
+
+  function goTo(target, emphasize = false) {
+    if (target.matches('details')) target.open = true;
+    const anchor = target.querySelector(':scope > [data-search-title], :scope > h2') || target;
+    anchor.focus({ preventScroll: true });
+    anchor.scrollIntoView({ block: 'start' });
+    if (emphasize) target.setAttribute('data-found', '');
+  }
+
+  function followLink(event, link) {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (event.button !== 0 || !link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = targetFrom(link.hash);
+    if (!target) return;
+
+    event.preventDefault();
+    const fromSearch = !!link.closest('#search-dialog');
+    if (fromSearch) dialog.close();
+    if (mobileContents.open) mobileContents.open = false;
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    document.querySelector('[data-found]')?.removeAttribute('data-found');
+    goTo(target, fromSearch);
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) followLink(event, link);
+    if (mobileContents.open && !mobileContents.contains(event.target)) mobileContents.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileContents.open) {
+      mobileContents.open = false;
+      mobileSummary.focus();
+    }
+  });
+  window.addEventListener('hashchange', () => {
+    const target = targetFrom(location.hash);
+    if (target?.matches('details')) {
+      target.open = true;
+      target.scrollIntoView({ block: 'start' });
+    }
+  });
+  const initialTarget = targetFrom(location.hash);
+  if (initialTarget?.matches('details')) initialTarget.open = true;
+
+  let navigationFrame = null;
+  let activeSection = null;
+
+  function markCurrentSection() {
+    navigationFrame = null;
+    const line = topbar.getBoundingClientRect().bottom + 56;
+    let active = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > line) break;
+      active = section;
+    }
+    if (activeSection === active) return;
+    activeSection = active;
+    for (const link of chapterLinks) {
+      if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function scheduleCurrentSection() {
+    if (navigationFrame === null) navigationFrame = requestAnimationFrame(markCurrentSection);
+  }
+
+  window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+  window.addEventListener('resize', scheduleCurrentSection);
+  scheduleCurrentSection();
+
+  if (typeof dialog.showModal !== 'function') return;
+
+  function searchableText(element) {
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        const owner = node.parentElement.closest('[data-search-item], [data-search-ignore], [data-search-title]');
+        return owner === element ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      },
+    });
+    const chunks = [];
+    while (walker.nextNode()) chunks.push(walker.currentNode.textContent);
+    return chunks.join(' ').replace(/\s+/g, ' ').trim();
+  }
+
+  const sectionEntries = sections.map(section => {
+    const title = section.querySelector('h2').textContent.trim();
+    return { id: section.id, title, type: 'Časť kapitoly', text: '', weight: 1, aliases: '' };
+  });
+  const blockEntries = [...document.querySelectorAll('[data-search-item]')].map(element => {
+    const title = element.querySelector('[data-search-title]').textContent.trim();
+    const term = element.matches('.term');
+    const question = element.matches('.question');
+    const lesson = element.closest('.lesson')?.dataset.navTitle;
+    return {
+      id: element.id,
+      title,
+      type: term ? 'Slovník pojmov' : question ? 'Otázka na zopakovanie · ' + lesson : lesson,
+      text: searchableText(element),
+      weight: term ? 2 : 0,
+      aliases: element.dataset.searchAliases || '',
+    };
+  });
+
+  const entries = [...sectionEntries, ...blockEntries].map(entry => ({
+    ...entry,
+    titleKey: normalize(entry.title),
+    textKey: normalize(entry.title + ' ' + entry.text + ' ' + entry.aliases),
+  }));
+
+  function rank(entry, query, words) {
+    if (!words.every(word => entry.textKey.includes(word))) return -1;
+    if (entry.titleKey === query) return 30 + entry.weight;
+    if (entry.titleKey.startsWith(query)) return 20 + entry.weight;
+    if (words.every(word => entry.titleKey.includes(word))) return 10 + entry.weight;
+    return entry.weight;
+  }
+
+  function excerpt(entry, query, words) {
+    const text = entry.text;
+    const key = normalize(text);
+    const exact = key.indexOf(query);
+    const hit = exact >= 0 ? exact : key.indexOf(words[0]);
+    const start = Math.max(0, hit - 34);
+    const end = Math.min(text.length, start + 140);
+    return (start ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '');
+  }
+
+  function renderSearch() {
+    const query = normalize(searchInput.value);
+    searchResults.replaceChildren();
+    if (query.length < 2) {
+      searchStatus.textContent = 'Zadaj aspoň dva znaky.';
+      return;
+    }
+    const words = query.split(' ');
+    const hits = entries.map(entry => ({ entry, rank: rank(entry, query, words) }))
+      .filter(hit => hit.rank >= 0)
+      .sort((a, b) => b.rank - a.rank);
+    const count = hits.length;
+    searchStatus.textContent = count
+      ? 'Počet výsledkov: ' + count
+      : 'Tento výraz sa nenašiel. Skús kratší výraz alebo iný tvar slova.';
+
+    const fragment = document.createDocumentFragment();
+    for (const { entry } of hits) {
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '#' + entry.id;
+      const type = document.createElement('span');
+      type.className = 'result-type';
+      type.textContent = entry.type;
+      const title = document.createElement('strong');
+      title.className = 'result-title';
+      title.textContent = entry.title;
+      link.append(type, title);
+      if (entry.text) {
+        const snippet = document.createElement('span');
+        snippet.className = 'result-snippet';
+        snippet.textContent = excerpt(entry, query, words);
+        link.append(snippet);
+      }
+      row.append(link);
+      fragment.append(row);
+    }
+    searchResults.append(fragment);
+  }
+
+  function updateSearchViewport() {
+    const viewport = window.visualViewport;
+    if (!viewport) return;
+    dialog.style.setProperty('--visual-height', viewport.height + 'px');
+  }
+
+  searchButton.hidden = false;
+  searchButton.addEventListener('click', () => {
+    mobileContents.open = false;
+    updateSearchViewport();
+    dialog.showModal();
+    searchInput.focus();
+    searchInput.select();
+  });
+  window.visualViewport?.addEventListener('resize', updateSearchViewport);
+  searchInput.addEventListener('input', renderSearch);
+  searchInput.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      searchResults.querySelector('a')?.click();
+    }
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    event.preventDefault();
+    dialog.close();
+  });
+})();
+  </script>
+</body>
+</html>
