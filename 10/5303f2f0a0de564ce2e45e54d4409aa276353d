@@ -1,0 +1,21 @@
+README.md
+  s_a400b8f59761cf::t_f289c0c4b73936 35
+ios/Ucebnice.xcodeproj/project.pbxproj
+  s_a400b8f59761cf::t_f289c0c4b73936 186,210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "105303f2f0a0de564ce2e45e54d4409aa276353d",
+  "prompts": {},
+  "sessions": {
+    "s_a400b8f59761cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a260ac-3e28-7201-8561-693eb489d51a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Michal Kovacik <michal.kovacik@telekom.com>"
+    }
+  }
+}
